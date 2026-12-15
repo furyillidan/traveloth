@@ -151,6 +151,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
           <tr><td>行程中景點的位置與日期</td><td>查詢每一站的天氣預報或往年同期天氣。只會送出景點的座標與日期，不含你的身分資料。</td><td>由 Apple 天氣（WeatherKit）處理</td></tr>
           <tr><td>景點名稱與位置（只有你按下「從 Google 地圖自動帶入」時）</td><td>查詢該景點的營業時間。查到的結果存在你的行程裡，同一站不會重複查詢。</td><td>由 Google（Places API）依其政策處理</td></tr>
           <tr><td>行程內容（景點、停留時間、天氣摘要）</td><td>產生 AI 行程建議與行前清單建議。使用 iPhone 內建的 Apple Intelligence 在裝置上處理，不會傳送到網路。</td><td>只在你的裝置上處理</td></tr>
+          <tr><td>你分享的行程（只有你按下「傳行程連結給旅伴」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的只有那趟旅程的景點、日期、住宿與備註，不含你的姓名或帳號；行前清單不會上傳。拿到連結的人都看得到這趟行程。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
           <tr><td>今天行程的摘要（景點名稱與時間）</td><td>顯示在主畫面小工具、動態島與鎖定畫面的即時動態。</td><td>只存在你的裝置（App 與小工具共用的本機空間）</td></tr>
         </tbody>
       </table>
@@ -239,6 +240,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <li><b>Locations and dates of the stops in your trip</b> — sent to Apple Weather (WeatherKit) to show forecasts or historical averages. No identity data is sent.</li>
       <li><b>Name and location of a stop</b> — sent to Google (Places API) only when you tap “Auto-fill from Google Maps” to look up opening hours.</li>
       <li><b>AI trip suggestions</b> — generated on your device by Apple Intelligence; your trip is not uploaded.</li>
+      <li><b>Trips you share</b> — only when you tap “Send Trip Link”, that trip (stops, dates, lodging and notes; not your packing list, name or account) is stored in Apple iCloud’s public CloudKit database so your friends can open it. Anyone with the link can see that trip.</li>
       <li><b>Today’s itinerary summary</b> — kept on your device so the widget and Live Activity can show your next stop.</li>
     </ul>
     <h3>Third-party services</h3>

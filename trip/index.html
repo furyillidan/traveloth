@@ -8,8 +8,9 @@
 <meta property="og:description" content="點開看行程，有裝「懶得趕路」可以整趟匯入、直接導航。">
 <meta name="apple-itunes-app" content="app-id=6839510112">
 <style>
-/* 懶得趕路的行程連結頁（1.3）。行程資料在網址 # 後面，只在這支瀏覽器裡解開，不會傳到任何伺服器。
-   格式：#1.<base64url(raw deflate(JSON))>，要和 App 的 RoamTrip/Features/TripLink.swift 一致。 */
+/* 懶得趕路的行程連結頁（1.3）。格式要和 App 的 RoamTrip/Features/TripLink.swift 一致：
+   #s.<8 碼代號>：短連結，行程存在 iCloud（CloudKit）公開資料庫，這頁用唯讀的網頁 API Token 讀出來。
+   #1.<base64url(raw deflate(JSON))>：長連結，行程整段在網址裡。 */
 :root{color-scheme:light dark;
  --bg:light-dark(#fbfaf6,#141816);--card:light-dark(#ffffff,#1d2320);
  --ink:light-dark(#1d2a24,#e9efe9);--muted:light-dark(#55625b,#a9b6ae);
@@ -64,21 +65,21 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:0 16px 32px}
   <p class="hint" data-t="hint">有裝「懶得趕路」：按「用懶得趕路打開」，整趟行程會匯入，可以改、可以導航。還沒裝的話，先下載再回來點這個連結。</p>
 </div></header>
 <main><div class="wrap" id="days"></div></main>
-<footer data-t="footer">行程資料只存在這個連結裡，不會上傳到任何伺服器。抵達時間由 App 依路程估算，這裡只列出順序。</footer>
+<footer data-t="footer">分享的行程存在 Apple iCloud，只有拿到連結的人看得到。抵達時間由 App 依路程估算，這裡只列出順序。</footer>
 <script>
 const en = !/^zh/i.test(navigator.language || "");
 const T = {
   brand: "Traveloth", loading: "Opening the trip…", open: "Open in Traveloth", download: "Download on the App Store",
   hint: "Have Traveloth? Tap “Open in Traveloth” to import the whole trip, then edit and navigate. Otherwise download it first, then tap this link again.",
-  footer: "The trip lives only in this link and is never uploaded to a server. Arrival times are estimated in the app; this page shows the order only.",
-  broken: "This link can’t be opened", brokenHint: "It may have been cut off when copied. Ask your friend to send it again.",
+  footer: "Shared trips are stored in Apple iCloud and visible only to people with the link. Arrival times are estimated in the app; this page shows the order only.",
+  broken: "This link can’t be opened", brokenHint: "Check your connection, or ask your friend to send it again.",
   day: n => `Day ${n}`, leave: t => `Leave ${t}`, stay: m => m >= 60 ? `Stay ${Math.floor(m/60)}h${m%60 ? " " + m%60 + "m" : ""}` : `Stay ${m}m`,
   target: t => `Target ${t}`, from: "Start from", back: "Back to", night: "Stay the night", none: "No stops yet", stops: n => `${n} stops`
 };
 const Z = {
   day: n => `第 ${n} 天`, leave: t => `${t} 出發`, stay: m => m >= 60 ? `停留 ${Math.floor(m/60)} 小時${m%60 ? " " + m%60 + " 分" : ""}` : `停留 ${m} 分`,
   target: t => `目標 ${t} 到`, from: "從這裡出發", back: "回到", night: "住這裡", none: "還沒有景點", stops: n => `${n} 個景點`,
-  broken: "這個連結打不開", brokenHint: "可能複製時被截斷了，請朋友再傳一次。"
+  broken: "這個連結打不開", brokenHint: "請確認有連上網路，或請朋友再傳一次。"
 };
 const L = en ? T : Z;
 if (en) { document.documentElement.lang = "en"; document.querySelectorAll("[data-t]").forEach(el => { if (typeof T[el.dataset.t] === "string") el.textContent = T[el.dataset.t]; }); }
@@ -87,10 +88,36 @@ const hhmm = m => `${String(Math.floor(m / 60) % 24).padStart(2, "0")}:${String(
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const mapURL = s => `https://maps.apple.com/?q=${encodeURIComponent(s.name)}&ll=${s.latitude},${s.longitude}`;
 
+// CloudKit 網頁 API Token：CloudKit 後台 Tokens & Keys 產生的「行程網頁」token，設計上就是放在網頁裡公開用的
+// （只能讀公開資料庫）。每個環境各一組：TestFlight／App Store 版存到 production，模擬器／Xcode 直接裝的存到 development。
+const CLOUDKIT = {
+  container: "iCloud.com.neo.traveloth",
+  tokens: {
+    production: "5acfd13640b7fab65677a8d85cfb7e4ba250e2389e9c662d5e8331760d8e5a17",
+    development: "d015a85160695743dd4cb216ee8d460ca3667d0ad3f4b62f2a893a48f9525e2a"
+  }
+};
+
+// 短連結：用代號向 CloudKit 公開資料庫要行程（先找正式環境，再找開發環境，給模擬器測試用）。
+async function fetchShared(code) {
+  for (const [env, token] of Object.entries(CLOUDKIT.tokens)) {
+    const res = await fetch(`https://api.apple-cloudkit.com/database/1/${CLOUDKIT.container}/${env}/public/records/lookup?ckAPIToken=${encodeURIComponent(token)}`,
+      { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ records: [{ recordName: code }] }) });
+    if (!res.ok) continue;
+    const record = (await res.json()).records?.[0];
+    const data = record?.fields?.trip?.value;
+    if (data) return data;   // CloudKit 的 Bytes 欄位是一般 base64
+  }
+  throw new Error("not found");
+}
+
 async function decode(fragment) {
   const [version, data] = fragment.split(/\.(.*)/s);
-  if (version !== "1" || !data) throw new Error("format");
-  const b64 = data.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((data.length + 3) % 4);
+  if (!data) throw new Error("format");
+  let b64;
+  if (version === "s") b64 = await fetchShared(data);
+  else if (version === "1") b64 = data.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((data.length + 3) % 4);
+  else throw new Error("format");
   const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
   return JSON.parse(await new Response(stream).text()).plan;
