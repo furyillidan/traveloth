@@ -20,7 +20,7 @@
 # 分數：越高越有名（有維基資料 +3、有網站 +1、有營業時間 +1、有英文名 +1）。
 
 import json, os, re, sys, time, urllib.parse, urllib.request
-from datetime import date
+from datetime import date, datetime, timezone
 
 # (名稱, (南, 西, 北, 東), 選項)
 #   kinds：只抓這幾種（沒寫＝城市用的全部種類，CITY_KINDS）；step：一格幾度（地點稀疏的大範圍用大格子）；
@@ -123,7 +123,8 @@ def query_box(box, kinds, depth=0):
     except Busy:
         if depth >= 3:
             # 已經很小了還是逾時：伺服器忙，多等幾次再試。
-            for wait in (60, 120, 240, 480):
+            # 📘 GitHub Actions 上東京、大阪這種很密的城市常常這樣（2026-12-21 第一次跑就這兩個失敗），多等幾次。
+            for wait in (60, 120, 240, 480, 600, 600, 900):
                 time.sleep(wait)
                 try:
                     elements = overpass(f"[out:json][timeout:180];({lines});out center tags;").get("elements", [])
@@ -313,7 +314,9 @@ def fetch_regions(ids, out_dir):
         if options["id"] not in ids:
             continue
         print(f"{name} {bbox}", file=sys.stderr)
-        result = {"version": date.today().isoformat(), "regions": [region_header(name, bbox, options)],
+        # 📘 版本到分鐘（UTC）：同一天更新兩次，手機也看得出有新版（App 用字串比大小）。
+        version = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H%M")
+        result = {"version": version, "regions": [region_header(name, bbox, options)],
                   "places": fetch(bbox, options)}
         path = os.path.join(out_dir, options["id"] + ".json")
         with open(path, "w", encoding="utf-8") as f:
