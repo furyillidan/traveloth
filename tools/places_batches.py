@@ -1,31 +1,64 @@
-"""每月分四批更新；手動執行時也可以只選一個地區。"""
-import json
+"""按月先更新台灣，再更新日港韓及其他旅遊城市。"""
 import os
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
 
+BASE = "https://download.geofabrik.de/asia/"
+SOURCES = {
+    "taiwan": "taiwan-latest.osm.pbf",
+    "kanto": "japan/kanto-latest.osm.pbf",
+    "kansai": "japan/kansai-latest.osm.pbf",
+    "hong-kong": "china/hong-kong-latest.osm.pbf",
+    "korea": "south-korea-latest.osm.pbf",
+    "thailand": "thailand-latest.osm.pbf",
+    "malaysia": "malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf",
+    "vietnam": "vietnam-latest.osm.pbf",
+    "philippines": "philippines-latest.osm.pbf",
+}
 BATCHES = {
-    "batch-1": ["tokyo", "taiwan-food"],
-    "batch-2": ["osaka", "kyoto"],
-    "batch-3": ["taipei", "seoul", "taiwan-camp"],
-    "batch-4": ["taichung", "tainan", "kaohsiung"],
+    "tw-north-central": ("taiwan", ["taipei", "taichung"]),
+    "tw-south": ("taiwan", ["tainan", "kaohsiung"]),
+    "tw-extra": ("taiwan", ["taiwan-food", "taiwan-camp"]),
+    "japan-east": ("kanto", ["tokyo"]),
+    "japan-west": ("kansai", ["osaka", "kyoto"]),
+    "hong-kong": ("hong-kong", ["hong-kong"]),
+    "korea": ("korea", ["seoul", "busan"]),
+    "thailand": ("thailand", ["bangkok"]),
+    "malaysia-singapore": ("malaysia", ["kuala-lumpur", "singapore"]),
+    "vietnam": ("vietnam", ["hanoi", "ho-chi-minh"]),
+    "philippines": ("philippines", ["manila", "cebu"]),
 }
-SCHEDULES = {
-    "37 17 1 * *": "batch-1",
-    "37 17 8 * *": "batch-2",
-    "37 17 15 * *": "batch-3",
-    "37 17 22 * *": "batch-4",
-}
+DAYS = [1, 3, 5, 8, 10, 12, 14, 17, 20, 23, 26]
+SCHEDULES = {f"37 17 {day} * *": batch for day, batch in zip(DAYS, BATCHES)}
 
 
-def select_regions(schedule="", selection="batch-1"):
-    selection = SCHEDULES[schedule] if schedule in SCHEDULES else selection
-    if selection in BATCHES:
-        return BATCHES[selection]
-    if selection in {region for batch in BATCHES.values() for region in batch}:
-        return [selection]
-    raise ValueError(f"未知的地區或批次：{selection}")
+def select(schedule="", selection="tw-north-central", versions=None, month=None):
+    batch = SCHEDULES.get(schedule, selection)
+    # 定期執行時，台灣有尚未更新的地區就先補跑。手動選擇可直接執行指定地區。
+    if schedule in SCHEDULES and not batch.startswith("tw-") and versions is not None:
+        month = month or datetime.now(timezone.utc).strftime("%Y-%m")
+        for name, (source, regions) in BATCHES.items():
+            if not name.startswith("tw-"):
+                continue
+            missing = [r for r in regions if not versions.get(r, "").startswith(month)]
+            if missing:
+                print(f"先補跑台灣地區：{' '.join(missing)}", file=sys.stderr)
+                return source, missing
+    if batch in BATCHES:
+        source, regions = BATCHES[batch]
+        return source, regions
+    for source, regions in BATCHES.values():
+        if batch in regions:
+            return source, [batch]
+    raise ValueError(f"未知的地區或批次：{batch}")
 
 
 if __name__ == "__main__":
-    print(json.dumps(select_regions(os.environ.get("SCHEDULE", ""),
-                                    os.environ.get("SELECTION") or "batch-1"),
-                     separators=(",", ":")))
+    index = json.loads(Path("places/index.json").read_text(encoding="utf-8"))
+    versions = {r["id"]: r.get("version", "") for r in index["regions"]}
+    source, regions = select(os.environ.get("SCHEDULE", ""),
+                             os.environ.get("SELECTION") or "tw-north-central", versions)
+    print("url=" + BASE + SOURCES[source])
+    print("regions=" + " ".join(regions))

@@ -1,37 +1,56 @@
-# 每月重抓懶得趕路主題排行程用的地點資料（OpenStreetMap），換進 places/，GitHub Pages 會跟著更新。
-# App 最多三天看一次 places/index.json，哪個地區有新版就下載那個地區（使用者不用更新 App）。
-# 腳本 tools/gen_places.py 是 traveloth-ios 的 Scripts/gen_places.py 的複本，改了兩邊要一起改。
-# 要馬上更新：GitHub 上這個 repo → Actions → 每月更新地點資料 → Run workflow。
+# 每月先更新台灣，再依序更新日本、香港、韓國與其他旅遊地區。
 name: 每月更新地點資料
 
 on:
   schedule:
-    # 每月分四批，UTC 1、8、15、22 日 17:37（台灣隔日凌晨 1:37）。
     - cron: "37 17 1 * *"
+    - cron: "37 17 3 * *"
+    - cron: "37 17 5 * *"
     - cron: "37 17 8 * *"
-    - cron: "37 17 15 * *"
-    - cron: "37 17 22 * *"
+    - cron: "37 17 10 * *"
+    - cron: "37 17 12 * *"
+    - cron: "37 17 14 * *"
+    - cron: "37 17 17 * *"
+    - cron: "37 17 20 * *"
+    - cron: "37 17 23 * *"
+    - cron: "37 17 26 * *"
   workflow_dispatch:
     inputs:
       selection:
         description: 選擇批次或單一地區
         type: choice
-        default: batch-1
+        default: tw-north-central
         options:
-          - batch-1
-          - batch-2
-          - batch-3
-          - batch-4
+          - tw-north-central
+          - tw-south
+          - tw-extra
+          - japan-east
+          - japan-west
+          - hong-kong
+          - korea
+          - thailand
+          - malaysia-singapore
+          - vietnam
+          - philippines
           - taipei
-          - tokyo
           - taichung
           - tainan
           - kaohsiung
+          - taiwan-food
+          - taiwan-camp
+          - tokyo
           - osaka
           - kyoto
+          - hong-kong
           - seoul
-          - taiwan-camp
-          - taiwan-food
+          - busan
+          - bangkok
+          - kuala-lumpur
+          - singapore
+          - hanoi
+          - ho-chi-minh
+          - manila
+          - cebu
 
 permissions:
   contents: write
@@ -44,55 +63,42 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     outputs:
+      url: ${{ steps.choose.outputs.url }}
       regions: ${{ steps.choose.outputs.regions }}
     steps:
       - uses: actions/checkout@v4
       - id: choose
         env:
           SCHEDULE: ${{ github.event.schedule }}
-          SELECTION: ${{ inputs.selection || 'batch-1' }}
-        run: |
-          regions=$(python3 tools/places_batches.py)
-          printf 'regions=%s\n' "$regions" >> "$GITHUB_OUTPUT"
+          SELECTION: ${{ inputs.selection || 'tw-north-central' }}
+        run: python3 tools/places_batches.py >> "$GITHUB_OUTPUT"
 
   fetch:
     needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      # 公共的 Overpass 伺服器一次不要查太多（同時兩個地區）
-      max-parallel: 2
-      matrix:
-        region: ${{ fromJSON(needs.prepare.outputs.regions) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install opencc-python-reimplemented
-      - name: 抓 ${{ matrix.region }}
-        if: matrix.region != 'taiwan-food'
+      - run: pip install osmium opencc-python-reimplemented
+      - name: 下載公開地圖並產生地區資料
         env:
-          OVERPASS_ENDPOINTS: https://overpass-api.de/api/interpreter,https://overpass.kumi.systems/api/interpreter,https://maps.mail.ru/osm/tools/overpass/api/interpreter
-          PLACES_CACHE: ${{ runner.temp }}/osm-cache
-        run: python3 tools/gen_places.py --fetch ${{ matrix.region }} --dir out
-      - name: 產生台灣餐飲資料
-        if: matrix.region == 'taiwan-food'
+          PBF_URL: ${{ needs.prepare.outputs.url }}
+          REGIONS: ${{ needs.prepare.outputs.regions }}
         run: |
-          pip install osmium
-          curl --fail --location --retry 3 https://download.geofabrik.de/asia/taiwan-latest.osm.pbf -o "$RUNNER_TEMP/taiwan.osm.pbf"
-          python3 tools/gen_taiwan_food.py "$RUNNER_TEMP/taiwan.osm.pbf" out/taiwan-food.json
+          curl --fail --location --retry 3 "$PBF_URL" -o "$RUNNER_TEMP/region.osm.pbf"
+          python3 tools/gen_pbf_places.py "$RUNNER_TEMP/region.osm.pbf" --regions "$REGIONS" --dir out
       - uses: actions/upload-artifact@v4
         with:
-          name: places-${{ matrix.region }}
-          path: out/${{ matrix.region }}.json
+          name: places-batch
+          path: out/*.json
           retention-days: 7
 
   publish:
     needs: [prepare, fetch]
-    # 有的地區失敗也照樣換其他抓好的（失敗的地區 App 繼續用舊的）
-    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
+    if: ${{ !cancelled() && needs.fetch.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -101,9 +107,8 @@ jobs:
           python-version: "3.12"
       - uses: actions/download-artifact@v4
         with:
-          pattern: places-*
+          name: places-batch
           path: out
-          merge-multiple: true
       - name: 換進 places/（地點數比舊的少太多就不換）
         run: python3 tools/gen_places.py --publish out places
       - name: Commit
@@ -112,5 +117,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add places
           if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
-          git commit -m "每月更新地點資料（OpenStreetMap）"
+          git commit -m "更新地點資料（OpenStreetMap）"
           git push
