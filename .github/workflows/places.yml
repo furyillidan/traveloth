@@ -6,9 +6,32 @@ name: 每月更新地點資料
 
 on:
   schedule:
-    # 每月 3 日 UTC 17:37（台灣時間 4 日凌晨 1:37）
-    - cron: "37 17 3 * *"
+    # 每月分四批，UTC 1、8、15、22 日 17:37（台灣隔日凌晨 1:37）。
+    - cron: "37 17 1 * *"
+    - cron: "37 17 8 * *"
+    - cron: "37 17 15 * *"
+    - cron: "37 17 22 * *"
   workflow_dispatch:
+    inputs:
+      selection:
+        description: 選擇批次或單一地區
+        type: choice
+        default: batch-1
+        options:
+          - batch-1
+          - batch-2
+          - batch-3
+          - batch-4
+          - taipei
+          - tokyo
+          - taichung
+          - tainan
+          - kaohsiung
+          - osaka
+          - kyoto
+          - seoul
+          - taiwan-camp
+          - taiwan-food
 
 permissions:
   contents: write
@@ -18,15 +41,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    outputs:
+      regions: ${{ steps.choose.outputs.regions }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: choose
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          SELECTION: ${{ inputs.selection || 'batch-1' }}
+        run: |
+          regions=$(python3 tools/places_batches.py)
+          printf 'regions=%s\n' "$regions" >> "$GITHUB_OUTPUT"
+
+  fetch:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       # 公共的 Overpass 伺服器一次不要查太多（同時兩個地區）
       max-parallel: 2
       matrix:
-        region: [taipei, tokyo, taichung, tainan, kaohsiung, osaka, kyoto, seoul, taiwan-camp, taiwan-food]
+        region: ${{ fromJSON(needs.prepare.outputs.regions) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,9 +90,9 @@ jobs:
           retention-days: 7
 
   publish:
-    needs: fetch
+    needs: [prepare, fetch]
     # 有的地區失敗也照樣換其他抓好的（失敗的地區 App 繼續用舊的）
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
