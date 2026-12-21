@@ -15,7 +15,7 @@
    "version": "2026-12-21",
    "count": 17459,
    "file": "taipei.json",
-   "bytes": 1157805
+   "bytes": 1157797
   },
   {
    "id": "tokyo",
@@ -41,9 +41,9 @@
     120.76
    ],
    "version": "2026-12-21",
-   "count": 5172,
+   "count": 5178,
    "file": "taichung.json",
-   "bytes": 328720
+   "bytes": 329206
   },
   {
    "id": "tainan",
@@ -55,9 +55,9 @@
     120.28
    ],
    "version": "2026-12-21",
-   "count": 2410,
+   "count": 2411,
    "file": "tainan.json",
-   "bytes": 158180
+   "bytes": 158228
   },
   {
    "id": "kaohsiung",
@@ -69,9 +69,9 @@
     120.38
    ],
    "version": "2026-12-21",
-   "count": 2635,
+   "count": 2640,
    "file": "kaohsiung.json",
-   "bytes": 170845
+   "bytes": 171142
   },
   {
    "id": "osaka",
@@ -97,9 +97,9 @@
     135.81
    ],
    "version": "2026-12-21",
-   "count": 4817,
+   "count": 4823,
    "file": "kyoto.json",
-   "bytes": 272256
+   "bytes": 272633
   },
   {
    "id": "seoul",
@@ -111,9 +111,9 @@
     127.1
    ],
    "version": "2026-12-21",
-   "count": 3157,
+   "count": 3160,
    "file": "seoul.json",
-   "bytes": 207572
+   "bytes": 207718
   },
   {
    "id": "taiwan-camp",
@@ -133,9 +133,9 @@
     "onsen"
    ],
    "version": "2026-12-21",
-   "count": 5924,
+   "count": 5926,
    "file": "taiwan-camp.json",
-   "bytes": 407516
+   "bytes": 407610
   }
  ]
 }
