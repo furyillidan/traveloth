@@ -26,7 +26,7 @@ jobs:
       # 公共的 Overpass 伺服器一次不要查太多（同時兩個地區）
       max-parallel: 2
       matrix:
-        region: [taipei, tokyo, taichung, tainan, kaohsiung, osaka, kyoto, seoul, taiwan-camp]
+        region: [taipei, tokyo, taichung, tainan, kaohsiung, osaka, kyoto, seoul, taiwan-camp, taiwan-food]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,10 +34,17 @@ jobs:
           python-version: "3.12"
       - run: pip install opencc-python-reimplemented
       - name: 抓 ${{ matrix.region }}
+        if: matrix.region != 'taiwan-food'
         env:
           OVERPASS_ENDPOINTS: https://overpass-api.de/api/interpreter,https://overpass.kumi.systems/api/interpreter,https://maps.mail.ru/osm/tools/overpass/api/interpreter
           PLACES_CACHE: ${{ runner.temp }}/osm-cache
         run: python3 tools/gen_places.py --fetch ${{ matrix.region }} --dir out
+      - name: 產生台灣餐飲資料
+        if: matrix.region == 'taiwan-food'
+        run: |
+          pip install osmium
+          curl --fail --location --retry 3 https://download.geofabrik.de/asia/taiwan-latest.osm.pbf -o "$RUNNER_TEMP/taiwan.osm.pbf"
+          python3 tools/gen_taiwan_food.py "$RUNNER_TEMP/taiwan.osm.pbf" out/taiwan-food.json
       - uses: actions/upload-artifact@v4
         with:
           name: places-${{ matrix.region }}

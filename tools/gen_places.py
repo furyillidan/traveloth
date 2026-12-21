@@ -26,6 +26,7 @@ from datetime import date, datetime, timezone
 #   kinds：只抓這幾種（沒寫＝城市用的全部種類，CITY_KINDS）；step：一格幾度（地點稀疏的大範圍用大格子）；
 #   zh：名字沒有繁中時改用 name:zh 轉繁體、再沒有用英文名（韓國的名字是韓文，看不懂；日本的漢字看得懂，留原名）；
 #       吃的只有韓文名字就不收。
+FOOD_KINDS = ["food", "kidfood", "cafe", "bakery", "market"]
 CAMP_KINDS = ["camp", "fuel", "supermarket", "outdoor", "shower", "onsen"]
 REGIONS = [
     ("台北", (24.96, 121.43, 25.21, 121.67), {"id": "taipei"}),
@@ -36,6 +37,8 @@ REGIONS = [
     ("大阪", (34.60, 135.42, 34.75, 135.58), {"id": "osaka"}),
     ("京都", (34.93, 135.67, 35.07, 135.81), {"id": "kyoto"}),
     ("首爾", (37.48, 126.88, 37.63, 127.10), {"id": "seoul", "zh": True}),
+    # 台灣既有城市以外的餐飲資料，由 gen_taiwan_food.py 從 Geofabrik PBF 產生。
+    ("台灣其他餐飲", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-food", "kinds": FOOD_KINDS}),
     # 露營用：全台灣的營地、加油站、超市、戶外用品、淋浴間、溫泉澡堂（山上也要有，城市的格子涵蓋不到）。
     ("台灣露營", (21.85, 119.95, 25.35, 122.05), {"id": "taiwan-camp", "kinds": CAMP_KINDS, "step": 0.5}),
 ]
@@ -255,6 +258,8 @@ def fetch(bbox, options):
             if options.get("zh") and kind in EATS and not has_readable_name(tags):
                 continue
             found[f"{el['type'][0]}{el['id']}"] = [name, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
+            if kind in EATS and tags.get("cuisine"):
+                found[f"{el['type'][0]}{el['id']}"].append(tags["cuisine"])
         print(f"  {i + 1}/{len(boxes)} 格，累計 {len(found)}", file=sys.stderr)
     # 沒有品牌標記的連鎖店、店名只是分類的（「早餐店」「素食」）：同一個地區同名超過 4 家的吃的都不收。
     names = {}
