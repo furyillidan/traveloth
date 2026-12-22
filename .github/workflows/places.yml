@@ -3,59 +3,39 @@ name: 每月更新地點資料
 
 on:
   schedule:
+    # 1 號台灣、5 號日本、10 號其他國家，15 和 20 號補跑還沒更新的（tools/places_batches.py 的 SCHEDULES 要一樣）。
     - cron: "37 17 1 * *"
-    - cron: "37 17 3 * *"
     - cron: "37 17 5 * *"
-    - cron: "37 17 8 * *"
     - cron: "37 17 10 * *"
-    - cron: "37 17 12 * *"
-    - cron: "37 17 14 * *"
-    - cron: "37 17 17 * *"
+    - cron: "37 17 15 * *"
     - cron: "37 17 20 * *"
-    - cron: "37 17 23 * *"
-    - cron: "37 17 26 * *"
   workflow_dispatch:
     inputs:
       selection:
-        description: 選擇批次或單一地區
+        description: missing＝這個月還沒更新的；all＝全部；或選一批
         type: choice
-        default: tw-north-central
+        default: missing
         options:
+          - missing
           - all
           - tw-north-central
           - tw-south
           - tw-extra
           - japan-east
           - japan-west
+          - japan-kyushu
+          - japan-hokkaido
+          - japan-chubu
+          - japan-tohoku
+          - japan-chugoku
+          - japan-shikoku
           - hong-kong
+          - macau
           - korea
           - thailand
           - malaysia-singapore
           - vietnam
           - philippines
-          - taipei
-          - taichung
-          - tainan
-          - kaohsiung
-          - taiwan-food
-          - taiwan-sight
-          - taiwan-camp
-          - tokyo
-          - yokohama
-          - osaka
-          - kyoto
-          - nara
-          - kobe
-          - hong-kong
-          - seoul
-          - busan
-          - bangkok
-          - kuala-lumpur
-          - singapore
-          - hanoi
-          - ho-chi-minh
-          - manila
-          - cebu
 
 permissions:
   contents: write
@@ -74,11 +54,13 @@ jobs:
       - id: choose
         env:
           SCHEDULE: ${{ github.event.schedule }}
-          SELECTION: ${{ inputs.selection || 'tw-north-central' }}
+          SELECTION: ${{ inputs.selection || 'missing' }}
         run: python3 tools/places_batches.py >> "$GITHUB_OUTPUT"
 
   fetch:
     needs: prepare
+    # 補跑時全部都更新過了就沒有批次。
+    if: ${{ needs.prepare.outputs.batches != '[]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     # 一批一個 job：選 all 時每批分開跑，某一批失敗不影響其他批換上去。
@@ -97,12 +79,12 @@ jobs:
       - name: 下載公開地圖並產生地區資料
         env:
           PBF_URL: ${{ matrix.batch.url }}
+          MIRROR_URL: ${{ matrix.batch.mirror }}
           REGIONS: ${{ matrix.batch.regions }}
         run: |
-          # Geofabrik 連不上時改從法國 OpenStreetMap 的鏡像下載（同樣的地區檔）。
-          MIRROR_URL="${PBF_URL/https:\/\/download.geofabrik.de\//https://download.openstreetmap.fr/extracts/}"
+          # Geofabrik 連不上時改從法國 OpenStreetMap 的鏡像下載（有的地區沒有鏡像）。
           get() { curl --fail --location --retry 3 --retry-delay 60 --retry-all-errors --connect-timeout 60 "$1" -o "$RUNNER_TEMP/region.osm.pbf"; }
-          get "$PBF_URL" || { echo "Geofabrik 下載失敗，改用鏡像 $MIRROR_URL"; get "$MIRROR_URL"; }
+          get "$PBF_URL" || { [ -n "$MIRROR_URL" ] || exit 1; echo "Geofabrik 下載失敗，改用鏡像 $MIRROR_URL"; get "$MIRROR_URL"; }
           python3 tools/gen_pbf_places.py "$RUNNER_TEMP/region.osm.pbf" --regions "$REGIONS" --dir out
       - uses: actions/upload-artifact@v4
         with:

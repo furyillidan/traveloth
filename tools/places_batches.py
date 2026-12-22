@@ -1,71 +1,88 @@
-"""按月先更新台灣，再更新日港韓及其他旅遊城市。"""
+"""每月更新的批次：1 號台灣、5 號日本、10 號其他國家，15 和 20 號補跑這個月還沒更新的。"""
 import os
 import json
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
 BASE = "https://download.geofabrik.de/asia/"
-SOURCES = {
-    "taiwan": "taiwan-latest.osm.pbf",
-    "kanto": "japan/kanto-latest.osm.pbf",
-    "kansai": "japan/kansai-latest.osm.pbf",
-    "hong-kong": "china/hong-kong-latest.osm.pbf",
-    "korea": "south-korea-latest.osm.pbf",
-    "thailand": "thailand-latest.osm.pbf",
-    "malaysia": "malaysia-singapore-brunei/malaysia-singapore-brunei-latest.osm.pbf",
-    "vietnam": "vietnam-latest.osm.pbf",
-    "philippines": "philippines-latest.osm.pbf",
-}
+# Geofabrik 連不上時的備援（法國 OpenStreetMap）。台灣、韓國、泰國、越南那邊沒有檔，只能等補跑；
+# 馬來西亞和新加坡是分開的兩個檔，也不用。
+MIRROR = "https://download.openstreetmap.fr/extracts/asia/"
+MIRROR_NAMES = {"china/hong-kong": "china/hong_kong"}
+NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei"}
+# 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
     "tw-north-central": ("taiwan", ["taipei", "taichung"]),
     "tw-south": ("taiwan", ["tainan", "kaohsiung"]),
     "tw-extra": ("taiwan", ["taiwan-food", "taiwan-sight", "taiwan-camp"]),
-    "japan-east": ("kanto", ["tokyo", "yokohama"]),
-    "japan-west": ("kansai", ["osaka", "kyoto", "nara", "kobe"]),
-    "hong-kong": ("hong-kong", ["hong-kong"]),
-    "korea": ("korea", ["seoul", "busan"]),
-    "thailand": ("thailand", ["bangkok"]),
-    "malaysia-singapore": ("malaysia", ["kuala-lumpur", "singapore"]),
-    "vietnam": ("vietnam", ["hanoi", "ho-chi-minh"]),
-    "philippines": ("philippines", ["manila", "cebu"]),
+    "japan-east": ("japan/kanto", ["tokyo", "yokohama", "kamakura", "hakone", "nikko", "kawagoe", "narita"]),
+    "japan-west": ("japan/kansai", ["osaka", "kyoto", "nara", "kobe", "uji", "himeji", "shirahama"]),
+    "japan-kyushu": ("japan/kyushu", ["fukuoka", "yufuin-beppu", "kumamoto", "nagasaki", "kagoshima",
+                                      "okinawa", "miyakojima", "ishigaki"]),
+    "japan-hokkaido": ("japan/hokkaido", ["sapporo", "otaru", "hakodate", "furano-biei", "asahikawa", "noboribetsu-toya"]),
+    "japan-chubu": ("japan/chubu", ["nagoya", "takayama-shirakawago", "kanazawa", "kawaguchiko", "karuizawa",
+                                    "matsumoto-kamikochi", "atami-izu"]),
+    "japan-tohoku": ("japan/tohoku", ["sendai"]),
+    "japan-chugoku": ("japan/chugoku", ["hiroshima", "okayama"]),
+    "japan-shikoku": ("japan/shikoku", ["takamatsu", "matsuyama"]),
+    "hong-kong": ("china/hong-kong", ["hong-kong"]),
+    "macau": ("china/macau", ["macau"]),
+    "korea": ("south-korea", ["seoul", "busan", "jeju", "gyeongju", "daegu", "incheon"]),
+    "thailand": ("thailand", ["bangkok", "chiang-mai", "phuket", "pattaya", "krabi", "samui", "ayutthaya"]),
+    "malaysia-singapore": ("malaysia-singapore-brunei", ["kuala-lumpur", "singapore", "penang", "malacca",
+                                                         "kota-kinabalu", "langkawi"]),
+    "vietnam": ("vietnam", ["hanoi", "ho-chi-minh", "da-nang", "nha-trang", "phu-quoc", "da-lat"]),
+    "philippines": ("philippines", ["manila", "cebu", "boracay", "bohol"]),
 }
-DAYS = [1, 3, 5, 8, 10, 12, 14, 17, 20, 23, 26]
-SCHEDULES = {f"37 17 {day} * *": batch for day, batch in zip(DAYS, BATCHES)}
 
 
-def select(schedule="", selection="tw-north-central", versions=None, month=None):
-    batch = SCHEDULES.get(schedule, selection)
-    # 定期執行時，台灣有尚未更新的地區就先補跑。手動選擇可直接執行指定地區。
-    if schedule in SCHEDULES and not batch.startswith("tw-") and versions is not None:
-        month = month or datetime.now(timezone.utc).strftime("%Y-%m")
-        for name, (source, regions) in BATCHES.items():
-            if not name.startswith("tw-"):
-                continue
-            missing = [r for r in regions if not versions.get(r, "").startswith(month)]
-            if missing:
-                print(f"先補跑台灣地區：{' '.join(missing)}", file=sys.stderr)
-                return source, missing
-    if batch in BATCHES:
-        source, regions = BATCHES[batch]
-        return source, regions
-    for source, regions in BATCHES.values():
-        if batch in regions:
-            return source, [batch]
-    raise ValueError(f"未知的地區或批次：{batch}")
+def is_taiwan(name):
+    return name.startswith("tw-")
+
+
+def is_japan(name):
+    return name.startswith("japan-")
+
+
+# 排程（要跟 places.yml 的 cron 一樣）→ 那天跑哪些批次；None = 補跑這個月還沒更新的。
+SCHEDULES = {
+    "37 17 1 * *": [b for b in BATCHES if is_taiwan(b)],
+    "37 17 5 * *": [b for b in BATCHES if is_japan(b)],
+    "37 17 10 * *": [b for b in BATCHES if not is_taiwan(b) and not is_japan(b)],
+    "37 17 15 * *": None,
+    "37 17 20 * *": None,
+}
+
+
+def choose(schedule="", selection="missing", versions=None, month=None):
+    """這次要跑的批次：[(批次, 地圖檔, 地區)]。"""
+    if schedule:
+        names = SCHEDULES[schedule]
+    elif selection == "missing":
+        names = None
+    elif selection == "all":
+        names = list(BATCHES)
+    else:
+        names = [selection]
+    if names is not None:
+        return [(name, *BATCHES[name]) for name in names]
+    month = month or datetime.now(timezone.utc).strftime("%Y-%m")
+    result = []
+    for name, (source, regions) in BATCHES.items():
+        missing = [r for r in regions if not (versions or {}).get(r, "").startswith(month)]
+        if missing:
+            result.append((name, source, missing))
+    return result
+
+
+def mirror(source):
+    return "" if source in NO_MIRROR else f"{MIRROR}{MIRROR_NAMES.get(source, source)}-latest.osm.pbf"
 
 
 if __name__ == "__main__":
     index = json.loads(Path("places/index.json").read_text(encoding="utf-8"))
     versions = {r["id"]: r.get("version", "") for r in index["regions"]}
-    selection = os.environ.get("SELECTION") or "tw-north-central"
-    schedule = os.environ.get("SCHEDULE", "")
-    # 手動選 all：每一批都跑一次（還沒發佈前先把全部地區跑一輪用）。
-    if not schedule and selection == "all":
-        chosen = [(name, source, regions) for name, (source, regions) in BATCHES.items()]
-    else:
-        source, regions = select(schedule, selection, versions)
-        chosen = [(selection if not schedule else SCHEDULES.get(schedule, selection), source, regions)]
-    batches = [{"name": name, "url": BASE + SOURCES[source], "regions": " ".join(regions)}
+    chosen = choose(os.environ.get("SCHEDULE", ""), os.environ.get("SELECTION") or "missing", versions)
+    batches = [{"name": name, "url": f"{BASE}{source}-latest.osm.pbf", "mirror": mirror(source), "regions": " ".join(regions)}
                for name, source, regions in chosen]
     print("batches=" + json.dumps(batches, ensure_ascii=False))
