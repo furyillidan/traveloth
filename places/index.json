@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0031",
+ "version": "2026-12-22T0115",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -12,10 +12,10 @@
     25.21,
     121.67
    ],
-   "version": "2026-12-22T0024",
-   "count": 17361,
+   "version": "2026-12-22T0104",
+   "count": 17362,
    "file": "taipei.json",
-   "bytes": 1209989
+   "bytes": 1210113
   },
   {
    "id": "tokyo",
@@ -26,10 +26,10 @@
     35.79,
     139.86
    ],
-   "version": "2026-12-21",
-   "count": 20154,
+   "version": "2026-12-22T0103",
+   "count": 20102,
    "file": "tokyo.json",
-   "bytes": 1104347
+   "bytes": 1199794
   },
   {
    "id": "taichung",
@@ -40,10 +40,10 @@
     24.24,
     120.76
    ],
-   "version": "2026-12-22T0024",
-   "count": 5164,
+   "version": "2026-12-22T0104",
+   "count": 5165,
    "file": "taichung.json",
-   "bytes": 346603
+   "bytes": 346719
   },
   {
    "id": "tainan",
@@ -54,7 +54,7 @@
     23.06,
     120.28
    ],
-   "version": "2026-12-22T0031",
+   "version": "2026-12-22T0059",
    "count": 2385,
    "file": "tainan.json",
    "bytes": 167695
@@ -68,7 +68,7 @@
     22.74,
     120.38
    ],
-   "version": "2026-12-22T0031",
+   "version": "2026-12-22T0059",
    "count": 2614,
    "file": "kaohsiung.json",
    "bytes": 180090
@@ -110,10 +110,10 @@
     37.63,
     127.1
    ],
-   "version": "2026-12-21",
-   "count": 3160,
+   "version": "2026-12-22T0106",
+   "count": 3794,
    "file": "seoul.json",
-   "bytes": 207718
+   "bytes": 253140
   },
   {
    "id": "hong-kong",
@@ -124,10 +124,94 @@
     22.55,
     114.43
    ],
-   "version": "2026-12-21T0859",
-   "count": 6321,
+   "version": "2026-12-22T0104",
+   "count": 6323,
    "file": "hong-kong.json",
-   "bytes": 494345
+   "bytes": 494478
+  },
+  {
+   "id": "busan",
+   "name": "釜山",
+   "bbox": [
+    35.04,
+    128.94,
+    35.29,
+    129.25
+   ],
+   "version": "2026-12-22T0106",
+   "count": 1912,
+   "file": "busan.json",
+   "bytes": 109987
+  },
+  {
+   "id": "bangkok",
+   "name": "曼谷",
+   "bbox": [
+    13.6,
+    100.35,
+    13.94,
+    100.75
+   ],
+   "version": "2026-12-22T0106",
+   "count": 7717,
+   "file": "bangkok.json",
+   "bytes": 709709
+  },
+  {
+   "id": "singapore",
+   "name": "新加坡",
+   "bbox": [
+    1.16,
+    103.6,
+    1.49,
+    104.04
+   ],
+   "version": "2026-12-22T0109",
+   "count": 8978,
+   "file": "singapore.json",
+   "bytes": 592129
+  },
+  {
+   "id": "kuala-lumpur",
+   "name": "吉隆坡",
+   "bbox": [
+    3.04,
+    101.58,
+    3.23,
+    101.78
+   ],
+   "version": "2026-12-22T0109",
+   "count": 6331,
+   "file": "kuala-lumpur.json",
+   "bytes": 394367
+  },
+  {
+   "id": "manila",
+   "name": "馬尼拉",
+   "bbox": [
+    14.5,
+    120.92,
+    14.74,
+    121.1
+   ],
+   "version": "2026-12-22T0115",
+   "count": 7876,
+   "file": "manila.json",
+   "bytes": 526308
+  },
+  {
+   "id": "cebu",
+   "name": "宿霧",
+   "bbox": [
+    10.24,
+    123.84,
+    10.42,
+    123.99
+   ],
+   "version": "2026-12-22T0115",
+   "count": 1888,
+   "file": "cebu.json",
+   "bytes": 116538
   },
   {
    "id": "taiwan-food",
