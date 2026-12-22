@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0024",
+ "version": "2026-12-22T0031",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -54,10 +54,10 @@
     23.06,
     120.28
    ],
-   "version": "2026-12-21T0821",
-   "count": 2644,
+   "version": "2026-12-22T0031",
+   "count": 2385,
    "file": "tainan.json",
-   "bytes": 186021
+   "bytes": 167695
   },
   {
    "id": "kaohsiung",
@@ -68,10 +68,10 @@
     22.74,
     120.38
    ],
-   "version": "2026-12-21T0821",
-   "count": 2928,
+   "version": "2026-12-22T0031",
+   "count": 2614,
    "file": "kaohsiung.json",
-   "bytes": 201442
+   "bytes": 180090
   },
   {
    "id": "osaka",
