@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0344",
+ "version": "2026-12-22T0731",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -12,24 +12,38 @@
     25.21,
     121.67
    ],
-   "version": "2026-12-22T0104",
-   "count": 17362,
+   "version": "2026-12-22T0723",
+   "count": 17449,
    "file": "taipei.json",
-   "bytes": 1210113
+   "bytes": 1215999
   },
   {
    "id": "tokyo",
    "name": "東京",
    "bbox": [
     35.6,
-    139.62,
+    139.55,
     35.79,
-    139.86
+    139.92
    ],
-   "version": "2026-12-22T0103",
-   "count": 20102,
+   "version": "2026-12-22T0727",
+   "count": 23257,
    "file": "tokyo.json",
-   "bytes": 1199794
+   "bytes": 1385944
+  },
+  {
+   "id": "yokohama",
+   "name": "橫濱",
+   "bbox": [
+    35.4,
+    139.58,
+    35.5,
+    139.7
+   ],
+   "version": "2026-12-22T0727",
+   "count": 2180,
+   "file": "yokohama.json",
+   "bytes": 146027
   },
   {
    "id": "taichung",
@@ -40,10 +54,10 @@
     24.24,
     120.76
    ],
-   "version": "2026-12-22T0104",
-   "count": 5165,
+   "version": "2026-12-22T0723",
+   "count": 5181,
    "file": "taichung.json",
-   "bytes": 346719
+   "bytes": 347716
   },
   {
    "id": "tainan",
@@ -54,10 +68,10 @@
     23.06,
     120.28
    ],
-   "version": "2026-12-22T0059",
-   "count": 2385,
+   "version": "2026-12-22T0722",
+   "count": 2411,
    "file": "tainan.json",
-   "bytes": 167695
+   "bytes": 169381
   },
   {
    "id": "kaohsiung",
@@ -68,10 +82,10 @@
     22.74,
     120.38
    ],
-   "version": "2026-12-22T0059",
-   "count": 2614,
+   "version": "2026-12-22T0722",
+   "count": 2634,
    "file": "kaohsiung.json",
-   "bytes": 180090
+   "bytes": 181387
   },
   {
    "id": "osaka",
@@ -82,10 +96,10 @@
     34.75,
     135.58
    ],
-   "version": "2026-12-22T0247",
-   "count": 10051,
+   "version": "2026-12-22T0725",
+   "count": 10073,
    "file": "osaka.json",
-   "bytes": 588456
+   "bytes": 589898
   },
   {
    "id": "kyoto",
@@ -96,10 +110,38 @@
     35.07,
     135.81
    ],
-   "version": "2026-12-22T0247",
-   "count": 4822,
+   "version": "2026-12-22T0725",
+   "count": 4840,
    "file": "kyoto.json",
-   "bytes": 291139
+   "bytes": 292336
+  },
+  {
+   "id": "nara",
+   "name": "奈良",
+   "bbox": [
+    34.64,
+    135.76,
+    34.72,
+    135.87
+   ],
+   "version": "2026-12-22T0725",
+   "count": 1003,
+   "file": "nara.json",
+   "bytes": 58339
+  },
+  {
+   "id": "kobe",
+   "name": "神戶",
+   "bbox": [
+    34.62,
+    135.08,
+    34.82,
+    135.29
+   ],
+   "version": "2026-12-22T0725",
+   "count": 2823,
+   "file": "kobe.json",
+   "bytes": 165559
   },
   {
    "id": "seoul",
@@ -110,10 +152,10 @@
     37.63,
     127.1
    ],
-   "version": "2026-12-22T0106",
-   "count": 3794,
+   "version": "2026-12-22T0726",
+   "count": 3833,
    "file": "seoul.json",
-   "bytes": 253140
+   "bytes": 256100
   },
   {
    "id": "hong-kong",
@@ -124,10 +166,10 @@
     22.55,
     114.43
    ],
-   "version": "2026-12-22T0104",
-   "count": 6323,
+   "version": "2026-12-22T0725",
+   "count": 6394,
    "file": "hong-kong.json",
-   "bytes": 494478
+   "bytes": 500273
   },
   {
    "id": "busan",
@@ -138,10 +180,10 @@
     35.29,
     129.25
    ],
-   "version": "2026-12-22T0106",
-   "count": 1912,
+   "version": "2026-12-22T0726",
+   "count": 1916,
    "file": "busan.json",
-   "bytes": 109987
+   "bytes": 110181
   },
   {
    "id": "bangkok",
@@ -152,10 +194,10 @@
     13.94,
     100.75
    ],
-   "version": "2026-12-22T0106",
-   "count": 7717,
+   "version": "2026-12-22T0728",
+   "count": 7770,
    "file": "bangkok.json",
-   "bytes": 709709
+   "bytes": 715766
   },
   {
    "id": "singapore",
@@ -166,10 +208,10 @@
     1.49,
     104.04
    ],
-   "version": "2026-12-22T0109",
-   "count": 8978,
+   "version": "2026-12-22T0728",
+   "count": 9002,
    "file": "singapore.json",
-   "bytes": 592129
+   "bytes": 593642
   },
   {
    "id": "kuala-lumpur",
@@ -180,10 +222,10 @@
     3.23,
     101.78
    ],
-   "version": "2026-12-22T0109",
-   "count": 6331,
+   "version": "2026-12-22T0728",
+   "count": 6362,
    "file": "kuala-lumpur.json",
-   "bytes": 394367
+   "bytes": 396198
   },
   {
    "id": "hanoi",
@@ -194,10 +236,10 @@
     21.14,
     105.94
    ],
-   "version": "2026-12-22T0344",
-   "count": 3525,
+   "version": "2026-12-22T0730",
+   "count": 3535,
    "file": "hanoi.json",
-   "bytes": 303184
+   "bytes": 304177
   },
   {
    "id": "ho-chi-minh",
@@ -208,10 +250,10 @@
     10.9,
     106.8
    ],
-   "version": "2026-12-22T0344",
-   "count": 4405,
+   "version": "2026-12-22T0730",
+   "count": 4414,
    "file": "ho-chi-minh.json",
-   "bytes": 346382
+   "bytes": 347156
   },
   {
    "id": "manila",
@@ -222,10 +264,10 @@
     14.74,
     121.1
    ],
-   "version": "2026-12-22T0115",
-   "count": 7876,
+   "version": "2026-12-22T0731",
+   "count": 7917,
    "file": "manila.json",
-   "bytes": 526308
+   "bytes": 529390
   },
   {
    "id": "cebu",
@@ -236,10 +278,10 @@
     10.42,
     123.99
    ],
-   "version": "2026-12-22T0115",
-   "count": 1888,
+   "version": "2026-12-22T0731",
+   "count": 1892,
    "file": "cebu.json",
-   "bytes": 116538
+   "bytes": 116822
   },
   {
    "id": "taiwan-food",
@@ -257,10 +299,37 @@
     "bakery",
     "market"
    ],
-   "version": "2026-12-22T0134",
-   "count": 16120,
+   "version": "2026-12-22T0723",
+   "count": 16138,
    "file": "taiwan-food.json",
-   "bytes": 1145282
+   "bytes": 1146292
+  },
+  {
+   "id": "taiwan-sight",
+   "name": "台灣其他景點住宿",
+   "bbox": [
+    21.7,
+    118.0,
+    26.5,
+    122.2
+   ],
+   "kinds": [
+    "sight",
+    "museum",
+    "zoo",
+    "aquarium",
+    "theme",
+    "park",
+    "play",
+    "view",
+    "onsen",
+    "hotel",
+    "motel"
+   ],
+   "version": "2026-12-22T0723",
+   "count": 7011,
+   "file": "taiwan-sight.json",
+   "bytes": 439366
   },
   {
    "id": "taiwan-camp",
@@ -279,10 +348,10 @@
     "shower",
     "onsen"
    ],
-   "version": "2026-12-22T0134",
-   "count": 5901,
+   "version": "2026-12-22T0723",
+   "count": 5923,
    "file": "taiwan-camp.json",
-   "bytes": 406016
+   "bytes": 407519
   }
  ]
 }
