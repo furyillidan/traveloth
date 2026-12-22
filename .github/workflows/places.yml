@@ -136,4 +136,6 @@ jobs:
           git add places
           if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
           git commit -m "更新地點資料（OpenStreetMap）"
-          git push
+          # 跑的期間 main 可能有人推過（改設定）：先接上最新的再推，失敗就再試。
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          exit 1
