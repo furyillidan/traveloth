@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0115",
+ "version": "2026-12-22T0134",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -229,10 +229,10 @@
     "bakery",
     "market"
    ],
-   "version": "2026-12-21T0818",
+   "version": "2026-12-22T0134",
    "count": 16120,
    "file": "taiwan-food.json",
-   "bytes": 1145276
+   "bytes": 1145282
   },
   {
    "id": "taiwan-camp",
@@ -251,10 +251,10 @@
     "shower",
     "onsen"
    ],
-   "version": "2026-12-21",
-   "count": 5926,
+   "version": "2026-12-22T0134",
+   "count": 5901,
    "file": "taiwan-camp.json",
-   "bytes": 407610
+   "bytes": 406016
   }
  ]
 }
