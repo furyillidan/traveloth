@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0247",
+ "version": "2026-12-22T0344",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -184,6 +184,34 @@
    "count": 6331,
    "file": "kuala-lumpur.json",
    "bytes": 394367
+  },
+  {
+   "id": "hanoi",
+   "name": "河內",
+   "bbox": [
+    20.95,
+    105.7,
+    21.14,
+    105.94
+   ],
+   "version": "2026-12-22T0344",
+   "count": 3525,
+   "file": "hanoi.json",
+   "bytes": 303184
+  },
+  {
+   "id": "ho-chi-minh",
+   "name": "胡志明市",
+   "bbox": [
+    10.68,
+    106.6,
+    10.9,
+    106.8
+   ],
+   "version": "2026-12-22T0344",
+   "count": 4405,
+   "file": "ho-chi-minh.json",
+   "bytes": 346382
   },
   {
    "id": "manila",
