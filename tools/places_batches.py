@@ -20,9 +20,9 @@ SOURCES = {
 BATCHES = {
     "tw-north-central": ("taiwan", ["taipei", "taichung"]),
     "tw-south": ("taiwan", ["tainan", "kaohsiung"]),
-    "tw-extra": ("taiwan", ["taiwan-food", "taiwan-camp"]),
-    "japan-east": ("kanto", ["tokyo"]),
-    "japan-west": ("kansai", ["osaka", "kyoto"]),
+    "tw-extra": ("taiwan", ["taiwan-food", "taiwan-sight", "taiwan-camp"]),
+    "japan-east": ("kanto", ["tokyo", "yokohama"]),
+    "japan-west": ("kansai", ["osaka", "kyoto", "nara", "kobe"]),
     "hong-kong": ("hong-kong", ["hong-kong"]),
     "korea": ("korea", ["seoul", "busan"]),
     "thailand": ("thailand", ["bangkok"]),

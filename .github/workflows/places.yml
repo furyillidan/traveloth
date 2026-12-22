@@ -38,10 +38,14 @@ on:
           - tainan
           - kaohsiung
           - taiwan-food
+          - taiwan-sight
           - taiwan-camp
           - tokyo
+          - yokohama
           - osaka
           - kyoto
+          - nara
+          - kobe
           - hong-kong
           - seoul
           - busan

@@ -24,9 +24,11 @@ def main():
     def inside(lat, lon, box):
         return box[0] <= lat <= box[2] and box[1] <= lon <= box[3]
     found = {o["id"]: {} for _, _, o in regions}
-    processor = osmium.FileProcessor(args.pbf).with_locations()
-    processor = processor.with_filter(osmium.filter.KeyFilter(
-        "amenity", "shop", "tourism", "leisure", "natural", "historic", "bath:type"))
+    keys = osmium.filter.KeyFilter(
+        "amenity", "shop", "tourism", "leisure", "natural", "historic", "bath:type")
+    # 📘 with_areas：很多有名的地方（東京鐵塔、環球影城、上野公園）在 OSM 是多塊拼成的範圍（multipolygon），
+    # 只讀點和線會整個漏掉。會先掃一遍檔案，花的時間約兩倍。
+    processor = osmium.FileProcessor(args.pbf).with_areas(keys).with_filter(keys)
     for obj in processor:
         if obj.is_node() and obj.location.valid():
             lat, lon = obj.location.lat, obj.location.lon
@@ -36,10 +38,16 @@ def main():
                 continue
             lat = (min(p[0] for p in points) + max(p[0] for p in points)) / 2
             lon = (min(p[1] for p in points) + max(p[1] for p in points)) / 2
+        elif obj.is_area() and not obj.from_way():  # 封閉的線在上面 is_way 已經收了
+            points = [(n.lat, n.lon) for ring in obj.outer_rings() for n in ring if n.location.valid()]
+            if not points:
+                continue
+            lat = (min(p[0] for p in points) + max(p[0] for p in points)) / 2
+            lon = (min(p[1] for p in points) + max(p[1] for p in points)) / 2
         else:
             continue
         matches = [(n, b, o) for n, b, o in regions if inside(lat, lon, b)
-                   and not (o["id"] == "taiwan-food" and any(inside(lat, lon, x) for x in excluded))]
+                   and not (o["id"] in ("taiwan-food", "taiwan-sight") and any(inside(lat, lon, x) for x in excluded))]
         if not matches:
             continue
         tags = dict(obj.tags)
