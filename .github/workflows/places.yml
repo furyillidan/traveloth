@@ -95,7 +95,10 @@ jobs:
           PBF_URL: ${{ matrix.batch.url }}
           REGIONS: ${{ matrix.batch.regions }}
         run: |
-          curl --fail --location --retry 6 --retry-delay 60 --retry-all-errors --connect-timeout 60 "$PBF_URL" -o "$RUNNER_TEMP/region.osm.pbf"
+          # Geofabrik 連不上時改從法國 OpenStreetMap 的鏡像下載（同樣的地區檔）。
+          MIRROR_URL="${PBF_URL/https:\/\/download.geofabrik.de\//https://download.openstreetmap.fr/extracts/}"
+          get() { curl --fail --location --retry 3 --retry-delay 60 --retry-all-errors --connect-timeout 60 "$1" -o "$RUNNER_TEMP/region.osm.pbf"; }
+          get "$PBF_URL" || { echo "Geofabrik 下載失敗，改用鏡像 $MIRROR_URL"; get "$MIRROR_URL"; }
           python3 tools/gen_pbf_places.py "$RUNNER_TEMP/region.osm.pbf" --regions "$REGIONS" --dir out
       - uses: actions/upload-artifact@v4
         with:
