@@ -58,7 +58,14 @@ def select(schedule="", selection="tw-north-central", versions=None, month=None)
 if __name__ == "__main__":
     index = json.loads(Path("places/index.json").read_text(encoding="utf-8"))
     versions = {r["id"]: r.get("version", "") for r in index["regions"]}
-    source, regions = select(os.environ.get("SCHEDULE", ""),
-                             os.environ.get("SELECTION") or "tw-north-central", versions)
-    print("url=" + BASE + SOURCES[source])
-    print("regions=" + " ".join(regions))
+    selection = os.environ.get("SELECTION") or "tw-north-central"
+    schedule = os.environ.get("SCHEDULE", "")
+    # 手動選 all：每一批都跑一次（還沒發佈前先把全部地區跑一輪用）。
+    if not schedule and selection == "all":
+        chosen = [(name, source, regions) for name, (source, regions) in BATCHES.items()]
+    else:
+        source, regions = select(schedule, selection, versions)
+        chosen = [(selection if not schedule else SCHEDULES.get(schedule, selection), source, regions)]
+    batches = [{"name": name, "url": BASE + SOURCES[source], "regions": " ".join(regions)}
+               for name, source, regions in chosen]
+    print("batches=" + json.dumps(batches, ensure_ascii=False))

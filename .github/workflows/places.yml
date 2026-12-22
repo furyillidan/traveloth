@@ -21,6 +21,7 @@ on:
         type: choice
         default: tw-north-central
         options:
+          - all
           - tw-north-central
           - tw-south
           - tw-extra
@@ -63,8 +64,7 @@ jobs:
   prepare:
     runs-on: ubuntu-latest
     outputs:
-      url: ${{ steps.choose.outputs.url }}
-      regions: ${{ steps.choose.outputs.regions }}
+      batches: ${{ steps.choose.outputs.batches }}
     steps:
       - uses: actions/checkout@v4
       - id: choose
@@ -77,6 +77,13 @@ jobs:
     needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    # 一批一個 job：選 all 時每批分開跑，某一批失敗不影響其他批換上去。
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        batch: ${{ fromJSON(needs.prepare.outputs.batches) }}
+    name: fetch (${{ matrix.batch.name }})
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -85,20 +92,21 @@ jobs:
       - run: pip install osmium opencc-python-reimplemented
       - name: 下載公開地圖並產生地區資料
         env:
-          PBF_URL: ${{ needs.prepare.outputs.url }}
-          REGIONS: ${{ needs.prepare.outputs.regions }}
+          PBF_URL: ${{ matrix.batch.url }}
+          REGIONS: ${{ matrix.batch.regions }}
         run: |
           curl --fail --location --retry 3 "$PBF_URL" -o "$RUNNER_TEMP/region.osm.pbf"
           python3 tools/gen_pbf_places.py "$RUNNER_TEMP/region.osm.pbf" --regions "$REGIONS" --dir out
       - uses: actions/upload-artifact@v4
         with:
-          name: places-batch
+          name: places-${{ matrix.batch.name }}
           path: out/*.json
           retention-days: 7
 
   publish:
     needs: [prepare, fetch]
-    if: ${{ !cancelled() && needs.fetch.result == 'success' }}
+    # 有一批成功就換：失敗的那批留舊檔。
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -106,12 +114,19 @@ jobs:
         with:
           python-version: "3.12"
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with:
-          name: places-batch
+          pattern: places-*
+          merge-multiple: true
           path: out
+      - name: 有沒有新資料
+        id: got
+        run: if ls out/*.json >/dev/null 2>&1; then echo "any=1" >> "$GITHUB_OUTPUT"; else echo "這次沒有成功的批次"; fi
       - name: 換進 places/（地點數比舊的少太多就不換）
+        if: steps.got.outputs.any == '1'
         run: python3 tools/gen_places.py --publish out places
       - name: Commit
+        if: steps.got.outputs.any == '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
