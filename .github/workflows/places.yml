@@ -95,7 +95,7 @@ jobs:
           PBF_URL: ${{ matrix.batch.url }}
           REGIONS: ${{ matrix.batch.regions }}
         run: |
-          curl --fail --location --retry 3 "$PBF_URL" -o "$RUNNER_TEMP/region.osm.pbf"
+          curl --fail --location --retry 6 --retry-delay 60 --retry-all-errors --connect-timeout 60 "$PBF_URL" -o "$RUNNER_TEMP/region.osm.pbf"
           python3 tools/gen_pbf_places.py "$RUNNER_TEMP/region.osm.pbf" --regions "$REGIONS" --dir out
       - uses: actions/upload-artifact@v4
         with:
