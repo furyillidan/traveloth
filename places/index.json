@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0836",
+ "version": "2026-12-22T1251",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -968,6 +968,62 @@
    "count": 577,
    "file": "langkawi.json",
    "bytes": 33016
+  },
+  {
+   "id": "da-nang",
+   "name": "峴港會安",
+   "bbox": [
+    15.85,
+    108.1,
+    16.15,
+    108.4
+   ],
+   "version": "2026-12-22T1251",
+   "count": 3296,
+   "file": "da-nang.json",
+   "bytes": 218549
+  },
+  {
+   "id": "nha-trang",
+   "name": "芽莊",
+   "bbox": [
+    12.15,
+    109.14,
+    12.32,
+    109.28
+   ],
+   "version": "2026-12-22T1251",
+   "count": 819,
+   "file": "nha-trang.json",
+   "bytes": 54323
+  },
+  {
+   "id": "phu-quoc",
+   "name": "富國島",
+   "bbox": [
+    9.98,
+    103.82,
+    10.45,
+    104.1
+   ],
+   "version": "2026-12-22T1251",
+   "count": 640,
+   "file": "phu-quoc.json",
+   "bytes": 40524
+  },
+  {
+   "id": "da-lat",
+   "name": "大叻",
+   "bbox": [
+    11.88,
+    108.38,
+    12.0,
+    108.5
+   ],
+   "version": "2026-12-22T1251",
+   "count": 927,
+   "file": "da-lat.json",
+   "bytes": 61887
   },
   {
    "id": "boracay",
