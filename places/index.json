@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-22T0731",
+ "version": "2026-12-22T0750",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -26,10 +26,10 @@
     35.79,
     139.92
    ],
-   "version": "2026-12-22T0727",
-   "count": 23257,
+   "version": "2026-12-22T0746",
+   "count": 23259,
    "file": "tokyo.json",
-   "bytes": 1385944
+   "bytes": 1386064
   },
   {
    "id": "yokohama",
@@ -40,10 +40,10 @@
     35.5,
     139.7
    ],
-   "version": "2026-12-22T0727",
-   "count": 2180,
+   "version": "2026-12-22T0746",
+   "count": 2182,
    "file": "yokohama.json",
-   "bytes": 146027
+   "bytes": 146142
   },
   {
    "id": "taichung",
@@ -96,10 +96,10 @@
     34.75,
     135.58
    ],
-   "version": "2026-12-22T0725",
-   "count": 10073,
+   "version": "2026-12-22T0746",
+   "count": 10071,
    "file": "osaka.json",
-   "bytes": 589898
+   "bytes": 589846
   },
   {
    "id": "kyoto",
@@ -110,10 +110,10 @@
     35.07,
     135.81
    ],
-   "version": "2026-12-22T0725",
-   "count": 4840,
+   "version": "2026-12-22T0746",
+   "count": 4833,
    "file": "kyoto.json",
-   "bytes": 292336
+   "bytes": 291845
   },
   {
    "id": "nara",
@@ -124,10 +124,10 @@
     34.72,
     135.87
    ],
-   "version": "2026-12-22T0725",
+   "version": "2026-12-22T0746",
    "count": 1003,
    "file": "nara.json",
-   "bytes": 58339
+   "bytes": 58278
   },
   {
    "id": "kobe",
@@ -138,10 +138,10 @@
     34.82,
     135.29
    ],
-   "version": "2026-12-22T0725",
+   "version": "2026-12-22T0746",
    "count": 2823,
    "file": "kobe.json",
-   "bytes": 165559
+   "bytes": 165569
   },
   {
    "id": "seoul",
@@ -166,10 +166,10 @@
     22.55,
     114.43
    ],
-   "version": "2026-12-22T0725",
-   "count": 6394,
+   "version": "2026-12-22T0747",
+   "count": 6423,
    "file": "hong-kong.json",
-   "bytes": 500273
+   "bytes": 502105
   },
   {
    "id": "busan",
@@ -264,10 +264,10 @@
     14.74,
     121.1
    ],
-   "version": "2026-12-22T0731",
-   "count": 7917,
+   "version": "2026-12-22T0750",
+   "count": 7920,
    "file": "manila.json",
-   "bytes": 529390
+   "bytes": 529602
   },
   {
    "id": "cebu",
@@ -278,10 +278,584 @@
     10.42,
     123.99
    ],
-   "version": "2026-12-22T0731",
-   "count": 1892,
+   "version": "2026-12-22T0750",
+   "count": 1893,
    "file": "cebu.json",
-   "bytes": 116822
+   "bytes": 116913
+  },
+  {
+   "id": "fukuoka",
+   "name": "福岡太宰府",
+   "bbox": [
+    33.49,
+    130.3,
+    33.7,
+    130.56
+   ],
+   "version": "2026-12-22T0746",
+   "count": 2688,
+   "file": "fukuoka.json",
+   "bytes": 165889
+  },
+  {
+   "id": "yufuin-beppu",
+   "name": "由布院別府",
+   "bbox": [
+    33.22,
+    131.32,
+    33.36,
+    131.55
+   ],
+   "version": "2026-12-22T0746",
+   "count": 583,
+   "file": "yufuin-beppu.json",
+   "bytes": 41716
+  },
+  {
+   "id": "kumamoto",
+   "name": "熊本",
+   "bbox": [
+    32.75,
+    130.66,
+    32.85,
+    130.78
+   ],
+   "version": "2026-12-22T0746",
+   "count": 347,
+   "file": "kumamoto.json",
+   "bytes": 21971
+  },
+  {
+   "id": "nagasaki",
+   "name": "長崎",
+   "bbox": [
+    32.71,
+    129.82,
+    32.8,
+    129.92
+   ],
+   "version": "2026-12-22T0746",
+   "count": 266,
+   "file": "nagasaki.json",
+   "bytes": 16290
+  },
+  {
+   "id": "kagoshima",
+   "name": "鹿兒島",
+   "bbox": [
+    31.54,
+    130.5,
+    31.64,
+    130.7
+   ],
+   "version": "2026-12-22T0746",
+   "count": 585,
+   "file": "kagoshima.json",
+   "bytes": 35704
+  },
+  {
+   "id": "okinawa",
+   "name": "沖繩本島",
+   "bbox": [
+    26.07,
+    127.63,
+    26.88,
+    128.34
+   ],
+   "version": "2026-12-22T0746",
+   "count": 2501,
+   "file": "okinawa.json",
+   "bytes": 167403
+  },
+  {
+   "id": "miyakojima",
+   "name": "宮古島",
+   "bbox": [
+    24.7,
+    125.12,
+    24.95,
+    125.5
+   ],
+   "version": "2026-12-22T0746",
+   "count": 94,
+   "file": "miyakojima.json",
+   "bytes": 6436
+  },
+  {
+   "id": "ishigaki",
+   "name": "石垣島",
+   "bbox": [
+    24.32,
+    124.07,
+    24.62,
+    124.35
+   ],
+   "version": "2026-12-22T0746",
+   "count": 261,
+   "file": "ishigaki.json",
+   "bytes": 16931
+  },
+  {
+   "id": "sapporo",
+   "name": "札幌",
+   "bbox": [
+    42.94,
+    141.14,
+    43.13,
+    141.47
+   ],
+   "version": "2026-12-22T0746",
+   "count": 1820,
+   "file": "sapporo.json",
+   "bytes": 134199
+  },
+  {
+   "id": "otaru",
+   "name": "小樽",
+   "bbox": [
+    43.15,
+    140.96,
+    43.24,
+    141.05
+   ],
+   "version": "2026-12-22T0746",
+   "count": 234,
+   "file": "otaru.json",
+   "bytes": 14313
+  },
+  {
+   "id": "hakodate",
+   "name": "函館",
+   "bbox": [
+    41.74,
+    140.68,
+    41.83,
+    140.8
+   ],
+   "version": "2026-12-22T0746",
+   "count": 378,
+   "file": "hakodate.json",
+   "bytes": 26818
+  },
+  {
+   "id": "furano-biei",
+   "name": "富良野美瑛",
+   "bbox": [
+    43.28,
+    142.33,
+    43.62,
+    142.58
+   ],
+   "version": "2026-12-22T0746",
+   "count": 144,
+   "file": "furano-biei.json",
+   "bytes": 8718
+  },
+  {
+   "id": "asahikawa",
+   "name": "旭川",
+   "bbox": [
+    43.72,
+    142.3,
+    43.82,
+    142.5
+   ],
+   "version": "2026-12-22T0746",
+   "count": 249,
+   "file": "asahikawa.json",
+   "bytes": 15596
+  },
+  {
+   "id": "noboribetsu-toya",
+   "name": "登別洞爺湖",
+   "bbox": [
+    42.4,
+    140.72,
+    42.63,
+    141.2
+   ],
+   "version": "2026-12-22T0746",
+   "count": 248,
+   "file": "noboribetsu-toya.json",
+   "bytes": 15661
+  },
+  {
+   "id": "nagoya",
+   "name": "名古屋",
+   "bbox": [
+    35.05,
+    136.8,
+    35.24,
+    137.02
+   ],
+   "version": "2026-12-22T0748",
+   "count": 3562,
+   "file": "nagoya.json",
+   "bytes": 211814
+  },
+  {
+   "id": "takayama-shirakawago",
+   "name": "高山白川鄉",
+   "bbox": [
+    36.08,
+    136.86,
+    36.3,
+    137.32
+   ],
+   "version": "2026-12-22T0748",
+   "count": 326,
+   "file": "takayama-shirakawago.json",
+   "bytes": 19789
+  },
+  {
+   "id": "kanazawa",
+   "name": "金澤",
+   "bbox": [
+    36.52,
+    136.58,
+    36.62,
+    136.72
+   ],
+   "version": "2026-12-22T0748",
+   "count": 802,
+   "file": "kanazawa.json",
+   "bytes": 51387
+  },
+  {
+   "id": "kawaguchiko",
+   "name": "河口湖富士山",
+   "bbox": [
+    35.38,
+    138.58,
+    35.53,
+    138.87
+   ],
+   "version": "2026-12-22T0748",
+   "count": 490,
+   "file": "kawaguchiko.json",
+   "bytes": 30276
+  },
+  {
+   "id": "karuizawa",
+   "name": "輕井澤",
+   "bbox": [
+    36.3,
+    138.54,
+    36.4,
+    138.68
+   ],
+   "version": "2026-12-22T0748",
+   "count": 166,
+   "file": "karuizawa.json",
+   "bytes": 10371
+  },
+  {
+   "id": "matsumoto-kamikochi",
+   "name": "松本上高地",
+   "bbox": [
+    36.15,
+    137.58,
+    36.3,
+    138.02
+   ],
+   "version": "2026-12-22T0748",
+   "count": 334,
+   "file": "matsumoto-kamikochi.json",
+   "bytes": 20234
+  },
+  {
+   "id": "atami-izu",
+   "name": "熱海伊豆",
+   "bbox": [
+    34.93,
+    138.92,
+    35.14,
+    139.14
+   ],
+   "version": "2026-12-22T0748",
+   "count": 797,
+   "file": "atami-izu.json",
+   "bytes": 47128
+  },
+  {
+   "id": "kamakura",
+   "name": "鎌倉江之島",
+   "bbox": [
+    35.28,
+    139.46,
+    35.36,
+    139.58
+   ],
+   "version": "2026-12-22T0746",
+   "count": 1060,
+   "file": "kamakura.json",
+   "bytes": 62598
+  },
+  {
+   "id": "hakone",
+   "name": "箱根",
+   "bbox": [
+    35.17,
+    138.97,
+    35.28,
+    139.12
+   ],
+   "version": "2026-12-22T0746",
+   "count": 432,
+   "file": "hakone.json",
+   "bytes": 28134
+  },
+  {
+   "id": "nikko",
+   "name": "日光",
+   "bbox": [
+    36.7,
+    139.4,
+    36.83,
+    139.75
+   ],
+   "version": "2026-12-22T0746",
+   "count": 388,
+   "file": "nikko.json",
+   "bytes": 23225
+  },
+  {
+   "id": "kawagoe",
+   "name": "川越",
+   "bbox": [
+    35.89,
+    139.46,
+    35.95,
+    139.52
+   ],
+   "version": "2026-12-22T0746",
+   "count": 349,
+   "file": "kawagoe.json",
+   "bytes": 20979
+  },
+  {
+   "id": "narita",
+   "name": "成田",
+   "bbox": [
+    35.74,
+    140.28,
+    35.8,
+    140.42
+   ],
+   "version": "2026-12-22T0746",
+   "count": 331,
+   "file": "narita.json",
+   "bytes": 19461
+  },
+  {
+   "id": "uji",
+   "name": "宇治",
+   "bbox": [
+    34.87,
+    135.77,
+    34.93,
+    135.84
+   ],
+   "version": "2026-12-22T0746",
+   "count": 443,
+   "file": "uji.json",
+   "bytes": 25723
+  },
+  {
+   "id": "himeji",
+   "name": "姬路",
+   "bbox": [
+    34.8,
+    134.62,
+    34.88,
+    134.73
+   ],
+   "version": "2026-12-22T0746",
+   "count": 469,
+   "file": "himeji.json",
+   "bytes": 27079
+  },
+  {
+   "id": "shirahama",
+   "name": "白濱",
+   "bbox": [
+    33.63,
+    135.32,
+    33.72,
+    135.42
+   ],
+   "version": "2026-12-22T0746",
+   "count": 100,
+   "file": "shirahama.json",
+   "bytes": 6962
+  },
+  {
+   "id": "sendai",
+   "name": "仙台松島",
+   "bbox": [
+    38.2,
+    140.8,
+    38.42,
+    141.1
+   ],
+   "version": "2026-12-22T0747",
+   "count": 3184,
+   "file": "sendai.json",
+   "bytes": 205555
+  },
+  {
+   "id": "hiroshima",
+   "name": "廣島宮島",
+   "bbox": [
+    34.25,
+    132.28,
+    34.45,
+    132.52
+   ],
+   "version": "2026-12-22T0747",
+   "count": 1446,
+   "file": "hiroshima.json",
+   "bytes": 87432
+  },
+  {
+   "id": "okayama",
+   "name": "岡山倉敷",
+   "bbox": [
+    34.57,
+    133.74,
+    34.7,
+    133.97
+   ],
+   "version": "2026-12-22T0747",
+   "count": 1979,
+   "file": "okayama.json",
+   "bytes": 122951
+  },
+  {
+   "id": "takamatsu",
+   "name": "高松小豆島",
+   "bbox": [
+    34.28,
+    133.98,
+    34.56,
+    134.36
+   ],
+   "version": "2026-12-22T0748",
+   "count": 754,
+   "file": "takamatsu.json",
+   "bytes": 45984
+  },
+  {
+   "id": "matsuyama",
+   "name": "松山",
+   "bbox": [
+    33.8,
+    132.72,
+    33.88,
+    132.82
+   ],
+   "version": "2026-12-22T0748",
+   "count": 373,
+   "file": "matsuyama.json",
+   "bytes": 23937
+  },
+  {
+   "id": "macau",
+   "name": "澳門",
+   "bbox": [
+    22.1,
+    113.52,
+    22.22,
+    113.61
+   ],
+   "version": "2026-12-22T0747",
+   "count": 758,
+   "file": "macau.json",
+   "bytes": 59212
+  },
+  {
+   "id": "penang",
+   "name": "檳城",
+   "bbox": [
+    5.25,
+    100.17,
+    5.48,
+    100.36
+   ],
+   "version": "2026-12-22T0748",
+   "count": 1929,
+   "file": "penang.json",
+   "bytes": 123253
+  },
+  {
+   "id": "malacca",
+   "name": "馬六甲",
+   "bbox": [
+    2.17,
+    102.2,
+    2.24,
+    102.3
+   ],
+   "version": "2026-12-22T0748",
+   "count": 954,
+   "file": "malacca.json",
+   "bytes": 57568
+  },
+  {
+   "id": "kota-kinabalu",
+   "name": "亞庇",
+   "bbox": [
+    5.9,
+    116.0,
+    6.06,
+    116.16
+   ],
+   "version": "2026-12-22T0748",
+   "count": 682,
+   "file": "kota-kinabalu.json",
+   "bytes": 44783
+  },
+  {
+   "id": "langkawi",
+   "name": "蘭卡威",
+   "bbox": [
+    6.24,
+    99.63,
+    6.48,
+    99.93
+   ],
+   "version": "2026-12-22T0748",
+   "count": 577,
+   "file": "langkawi.json",
+   "bytes": 33016
+  },
+  {
+   "id": "boracay",
+   "name": "長灘島",
+   "bbox": [
+    11.93,
+    121.9,
+    12.0,
+    121.95
+   ],
+   "version": "2026-12-22T0750",
+   "count": 469,
+   "file": "boracay.json",
+   "bytes": 28024
+  },
+  {
+   "id": "bohol",
+   "name": "薄荷島",
+   "bbox": [
+    9.53,
+    123.73,
+    9.7,
+    123.95
+   ],
+   "version": "2026-12-22T0750",
+   "count": 644,
+   "file": "bohol.json",
+   "bytes": 40202
   },
   {
    "id": "taiwan-food",
