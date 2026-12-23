@@ -97,7 +97,7 @@ STORES = {
 }
 # 名字像、其實不是給遊客去的。
 NOT_STORES = (r"株式会社|本社|求人|物流|倉庫|センター事務|駐車場|ATM|\batm\b|買取専門|薬剤師|調剤|整体|整骨|接骨|鍼灸|スクール|養成|学院|本部$|工場|営業所|주식회사|㈜|물류|학원|주차장|본사|아카데미|협회|왁싱|출장|"
-              r"academy|school|training|course|therapist|chairs?\b|equipment|supply|supplier|distributor|wholesale|\bco\.,? ?ltd|company|\bpets?\b|\bdogs?\b|grooming|\bcars?\b|\bnails?\b|\bhair\b|salon|aesthetic|สุนัข|รถ|寵物|ขยะ|สนามยิงปืน|สนามฟุตบอล|駐輪|credit|wellness|บริษัท|จำกัด|โรงเรียน|công ty|warehouse|office|head ?quarter|logistic|clinic|คลินิก|hospital|"
+              r"academy|school|training|course|therapist|chairs?\b|equipment|supply|supplier|distributor|wholesale|\bco\.,? ?ltd|company|\bpets?\b|\bdogs?\b|grooming|\bcars?\b|\bnails?\b|\bhair\b|salon|aesthetic|สุนัข|รถ|寵物|\bwash\b|\bmotor|\bdental|\bbag spa|hairdress|ขยะ|สนามยิงปืน|สนามฟุตบอล|駐輪|credit|wellness|บริษัท|จำกัด|โรงเรียน|công ty|warehouse|office|head ?quarter|logistic|clinic|คลินิก|hospital|"
               r"warehouse|parking|18\+|adult|nuru|soapy|erotic|escort|sensual|tantra|happy ending|full body to body|อาบอบนวด|b2b|gay|lingam|outcall|home service|delivery|ghế|học|đào tạo|tại nhà|điện máy")
 # 按摩、寄物這種來源很亂，可信度要高一點；其他照一般的。
 SURE = {"按摩": 0.85, "洗頭": 0.85, "換錢": 0.8, "眼鏡": 0.8, "飾品": 0.85, "古著": 0.8, "韓服": 0.8, "和服": 0.8}
