@@ -1,0 +1,35 @@
+# 每月更新景點介紹（交通部觀光署的公開資料，來源每天更新）。
+name: 每月更新景點介紹
+
+on:
+  schedule:
+    - cron: "17 18 26 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: info
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 下載並產生 info/（筆數比舊的少太多就停，不換）
+        run: python3 tools/gen_info.py info || (sleep 60 && python3 tools/gen_info.py info)
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add info
+          if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
+          git commit -m "更新景點介紹（交通部觀光署）"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          exit 1
