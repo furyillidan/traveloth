@@ -26,7 +26,7 @@ AREAS = {
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 2
+REVISION = 3
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -138,9 +138,19 @@ NOT_PLACES = re.compile(
 OTHER_CONFIDENCE = {"temple": 0.8}
 
 
+def is_camp_business(name):
+    """露營車出租、露營用品店，不是可以住的營地（跟 App 的 CampFinder.isCampBusiness 一樣）。"""
+    if not re.search("露營|車宿|camp", name, re.I):
+        return False
+    if re.search("到府|租車|租賃|露營車出租|露營車租|用品店|用品專賣", name):
+        return True
+    return bool(re.search("出租|租借|用品|裝備|改裝|專賣|選物|rental|camping gear", name, re.I)
+                and not re.search("露營區|露營場|營地|campground|campsite", name, re.I))
+
+
 def other_kind(name, path, confidence):
     """景點、廟、市場、伴手禮、百貨、住宿；都不是就 None。"""
-    if path[:1] == ["food_and_drink"] or len(name) > 34 or NOT_PLACES.search(name):
+    if path[:1] == ["food_and_drink"] or len(name) > 34 or NOT_PLACES.search(name) or is_camp_business(name):
         return None
     for kind, paths, words in OTHERS:
         if paths & set(path) and words.search(name):
