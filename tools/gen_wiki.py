@@ -1,0 +1,275 @@
+"""維基百科的景點介紹（中文、英文），給 gen_info.py 用；自己不寫檔。只用標準函式庫。
+
+- 維基資料（CC0）找出範圍裡有中文或英文條目的地方、種類、各語言名字；介紹是條目開頭那段（CC BY-SA 4.0，一定要顯示出處）。
+- 種類很雜（車站、學校、戰役都有座標）：SIGHT 是景點（會出現在搜尋結果），WEAK、AREA 只給介紹，其他不收。
+- 查詢一定要一小塊一小塊問：東京那種地方一次問 2 度會逾時，失敗就自動切四塊。
+- 環境變數 WIKI_CACHE=資料夾：把查過的存起來（在電腦上反覆試的時候用）。
+"""
+import hashlib
+import json
+import os
+import pathlib
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+import gen_places
+
+AGENT = {"User-Agent": "travel-intro-builder/1.0"}
+CACHE = os.environ.get("WIKI_CACHE")
+# 台灣、日本、韓國整個國家（緯度南、經度西、緯度北、經度東、一塊幾度）；其他國家用 gen_places 的城市範圍。
+COUNTRIES = [(21.8, 118, 26.5, 122.2, 2), (24, 122.8, 30, 132, 2), (30, 128.5, 34, 137, 2), (34, 130.8, 38, 141.2, 1),
+             (38, 138, 46, 146, 2), (33, 124.5, 38.7, 130.8, 1)]
+
+SIGHT = re.compile(r"temple|\bwat\b|shrine|jing[uū]\b|shikinai|\bchurch|cathedral|basilica|mosque|pagoda|monaster|nunnery|museum|art gallery|castle|gusuku"
+                   r"|\bfort|palace|garden|\bparks?\b|\bzoo|aquarium|historic|monument|memorial|statue|archaeological|kofun|\bruins|beach|\bcape\b"
+                   r"|waterfall|\blake\b|\bpond\b|hot spring|onsen|lighthouse|\bmarkets?\b|observation|ferris|scenic|tourist attraction|city gate|mausoleum"
+                   r"|\btomb\b|\bcave|gorge|canyon|ski resort|cultural (heritage|cent|property)|arts cent|national treasure|nature reserve|protected area"
+                   r"|recreation area|geopark|walled village|world heritage|aerial tramway|science cent|architectural landmark", re.I)
+WEAK = re.compile(r"mountain|volcano|\bhill\b|summit|\bisland\b|islet|\bbay\b|peninsula|valley|wetland|\briver\b|\bstreet\b|\bavenue\b|promenade|trail"
+                  r"|shopping|department store|skyscraper|\btower\b|square|plaza|bridge|\bdam\b|reservoir|theat|concert hall|stadium|arena|ballpark"
+                  r"|\bhouse\b|mansion|\bbuilding|\bpier\b|\bhotel\b|resort|ryokan|library|geological|plateau|marsh|canal|venue|attraction|paifang", re.I)
+AREA = re.compile(r"neighbou?rhood|chōchō|prosperous area|entertainment district|commercial district|shopping district|chinatown|city center"
+                  r"|settlement|\bvillage\b|thoroughfare|historical region|electronics district|business district|quarter|plain", re.I)
+DENY = re.compile(r"station|school|universit|college|facult|municipalit|battle|siege|war\b(?! memorial)|accident|earthquake|disaster|conflagration|incident|crime|murder"
+                  r"|massacre|protest|festival|season|event|edition|competition|championship|grand prix|discipline|constituency|organi[sz]ation|company"
+                  r"|business|enterprise|publisher|agency|institut|government|prefecture|province|county|ward of|\bcity\b(?! gate| park| walls?| cent)|\btown\b"
+                  r"|township|subdistrict|\bdong\b|\beup\b|myeon|khwaeng|tambon|administrative|\bhan\b|country|state\b|airbase|military base|destroyer|\bship\b"
+                  r"|prison|hospital|power (station|plant)|railway(?! museum)|metro\b|rapid transit|interchange|junction|expressway|highway|housing|public rental"
+                  r"|home ownership|apartment|embassy|consulate|cemetery|studio|broadcaster|newspaper|police|meetup|heya|district of|\bline\b|depot|yard\b|office"
+                  r"|headquarters|factory|destroyed|demolished|proposed|tunnel|roller coaster|\bride\b|address|scandal|collision|crash|explosion|attack|bombing"
+                  r"|television station|radio|airport|aerodrome|exchange|\btext\b|language|strait|\bsea\b|region of|baseball team|nuclear|racing|circuit", re.I)
+OLD = re.compile(r"castle|\bfort|gusuku|palace|historic|archaeolog|kofun|\bruins|monument|heritage", re.I)
+BIG = re.compile(r"\bparks?\b|mountain|volcano|\bhill\b|island|\bbay\b|\blake|river|street|avenue|market|trail|beach|valley|peninsula|scenic|resort|castle|gorge", re.I)
+# 明洞、烏節路、澀谷：行政區或馬路，但大家當成景點；要很多語言都有條目才收。
+FAMED = re.compile(r"\bdong of|^road$|\bstreet\b|avenue|chōme|district of (Seoul|Busan|Bangkok|Hong Kong)|districts of Hong Kong|planning area|special ward", re.I)
+LANGUAGES = ("zh-tw", "zh-hant", "zh-hk", "zh", "ja", "ko", "en")
+
+
+def call(url, data=None, tries=12):
+    """讀 JSON；被限流就照對方說的等。"""
+    key = CACHE and pathlib.Path(CACHE) / (hashlib.sha256((url + repr(data)).encode()).hexdigest()[:24] + ".json")
+    if key and key.exists():
+        return json.loads(key.read_text())
+    body = urllib.parse.urlencode(data).encode() if data else None
+    for attempt in range(tries):
+        try:
+            request = urllib.request.Request(url, data=body, headers={**AGENT, "Accept": "application/json"})
+            result = json.loads(urllib.request.urlopen(request, timeout=45).read())
+            if "error" in result:
+                raise OSError(result["error"].get("code"))
+            break
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 502, 503) or attempt == tries - 1:
+                raise
+            time.sleep(min(int(error.headers.get("Retry-After") or 5 * (attempt + 1)), 60) + 1)
+        except (OSError, ValueError):
+            if attempt == tries - 1:
+                raise
+            time.sleep(3 * (attempt + 1))
+    if key:
+        key.parent.mkdir(parents=True, exist_ok=True)
+        key.write_text(json.dumps(result, ensure_ascii=False))
+    return result
+
+
+def sparql(query, tries=6):
+    return call("https://query.wikidata.org/sparql?format=json", {"query": query}, tries)["results"]["bindings"]
+
+
+def boxes():
+    for south, west, north, east, step in COUNTRIES:
+        y = south
+        while y < north:
+            x = west
+            while x < east:
+                yield y, x, min(y + step, north), min(x + step, east)
+                x += step
+            y += step
+    for _, box, _ in gen_places.REGIONS:
+        if not any(s <= box[0] <= n and w <= box[1] <= e for s, w, n, e, _ in COUNTRIES):
+            yield box
+
+
+def scan(box):
+    south, west, north, east = box
+    try:
+        rows = sparql(f'''SELECT ?i ?c ?zh ?en ?n WHERE {{
+ SERVICE wikibase:box {{ ?i wdt:P625 ?c . bd:serviceParam wikibase:cornerWest "Point({west} {south})"^^geo:wktLiteral;
+   wikibase:cornerEast "Point({east} {north})"^^geo:wktLiteral. }}
+ ?i wikibase:sitelinks ?n . FILTER(?n>0)
+ OPTIONAL {{ ?z schema:about ?i; schema:isPartOf <https://zh.wikipedia.org/>; schema:name ?zh }}
+ OPTIONAL {{ ?e schema:about ?i; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?en }}
+ FILTER(BOUND(?zh)||BOUND(?en)) }}''', tries=2)
+    except (OSError, ValueError):
+        if north - south < 0.05:
+            raise
+        y, x = (south + north) / 2, (west + east) / 2
+        return [row for part in ((south, west, y, x), (south, x, y, east), (y, west, north, x), (y, x, north, east)) for row in scan(part)]
+    found = []
+    for row in rows:
+        lon, lat = map(float, row["c"]["value"][6:-1].split())
+        found.append((row["i"]["value"].rsplit("/", 1)[1], {"p": [round(lat, 5), round(lon, 5)], "count": int(row["n"]["value"]),
+                                                            "title": {k: row[k]["value"] for k in ("zh", "en") if k in row}}))
+    return found
+
+
+def kinds(part):
+    return sparql("SELECT ?i ?k ?l ?end WHERE { VALUES ?i {" + " ".join("wd:" + i for i in part) + "} ?i wdt:P31 ?k. "
+                  "OPTIONAL{?k rdfs:label ?l FILTER(LANG(?l)='en')} OPTIONAL{?i wdt:P576|wdt:P582 ?end} }")
+
+
+def sort(item):
+    """sight 列在搜尋、info 只給介紹、空的不收。"""
+    kinds = item["kinds"]
+    sights, denied = [k for k in kinds if SIGHT.search(k)], [k for k in kinds if DENY.search(k)]
+    if item["ended"] and not any(OLD.search(k) for k in kinds):
+        return ""
+    if sights and not denied:
+        return "sight"
+    if len(sights) >= len(denied) > 0:
+        return "info"
+    if item["count"] >= 12 and any(FAMED.search(k) for k in kinds):
+        return "info"
+    if not denied and any(WEAK.search(k) for k in kinds):
+        return "info"
+    return "info" if item["count"] >= 5 and any(AREA.search(k) for k in kinds) and not any(re.search(r"\b(city|town|country|station)\b", k) for k in kinds if not AREA.search(k)) else ""
+
+
+def labels(part):
+    url = "https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "wbgetentities", "format": "json", "props": "labels|aliases", "languages": "|".join(LANGUAGES), "ids": "|".join(part)})
+    return call(url)["entities"]
+
+
+def extracts(language, part):
+    """條目開頭那段；中文轉成台灣用字，順便拿轉好的標題。"""
+    query = {"action": "query", "format": "json", "formatversion": 2, "prop": "extracts|info", "exintro": 1, "explaintext": 1, "exlimit": 20,
+             "inprop": "varianttitles", "titles": "|".join(part)}
+    if language == "zh":
+        query["variant"] = "zh-tw"
+    result, more = {}, {}
+    for _ in range(20):
+        data = call(f"https://{language}.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**query, **more}))
+        for page in data["query"].get("pages", []):
+            entry = result.setdefault(page["title"], {})
+            if page.get("extract"):
+                entry["text"] = page["extract"]
+            if page.get("varianttitles"):
+                entry["name"] = page["varianttitles"].get("zh-tw")
+        if "continue" not in data:
+            return result
+        more = data["continue"]
+    return result
+
+
+def tidy(text, language):
+    """拿掉括號裡的外文名、讀音（「（日語：清水寺／きよみずでら）」），只留好讀的句子。"""
+    inner = r"[^（()）]*"
+    for _ in range(3):
+        text = re.sub(rf"\s*[（(]({inner})[)）]", lambda m: "" if noise(m.group(1), language) else m.group(0).replace("(", "\ue000").replace(")", "\ue001"), text)
+    text = re.sub(r"[ \t\u00a0]{2,}", " ", text)
+    text = text.replace("\ue000", "(").replace("\ue001", ")")
+    return re.sub(r"[ \t]+([,.，。])", r"\1", re.sub(r"\n{2,}", "\n", text)).strip()
+
+
+def noise(inner, language):
+    if not inner.strip(" ,;，；、:："):
+        return True
+    if language == "zh":
+        return bool(re.search(r"[語语文]\s*[：:]|[ぁ-ヿ가-힣ก-๛ㄅ-ㄩ]|羅馬字|罗马字|發音|拼音|IATA|諺文|漢字|^\s*[A-Za-zÀ-ỹ ,.'’\-]+$|座標", inner))
+    return bool(re.search(r"[^\x00-\u024f\u2010-\u2030°′″]|[ˈːəɔɛ]|lit\.|IPA|pinyin|romani[sz]ed|Japanese|Korean|Chinese|Thai:|Vietnamese:|Malay:", inner))
+
+
+def without_marks(name):
+    """Dōtonbori → Dotonbori（只處理拉丁字母，假名的濁音不能拿掉）。"""
+    return "".join(c for c in unicodedata.normalize("NFD", name) if not "\u0300" <= c <= "\u036f")
+
+
+def remembered():
+    """WIKI_CACHE 裡抓過的：（編號 → 名字, 語言 → 標題 → 介紹）；分組變了也不用重抓。"""
+    entities, texts = {}, {"zh": {}, "en": {}}
+    for path in pathlib.Path(CACHE).glob("*.json") if CACHE else ():
+        data = json.loads(path.read_text())
+        entities.update(data.get("entities", {}))
+        for page in data.get("query", {}).get("pages", []):
+            language = "zh" if "zh-tw" in page.get("varianttitles", {}) else "en"
+            entry = texts[language].setdefault(page["title"], {})
+            if page.get("extract"):
+                entry["text"] = page["extract"]
+            if page.get("varianttitles"):
+                entry["name"] = page["varianttitles"].get("zh-tw")
+    return entities, texts
+
+
+def chunks(values, size):
+    values = list(values)
+    return [values[i:i + size] for i in range(0, len(values), size)]
+
+
+def items(plain, clean, minimum):
+    """回傳跟 gen_info.taiwan 一樣的項目（多了 en）。"""
+    with ThreadPoolExecutor(4) as pool:
+        found = {key: value for rows in pool.map(scan, boxes()) for key, value in rows}
+        for value in found.values():
+            value.update(kinds=[], ended=False)
+        for rows in pool.map(kinds, chunks(sorted(found), 500)):
+            for row in rows:
+                value = found[row["i"]["value"].rsplit("/", 1)[1]]
+                name = row.get("l", {}).get("value", "")
+                if name and name not in value["kinds"]:
+                    value["kinds"].append(name)
+                value["ended"] |= "end" in row
+        print("維基資料", len(found), "筆", flush=True)
+        for key in list(found):
+            found[key]["group"] = sort(found[key])
+            if not found[key]["group"]:
+                del found[key]
+        print("像景點的", len(found), "筆", flush=True)
+        known, texts = remembered()
+        for entities in [known, *pool.map(labels, chunks(sorted(found.keys() - known.keys()), 50))]:
+            for key, entity in entities.items():
+                if key not in found:
+                    continue
+                names = {lang: entity.get("labels", {}).get(lang, {}).get("value") for lang in LANGUAGES}
+                found[key]["labels"] = {k: v for k, v in names.items() if v}
+                found[key]["aliases"] = [a["value"] for lang in LANGUAGES for a in entity.get("aliases", {}).get(lang, [])]
+    with ThreadPoolExecutor(3) as pool:  # 維基百科請大家不要同時問太多
+        for language in ("zh", "en"):
+            titles = sorted({v["title"][language] for v in found.values() if language in v["title"]} - texts[language].keys())
+            for part in pool.map(lambda p, lang=language: extracts(lang, p), chunks(titles, 20)):
+                texts[language].update(part)
+            print(language, "新抓", len(titles), "共", len(texts[language]), "篇", flush=True)
+
+    result = []
+    for key, value in sorted(found.items()):
+        text, name = {}, None
+        for language, code in (("zh", "zh-Hant"), ("en", "en")):
+            page = texts[language].get(value["title"].get(language), {})
+            words = clean(tidy(page.get("text", ""), language))
+            if len(words) >= (minimum if language == "zh" else minimum * 2) and not re.search(r"可以指|可能指|重新導向|may refer to", words[:80]):
+                text[code] = words
+            if language == "zh":
+                name = page.get("name") or value["title"].get("zh")
+        # 灌溉用的小水壩有上千個，只有英文一兩句，不收。
+        if not text or ("zh-Hant" not in text and value["group"] == "info" and value["kinds"] and all(re.search("dam$|reservoir", k) for k in value["kinds"])):
+            continue
+        label = value.get("labels", {})
+        name = re.sub(r"\s*[（(].*?[)）]$", "", name or label.get("zh-tw") or label.get("zh-hant") or label.get("zh-hk") or "")
+        # 沒有中文名：日文名有漢字就用，不然用英文（只給介紹，不列在搜尋結果）。
+        if not name and re.search(r"[一-鿿]", label.get("ja", "")) and not re.search(r"[ぁ-ヿ]", label["ja"]):
+            name = label["ja"]
+        chinese = bool(name)
+        name = name or re.sub(r"\s*\(.*?\)$", "", value["title"].get("en", ""))
+        if len(plain(name)) < 2:
+            continue
+        others = [re.sub(r"\s*[（(].*?[)）]$", "", n) for n in [*value["title"].values(), *label.values(), *value.get("aliases", [])]]
+        result.append({"n": [name], "names": list(dict.fromkeys(p for p in map(plain, [name, *others, *(without_marks(o) for o in others if re.match(r"[A-Za-zÀ-ỹ]", o))]) if len(p) >= 2)), "p": value["p"],
+                       "r": 2500 if any(BIG.search(k) for k in value["kinds"]) else 600, "t": text, "s": "wiki",
+                       "k": "sight" if value["group"] == "sight" and chinese else "", "a": "", "city": "", "id": key})
+    return result

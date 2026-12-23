@@ -1,10 +1,16 @@
-# 每月更新景點介紹（交通部觀光署的公開資料，來源每天更新）。
+# 每月更新景點介紹（交通部觀光署的公開資料）；維基百科每分鐘只能問約 10 次，一次要三、四個小時，每季重抓。
 name: 每月更新景點介紹
 
 on:
   schedule:
     - cron: "17 18 26 * *"
+    - cron: "17 18 8 1,4,7,10 *"   # 每季：維基百科也重抓
   workflow_dispatch:
+    inputs:
+      wiki:
+        description: 維基百科也重抓（三、四個小時）
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -16,20 +22,23 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: 下載並產生 info/（筆數比舊的少太多就停，不換）
-        run: python3 tools/gen_info.py info || (sleep 60 && python3 tools/gen_info.py info)
+        env:
+          WIKI: ${{ (github.event.schedule == '17 18 8 1,4,7,10 *' || inputs.wiki) && '--wiki' || '' }}
+          WIKI_CACHE: ${{ runner.temp }}/wiki
+        run: python3 tools/gen_info.py info $WIKI || (sleep 60 && python3 tools/gen_info.py info $WIKI)
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add info
           if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
-          git commit -m "更新景點介紹（交通部觀光署）"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          git commit -m "更新景點介紹"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push && exit 0; sleep 15; done
           exit 1

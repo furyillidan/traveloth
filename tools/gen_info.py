@@ -1,7 +1,8 @@
 """產生景點介紹，切成小塊放在 info/（App 的 PlaceInfo.swift 點開地點時才下載那附近的）。
 
-用法：python3 tools/gen_info.py info            （只用標準函式庫；直接下載觀光署的公開資料）
-      python3 tools/gen_info.py info 某個.zip   （用已經下載好的 Attraction-json.zip）
+用法：python3 tools/gen_info.py info                    （只用標準函式庫；下載觀光署的，維基百科的沿用 info/ 裡現有的）
+      python3 tools/gen_info.py info --wiki             （維基百科也重抓；限制每分鐘約 10 次，要三、四個小時）
+      python3 tools/gen_info.py info [--wiki] 某個.zip   （用已經下載好的 Attraction-json.zip）
 
 - App 只認格式、不認來源：要加國家、加英文、換來源、修名字對不上，都只改這裡，不用更新 App。
 - index.json
@@ -18,7 +19,9 @@
     s  來源代號
     k  種類（sight…，跟 shops/ 的種類一樣）；有寫的搜尋分頁才會列出來
     a  地址
-- 授權：政府資料開放授權條款第 1 版。不要跟 places/（ODbL）、shops/（CDLA）混成同一個檔。
+    w  維基資料的編號（App 不讀，方便查是哪一條）
+- 來源：台灣景點先用觀光署的（tad，政府資料開放授權條款第 1 版），其他地方、英文、觀光署沒有的用維基百科（wiki，CC BY-SA 4.0，見 gen_wiki.py）。
+- 介紹一定要連出處一起顯示。不要跟 places/（ODbL）、shops/（CDLA）混成同一個檔。
 """
 import collections
 import datetime
@@ -34,13 +37,15 @@ import unicodedata
 import urllib.request
 import zipfile
 
+import gen_wiki
+
 URL = "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip"
 MIN_TEXT, MAX_TEXT = 30, 500
 REACH = 3000
 
 CITIES = "台北 新北 基隆 桃園 新竹 苗栗 台中 彰化 南投 雲林 嘉義 台南 高雄 屏東 宜蘭 花蓮 台東 澎湖 金門 馬祖 連江".split()
 STRIP = {
-    "prefix": sorted({c + s for c in CITIES for s in ("市立", "縣立", "市", "縣", "")} | {"台灣", "國立", "國定古蹟", "市定古蹟", "縣定古蹟"},
+    "prefix": sorted({c + s for c in CITIES for s in ("市立", "縣立", "市", "縣", "")} | {"台灣", "國立", "國定古蹟", "市定古蹟", "縣定古蹟", "沖繩", "日本", "東京", "京都", "大阪", "首爾", "釜山", "濟州", "曼谷", "新加坡", "香港", "澳門"},
                      key=lambda s: (-len(s), s)),
     "suffix": ["國家風景區", "風景特定區", "風景區", "遊憩區", "遊客中心", "觀光園區", "園區", "景觀區"],
 }
@@ -137,18 +142,45 @@ def finish(items):
                 gone.add(id(min(item, other, key=lambda i: len(str(i["t"])))))
     items = [i for i in items if id(i) not in gone]
     around, result = nearby(items), []
+    for item in items:   # 附近的都要比，先算好才快
+        item["every"] = {plain(item["n"][0]), *item["names"], *map(core, item["names"])}
     for item in items:
         own = plain(item["n"][0])
         near = [o for o in around(item["p"]) if o is not item]
         extra = []
         for name in dict.fromkeys(v for n in item["names"] for v in (n, core(n))):
-            taken = any(name == plain(o["n"][0]) or name in o["names"] or name in map(core, o["names"]) for o in near)
+            taken = any(name in o["every"] for o in near)
             if name != own and len(name) >= 2 and not taken and name not in CITIES:
                 extra.append(name)
         entry = {"n": item["n"] + [own] * (own != item["n"][0]) + extra}
         entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a") if item[k])
+        if "id" in item:
+            entry["w"] = item["id"]
         result.append(entry)
     return result
+
+
+def stored(folder):
+    """info/ 裡現有的維基百科項目（別名都在 n 裡）。"""
+    rows = [i for path in sorted(pathlib.Path(folder).glob("*_*.json")) for i in json.loads(path.read_text()) if i["s"] == "wiki"]
+    return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in i["n"]], "id": i["w"]} for i in rows]
+
+
+def wikipedia(official, found):
+    """維基百科的；觀光署已經有中文介紹的地方只補英文，也不重複列在搜尋結果。"""
+    around, kept = nearby(official), []
+    for item in found:
+        names = {v for n in item["names"] for v in (n, core(n))}
+        same = [o for o in around(item["p"]) if meters(o["p"], item["p"]) <= max(o["r"], item["r"])
+                and names & {v for n in o["names"] for v in (n, core(n))}]
+        if same:
+            item["k"] = ""
+            # 觀光署的叫「西門町商圈」、維基百科叫「西門町」：兩個名字都要查得到，就兩份都留。
+            if {plain(item["n"][0]), core(plain(item["n"][0]))} & {v for o in same for n in o["names"] for v in (n, core(n))}:
+                item["t"].pop("zh-Hant", None)
+        if item["t"]:
+            kept.append(item)
+    return kept
 
 
 def write(folder, items):
@@ -172,16 +204,22 @@ def write(folder, items):
     year = datetime.date.today().year
     index.write_text(json.dumps({
         "format": 1, "updated": datetime.date.today().isoformat(), "count": len(items), "reach": REACH,
-        "sources": {"tad": f"資料來源：交通部觀光署 {year}「觀光資訊資料庫」，依政府資料開放授權條款第 1 版（data.gov.tw/license）使用"},
+        "sources": {"tad": f"資料來源：交通部觀光署 {year}「觀光資訊資料庫」，依政府資料開放授權條款第 1 版（data.gov.tw/license）使用",
+                    "wiki": "資料來源：維基百科 Wikipedia（CC BY-SA 4.0），內容有刪節"},
         "strip": STRIP, "cells": codes}, ensure_ascii=False, indent=1) + "\n")
     print("共", len(items), "筆，", len(cells), "塊")
 
 
-def main(folder, archive=None):
+def main(folder, *options):
+    archive = next((o for o in options if o != "--wiki"), None)
     if archive is None:
         request = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
         archive = io.BytesIO(urllib.request.urlopen(request, timeout=120).read())
-    write(folder, finish(taiwan(archive)))
+    official = taiwan(archive)
+    wiki = wikipedia(official, gen_wiki.items(plain, clean, MIN_TEXT) if "--wiki" in options else stored(folder))
+    if len(wiki) < 10_000:
+        sys.exit(f"維基百科只有 {len(wiki)} 筆，不換")
+    write(folder, finish(official) + finish(wiki))
 
 
 if __name__ == "__main__":
