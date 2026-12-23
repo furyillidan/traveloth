@@ -3,7 +3,7 @@
 ["NTU Hall of Residence 16",1.35021,103.68122,"hotel","+65 6316-8736","NTU (Hall of Residence 16), 50 Nanyang Walk, Singapore","","飯店 旅館 住宿"],
 ["NTU Hall of Residence 8",1.35086,103.68517,"hotel","+65 6790-6320","26 Nanyang Ave, Singapore","","飯店 旅館 住宿"],
 ["Man Le Restaurant",1.35088,103.68787,"food","+65 6933-9878","50 Nanyang Ave, Singapore","",""],
-["V6 Food Court",1.35095,103.68084,"cafe","","NTU (Hall of Residence 12), 30 Nanyang Cres, Singapore","coffee_shop","美食街 咖啡 咖啡廳"],
+["V6 Food Court",1.35095,103.68084,"cafe","","NTU (Hall of Residence 12), 30 Nanyang Cres, Singapore","coffee_shop","美食街 咖啡 咖啡廳 咖啡店"],
 ["Canteen 13",1.35169,103.68114,"food","+65 9233-0908","32 Nanyang Cres, Singapore","",""],
 ["Mi Tea",1.35187,103.6972,"cafe","","495 Jurong West St 41, Singapore","tea","麵 珍珠奶茶 手搖"],
 ["Marina Bay Sands Singapore",1.35222,103.69937,"hotel","","Singapore","","飯店 旅館 住宿"],
@@ -12,12 +12,12 @@
 ["Menya Takashi",1.35288,103.68227,"food","+65 8661-6028","34 Nanyang Cres, Singapore","japanese","日式 日本料理"],
 ["NTU Canteen 14",1.35292,103.68203,"food","","34 Nanyang Crescent, Singapore","",""],
 ["Foodgle West- South",1.35382,103.68822,"food","+65 6899-8680","NTU (Binjai/Tanjong/Banyan Hall), 60 Nanyang Cres, Singapore","",""],
-["PIE. Passion • Idea • Espresso",1.35405,103.69771,"cafe","","13 Westwood Terrace, Singapore","","咖啡 咖啡廳"],
+["PIE. Passion • Idea • Espresso",1.35405,103.69771,"cafe","","13 Westwood Terrace, Singapore","","咖啡 咖啡廳 咖啡店"],
 ["Ananda's TAJ Restaurant",1.35426,103.68744,"food","+65 8436-1111","60 Nanyang Cres, Block 19A #01-02, Singapore","indian","印度 咖哩"],
 ["A Hot Hideout",1.35435,103.68795,"food","+65 8197-7726","60 Nanyang Cres, Blk 20A #03-02, Singapore","chinese","中式"],
 ["NTU Hall of Residence 10",1.35453,103.68548,"hotel","+65 6790-6377","22 Nanyang Ave, Singapore","","飯店 旅館 住宿"],
 ["Tamarind Canteen",1.35501,103.68484,"food","","Student Hostel, 38 Nanyang Cres, Singapore","",""],
 ["Nanyang Technological University",1.3556,103.68599,"food","+65 9056-3656","NTU Graduate Hall 2, 48 Nanyang Cres, Singapore","",""],
-["D'pusara Cafe",1.37304,103.69427,"cafe","+65 8808-0176","singapore","","咖啡 咖啡廳"],
+["D'pusara Cafe",1.37304,103.69427,"cafe","+65 8808-0176","singapore","","咖啡 咖啡廳 咖啡店"],
 ["Chinese Cemetary Path 36",1.38169,103.6878,"food","","Lim Chu Kang Road, Singapore","chinese","中式"]
 ]

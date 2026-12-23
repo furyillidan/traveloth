@@ -18,8 +18,8 @@
 ["Long Vân Hotel",10.06017,104.0164,"hotel","+84 82-729-4189","Ngã ba Bãi Sao, Đ. Nguyễn Văn Cừ, Phú Quốc","","飯店 旅館 住宿"],
 ["Xuân Hiền Resort",10.06077,104.02349,"hotel","+84 29-7390-0676","Sao Beach, Đặc khu Phú Quốc","","度假村 住宿 飯店 旅館"],
 ["1997 Bakery",10.06273,104.01585,"bakery","+84 84-413-6890","Trường Trung Học Phổ Thông An Thới, 366 Đường Nguyễn Văn Cừ, Phú Quốc","bakery","麵包"],
-["Cà phê Cầu Sấu",10.06494,104.01823,"food","+84 96-354-5176","Đường tình lộ Nguyễn văn cừ đặc khu Phú quốc","","咖啡 咖啡廳"],
-["Ben Coffee and Tea",10.06701,104.01954,"cafe","+84 93-246-3090","Đối diện Cổng Cảng Vịnh đầm, Suối Lớn, Phú Quốc","coffee_shop","咖啡 咖啡廳"],
+["Cà phê Cầu Sấu",10.06494,104.01823,"food","+84 96-354-5176","Đường tình lộ Nguyễn văn cừ đặc khu Phú quốc","","咖啡 咖啡廳 咖啡店"],
+["Ben Coffee and Tea",10.06701,104.01954,"cafe","+84 93-246-3090","Đối diện Cổng Cảng Vịnh đầm, Suối Lớn, Phú Quốc","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Tân Thanh Container - Chi Nhánh Phú Quốc",10.07304,104.02582,"hotel","+84 96-803-9939","Cảng Vịnh Đầm, Tổ 11 Ấp Suối Lớn, Xã Dương Tơ, Phú Quốc","","飯店 旅館 住宿"],
 ["An Yen Resort",10.07359,104.03429,"hotel","+84 98-101-1738","Special Zone, Group 10, Đặc khu Phú Quốc","","度假村 住宿 飯店 旅館"],
 ["Quán Ăn Ngọc Yến",10.08101,104.00525,"food","+84 96-649-3552","TÌM ĐƯỜNG Ấp Đường Bào, xã Dương Tơ, huyện Phú Quốc, tỉnh Kiên Giang","vietnamese","越式 餐廳"],
@@ -28,5 +28,6 @@
 ["Nhà Hàng Khách Sạn Quê Hương",10.08706,104.01356,"hotel","+84 98-440-5777","Tổ 7, Ấp Suối Lớn, Xã Dương Tơ, Huyện Phú Quốc, Tỉnh Kiên Giang","","飯店 旅館 住宿"],
 ["Hoàng Bách Resort",10.08797,104.01472,"hotel","+84 39-359-9303","Tổ 7, Ấp Suối Lớn, Xã Dương Tơ, Huyện Phú Quốc, Tỉnh Kiên Giang","","度假村 住宿 飯店 旅館"],
 ["Montana Phu Quoc Resort",10.08822,104.01527,"hotel","+84 29-7656-7222","Tổ 7 ấp Suối Lớn, Đặc khu Phú Quốc","","度假村 住宿 飯店 旅館 富國島"],
-["Cà Phê Mộc",10.09197,104.01366,"cafe","+84 91-881-8814","ĐT46, Đặc khu Phú Quốc","coffee_shop","咖啡 咖啡廳"]
+["Cà Phê Mộc",10.09197,104.01366,"cafe","+84 91-881-8814","ĐT46, Đặc khu Phú Quốc","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Wind Spa Phú Quốc",10.09687,104.00443,"gift","+84 78-777-9779","Bãi Trường, Đường Bào, Phu Quoc","","按摩 腳底按摩 SPA 富國島"]
 ]
