@@ -26,7 +26,7 @@ FOOD = [
 PLACES = [
     (r"night ?market|夜市", "夜市"), (r"\bmarket\b|市場|市场|街市|\bpasar\b", "市場"), (r"\bmall\b|shopping|plaza|商場|商场|購物|购物|cent(er|re)\b", "購物中心 商場 百貨"), (r"outlet", "Outlet 暢貨中心"), (r"duty ?free|免稅", "免稅店"),
     (r"watsons|屈臣氏", "屈臣氏 藥妝"), (r"guardian|mannings|萬寧", "藥妝 萬寧"), (r"sa ?sa\b|莎莎", "莎莎 藥妝 美妝"), (r"donki|don don|驚安|驚安", "唐吉訶德 驚安殿堂 藥妝"), (r"eu yan sang|余仁生", "余仁生 伴手禮"), (r"bee cheng hiang|美珍香|bakkwa|肉乾|肉干", "肉乾 伴手禮"),
-    (r"souvenir|手信|gift|特產|特产", "伴手禮 紀念品"), (r"big ?c\b|lotus|lotte mart|tesco|supermarket|超市|超級市場|fairprice", "超市 大賣場 伴手禮"), (r"temple|\bwat\b|pagoda|廟|庙|寺|宮|宫", "寺廟"),
+    (r"souvenir|手信|gift|特產|特产", "伴手禮 紀念品"), (r"big ?c\b|\blotus'?s\b(?! (hotel|spa|cafe))|lotte mart|tesco|supermarket|超市|超級市場|fairprice", "超市 大賣場 伴手禮"), (r"temple|\bwat\b|pagoda|廟|庙|寺|宮|宫", "寺廟"),
     (r"hostel|guest ?house|backpack|青年旅", "青旅 民宿 住宿"), (r"resort|度假", "度假村 住宿"), (r"hotel|\binn\b|suites?|residence|酒店|旅館|賓館|宾馆", "飯店 旅館 住宿"),
 ]
 THAI = [
