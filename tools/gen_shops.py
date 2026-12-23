@@ -295,15 +295,18 @@ def read_area(release, box):
     return source.to_table(columns=columns, filter=(x >= west) & (x < east) & (y >= south) & (y < north)).to_pylist()
 
 
+# 分店名前面會補品牌的（來源的品牌欄很亂，只認這些）。
+BRANDS = {"starbucks": "星巴克", "星巴克": "星巴克", "louisa coffee": "路易莎咖啡", "路易莎咖啡": "路易莎咖啡", "mcdonald's": "麥當勞", "麥當勞": "麥當勞",
+          "kfc": "肯德基", "肯德基": "肯德基", "mos burger": "摩斯漢堡", "摩斯漢堡": "摩斯漢堡", "pizza hut": "必勝客", "必勝客": "必勝客",
+          "domino's": "達美樂", "domino's pizza": "達美樂", "達美樂": "達美樂", "爭鮮": "爭鮮"}
+
+
 def with_brand(name, brand):
-    """只寫分店名的（「大直門市」）前面補品牌；不知道品牌就照原樣。"""
-    brand = ((brand or {}).get("names") or {}).get("primary") or ""
-    if not brand or not re.fullmatch(r"[一-龥\d]{2,8}(門市|店)", name) or brand in name:
+    """只寫分店名的（「大直門市」）前面補品牌；店名已經有品牌的字就不補。"""
+    brand = BRANDS.get((((brand or {}).get("names") or {}).get("primary") or "").strip().lower())
+    if not brand or not re.fullmatch(r"[一-龥\d]{2,8}(門市|店)", name) or brand[:2] in name:
         return name
-    return f"{BRANDS.get(brand.lower(), brand)} {name}"
-
-
-BRANDS = {"starbucks": "星巴克", "louisa coffee": "路易莎咖啡", "mcdonald's": "麥當勞", "kfc": "肯德基", "mos burger": "摩斯漢堡", "pizza hut": "必勝客", "domino's": "達美樂"}
+    return f"{brand} {name}"
 
 
 def shops(rows):
