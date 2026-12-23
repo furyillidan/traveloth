@@ -134,7 +134,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     <p class="meta">生效日期：2026 年 12 月 23 日（1.3 版起）・ 適用 App：懶得趕路（Traveloth）iOS 版</p>
     <div class="facts">
       <div class="fact"><b>不需要註冊帳號</b><span>打開就能用，不收集姓名、電話或 Email。</span></div>
-      <div class="fact"><b>行程只存在你的手機和你的 iCloud</b><span>只有你自己按下分享行程連結時，那趟行程才會上傳，讓拿到連結的人打開。</span></div>
+      <div class="fact"><b>行程只存在你的手機和你的 iCloud</b><span>只有你自己按下分享行程連結時，那趟行程才會加密後上傳，讓拿到連結的人打開。</span></div>
       <div class="fact"><b>沒有廣告、沒有追蹤</b><span>不使用分析工具，不跨 App 追蹤你。</span></div>
       <div class="fact"><b>AI 在手機上處理</b><span>行程建議由 iPhone 內建的 Apple Intelligence 產生，行程不會上傳。</span></div>
     </div>
@@ -152,7 +152,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
           <tr><td>行程中景點的位置與日期</td><td>查詢每一站的天氣預報或往年同期天氣。只會送出景點的座標與日期，不含你的身分資料。</td><td>由 Apple 天氣（WeatherKit）處理</td></tr>
           <tr><td>景點名稱與位置（只有你按下「從 Google 地圖自動帶入」時）</td><td>查詢該景點的營業時間。查到的結果存在你的行程裡，同一站不會重複查詢。</td><td>由 Google（Places API）依其政策處理</td></tr>
           <tr><td>行程內容（景點、停留時間、天氣摘要）</td><td>產生 AI 行程建議與行前清單建議。使用 iPhone 內建的 Apple Intelligence 在裝置上處理，不會傳送到網路。</td><td>只在你的裝置上處理</td></tr>
-          <tr><td>你分享的行程（只有你按下「分享旅程 → 行程連結」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的是那趟旅程的名稱、景點、日期、住宿與備註；不含行前清單和口袋名單，我們也不會加上你的姓名或 Email。CloudKit 會附上一組匿名的建立者代號。拿到連結的人都看得到這趟行程，開發者在技術上也能讀取。沒有網路或沒登入 iCloud 時，行程會直接放在連結裡，不會上傳。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
+          <tr><td>你分享的行程（只有你按下「分享旅程 → 行程連結」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的是那趟旅程的名稱、景點、日期、住宿與備註；不含行前清單和口袋名單，我們也不會加上你的姓名或 Email。CloudKit 會附上一組匿名的建立者代號。行程在你的手機上先加密再上傳，解開的鑰匙只放在連結裡，所以拿到完整連結的人都看得到，開發者和 Apple 都讀不到內容。再分享同一趟旅程會沿用同一個連結，內容換成最新的。沒有網路或沒登入 iCloud 時，行程會直接放在連結裡，不會上傳。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
           <tr><td>你分享到本 App 的貼文連結（「我記得…」）</td><td>你在 Instagram、Threads 或 Safari 按「分享 → 懶得趕路」時，本 App 會讀取該連結的公開預覽文字（和傳訊息 App 顯示連結預覽用的是同一份資料），從中找出店名或地點。不會登入你的帳號，也不使用 Instagram／Meta 的 API。</td><td>只存在你的裝置</td></tr>
           <tr><td>查過的路程時間與路線</td><td>沒有網路時也能顯示行程的路程時間。30 天沒用到的紀錄會自動清除。</td><td>只存在你的裝置</td></tr>
           <tr><td>出發提醒</td><td>在你該離開某一站前提醒你。只有你允許通知時才會使用。</td><td>本機通知，不經過任何伺服器</td></tr>
@@ -169,7 +169,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     <ul>
       <li><b>Apple 地圖（MapKit）</b>：地點搜尋、自動完成建議、路程時間估算與 Apple 地圖底圖。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Google 地圖（Maps SDK for iOS）</b>：只有在你選擇「Google 地圖」底圖時使用。<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a></li>
-      <li><b>Apple iCloud（CloudKit）</b>：開啟 iCloud 同步時，把你的旅程存進你自己 iCloud 帳號的私人資料庫。只有你的 Apple 帳號能讀取，開發者看不到。你按下分享行程連結時，那趟行程會存進本 App 的 CloudKit 公開資料庫。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
+      <li><b>Apple iCloud（CloudKit）</b>：開啟 iCloud 同步時，把你的旅程存進你自己 iCloud 帳號的私人資料庫。只有你的 Apple 帳號能讀取，開發者看不到。你按下分享行程連結時，那趟行程會加密後存進本 App 的 CloudKit 公開資料庫。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Apple 天氣（WeatherKit）</b>：景點天氣預報與往年同期平均。<a href="https://weatherkit.apple.com/legal-attribution.html" rel="noopener">Apple 天氣資料來源</a>・<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>GitHub Pages</b>（1.3 版起）：下載公開的地點與店家資料。搜尋時會下載搜尋位置附近幾個約 5 公里見方區域的店家資料，因此 GitHub 可能得知你的 IP 位址與大致搜尋區域；不會傳送你的搜尋文字或精確位置。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隱私權聲明</a></li>
       <li><b>Google 地點資訊（Places API）</b>：只有你在營業時間頁按下「從 Google 地圖自動帶入」時使用。<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a></li>
@@ -183,7 +183,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     <h3 id="rights">三、你的權利與資料刪除</h3>
     <ul>
       <li>你可以隨時在 App 內刪除單一旅程，或到「設定 → 清除所有旅程」刪除全部資料。開啟 iCloud 同步時，iCloud 裡的旅程也會一起刪除。</li>
-      <li>已經分享出去的行程連結不會因為你刪除旅程或 App 而失效。想刪除的話，請把那個連結寄到下方的聯絡信箱，我們會幫你刪除上傳的行程。</li>
+      <li>想收回分享出去的行程，按「分享旅程 → 停止分享」，上傳的那份就會刪除，連結也打不開了；旅程從「最近刪除」永久刪除時（手動或滿 30 天）也會一起刪除。旅伴已經匯入的行程不受影響。直接刪除 App 不會停止分享，請先按「停止分享」；如果已經刪了 App，可以把連結寄到下方的聯絡信箱，我們會幫你刪除。沒有上傳的長連結，行程就在連結裡，無法收回。</li>
       <li>你可以在 App「設定」中關閉「iCloud 同步」；關閉後旅程只存在這台裝置。你也可以在 iPhone「設定 → 你的名字 → iCloud」管理本 App 在 iCloud 的資料。</li>
       <li>刪除本 App 時，存在裝置上的所有旅程與設定也會一併刪除。</li>
       <li>你可以在 iPhone 的「設定」中隨時開啟或關閉定位權限；關閉後本 App 仍可正常使用，只是不會以你的位置為中心。</li>
@@ -256,7 +256,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <li><b>Locations and dates of the stops in your trip</b> — sent to Apple Weather (WeatherKit) to show forecasts or historical averages. No identity data is sent.</li>
       <li><b>Name and location of a stop</b> — sent to Google (Places API) only when you tap “Auto-fill from Google Maps” to look up opening hours.</li>
       <li><b>AI trip suggestions and “Plan My Trip with AI”</b> — generated on your device by Apple Intelligence, with candidate places from Apple Maps; your trip is not uploaded. Trips from the Themes tab are planned by rules on your device, without AI, using Apple Maps and open place data.</li>
-      <li><b>Trips you share</b> — only when you tap Share Trip → Trip Link, that trip (its name, stops, dates, lodging and notes; not your packing list or wishlist) is stored in the app’s public CloudKit database on Apple iCloud so your friends can open it. We do not add your name or email; CloudKit attaches an anonymous creator ID. Anyone with the link can see that trip, and the developer is technically able to read it. If you are offline or not signed in to iCloud, the trip is placed in the link itself and is not uploaded.</li>
+      <li><b>Trips you share</b> — only when you tap Share Trip → Trip Link, that trip (its name, stops, dates, lodging and notes; not your packing list or wishlist) is stored in the app’s public CloudKit database on Apple iCloud so your friends can open it. We do not add your name or email; CloudKit attaches an anonymous creator ID. The trip is encrypted on your device before it is uploaded, and the key exists only in the link: anyone with the full link can see the trip, but neither the developer nor Apple can read it. Sharing the same trip again reuses the link and updates its content. If you are offline or not signed in to iCloud, the trip is placed in the link itself and is not uploaded.</li>
       <li><b>Today’s itinerary summary</b> — kept on your device so the widget and Live Activity can show your next stop.</li>
       <li><b>Add to Calendar</b> — only when you tap it, the stops of a dated trip are added to your iPhone Calendar. The app asks for add-only access and cannot read your other events.</li>
       <li><b>Write a Journal</b> — a summary of your trips (names, dates, stops, lodging) is kept in a space on your device that only apps from the same developer can read, so our sister app Raccollect can import a trip when you ask. It does not go over the network.</li>
@@ -273,7 +273,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     </ul>
     <p><b>Partner links</b> — “Find Tickets”, “Find Stays”, “Getting There” and “Find eSIM” open partner websites (KKday, Tiqets, Yesim, through the Travelpayouts affiliate program) in an in-app browser. The link carries only a referral code identifying Traveloth and the place or country you are looking for, never your personal data. What you do on the partner’s site is governed by its privacy policy. If you buy through these links, Traveloth may earn a commission at no extra cost to you. Nothing is loaded until you tap a button, and there are no ads in the app.</p>
     <h3>Deleting your data</h3>
-    <p>Delete a trip in the app, use Settings → Clear all trips, or delete the app to remove all data stored on your device. With iCloud sync on, deleted trips are also removed from iCloud. Trip links you have already shared keep working after you delete the trip or the app; to have one deleted, email the link to the address below and we will remove the uploaded trip. You can turn off iCloud sync in the app’s Settings, or manage the app’s iCloud data in iPhone Settings → your name → iCloud. The app is not directed to children under 13. If this policy changes, we will update the effective date on this page.</p>
+    <p>Delete a trip in the app, use Settings → Clear all trips, or delete the app to remove all data stored on your device. With iCloud sync on, deleted trips are also removed from iCloud. To take back a shared trip, tap Share Trip → Stop Sharing: the uploaded copy is deleted and the link stops working. It is also deleted when the trip is permanently removed from Recently Deleted (manually or after 30 days). Trips your friends have already imported are not affected. Deleting the app does not stop sharing, so tap Stop Sharing first; if you have already deleted the app, email the link to the address below and we will remove the uploaded trip. Long links that were never uploaded contain the trip itself and cannot be taken back. You can turn off iCloud sync in the app’s Settings, or manage the app’s iCloud data in iPhone Settings → your name → iCloud. The app is not directed to children under 13. If this policy changes, we will update the effective date on this page.</p>
     <h3>Support</h3>
     <p>Questions or feedback: <b>killerneo19@yahoo.com.tw</b>. Please include your iPhone model, iOS version and a screenshot if possible.</p>
   </div>
