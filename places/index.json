@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-23T0138",
+ "version": "2026-12-23T1324",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -166,7 +166,7 @@
     22.55,
     114.43
    ],
-   "version": "2026-12-23T0125",
+   "version": "2026-12-23T1324",
    "count": 6396,
    "file": "hong-kong.json",
    "bytes": 533092
