@@ -26,7 +26,7 @@ AREAS = {
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 3
+REVISION = 4
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -267,16 +267,65 @@ def shops(rows):
     return result
 
 
+COUNTY = re.compile(r"\s*\d{0,6}\s*(?:台灣(?:省)?)?\s*(" + "|".join(sorted({v[:3] for v in DISTRICTS.values()})) + ")")
+
+
+def drop_misplaced(found):
+    """拿掉地址的縣市跟座標對不上的（「宜蘭羅東夜市」標在台北市中正區）。
+
+    來源有些座標或地址是錯的，分不出哪個對，乾脆不收。看附近（約 2 公里，店少就放寬到 5、9 公里）的店都在哪個縣市：
+    自己的縣市不到 2% 就是對不上。縣市交界兩邊的店都有，不會被拿掉；地址看不出縣市、附近店太少的照收。
+    """
+    def county(shop):
+        match = COUNTY.match(shop[5].replace("臺", "台"))
+        return match and match.group(1)
+
+    grid = collections.defaultdict(collections.Counter)
+    for shop in found:
+        if county(shop):
+            grid[int(shop[1] * 50), int(shop[2] * 50)][county(shop)] += 1
+    around = {}
+
+    def nearby(row, column):
+        if (row, column) not in around:
+            for size in (1, 2, 4):
+                total = collections.Counter()
+                for y in range(row - size, row + size + 1):
+                    for x in range(column - size, column + size + 1):
+                        total.update(grid.get((y, x), {}))
+                if sum(total.values()) >= 30:
+                    break
+            around[row, column] = total
+        return around[row, column]
+
+    def misplaced(shop):
+        own = county(shop)
+        if not own:
+            return False
+        total = nearby(int(shop[1] * 50), int(shop[2] * 50))
+        return sum(total.values()) >= 10 and total[own] < sum(total.values()) * 0.02
+
+    return [shop for shop in found if not misplaced(shop)]
+
+
 def main(folder):
-    folder = pathlib.Path(folder)
     release = latest_release()
-    version = f"{release}-{REVISION}"
-    cells = collections.defaultdict(list)
+    found = []
     for name, box in AREAS.items():
-        found = shops(read_area(release, box))
-        print(name, len(found))
-        for shop in found:
-            cells[f"{math.floor(shop[1] * 20 + 1e-6)}_{math.floor(shop[2] * 20 + 1e-6)}"].append(shop)
+        rows = shops(read_area(release, box))
+        print(name, len(rows))
+        found += rows
+    write(folder, release, found)
+
+
+def write(folder, release, found):
+    folder = pathlib.Path(folder)
+    version = f"{release}-{REVISION}"
+    kept = drop_misplaced(found)
+    print("地址和座標對不上，不收", len(found) - len(kept), "筆")
+    cells = collections.defaultdict(list)
+    for shop in kept:
+        cells[f"{math.floor(shop[1] * 20 + 1e-6)}_{math.floor(shop[2] * 20 + 1e-6)}"].append(shop)
     count = sum(map(len, cells.values()))
     index = folder / "index.json"
     old = json.loads(index.read_text())["count"] if index.exists() else 0
