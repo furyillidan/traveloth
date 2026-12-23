@@ -20,6 +20,8 @@ import sys
 import time
 import urllib.request
 
+import shops_merge
+
 # id: 南、西、北、東（0.05 的倍數，邊上的格子才完整）。加地區就加一行。
 AREAS = {
     "taiwan": (21.85, 119.95, 25.35, 122.10),
@@ -80,7 +82,7 @@ ABROAD = {
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 7
+REVISION = 8
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -289,12 +291,23 @@ def read_area(release, box):
                         filesystem=fs.S3FileSystem(anonymous=True, region="us-west-2", request_timeout=120, connect_timeout=30))
     south, west, north, east = box
     x, y = pc.field("bbox", "xmin"), pc.field("bbox", "ymin")
-    columns = ["names", "bbox", "taxonomy", "confidence", "addresses", "phones", "operating_status"]
+    columns = ["names", "bbox", "taxonomy", "confidence", "addresses", "phones", "operating_status", "brand"]
     return source.to_table(columns=columns, filter=(x >= west) & (x < east) & (y >= south) & (y < north)).to_pylist()
 
 
+def with_brand(name, brand):
+    """只寫分店名的（「大直門市」）前面補品牌；不知道品牌就照原樣。"""
+    brand = ((brand or {}).get("names") or {}).get("primary") or ""
+    if not brand or not re.fullmatch(r"[一-龥\d]{2,8}(門市|店)", name) or brand in name:
+        return name
+    return f"{BRANDS.get(brand.lower(), brand)} {name}"
+
+
+BRANDS = {"starbucks": "星巴克", "louisa coffee": "路易莎咖啡", "mcdonald's": "麥當勞", "kfc": "肯德基", "mos burger": "摩斯漢堡", "pizza hut": "必勝客", "domino's": "達美樂"}
+
+
 def shops(rows):
-    """整理好的店，信心高的在前；同名 80 公尺內只留一個。"""
+    """整理好的店，信心高的在前；同名 80 公尺內只留一個（名字不同的同一家店由 shops_merge.py 合）。"""
     result, seen = [], collections.defaultdict(list)
     for row in sorted(rows, key=lambda r: -(r["confidence"] or 0)):
         path = (row["taxonomy"] or {}).get("hierarchy") or []
@@ -307,6 +320,7 @@ def shops(rows):
         name = clean_name((row["names"] or {}).get("primary"))
         if not name:
             continue
+        name = with_brand(name, row.get("brand"))
         kind = other_kind(name, path, row["confidence"]) or (kind_of(path, name) if is_food(name, path) else None)
         if not kind:
             continue
@@ -404,7 +418,11 @@ def main(folder):
         found += rows
     kept = drop_misplaced(found)
     print("地址和座標對不上，不收", len(found) - len(kept), "筆")
-    write(folder, release, {"TW": kept, **abroad(release)})
+    countries = {}
+    for country, rows in {"TW": kept, **abroad(release)}.items():
+        countries[country], same = shops_merge.merge(rows, country)
+        print(country, "同一家合併", same, "筆，歇業或不是店", len(rows) - same - len(countries[country]), "筆")
+    write(folder, release, countries)
 
 
 def write(folder, release, countries):
