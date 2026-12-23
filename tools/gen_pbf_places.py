@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import osmium
-from gen_places import (REGIONS, CITY_KINDS, EATS, UNNAMED, classify, pick_name,
+from gen_places import (extras, REGIONS, CITY_KINDS, EATS, UNNAMED, classify, pick_name,
                         has_readable_name, score, address, region_header)
 
 
@@ -90,8 +90,7 @@ def main():
             if options.get("zh") and kind in EATS and not has_readable_name(tags):
                 continue
             row = [name, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
-            if kind in EATS and tags.get("cuisine"):
-                row.append(tags["cuisine"])
+            row += extras(kind, tags)
             found[options["id"]][(name, row[1], row[2])] = row
 
     relations, assembled = {}, set()

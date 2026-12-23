@@ -2,7 +2,7 @@
 
 用法：python3 tools/gen_shops.py shops        （要先 pip install pyarrow）
 
-- 只收餐飲。OpenStreetMap（places/）的小吃店很少，這份補搜尋分頁用；自動排行程不用這份，因為會有已經歇業的店。
+- 餐飲之外，2026-12-23 加了景點、廟宇、市場夜市、伴手禮、百貨、住宿（類別很亂，用「類別＋名稱」一起判斷）。OpenStreetMap（places/）的小吃店很少，這份補搜尋分頁用；自動排行程不用這份，因為會有已經歇業的店。
 - 0.05 度（約 5 公里）一塊，檔名是「緯度×20_經度×20.json」。App 搜尋時只下載附近幾塊（App 的 OpenShops.swift）。
 - 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型]。格式改了要同步改 OpenShops.swift。
 - 授權：Overture 的地點是 CDLA-Permissive-2.0（部分 Foursquare 是 Apache-2.0、AllThePlaces 是 CC0），不含 OpenStreetMap，
@@ -25,6 +25,8 @@ AREAS = {
     "matsu": (25.90, 119.85, 26.45, 120.55),
 }
 COUNTRY = "TW"
+# 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
+REVISION = 2
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -103,6 +105,50 @@ def is_food(name, path):
     if path[:1] == ["food_and_drink"]:
         return True
     return bool(FOOD_NAMES.search(name)) and not NOT_SHOPS.search(name) and not NOT_FOOD_PATHS & set(path)
+
+# 餐飲以外的：來源的類別很亂（寵物店標成水族館、眼鏡行標成電玩場），類別對、名字也像才收。
+# （種類, 類別, 名字要有的字）；照順序，第一個符合的。
+OTHERS = [
+    ("market", {"market", "second_hand_store", "shopping", "tourist_attraction"},
+     "夜市$|夜市[（(]|市集|市場$|市場[（(]|黃昏市場|早市|跳蚤|Night Market|商圈$"),
+    # 只收整棟的；「〇〇服飾 SOGO 店」這種專櫃、生活百貨行不收。
+    ("mall", {"department_store", "shopping_mall"},
+     "^(?!.*(佛具|服飾|寢具|嬰|大創|小北|生活百貨|零食|網|專櫃|百貨行|文具|精品|鞋|包包|燈|貨車|果|材料|特賣)).*"
+     "(百貨$|百貨公司|百貨[ -]|購物中心|購物廣場|Outlet|商場$|地下街$|^新光三越|^遠東|SOGO$|^微風|^誠品生活|夢時代|^環球|統一時代|Mall)"),
+    ("gift", {"shopping"},
+     "伴手禮|名產|特產|土產|鳳梨酥|太陽餅|糕餅|餅舖|餅鋪|餅店|餅行|喜餅|牛軋糖|肉乾|肉鬆|蜜餞|茶行|茶莊|茶葉|茶業|農會|觀光工廠|花生糖|麻花捲|牛舌餅|方塊酥|烏魚子|文創|紀念品|伴禮"),
+    ("temple", {"religious_organization", "place_of_worship", "historic_site"},
+     "[宮廟寺祠殿堂壇庵岩府]$|[宮廟寺祠殿庵]([（(【\\-_ ]|$)|教堂|教會|Temple|Church|Cathedral"),
+    ("sight", {"museum", "art_museum", "history_museum", "historic_site", "monument", "garden", "waterfall", "nature_reserve",
+               "beach", "hiking_trail", "lake", "park", "amusement_attraction", "animal_attraction", "hot_springs", "marina",
+               "mountain", "cultural_center", "art_gallery", "geographic_entities", "sports_and_recreation", "cultural_and_historic",
+               "arts_and_entertainment", "tourist_attraction"},
+     "博物館|博物院|美術館|文物館|紀念館|紀念堂|故事館|展示館|文化館|藝術館|科學館|天文館|故居|古厝|大厝|老街|古道|步道|瀑布|公園|園區|農場|牧場|森林|樂園|"
+     "動物園|水族館|海洋館|海生館|植物園|花園|溫泉|冷泉|漁港|燈塔|海灘|沙灘|海岸|海水浴場|濕地|[湖潭溪]$|水庫|吊橋|大橋$|古蹟|遺址|砲台|砲臺|城門|"
+     "古城|觀景|展望|眷村|彩繪|秘境|祕境|酒廠|觀光工廠|大佛|風景區|遊樂|遊憩|國家公園|自然中心|[山岳峰岩洞島]$|部落$|花海|綠道|自行車道|車站$|文化中心|藝文中心"),
+    ("hotel", {"lodging"},
+     "飯店|旅館|旅店|旅社|酒店|民宿|客棧|行館|會館|旅宿|文旅|青旅|背包|露營|營地|營區|莊園|渡假|度假|山莊|小屋|包棟|villa|hotel|hostel|\\binn\\b|b&b|homestay|resort|house|motel"),
+]
+OTHERS = [(kind, paths, re.compile(words, re.I)) for kind, paths, words in OTHERS]
+NOT_PLACES = re.compile(
+    "有限公司|股份|協會|管理委員會|社區|活動中心|停車|公廁|洗手間|籃球|羽球|網球|棒球|球場|健身|瑜[伽珈]|舞蹈|托嬰|幼兒|補習|教室|診所|醫|藥|"
+    "寵物|五金|機車|汽車(?!旅館)|輪胎|當[舖鋪]|彩券|眼鏡|手機|通訊|電腦|家具|傢俱|窗簾|建材|工程|水電|搬家|禮儀|殯葬|靈骨|墓園|納骨|法律|代書|"
+    "房屋|不動產|建案|工地|宿舍|大樓$|大廈|派出所|消防|分局|加油站|充電站|YouBike|公車|補給|器材|設備|批發|回收|鍍膜|美容|髮|美甲|按摩|"
+    "志工|讀書會|共修|道場$|補天|算命|命理|塔羅|廟口|前$|旁$|附近|停業|歇業")
+OTHER_CONFIDENCE = {"temple": 0.8}
+
+
+def other_kind(name, path, confidence):
+    """景點、廟、市場、伴手禮、百貨、住宿；都不是就 None。"""
+    if path[:1] == ["food_and_drink"] or len(name) > 34 or NOT_PLACES.search(name):
+        return None
+    for kind, paths, words in OTHERS:
+        if paths & set(path) and words.search(name):
+            return kind if confidence >= OTHER_CONFIDENCE.get(kind, 0.65) else None
+    # 旅館類標得比較準，名字看不出來的高分也收（「華源美麗灣」）。
+    if {"hotel", "bed_and_breakfast", "hostel", "resort"} & set(path) and path[0] == "lodging" and confidence >= 0.9:
+        return "hotel"
+    return None
 
 
 def kind_of(path, name=""):
@@ -195,10 +241,13 @@ def shops(rows):
         if ((row["addresses"] or [{}])[0] or {}).get("country") not in (None, COUNTRY):
             continue
         name = clean_name((row["names"] or {}).get("primary"))
-        if not name or not is_food(name, path):
+        if not name:
             continue
-        cuisine = next((CUISINES[p] for p in reversed(path) if p in CUISINES), "")
-        shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind_of(path, name),
+        kind = other_kind(name, path, row["confidence"]) or (kind_of(path, name) if is_food(name, path) else None)
+        if not kind:
+            continue
+        cuisine = next((CUISINES[p] for p in reversed(path) if p in CUISINES), "") if path[:1] == ["food_and_drink"] else ""
+        shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind,
                 clean_phone(row["phones"]), clean_address((row["addresses"] or [{}])[0] or {}), cuisine]
         key = re.sub(r"\W", "", name).lower()
         if any(meters(shop, other) < 80 for other in seen[key]):
@@ -211,6 +260,7 @@ def shops(rows):
 def main(folder):
     folder = pathlib.Path(folder)
     release = latest_release()
+    version = f"{release}-{REVISION}"
     cells = collections.defaultdict(list)
     for name, box in AREAS.items():
         found = shops(read_area(release, box))
@@ -229,13 +279,13 @@ def main(folder):
         lines = ",\n".join(json.dumps(s, ensure_ascii=False, separators=(",", ":")) for s in sorted(items, key=lambda s: (s[1], s[2], s[0])))
         (folder / f"{cell}.json").write_text("[\n" + lines + "\n]\n")
     index.write_text(json.dumps({
-        "format": 1, "version": release, "updated": datetime.date.today().isoformat(), "count": count,
+        "format": 1, "version": version, "updated": datetime.date.today().isoformat(), "count": count,
         "source": "Overture Maps Foundation, overturemaps.org",
         "license": "https://cdla.dev/permissive-2-0/ (Foursquare: Apache-2.0, AllThePlaces: CC0-1.0)",
         # 整個範圍的格子都列（沒有店的格子也算涵蓋），App 才知道這一帶有沒有資料。
         "areas": [{"id": k, "bbox": list(v)} for k, v in AREAS.items()],
         "cells": {c: len(v) for c, v in sorted(cells.items())}}, ensure_ascii=False, indent=1) + "\n")
-    print("共", count, "筆，", len(cells), "塊，版本", release)
+    print("共", count, "筆，", len(cells), "塊，版本", version)
 
 
 if __name__ == "__main__":

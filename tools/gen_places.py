@@ -272,6 +272,62 @@ def score(tags):
     return s
 
 
+DAYS = ["mo", "tu", "we", "th", "fr", "sa", "su"]
+_DAY = "(?:mo|tu|we|th|fr|sa|su|ph|sh)"
+_SPAN = r"\d{1,2}:\d{2}\s*-\s*\d{1,2}:\d{2}"
+_RULE = re.compile(rf"((?:{_DAY}(?:\s*-\s*{_DAY})?\s*,?\s*)+)?:?\s*({_SPAN}(?:\s*,\s*{_SPAN})*|off|closed)")
+
+
+def weekly_hours(text):
+    """OSM 的 opening_hours → 週一到週日，「1100-1400,1700-2100;…」共七段，公休是空的；每天一樣就只寫一段。
+    有季節、日期、第幾個星期日這種寫法的看不準，回傳空字串（寧可不顯示，不要顯示錯的）。"""
+    text = re.sub(r'"[^"]*"', "", text or "").lower().replace("–", "-").replace("24:00-24:00", "00:00-24:00").strip()
+    # 「每月第一個週日公休」「一到三月公休」沒辦法用一週七天表示。
+    if not text or "[" in text or re.search(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s*-", text):
+        return ""
+    if re.fullmatch(r"24/7|(mo-su\s*)?00:00-24:00", text):
+        return "0000-2400"
+    week = [None] * 7
+    for rule in filter(None, (r.strip() for r in re.split(r";|\|\|", text))):
+        if re.fullmatch(r".*\b(off|closed)", rule) and re.search(r"\d|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|easter", rule):
+            continue  # 「12/25 公休」這種特別日子，不影響平常
+        if re.sub(r"[\s,:]", "", _RULE.sub("", rule)):
+            return ""
+        first = {}
+        for days, times in _RULE.findall(rule):
+            chosen = set()
+            for a, b in re.findall(rf"({_DAY})(?:\s*-\s*({_DAY}))?", days):
+                if a in ("ph", "sh") or b in ("ph", "sh"):
+                    continue
+                i, j = DAYS.index(a), DAYS.index(b or a)
+                chosen |= {(i + k) % 7 for k in range((j - i) % 7 + 1)}
+            if not days.strip():
+                chosen = set(range(7))
+            spans = []
+            for h1, m1, h2, m2 in re.findall(r"(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})", times):
+                h1, h2 = int(h1), int(h2)
+                if h1 > 24 or h2 > 30 or int(m1) > 59 or int(m2) > 59:
+                    return ""
+                if (h2, m2) > (24, "00"):
+                    h2 -= 24
+                spans.append(f"{h1:02d}{m1}-{h2:02d}{m2}")
+            for day in chosen:
+                first[day] = first.get(day, []) + spans  # 同一條規則裡寫了兩次就接起來
+        for day, spans in first.items():
+            week[day] = spans
+    if not any(week):
+        return ""
+    parts = [",".join(sorted(d or [])) for d in week]
+    return parts[0] if len(set(parts)) == 1 else ";".join(parts)
+
+
+def extras(kind, tags):
+    """第七欄料理類型、第八欄每週營業時間；沒有就不寫。住宿的營業時間是櫃台時間，不收。"""
+    cuisine = tags.get("cuisine", "") if kind in EATS else ""
+    hours = "" if kind in ("hotel", "motel", "camp") else weekly_hours(tags.get("opening_hours", ""))
+    return [cuisine, hours] if hours else [cuisine] if cuisine else []
+
+
 def classify(tags, allowed):
     """照 PRIORITY 的順序，第一個符合的種類（跟 QUERIES 的條件一樣）。"""
     t = tags.get
@@ -330,8 +386,7 @@ def fetch(bbox, options):
             if options.get("zh") and kind in EATS and not has_readable_name(tags):
                 continue
             found[f"{el['type'][0]}{el['id']}"] = [name, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
-            if kind in EATS and tags.get("cuisine"):
-                found[f"{el['type'][0]}{el['id']}"].append(tags["cuisine"])
+            found[f"{el['type'][0]}{el['id']}"] += extras(kind, tags)
         print(f"  {i + 1}/{len(boxes)} 格，累計 {len(found)}", file=sys.stderr)
     # 沒有品牌標記的連鎖店、店名只是分類的（「早餐店」「素食」）：同一個地區同名超過 4 家的吃的都不收。
     names = {}

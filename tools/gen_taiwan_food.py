@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import osmium
-from gen_places import FOOD_KINDS, REGIONS, classify, pick_name, score, address, region_header
+from gen_places import FOOD_KINDS, REGIONS, classify, extras, pick_name, score, address, region_header
 
 
 def main():
@@ -44,9 +44,7 @@ def main():
         if not kind or not title or tags.get("brand") or tags.get("brand:wikidata"):
             continue
         row = [title, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
-        cuisine = tags.get("cuisine", "").strip()
-        if cuisine:
-            row.append(cuisine)
+        row += extras(kind, tags)
         found[(title, row[1], row[2])] = row
 
     counts = {}
