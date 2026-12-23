@@ -111,16 +111,14 @@
 ["Ferringhi Walk",5.47414,100.24836,"food","+60 14-249-8488","72C, Jalan Batu Ferringhi, Batu Feringgi","",""],
 ["Bora Bora",5.47415,100.24792,"bar","+60 4885-1313","72D, Jalan Batu Ferringhi, Batu Feringgi","","酒吧"],
 ["Beach Corner Seafood",5.47419,100.24793,"food","+60 12-472-9113","72D, Jalan Batu Ferringhi, Batu Feringgi","seafood","海鮮"],
-["D'FERINGGHI HAUS Hotel",5.47425,100.24919,"hotel","+60 4881-9000","66 Jalan Batu Feringghi, Batu Feringgi","","飯店 旅館 住宿"],
 ["Hadramout Restaurant",5.47427,100.24914,"food","+60 18-987-7019","72 Jalan Batu Feringghi, Batu Feringgi","",""],
 ["Straits Culture Food Street",5.47432,100.24825,"food","","Lot 415, Jalan Batu Ferringhi","","速食"],
 ["Padua Inn Hotel",5.47435,100.2486,"hotel","+60 12-480-9169","72 Jalan Batu Feringghi, Batu Feringgi","","飯店 旅館 住宿"],
-["D'Feringghi Shesha House",5.47436,100.24905,"hotel","+60 4881-9000","66, Jalan Batu Ferringhi, Batu Feringgi","","飯店 旅館 住宿"],
+["D'Feringghi Shesha House",5.47436,100.24905,"hotel","+60 4881-9000","66, Jalan Batu Ferringhi, Batu Feringgi","","飯店 旅館 住宿 D'FERINGGHI HAUS Hotel"],
 ["Lighthouse Bar & Cafe",5.47444,100.24863,"bar","+60 11-2641-6692","72a Jalan Batu Feringghi, Batu Feringgi","","咖啡 咖啡廳 酒吧 咖啡店"],
 ["The Coffee Bean & Tea Leaf",5.47447,100.24831,"cafe","","Ferringhi Walk, Batu Feringgi","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Danish Briyani House",5.47454,100.24924,"food","+60 16-444-6010","66, Jalan Batu Ferringhi, Batu Feringgi","",""],
 ["Natsu Bar & Dining",5.47467,100.24787,"food","+60 10-378-6222","72C-G-8, Ferringhi Walk, Jalan Batu Ferringhi, Batu Feringgi","japanese","日式 日本料理"],
-["Long Beach Kopitiam",5.47501,100.24994,"food","+60 16-422-2113","Jalan Batu Ferringhi, Batu Feringgi","","咖啡店 白咖啡 傳統咖啡 馬來菜"],
-["Long Beach Cafe (Food Court)",5.47504,100.24994,"food","+60 16-422-2113","Jalan Batu Ferringhi","","美食街 咖啡 咖啡廳 咖啡店"],
+["Long Beach Kopitiam",5.47501,100.24994,"food","+60 16-422-2113","Jalan Batu Ferringhi, Batu Feringgi","","咖啡店 白咖啡 傳統咖啡 馬來菜 美食街 咖啡 咖啡廳 Long Beach Cafe (Food Court)"],
 ["Lone Pine, Penang, a Tribute Portfolio Resort",5.47618,100.24998,"hotel","","97 Batu Ferringhi, Penang","","度假村 住宿 飯店 旅館 檳城"]
 ]
