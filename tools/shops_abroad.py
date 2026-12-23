@@ -1,4 +1,4 @@
-"""日本、韓國的店家（gen_shops.py 用）：分類、中文關鍵字、地址和電話。
+"""國外的店家（gen_shops.py 用；日本、韓國的表在這裡，其他國家在 shops_asia.py）：分類、中文關鍵字、地址和電話。
 
 台灣的使用者會打「拉麵」「燒肉」「部隊鍋」「藥妝」，店名寫的是「ラーメン」「焼肉」「부대찌개」「マツモトキヨシ」，
 所以每一筆多一欄關鍵字（第八欄），App 搜尋時一起比對、不顯示。搜不到的詞在下面的表加一行就好，App 不用改。
@@ -7,6 +7,8 @@
 import collections
 import math
 import re
+
+import shops_asia as asia
 
 MIN_CONFIDENCE = 0.7
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
@@ -66,8 +68,9 @@ WORDS = {
         ("게스트하우스|호스텔|Hostel", "民宿 青旅 住宿"), ("호텔|모텔|리조트|펜션|여관|스테이|Hotel|HOTEL", "飯店 旅館 住宿"), ("펜션", "民宿"), ("캠핑", "露營"),
     ],
 }
-FOOD_WORDS = {k: [(re.compile(a), b) for a, b in v[:v.index(None)]] for k, v in WORDS.items()}
-PLACE_WORDS = {k: [(re.compile(a), b) for a, b in v[v.index(None) + 1:]] for k, v in WORDS.items()}
+WORDS.update(asia.WORDS)
+FOOD_WORDS = {k: [(re.compile(a, re.I if k in asia.COUNTRIES else 0), b) for a, b in v[:v.index(None)]] for k, v in WORDS.items()}
+PLACE_WORDS = {k: [(re.compile(a, re.I if k in asia.COUNTRIES else 0), b) for a, b in v[v.index(None) + 1:]] for k, v in WORDS.items()}
 # 店名看不出來就用來源的類別。
 CATEGORY_WORDS = {
     "ramen_restaurant": "拉麵", "sushi_restaurant": "壽司", "barbecue_restaurant": "燒肉 烤肉", "japanese_restaurant": "日式 日本料理", "korean_restaurant": "韓式 韓國料理",
@@ -76,7 +79,8 @@ CATEGORY_WORDS = {
     "cafe": "咖啡 咖啡廳", "coffee_shop": "咖啡 咖啡廳", "bakery": "麵包", "dessert_shop": "甜點", "candy_store": "甜點 糖果", "ice_cream_shop": "冰淇淋", "donut_shop": "甜甜圈", "chocolatier": "巧克力",
     "bubble_tea_shop": "珍珠奶茶 手搖", "tea_room": "茶館", "breakfast_and_brunch_restaurant": "早餐 早午餐", "buffet_restaurant": "吃到飽 自助餐", "hot_pot_restaurant": "火鍋", "noodle_restaurant": "麵",
     "dumpling_restaurant": "餃子", "beer_bar": "啤酒", "brewery": "啤酒", "bar": "酒吧", "wine_bar": "酒吧 葡萄酒", "cocktail_bar": "酒吧 調酒", "pub": "酒吧", "vegetarian_restaurant": "素食", "vegan_restaurant": "素食",
-    "sandwich_shop": "三明治", "food_court": "美食街", "curry_restaurant": "咖哩", "pharmacy": "藥局", "drugstore": "藥妝 藥局", "cosmetic_and_beauty_supply_store": "美妝",
+    "sandwich_shop": "三明治", "food_court": "美食街", "hong_kong_style_cafe": "茶餐廳 冰室", "dim_sum_restaurant": "點心 港式飲茶", "cantonese_restaurant": "粵菜 港式", "malaysian_restaurant": "馬來菜", "singaporean_restaurant": "新加坡菜 小吃", "indonesian_restaurant": "印尼菜", "filipino_restaurant": "菲律賓菜",
+    "portuguese_restaurant": "葡國菜 葡式", "taiwanese_restaurant": "台灣菜 台式", "smoothie_juice_bar": "果汁", "food_truck_stand": "小吃 路邊攤", "curry_restaurant": "咖哩", "pharmacy": "藥局", "drugstore": "藥妝 藥局", "cosmetic_and_beauty_supply_store": "美妝",
 }
 
 # 餐飲以外的：（種類, 類別, 名字要有的字）；類別和名字都像才收。順序就是先後。
@@ -108,6 +112,7 @@ OTHERS = {
     ],
 }
 OTHERS = {k: [(kind, paths, re.compile(words)) for kind, paths, words in v] for k, v in OTHERS.items()}
+OTHERS.update(dict.fromkeys(asia.COUNTRIES, [(kind, paths, re.compile(words, re.I)) for kind, paths, words in asia.OTHERS]))
 NOT_PLACES = re.compile(
     "セブン-?イレブン|ローソン|ファミリーマート|ミニストップ|求人|派遣|物流|喫煙所|写真室|(?<!大)酒店$|セレモニー|斎場|住宅|展示場|전시장|세븐일레븐|GS25|웨딩|모터스|결혼|시험장|연수원|"
     "株式会社|有限会社|合同会社|㈱|\\(株\\)|（株）|事務所|協会|組合|保育|幼稚園|学校|教室|クリニック|病院|医院|歯科|接骨|整体|整骨|美容|ヘア|サロン|ネイル|マンション|駐車|パーキング|不動産|工務店|葬|霊園|墓地|自治会|管理|交番|警察|消防|"
@@ -115,6 +120,7 @@ NOT_PLACES = re.compile(
     "주식회사|\\(주\\)|㈜|협회|조합|어린이집|유치원|학교|학원|병원|의원|치과|한의원|미용|헤어|네일|아파트|주차|부동산|공인중개|교회|선교|장례|관리사무소|경찰|소방|화장실|헬스|필라테스|요가|축구|야구장|테니스|골프|체육|센터점$|렌트카|"
     "[Cc]ompany|[Cc]orporation|Co\\.|LLC|Inc|[Ss]chool|[Cc]linic|[Ss]alon")
 NOT_FOOD = re.compile("株式会社|有限会社|協会|教室|スクール|キッチンカー製作|厨房|食品工業|卸|주식회사|㈜|학원|협회|본사$|물류|PC방|피씨방|노래방|키즈카페|스터디")
+ASIA_NOT_FOOD, ASIA_NOT_PLACES = re.compile(asia.NOT_FOOD, re.I), re.compile(asia.NOT_PLACES, re.I)
 FOOD = ("food", "cafe", "bakery", "bar")
 SKIP_FOOD_PATHS = {"hookah_bar", "internet_cafe", "food_truck_stand", "cigar_bar"}
 
@@ -164,6 +170,7 @@ FAMOUS = {
         ("월정리 ?해(수욕장|변)", "sight", "月汀里海邊", 33.5564, 126.7956), ("오설록 ?티 ?뮤지엄", "sight", "OSULLOC 綠茶博物館", 33.3059, 126.2895), ("카멜리아 ?힐", "sight", "山茶花之丘", 33.29, 126.368), ("우도", "sight", "牛島", 33.503, 126.952), ("에코랜드( ?테마파크)?", "sight", "Ecoland 生態樂園", 33.456, 126.6685), ("아쿠아플라넷 ?제주", "sight", "濟州水族館", 33.4326, 126.928),
     ],
 }
+FAMOUS.update(asia.FAMOUS)
 SOURCES = {k: [v[0] for v in places] for k, places in FAMOUS.items()}
 FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
 # 店名裡的地名：打「弘大 咖啡」「心齋橋」也找得到（日文漢字由 KANJI 換）。
@@ -196,19 +203,27 @@ def clean_name(name):
     return "" if len(name) < 2 or len(name) > 50 or re.fullmatch(r"[\d\W]+", name) else name
 
 
-def clean_address(raw):
+def clean_address(raw, country=""):
     text = re.sub(r"\s+", " ", raw.get("freeform") or "").strip()
     text = re.sub(r"^(KR|JP|동 KR|日本、?)\s*", "", text)
     text = re.sub(r"\s*(エリア|地区): .*$", "", text)
     place = (raw.get("locality") or "").strip()
+    if country in asia.COUNTRIES:
+        return (f"{text}, {place}" if text and place and place.lower() not in text.lower() and not re.search("[一-龥]", text) else text or place)[:70].strip(" ,")
     if place and place not in text and not re.match(r".{2,3}[都道府県]|서울|부산|대구|인천|제주|경북|경상", text):
         text = f"{place}{'' if re.search('[ぁ-んァ-ヶ一-龥]$', place) and not re.match('[A-Za-z]', text) else ' '}{text}"
     return text.strip()[:60].strip()
 
 
 def clean_phone(phone, country):
-    code = {"JP": "81", "KR": "82"}[country]
     digits = re.sub(r"\D", "", phone or "")
+    if country in asia.COUNTRIES:
+        code = asia.CALLING[country]
+        local = digits[len(code):].lstrip("0")
+        if not digits.startswith(code) or not 8 <= len(local) <= 10:
+            return ""
+        return f"+{code} {local[:-4]}-{local[-4:]}" if len(local) == 8 else f"+{code} {local[:2]}-{local[2:-4]}-{local[-4:]}"
+    code = {"JP": "81", "KR": "82"}[country]
     if not digits.startswith(code):
         return ""
     local = digits[2:].lstrip("0")
@@ -230,7 +245,7 @@ def keywords(name, path, names, country, is_food):
         if category in CATEGORY_WORDS:
             found += CATEGORY_WORDS[category].split()
             break
-    traditional = name.translate(KANJI) if country == "JP" else ""
+    traditional = name.translate(KANJI) if country == "JP" else name.translate(asia.TRADITIONAL) if country in asia.COUNTRIES else ""
     if traditional and traditional != name:
         found.append(traditional)
     found += [v for k, v in names.items() if k in ("zh", "zh-Hant", "zh-TW", "en") and v]
@@ -239,7 +254,7 @@ def keywords(name, path, names, country, is_food):
 
 def kind_of(path, name, confidence, country):
     if path[:1] == ["food_and_drink"]:
-        if NOT_FOOD.search(name) or SKIP_FOOD_PATHS & set(path):
+        if NOT_FOOD.search(name) or (country in asia.COUNTRIES and ASIA_NOT_FOOD.search(name)) or SKIP_FOOD_PATHS & set(path):
             return None
         if "bakery" in path:
             return "bakery"
@@ -248,12 +263,16 @@ def kind_of(path, name, confidence, country):
         if "alcoholic_beverage_venue" in path or "bar" in path or "gastropub" in path or "pub" in path:
             return "bar"
         return "cafe" if {"coffee_shop", "cafe", "tea_room", "bubble_tea_shop", "smoothie_juice_bar", "non_alcoholic_beverage_venue"} & set(path) else "food"
-    if NOT_PLACES.search(name):
+    if country in asia.COUNTRIES:
+        if ASIA_NOT_PLACES.search(name) or len(name) > 45:
+            return None
+    elif NOT_PLACES.search(name):
         return None
     for kind, paths, words in OTHERS[country]:
         if paths & set(path) and words.search(name):
-            return kind
-    if {"hotel", "bed_and_breakfast", "hostel", "resort", "ryokan"} & set(path) and path[0] == "lodging" and confidence >= 0.85:
+            return kind if country not in asia.COUNTRIES or confidence >= asia.CONFIDENCE.get(kind, 0.75) else None
+    if {"hotel", "bed_and_breakfast", "hostel", "resort", "ryokan"} & set(path) and path[0] == "lodging" and confidence >= 0.85 \
+            and not (country in asia.COUNTRIES and asia.NOT_HOTEL.search(name)):
         return "hotel"
     return None
 
@@ -304,10 +323,18 @@ def shops(rows, country, cuisines, box):
             hint = known[1].split()[0] if known else common.get("zh") or HINTS.get(kind) or first or (common.get("en") if not re.search("[A-Za-z]", name) else "")
             if hint and len(name) + len(hint) < 40:
                 name = f"{name}（{hint}）"
+        if country in asia.COUNTRIES:
+            words += [w for w in asia.KIND_WORDS.get(kind, "").split() if w not in words and w not in name]
+            words += [w for pattern, chinese in asia.AREAS if pattern.search(name) for w in chinese.split() if w not in words]
+        # 泰文看不懂，跟韓文一樣後面寫賣什麼。
+        if country == "TH" and not re.search("[A-Za-z一-龥]", name):
+            hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
+            if hint and len(name) + len(hint) < 48:
+                name = f"{name}（{hint}）"
         cuisine = next((cuisines[p] for p in reversed(path) if p in cuisines), "") if path[:1] == ["food_and_drink"] else ""
-        shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind, phone, clean_address(address), cuisine, " ".join(words)]
+        shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind, phone, clean_address(address, country), cuisine, " ".join(words)]
         key = re.sub(r"\W", "", names.get("primary") or "").lower()
-        if any(meters(shop, other) < (80 if kind in FOOD or kind in ("gift", "hotel") else 600) for other in seen[key]):
+        if any(meters(shop, other) < (300 if kind == "hotel" and country in asia.COUNTRIES else 80 if kind in FOOD or kind in ("gift", "hotel") else 600) for other in seen[key]):
             continue
         seen[key].append(shop)
         if known:

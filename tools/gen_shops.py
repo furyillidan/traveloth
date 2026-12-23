@@ -4,7 +4,7 @@
 
 - 餐飲之外，2026-12-23 加了景點、廟宇、市場夜市、伴手禮、百貨、住宿（類別很亂，用「類別＋名稱」一起判斷）。OpenStreetMap（places/）的小吃店很少，這份補搜尋分頁用；自動排行程不用這份，因為會有已經歇業的店。
 - 0.05 度（約 5 公里）一塊，檔名是「緯度×20_經度×20.json」。App 搜尋時只下載附近幾塊（App 的 OpenShops.swift）。
-- 2026-12-23 加了日本、韓國常去的城市（ABROAD，規則在 shops_abroad.py）。加城市＝ABROAD 加一行。
+- 2026-12-23 加了日本、韓國，和香港、澳門、泰國、越南、新加坡、馬來西亞、菲律賓常去的城市（ABROAD，規則在 shops_abroad.py、shops_asia.py）。加城市＝ABROAD 加一行。
 - 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 搜尋用的中文關鍵字（國外才有）]。格式改了要同步改 OpenShops.swift。
 - 授權：Overture 的地點是 CDLA-Permissive-2.0（部分 Foursquare 是 Apache-2.0、AllThePlaces 是 CC0），不含 OpenStreetMap，
   不要跟 places/ 混成同一個檔。
@@ -51,10 +51,36 @@ ABROAD = {
         "jeonju": (35.75, 127.05, 35.90, 127.20), "gangneung": (37.70, 128.80, 37.85, 129.00), "sokcho": (38.10, 128.45, 38.25, 128.65),
         "jeju": (33.10, 126.10, 33.60, 127.00),
     },
+    "HK": {
+        "hong-kong": (22.10, 113.80, 22.55, 114.45),
+    },
+    "MO": {
+        "macau": (22.10, 113.50, 22.25, 113.65),
+    },
+    "TH": {
+        "bangkok": (13.60, 100.35, 13.95, 100.75), "chiang-mai": (18.70, 98.85, 18.90, 99.10), "phuket": (7.75, 98.25, 8.20, 98.45),
+        "pattaya": (12.80, 100.80, 13.05, 101.05), "krabi": (7.95, 98.75, 8.15, 98.95), "samui": (9.40, 99.90, 9.60, 100.10),
+        "ayutthaya": (14.30, 100.50, 14.40, 100.65),
+    },
+    "VN": {
+        "hanoi": (20.95, 105.70, 21.15, 105.95), "ho-chi-minh": (10.65, 106.60, 10.90, 106.80), "da-nang": (15.85, 108.10, 16.15, 108.40),
+        "nha-trang": (12.15, 109.10, 12.35, 109.30), "phu-quoc": (9.95, 103.80, 10.45, 104.10), "da-lat": (11.85, 108.35, 12.00, 108.50),
+    },
+    "SG": {
+        "singapore": (1.15, 103.60, 1.50, 104.05),
+    },
+    "MY": {
+        "kuala-lumpur": (3.00, 101.55, 3.25, 101.80), "penang": (5.25, 100.15, 5.50, 100.40), "malacca": (2.15, 102.20, 2.25, 102.30),
+        "kota-kinabalu": (5.90, 116.00, 6.10, 116.20), "langkawi": (6.20, 99.60, 6.50, 99.95),
+    },
+    "PH": {
+        "manila": (14.50, 120.90, 14.75, 121.10), "cebu": (10.20, 123.80, 10.45, 124.00), "boracay": (11.90, 121.90, 12.00, 121.95),
+        "bohol": (9.50, 123.70, 9.70, 123.95),
+    },
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 5
+REVISION = 6
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -260,7 +286,7 @@ def read_area(release, box):
     import pyarrow.dataset as ds
     from pyarrow import fs
     source = ds.dataset(f"{BUCKET}/release/{release}/theme=places/type=place/", format="parquet",
-                        filesystem=fs.S3FileSystem(anonymous=True, region="us-west-2"))
+                        filesystem=fs.S3FileSystem(anonymous=True, region="us-west-2", request_timeout=120, connect_timeout=30))
     south, west, north, east = box
     x, y = pc.field("bbox", "xmin"), pc.field("bbox", "ymin")
     columns = ["names", "bbox", "taxonomy", "confidence", "addresses", "phones", "operating_status"]
