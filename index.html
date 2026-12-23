@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>懶得趕路 隱私權與支援</title>
+<meta name="claude:search" content="Privacy policy and support page for the Traveloth (懶得趕路) iPhone trip-planning app, in Traditional Chinese and English. It explains what data the app uses, the third-party map, iCloud and partner-link services, how to delete data, and answers common questions. Green travel-guidebook style with a sunrise hill illustration.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -130,14 +131,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band" id="privacy">
   <div class="wrap">
     <h2>隱私權政策</h2>
-    <p class="meta">生效日期：2026 年 11 月 27 日（1.1 版起）・ 適用 App：懶得趕路（Traveloth）iOS 版</p>
+    <p class="meta">生效日期：2026 年 12 月 23 日（1.3 版起）・ 適用 App：懶得趕路（Traveloth）iOS 版</p>
     <div class="facts">
       <div class="fact"><b>不需要註冊帳號</b><span>打開就能用，不收集姓名、電話或 Email。</span></div>
-      <div class="fact"><b>行程只存在你的手機</b><span>我們沒有伺服器，也看不到你的旅程內容。</span></div>
+      <div class="fact"><b>行程只存在你的手機和你的 iCloud</b><span>只有你自己按下分享行程連結時，那趟行程才會上傳，讓拿到連結的人打開。</span></div>
       <div class="fact"><b>沒有廣告、沒有追蹤</b><span>不使用分析工具，不跨 App 追蹤你。</span></div>
       <div class="fact"><b>AI 在手機上處理</b><span>行程建議由 iPhone 內建的 Apple Intelligence 產生，行程不會上傳。</span></div>
     </div>
-    <p>「懶得趕路」（以下稱「本 App」）是一個幫你安排旅行行程的工具。我們重視你的隱私，所以把本 App 設計成盡量不碰你的個人資料：所有行程與設定都只儲存在你自己的裝置上。以下說明本 App 會用到哪些資料、用途是什麼，以及你可以怎麼控制。</p>
+    <p>「懶得趕路」（以下稱「本 App」）是一個幫你安排旅行行程的工具。我們重視你的隱私，所以把本 App 設計成盡量不碰你的個人資料：所有行程與設定都只儲存在你自己的裝置上；開啟 iCloud 同步時，也會存在你自己的 iCloud 帳號裡。只有你主動分享行程連結時，那趟行程才會另外上傳。以下說明本 App 會用到哪些資料、用途是什麼，以及你可以怎麼控制。</p>
 
     <h3 id="data">一、本 App 會用到的資料</h3>
     <div class="card">
@@ -145,34 +146,45 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
         <thead><tr><th>資料</th><th>用途</th><th>存放位置</th></tr></thead>
         <tbody>
           <tr><td>大概位置（使用 App 時）</td><td>把地圖移到你附近、以目前位置為中心搜尋景點。只有在你允許「使用 App 期間」取用位置時才會使用，可以隨時在「設定 → 隱私權 → 定位服務」關閉。</td><td>不會儲存，也不會傳送給我們</td></tr>
-          <tr><td>你建立的旅程、景點、日期、停留時間、交通方式</td><td>顯示與編輯你的行程。</td><td>只存在你的裝置</td></tr>
+          <tr><td>你建立的旅程、景點、日期、停留時間、交通方式、備註、住宿</td><td>顯示與編輯你的行程。開啟 iCloud 同步時，會同步到你登入同一個 Apple 帳號的其他裝置。</td><td>你的裝置；開啟 iCloud 同步時，也存在你自己的 iCloud 私人空間（開發者看不到）</td></tr>
           <tr><td>App 設定（預設地圖、預設交通方式等）</td><td>記住你的偏好。</td><td>只存在你的裝置</td></tr>
           <tr><td>你輸入的搜尋文字與地圖位置</td><td>搜尋地點、計算路程時間、顯示地圖。這些查詢會送到下方列出的地圖服務處理。</td><td>由地圖服務提供者依其政策處理</td></tr>
           <tr><td>行程中景點的位置與日期</td><td>查詢每一站的天氣預報或往年同期天氣。只會送出景點的座標與日期，不含你的身分資料。</td><td>由 Apple 天氣（WeatherKit）處理</td></tr>
           <tr><td>景點名稱與位置（只有你按下「從 Google 地圖自動帶入」時）</td><td>查詢該景點的營業時間。查到的結果存在你的行程裡，同一站不會重複查詢。</td><td>由 Google（Places API）依其政策處理</td></tr>
           <tr><td>行程內容（景點、停留時間、天氣摘要）</td><td>產生 AI 行程建議與行前清單建議。使用 iPhone 內建的 Apple Intelligence 在裝置上處理，不會傳送到網路。</td><td>只在你的裝置上處理</td></tr>
-          <tr><td>你分享的行程（只有你按下「傳行程連結給旅伴」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的只有那趟旅程的景點、日期、住宿與備註，不含你的姓名或帳號；行前清單不會上傳。拿到連結的人都看得到這趟行程。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
+          <tr><td>你分享的行程（只有你按下「分享旅程 → 行程連結」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的是那趟旅程的名稱、景點、日期、住宿、備註與口袋名單；不含行前清單，我們也不會加上你的姓名或 Email。CloudKit 會附上一組匿名的建立者代號。拿到連結的人都看得到這趟行程，開發者在技術上也能讀取。沒有網路或沒登入 iCloud 時，行程會直接放在連結裡，不會上傳。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
+          <tr><td>你分享到本 App 的貼文連結（「我記得…」）</td><td>你在 Instagram、Threads 或 Safari 按「分享 → 懶得趕路」時，本 App 會讀取該連結的公開預覽文字（和傳訊息 App 顯示連結預覽用的是同一份資料），從中找出店名或地點。不會登入你的帳號，也不使用 Instagram／Meta 的 API。</td><td>只存在你的裝置</td></tr>
+          <tr><td>查過的路程時間與路線</td><td>沒有網路時也能顯示行程的路程時間。30 天沒用到的紀錄會自動清除。</td><td>只存在你的裝置</td></tr>
+          <tr><td>出發提醒</td><td>在你該離開某一站前提醒你。只有你允許通知時才會使用。</td><td>本機通知，不經過任何伺服器</td></tr>
+          <tr><td>加入行事曆（只有你按下「加入行事曆」時）</td><td>把有日期的行程每一站寫進 iPhone 行事曆。本 App 只要求「僅新增」權限，看不到你行事曆裡的其他行程。</td><td>你的 iPhone 行事曆</td></tr>
+          <tr><td>打賞（「支持懶得趕路」）</td><td>你自願請開發者喝一杯。付款全程由 Apple 的 App Store 處理，本 App 和開發者都拿不到你的付款資料；打賞不會解鎖任何功能。</td><td>由 Apple 處理</td></tr>
           <tr><td>今天行程的摘要（景點名稱與時間）</td><td>顯示在主畫面小工具、動態島與鎖定畫面的即時動態。</td><td>只存在你的裝置（App 與小工具共用的本機空間）</td></tr>
         </tbody>
       </table>
     </div>
-    <p>本 App 的開發者不會收集、儲存、出售或分享你的個人資料，也沒有自己的伺服器接收你的資料。</p>
+    <p>除了你主動分享的行程連結（存在 Apple 的 CloudKit），本 App 的開發者不會收集或儲存你的資料，也沒有自己的伺服器接收你的資料。我們不會出售你的資料，也不會用來追蹤你或投放廣告。</p>
 
     <h3 id="third">二、第三方服務</h3>
     <p>為了顯示地圖與搜尋地點，本 App 使用以下服務。當你使用相關功能時，你的搜尋文字、地圖範圍或位置可能會傳送給這些服務，並受其隱私權政策規範：</p>
     <ul>
       <li><b>Apple 地圖（MapKit）</b>：地點搜尋、自動完成建議、路程時間估算與 Apple 地圖底圖。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Google 地圖（Maps SDK for iOS）</b>：只有在你選擇「Google 地圖」底圖時使用。<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a></li>
+      <li><b>Apple iCloud（CloudKit）</b>：開啟 iCloud 同步時，把你的旅程存進你自己 iCloud 帳號的私人資料庫。只有你的 Apple 帳號能讀取，開發者看不到。你按下分享行程連結時，那趟行程會存進本 App 的 CloudKit 公開資料庫。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Apple 天氣（WeatherKit）</b>：景點天氣預報與往年同期平均。<a href="https://weatherkit.apple.com/legal-attribution.html" rel="noopener">Apple 天氣資料來源</a>・<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>GitHub Pages</b>（1.3 版起）：下載公開的地點與店家資料。搜尋時會下載搜尋位置附近幾個約 5 公里見方區域的店家資料，因此 GitHub 可能得知你的 IP 位址與大致搜尋區域；不會傳送你的搜尋文字或精確位置。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隱私權聲明</a></li>
       <li><b>Google 地點資訊（Places API）</b>：只有你在營業時間頁按下「從 Google 地圖自動帶入」時使用。<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a></li>
     </ul>
-    <p>AI 行程建議使用 iPhone 內建的 Apple Intelligence（裝置端模型），在你的手機上處理，不會傳送給我們或其他第三方。不支援 Apple Intelligence 的手機，只會使用路線計算與地圖推薦，不使用 AI。</p>
+    <p>AI 行程建議與「AI 幫我排行程」使用 iPhone 內建的 Apple Intelligence（裝置端模型），在你的手機上處理，不會傳送給我們或其他第三方；候選景點來自 Apple 地圖。「主題」分頁的行程是照規則在手機上排的，不使用 AI，地點來自 Apple 地圖和公開的地點資料。不支援 Apple Intelligence 的手機，只會使用路線計算與地圖推薦，不使用 AI。</p>
+    <p><b>合作夥伴連結</b>：景點卡片的「找票券」「找住宿」「找交通」和行前清單的「找 eSIM」，會在 App 內的瀏覽器開啟合作夥伴的網站（KKday、Tiqets、Yesim，透過 Travelpayouts 聯盟計畫）。連結裡只帶有辨識「懶得趕路」的推薦代碼和你要找的景點或國家，不含你的個人資料。你在合作夥伴網站上的瀏覽與購買由該網站依其隱私權政策處理；透過連結購買時，懶得趕路可能獲得分潤，不會影響你付的價格。只有你按下這些按鈕時才會連線，App 裡沒有廣告。</p>
+    <p>當你把貼文分享到「我記得…」時，本 App 會向該貼文所在的網站（例如 Instagram、Threads）讀取公開的連結預覽，就像瀏覽器開啟這個網址一樣；該網站會依其隱私權政策處理這次連線。</p>
+    <p>「寫成手帳」：行程的摘要（名稱、日期、景點、住宿）會放在這支手機上、只有同一位開發者的 App 能讀取的共用空間，讓姊妹作「慢遊拾記」在你要求時匯入，不會經過網路。</p>
     <p>當你使用「用 Apple 地圖／Google 地圖導航」時，本 App 會開啟對應的地圖 App 或網頁，並帶入目的地座標，之後的操作由該服務處理。</p>
 
     <h3 id="rights">三、你的權利與資料刪除</h3>
     <ul>
-      <li>你可以隨時在 App 內刪除單一旅程，或到「設定 → 清除所有旅程」刪除全部資料。</li>
+      <li>你可以隨時在 App 內刪除單一旅程，或到「設定 → 清除所有旅程」刪除全部資料。開啟 iCloud 同步時，iCloud 裡的旅程也會一起刪除。</li>
+      <li>已經分享出去的行程連結不會因為你刪除旅程或 App 而失效。想刪除的話，請把那個連結寄到下方的聯絡信箱，我們會幫你刪除上傳的行程。</li>
+      <li>你可以在 App「設定」中關閉「iCloud 同步」；關閉後旅程只存在這台裝置。你也可以在 iPhone「設定 → 你的名字 → iCloud」管理本 App 在 iCloud 的資料。</li>
       <li>刪除本 App 時，存在裝置上的所有旅程與設定也會一併刪除。</li>
       <li>你可以在 iPhone 的「設定」中隨時開啟或關閉定位權限；關閉後本 App 仍可正常使用，只是不會以你的位置為中心。</li>
     </ul>
@@ -205,7 +217,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <details><summary>地圖沒有以我的位置為中心？</summary>
         <ol><li>到 iPhone「設定 → 隱私權與安全性 → 定位服務」確認已開啟。</li><li>在清單中找到「懶得趕路」，選「使用 App 期間」。</li><li>回到 App，按地圖右側的定位按鈕。</li></ol></details>
       <details><summary>換手機後，旅程還在嗎？</summary>
-        <p>目前旅程只存在裝置本機，不會自動同步到新手機或其他裝置。換機前可以用行程頁右上角的「分享旅程」把行程文字傳給自己保存。</p></details>
+        <p>在 App 的「設定」打開「iCloud 同步」，旅程會存進你自己的 iCloud，新手機登入同一個 Apple 帳號、同樣打開 iCloud 同步，就會自動回來。沒開同步的話，旅程只存在這支手機。</p></details>
       <details><summary>景點卡片上的天氣怎麼看？</summary>
         <p>先在日期分頁設定那一天的日期。出發日在 10 天內，每一站會顯示「抵達那個小時」的天氣預報；超過 10 天，則顯示過去幾十年同一天的平均（往年同期，僅供參考）。點天氣標籤可以看各站天氣和逐小時預報。</p></details>
       <details><summary>「✨ 建議」需要什麼手機？</summary>
@@ -213,9 +225,9 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <details><summary>怎麼在動態島和主畫面看到今天的行程？</summary>
         <p>把行程的日期設成今天，打開 App 就會自動在動態島與鎖定畫面顯示下一站和倒數（可在 App 設定關閉）。主畫面小工具：長按主畫面空白處 → 左上角「＋」→ 搜尋「懶得趕路」→ 加入。</p></details>
       <details><summary>營業時間怎麼設定？</summary>
-        <p>在景點卡片的「⋯」選「填營業時間」，可以從 Google 地圖自動帶入，或打開 Apple／Google 地圖看完自己填。設定後，如果抵達時還沒開門、已經打烊或遇到公休，卡片上會提醒你。</p></details>
+        <p>在景點卡片的「⋯」選「填營業時間」，打開 Apple／Google 地圖看完自己填。設定後，如果抵達時還沒開門、已經打烊或遇到公休，卡片上會提醒你。</p></details>
       <details><summary>App 要收費嗎？</summary>
-        <p>不用，本 App 目前完全免費，沒有廣告，也沒有內購。</p></details>
+        <p>不用，所有功能都免費，也沒有廣告。設定裡的「支持懶得趕路」是自願打賞，付款由 App Store 處理，打賞不會解鎖任何功能。</p></details>
     </div>
 
     <h3 id="contact">聯絡我們</h3>
@@ -231,29 +243,37 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band en" id="english" lang="en">
   <div class="wrap">
     <h2>Privacy Policy &amp; Support (English)</h2>
-    <p class="meta">Effective date: November 27, 2026 (from version 1.1) · App: Traveloth (懶得趕路) for iOS</p>
-    <p>Traveloth is a trip-planning app. It needs no account, has no ads or analytics, and does not track you. The developer does not collect, store, sell or share your personal data, and runs no server that receives it.</p>
+    <p class="meta">Effective date: December 23, 2026 (from version 1.3) · App: Traveloth (懶得趕路) for iOS</p>
+    <p>Traveloth is a trip-planning app. It needs no account, has no ads or analytics, and does not track you. Apart from trips you choose to share as a link (stored in Apple’s CloudKit), the developer does not collect or store your data and runs no server that receives it. Your data is never sold or used for tracking or advertising.</p>
     <h3>Data the app uses</h3>
     <ul>
       <li><b>Approximate location (while using the app)</b> — to center the map and search near you. Only used if you allow it; never stored or sent to us. You can turn it off any time in Settings → Privacy &amp; Security → Location Services.</li>
-      <li><b>Your trips, places, dates and settings</b> — stored only on your device.</li>
+      <li><b>Your trips, places, dates, notes and settings</b> — stored on your device. With iCloud sync on, trips are also stored in your own private iCloud database so they appear on your other devices; the developer cannot see them.</li>
+      <li><b>Links you share to Saved Spots (“我記得…”)</b> — when you tap Share → Traveloth on an Instagram, Threads or web post, the app reads the link’s public preview text (the same data messaging apps use for link previews) to find the place name. It does not sign in or use any Instagram/Meta API. Results stay on your device.</li>
+      <li><b>Travel times and routes you have looked up</b> — cached on your device so your itinerary works offline; entries unused for 30 days are removed.</li>
+      <li><b>Departure reminders</b> — local notifications, only if you allow notifications. Nothing is sent to a server.</li>
       <li><b>Search text and map area</b> — sent to the map services below to find places, estimate travel times and show the map.</li>
       <li><b>Locations and dates of the stops in your trip</b> — sent to Apple Weather (WeatherKit) to show forecasts or historical averages. No identity data is sent.</li>
       <li><b>Name and location of a stop</b> — sent to Google (Places API) only when you tap “Auto-fill from Google Maps” to look up opening hours.</li>
-      <li><b>AI trip suggestions</b> — generated on your device by Apple Intelligence; your trip is not uploaded.</li>
-      <li><b>Trips you share</b> — only when you tap “Send Trip Link”, that trip (stops, dates, lodging and notes; not your packing list, name or account) is stored in Apple iCloud’s public CloudKit database so your friends can open it. Anyone with the link can see that trip.</li>
+      <li><b>AI trip suggestions and “Plan My Trip with AI”</b> — generated on your device by Apple Intelligence, with candidate places from Apple Maps; your trip is not uploaded. Trips from the Themes tab are planned by rules on your device, without AI, using Apple Maps and open place data.</li>
+      <li><b>Trips you share</b> — only when you tap Share Trip → Trip Link, that trip (its name, stops, dates, lodging, notes and wishlist; not your packing list) is stored in the app’s public CloudKit database on Apple iCloud so your friends can open it. We do not add your name or email; CloudKit attaches an anonymous creator ID. Anyone with the link can see that trip, and the developer is technically able to read it. If you are offline or not signed in to iCloud, the trip is placed in the link itself and is not uploaded.</li>
       <li><b>Today’s itinerary summary</b> — kept on your device so the widget and Live Activity can show your next stop.</li>
+      <li><b>Add to Calendar</b> — only when you tap it, the stops of a dated trip are added to your iPhone Calendar. The app asks for add-only access and cannot read your other events.</li>
+      <li><b>Write a Journal</b> — a summary of your trips (names, dates, stops, lodging) is kept in a space on your device that only apps from the same developer can read, so our sister app Raccollect can import a trip when you ask. It does not go over the network.</li>
+      <li><b>Tips (“Support Traveloth”)</b> — optional. Payment is handled entirely by Apple’s App Store; neither the app nor the developer receives your payment details. Tips do not unlock any feature.</li>
     </ul>
     <h3>Third-party services</h3>
     <ul>
       <li><b>Apple Maps (MapKit)</b> — search, suggestions, travel times and the Apple map. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
       <li><b>Google Maps (Maps SDK for iOS)</b> — only when you choose the Google map. <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
+      <li><b>Apple iCloud (CloudKit)</b> — syncs your trips through your own private iCloud database when iCloud sync is on. Trips you share as a link are stored in the app’s public CloudKit database. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
       <li><b>Apple Weather (WeatherKit)</b> — weather for your stops. <a href="https://weatherkit.apple.com/legal-attribution.html" rel="noopener">Data sources</a></li>
       <li><b>GitHub Pages</b> (version 1.3 and later) — downloads open place and shop data. Searching downloads shop data for a few areas of about 5 km around the search location, so GitHub may learn your IP address and approximate search area, but not your search text or exact location. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a></li>
       <li><b>Google Places API</b> — opening hours, only when you request them. <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
     </ul>
+    <p><b>Partner links</b> — “Find Tickets”, “Find Stays”, “Getting There” and “Find eSIM” open partner websites (KKday, Tiqets, Yesim, through the Travelpayouts affiliate program) in an in-app browser. The link carries only a referral code identifying Traveloth and the place or country you are looking for, never your personal data. What you do on the partner’s site is governed by its privacy policy. If you buy through these links, Traveloth may earn a commission at no extra cost to you. Nothing is loaded until you tap a button, and there are no ads in the app.</p>
     <h3>Deleting your data</h3>
-    <p>Delete a trip in the app, use Settings → Clear all trips, or delete the app to remove all data stored on your device. The app is not directed to children under 13. If this policy changes, we will update the effective date on this page.</p>
+    <p>Delete a trip in the app, use Settings → Clear all trips, or delete the app to remove all data stored on your device. With iCloud sync on, deleted trips are also removed from iCloud. Trip links you have already shared keep working after you delete the trip or the app; to have one deleted, email the link to the address below and we will remove the uploaded trip. You can turn off iCloud sync in the app’s Settings, or manage the app’s iCloud data in iPhone Settings → your name → iCloud. The app is not directed to children under 13. If this policy changes, we will update the effective date on this page.</p>
     <h3>Support</h3>
     <p>Questions or feedback: <b>killerneo19@yahoo.com.tw</b>. Please include your iPhone model, iOS version and a screenshot if possible.</p>
   </div>
