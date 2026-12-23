@@ -51,6 +51,8 @@ jobs:
       batches: ${{ steps.choose.outputs.batches }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: choose
         env:
           SCHEDULE: ${{ github.event.schedule }}
@@ -99,6 +101,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 排隊中的那次會停在按下去時的舊版；前一輪已經換過檔的話，索引會衝突推不上去。
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
