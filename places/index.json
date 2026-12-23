@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-23T0131",
+ "version": "2026-12-23T0138",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -12,10 +12,10 @@
     25.21,
     121.67
    ],
-   "version": "2026-12-22T0811",
-   "count": 17455,
+   "version": "2026-12-23T0138",
+   "count": 17458,
    "file": "taipei.json",
-   "bytes": 1216458
+   "bytes": 1325174
   },
   {
    "id": "tokyo",
@@ -54,10 +54,10 @@
     24.24,
     120.76
    ],
-   "version": "2026-12-22T0811",
+   "version": "2026-12-23T0138",
    "count": 5182,
    "file": "taichung.json",
-   "bytes": 347766
+   "bytes": 388783
   },
   {
    "id": "tainan",
