@@ -26,9 +26,24 @@ CACHE = os.environ.get("WIKI_CACHE")
 COUNTRIES = [(21.8, 118, 26.5, 122.2, 2), (24, 122.8, 30, 132, 2), (30, 128.5, 34, 137, 2), (34, 130.8, 38, 141.2, 1),
              (38, 138, 46, 146, 2), (33, 124.5, 38.7, 130.8, 1)]
 
+MARGIN = 0.05   # 城市範圍往外多看一點（黑風洞在吉隆坡外面一點點）
+# 不是城市、但很多人會去的地方（一日遊）；加一行就好。
+TRIPS = [
+    (20.75, 106.90, 21.00, 107.30), (20.15, 105.80, 20.40, 106.05), (16.35, 107.50, 16.52, 107.70), (15.93, 107.93, 16.05, 108.10), (15.72, 108.05, 15.82, 108.18),   # 下龍灣、寧平、順化、巴拿山、美山聖地
+    (22.25, 103.70, 22.42, 103.95), (11.00, 106.40, 11.20, 106.60), (10.88, 108.15, 11.02, 108.35),   # 沙壩、古芝地道、美奈
+    (19.70, 99.60, 20.05, 100.00), (13.35, 99.85, 13.62, 100.05), (13.95, 99.35, 14.20, 99.65), (12.40, 99.85, 12.75, 100.02), (7.60, 98.68, 7.85, 98.88), (18.50, 98.40, 18.65, 98.60),   # 清萊、丹嫩莎朵和美功、北碧、華欣、皮皮島、茵他儂山
+    (3.35, 101.70, 3.50, 101.85), (4.30, 101.30, 4.65, 101.50), (4.50, 101.00, 4.70, 101.15),   # 雲頂、金馬崙、怡保
+    (11.05, 119.25, 11.30, 119.55), (11.85, 120.00, 12.10, 120.35), (9.65, 118.65, 10.25, 118.98), (13.95, 120.85, 14.20, 121.10),   # 愛妮島、科隆、公主港、大雅台
+]
+# 台灣常用、維基資料沒寫的叫法（App 用名字比對）。
+MORE_NAMES = {
+    "Q1068311": ["恰圖恰週末市集", "恰圖恰假日市集", "恰圖恰", "洽圖洽", "札都甲", "Chatuchak Market", "Jatujak Market", "ตลาดนัดจตุจักร"], "Q873769": ["大皇宮", "曼谷大王宮", "大王宮", "The Grand Palace"],
+    "Q496543": ["白廟", "龍坤藝術廟", "靈光寺", "White Temple", "วัดร่องขุ่น"], "Q69134": ["南山塔", "首爾塔", "N서울타워", "N Seoul Tower", "Namsan Tower", "南山首爾塔"], "Q3232879": ["檳城市場", "濱城市場", "Ben Thanh Market", "Chợ Bến Thành"], "Q822518": ["極樂寺", "Kek Lok Si Temple"], "Q772211": ["馬尼拉王城區", "王城"],
+}
+
 SIGHT = re.compile(r"temple|\bwat\b|shrine|jing[uū]\b|shikinai|\bchurch|cathedral|basilica|mosque|pagoda|monaster|nunnery|museum|art gallery|castle|gusuku"
                    r"|\bfort|palace|garden|\bparks?\b|\bzoo|aquarium|historic|monument|memorial|statue|archaeological|kofun|\bruins|beach|\bcape\b"
-                   r"|waterfall|\blake\b|\bpond\b|hot spring|onsen|lighthouse|\bmarkets?\b|observation|ferris|scenic|tourist attraction|city gate|mausoleum"
+                   r"|waterfall|\blake\b|\bpond\b|hot spring|onsen|lighthouse|\bmarkets?\b|marketplace|observation|ferris|scenic|tourist attraction|city gate|mausoleum"
                    r"|\btomb\b|\bcave|gorge|canyon|ski resort|cultural (heritage|cent|property)|arts cent|national treasure|nature reserve|protected area"
                    r"|recreation area|geopark|walled village|world heritage|aerial tramway|science cent|architectural landmark", re.I)
 WEAK = re.compile(r"mountain|volcano|\bhill\b|summit|\bisland\b|islet|\bbay\b|peninsula|valley|wetland|\briver\b|\bstreet\b|\bavenue\b|promenade|trail"
@@ -47,7 +62,7 @@ DENY = re.compile(r"station|school|universit|college|facult|municipalit|battle|s
 OLD = re.compile(r"castle|\bfort|gusuku|palace|historic|archaeolog|kofun|\bruins|monument|heritage", re.I)
 BIG = re.compile(r"\bparks?\b|mountain|volcano|\bhill\b|island|\bbay\b|\blake|river|street|avenue|market|trail|beach|valley|peninsula|scenic|resort|castle|gorge", re.I)
 # 明洞、烏節路、澀谷：行政區或馬路，但大家當成景點；要很多語言都有條目才收。
-FAMED = re.compile(r"\bdong of|^road$|\bstreet\b|avenue|chōme|district of (Seoul|Busan|Bangkok|Hong Kong)|districts of Hong Kong|planning area|special ward", re.I)
+FAMED = re.compile(r"\bdong of|^road$|\bstreet\b|avenue|chōme|district of (Seoul|Busan|Bangkok|Hong Kong|Manila)|districts of Hong Kong|planning area|special ward", re.I)
 LANGUAGES = ("zh-tw", "zh-hant", "zh-hk", "zh", "ja", "ko", "en")
 
 
@@ -93,7 +108,8 @@ def boxes():
             y += step
     for _, box, _ in gen_places.REGIONS:
         if not any(s <= box[0] <= n and w <= box[1] <= e for s, w, n, e, _ in COUNTRIES):
-            yield box
+            yield (round(box[0] - MARGIN, 4), round(box[1] - MARGIN, 4), round(box[2] + MARGIN, 4), round(box[3] + MARGIN, 4))
+    yield from TRIPS
 
 
 def scan(box):
@@ -268,7 +284,7 @@ def items(plain, clean, minimum):
         name = name or re.sub(r"\s*\(.*?\)$", "", value["title"].get("en", ""))
         if len(plain(name)) < 2:
             continue
-        others = [re.sub(r"\s*[（(].*?[)）]$", "", n) for n in [*value["title"].values(), *label.values(), *value.get("aliases", [])]]
+        others = [re.sub(r"\s*[（(].*?[)）]$", "", n) for n in [*value["title"].values(), *label.values(), *value.get("aliases", []), *MORE_NAMES.get(key, [])]]
         result.append({"n": [name], "names": list(dict.fromkeys(p for p in map(plain, [name, *others, *(without_marks(o) for o in others if re.match(r"[A-Za-zÀ-ỹ]", o))]) if len(p) >= 2)), "p": value["p"],
                        "r": 2500 if any(BIG.search(k) for k in value["kinds"]) else 600, "t": text, "s": "wiki",
                        "k": "sight" if value["group"] == "sight" and chinese else "", "a": "", "city": "", "id": key})

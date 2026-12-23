@@ -33,6 +33,8 @@ jobs:
           WIKI: ${{ (github.event.schedule == '17 18 8 1,4,7,10 *' || inputs.wiki) && '--wiki' || '' }}
           WIKI_CACHE: ${{ runner.temp }}/wiki
         run: python3 tools/gen_info.py info $WIKI || (sleep 60 && python3 tools/gen_info.py info $WIKI)
+      - name: 抽查（有名的地方不見了、某個城市突然少很多就停，不換）
+        run: python3 tools/check_data.py info
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

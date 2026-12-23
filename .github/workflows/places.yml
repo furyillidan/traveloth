@@ -116,9 +116,12 @@ jobs:
       - name: 有沒有新資料
         id: got
         run: if ls out/*.json >/dev/null 2>&1; then echo "any=1" >> "$GITHUB_OUTPUT"; else echo "這次沒有成功的批次"; fi
+      - name: 抽查（有名的地方不見了的地區這次不換，其他照換）
+        if: steps.got.outputs.any == '1'
+        run: python3 tools/check_data.py places out
       - name: 換進 places/（地點數比舊的少太多就不換）
         if: steps.got.outputs.any == '1'
-        run: python3 tools/gen_places.py --publish out places
+        run: if ls out/*.json >/dev/null 2>&1; then python3 tools/gen_places.py --publish out places; fi
       - name: Commit
         if: steps.got.outputs.any == '1'
         run: |
@@ -130,3 +133,6 @@ jobs:
           # 跑的期間 main 可能有人推過（改設定）：先接上最新的再推，失敗就再試。
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
           exit 1
+      - name: 有地區沒過抽查（標成失敗，GitHub 會寄信）
+        if: ${{ !cancelled() }}
+        run: if [ -f out/dropped.txt ]; then echo "這些地區留舊檔："; cat out/dropped.txt; exit 1; fi

@@ -1,0 +1,163 @@
+"""上線前抽查：有名的地方不見了、某個城市突然少很多，就不換。只看總筆數看不出來。
+
+用法：python3 tools/check_data.py info          （跟 git 裡的上一版比；有問題就結束代碼 1，workflow 不會 commit）
+      python3 tools/check_data.py shops
+      python3 tools/check_data.py places out     （有問題的地區從 out/ 拿掉，留舊檔；其他地區照換，拿掉的寫在 out/dropped.txt）
+      加 --list 只列出 LANDMARKS 每一個在三種資料裡有沒有。
+
+- 用 App 的比對方式查（info 是 PlaceInfo.introduction，shops 是店名＋關鍵字），所以也擋得住名字變了、App 對不上的情況。
+- 真的歇業、改名：改下面的 LANDMARKS（換名字，或拿掉那種資料的代號）。
+"""
+import json
+import math
+import pathlib
+import re
+import subprocess
+import sys
+
+import gen_info
+
+LOST = 0.6   # 一個城市剩不到上一版的六成就不換
+
+# (名字（| 分開，有一個就算）, 緯度, 經度, 哪些資料要有：i=info s=shops p=places)
+LANDMARKS = [
+    # 台灣
+    ("台北101", 25.0339, 121.5645, "isp"), ("國立故宮博物院|故宮", 25.1024, 121.5485, "isp"), ("士林夜市|士林觀光夜市", 25.0880, 121.5241, "isp"), ("龍山寺|艋舺龍山寺", 25.0372, 121.4999, "isp"),
+    ("中正紀念堂", 25.0346, 121.5218, "isp"), ("西門町", 25.0422, 121.5078, "isp"), ("九份老街|九份", 25.1099, 121.8452, "isp"), ("逢甲夜市|逢甲觀光夜市", 24.1789, 120.6462, "isp"), ("國立自然科學博物館", 24.1573, 120.6660, "isp"),
+    ("日月潭", 23.8573, 120.9159, "isp"), ("安平古堡", 23.0016, 120.1606, "isp"), ("赤崁樓", 22.9974, 120.2025, "isp"), ("花園夜市", 23.0110, 120.2001, "isp"), ("奇美博物館", 22.9347, 120.2260, "isp"),
+    ("駁二藝術特區|駁二", 22.6200, 120.2816, "isp"), ("六合夜市|六合觀光夜市", 22.6320, 120.3010, "isp"), ("國立海洋生物博物館|海生館", 22.0463, 120.6980, "isp"), ("阿里山", 23.5100, 120.8050, "isp"), ("羅東夜市|羅東觀光夜市", 24.6768, 121.7697, "isp"),
+    ("鼎泰豐", 25.0335, 121.5301, "s"), ("阜杭豆漿", 25.0441, 121.5249, "s"),
+    # 日本
+    ("東京鐵塔|東京タワー", 35.6586, 139.7454, "isp"), ("淺草寺|浅草寺", 35.7148, 139.7967, "isp"), ("東京晴空塔|晴空塔|東京スカイツリー", 35.7101, 139.8107, "isp"), ("明治神宮", 35.6764, 139.6993, "isp"), ("上野公園|上野恩賜公園", 35.7148, 139.7740, "isp"),
+    ("東京迪士尼樂園|東京ディズニーランド", 35.6329, 139.8804, "isp"), ("大阪城|大坂城|大阪城天守閣", 34.6873, 135.5262, "isp"), ("日本環球影城|ユニバーサル・スタジオ・ジャパン", 34.6654, 135.4323, "isp"), ("海遊館", 34.6545, 135.4290, "isp"), ("通天閣", 34.6525, 135.5063, "isp"),
+    ("道頓堀", 34.6687, 135.5013, "isp"), ("清水寺", 34.9949, 135.7850, "isp"), ("金閣寺|鹿苑寺", 35.0394, 135.7292, "isp"), ("伏見稻荷大社|伏見稲荷大社", 34.9671, 135.7727, "isp"), ("東大寺", 34.6890, 135.8398, "isp"), ("姬路城|姫路城", 34.8394, 134.6939, "isp"),
+    ("名古屋城", 35.1856, 136.8997, "isp"), ("兼六園", 36.5621, 136.6627, "isp"), ("小樽運河", 43.1989, 141.0022, "isp"), ("五稜郭", 41.7970, 140.7569, "isp"), ("嚴島神社|厳島神社", 34.2960, 132.3198, "isp"), ("太宰府天滿宮|太宰府天満宮", 33.5215, 130.5349, "isp"),
+    ("首里城", 26.2170, 127.7195, "isp"), ("美麗海水族館|沖繩美麗海水族館|沖縄美ら海水族館", 26.6943, 127.8780, "isp"), ("一蘭", 34.6687, 135.5030, "s"),
+    # 韓國
+    ("景福宮|경복궁", 37.5796, 126.9770, "isp"), ("明洞|명동", 37.5636, 126.9850, "isp"), ("N首爾塔|南山塔|N서울타워|Namsan Seoul Tower", 37.5512, 126.9882, "isp"), ("廣藏市場|광장시장", 37.5700, 126.9995, "is"), ("樂天世界|롯데월드", 37.5111, 127.0982, "isp"),
+    ("海東龍宮寺|해동용궁사", 35.1883, 129.2233, "isp"), ("甘川文化村|甘川洞文化村|감천문화마을", 35.0975, 129.0106, "isp"), ("佛國寺|불국사", 35.7900, 129.3320, "isp"), ("城山日出峰|성산일출봉", 33.4581, 126.9425, "isp"),
+    # 港澳、東南亞
+    ("香港迪士尼樂園", 22.3130, 114.0413, "isp"), ("天壇大佛", 22.2540, 113.9050, "ip"), ("廟街|廟街夜市", 22.3066, 114.1698, "isp"), ("大三巴牌坊", 22.1976, 113.5408, "isp"),
+    ("大皇宮|曼谷大皇宮|曼谷大王宮|พระบรมมหาราชวัง", 13.7500, 100.4914, "isp"), ("黎明寺|鄭王廟|วัดอรุณราชวราราม", 13.7437, 100.4889, "isp"), ("恰圖恰|恰圖恰週末市集|ตลาดนัดจตุจักร", 13.7999, 100.5502, "isp"),
+    ("魚尾獅公園|Merlion Park", 1.2868, 103.8545, "isp"), ("濱海灣花園", 1.2816, 103.8636, "isp"), ("雙峰塔|雙子星塔|吉隆坡雙子塔|Petronas", 3.1579, 101.7116, "isp"), ("黑風洞", 3.2379, 101.6840, "is"), ("極樂寺", 5.3995, 100.2733, "isp"),
+    ("還劍湖", 21.0288, 105.8522, "is"), ("濱城市場|Chợ Bến Thành", 10.7725, 106.6980, "isp"), ("龍橋", 16.0611, 108.2275, "isp"), ("王城區|Intramuros", 14.5896, 120.9747, "isp"),
+    ("下龍灣", 20.9000, 107.2000, "i"), ("白廟|龍坤藝術廟|靈光寺", 19.8243, 99.7633, "i"), ("會安古鎮|會安", 15.8770, 108.3280, "s"),
+]
+# 英文介面的介紹。
+ENGLISH = [("Taipei 101", 25.0339, 121.5645), ("National Palace Museum", 25.1024, 121.5485), ("Shilin Night Market", 25.0880, 121.5241), ("Tokyo Tower", 35.6586, 139.7454), ("Senso-ji", 35.7148, 139.7967),
+           ("Kiyomizu-dera", 34.9949, 135.7850), ("Osaka Castle", 34.6873, 135.5262), ("Gyeongbokgung", 37.5796, 126.9770), ("Wat Arun", 13.7437, 100.4889), ("Merlion Park", 1.2868, 103.8545)]
+
+
+def cells_near(lat, lon):
+    return [f"{math.floor(lat * 20) + y}_{math.floor(lon * 20) + x}" for y in (-1, 0, 1) for x in (-1, 0, 1)]
+
+
+def read_cells(folder, lat, lon):
+    for cell in cells_near(lat, lon):
+        path = pathlib.Path(folder) / f"{cell}.json"
+        if path.exists():
+            yield from json.loads(path.read_text())
+
+
+def in_info(names, lat, lon, language="zh-Hant", folder="info"):
+    names = {v for n in names.split("|") for v in (gen_info.plain(n), gen_info.core(gen_info.plain(n)))}
+    return any(language in e["t"] and names & {gen_info.plain(n) for n in e["n"]} and gen_info.meters((lat, lon), e["p"]) <= e["r"]
+               for e in read_cells(folder, lat, lon))
+
+
+def in_shops(names, lat, lon, folder="shops"):
+    names = [gen_info.plain(n) for n in names.split("|")]
+    return any(gen_info.meters((lat, lon), s[1:3]) <= 1500 and any(n in gen_info.plain(s[0] + (s[7] if len(s) > 7 else "")) for n in names)
+               for s in read_cells(folder, lat, lon))
+
+
+def in_places(names, lat, lon, places):
+    names = [gen_info.plain(n) for n in names.split("|")]
+    return any(abs(p[1] - lat) < 0.03 and gen_info.meters((lat, lon), p[1:3]) <= 2000 and any(n in gen_info.plain(p[0]) for n in names) for p in places)
+
+
+def covers(box, lat, lon):
+    return box[0] <= lat <= box[2] and box[1] <= lon <= box[3]
+
+
+def before(path):
+    """git 裡的上一版；沒有就 None。"""
+    result = subprocess.run(["git", "show", f"HEAD:{path}"], capture_output=True)
+    return json.loads(result.stdout) if result.returncode == 0 else None
+
+
+def check_info():
+    bad = [f"沒有「{l[0]}」的介紹" for l in LANDMARKS if "i" in l[3] and not in_info(*l[:3])]
+    bad += [f"沒有「{name}」的英文介紹" for name, lat, lon in ENGLISH if not in_info(name, lat, lon, "en")]
+    new, old = json.loads(pathlib.Path("info/index.json").read_text()), before("info/index.json")
+    bad += [f"來源 {s} 沒有出處文字" for s in ("tad", "wiki") if not new["sources"].get(s)]
+    if old and len(new["cells"]) < len(old["cells"]) * 0.9:
+        bad.append(f"有介紹的格子從 {len(old['cells'])} 變成 {len(new['cells'])}")
+    return bad
+
+
+def check_shops():
+    bad = [f"沒有「{l[0]}」" for l in LANDMARKS if "s" in l[3] and not in_shops(*l[:3])]
+    new, old = json.loads(pathlib.Path("shops/index.json").read_text()), before("shops/index.json")
+
+    def total(index, box):
+        return sum(n for cell, n in index["cells"].items() for y, x in [map(int, cell.split("_"))]
+                   if covers(box, (y + 0.5) / 20, (x + 0.5) / 20))
+    for area in (old or {}).get("areas", []):
+        was, now = total(old, area["bbox"]), total(new, area["bbox"])
+        if now < was * LOST:
+            bad.append(f"{area['id']} 從 {was} 家變成 {now} 家")
+    return bad
+
+
+def check_places(folder):
+    """每個地區分開看；回傳 {檔案: [問題]}。"""
+    bad = {}
+    for path in sorted(pathlib.Path(folder).glob("*.json")):
+        if path.name == "index.json":
+            continue
+        data = json.loads(path.read_text())
+        region = data["regions"][0]
+        # 有範圍的城市才查；全台灣那幾份只收部分種類。
+        problems = [] if region["id"].startswith("taiwan-") else [
+            f"沒有「{l[0]}」" for l in LANDMARKS if "p" in l[3] and covers(region["bbox"], *l[1:3]) and not in_places(*l[:3], data["places"])]
+        old = before(f"places/{path.name}")
+        if old and len(data["places"]) < len(old["places"]) * LOST:
+            problems.append(f"從 {len(old['places'])} 筆變成 {len(data['places'])} 筆")
+        if problems:
+            bad[path] = problems
+    return bad
+
+
+def listing():
+    regions = [json.loads(p.read_text()) for p in pathlib.Path("places").glob("*.json") if p.name != "index.json" and not p.name.startswith("taiwan-")]
+    for names, lat, lon, wanted in LANDMARKS:
+        covering = [d["places"] for d in regions if covers(d["regions"][0]["bbox"], lat, lon)]
+        has = ("i" if in_info(names, lat, lon) else "") + ("s" if in_shops(names, lat, lon) else "") + ("p" if covering and all(in_places(names, lat, lon, p) for p in covering) else "")
+        print("  " if set(wanted) <= set(has) or (set(wanted) - set(has) == {"p"} and not covering) else "✗ ", names, "要", wanted, "有", has, "" if covering else "（不在城市範圍）")
+
+
+def main(kind, *options):
+    if kind == "--list" or "--list" in options:
+        return listing()
+    if kind == "places":
+        folder = pathlib.Path(options[0])
+        bad = check_places(folder)
+        for path, problems in bad.items():
+            print(f"::error::{path.stem} 這次不換：{'；'.join(problems)}")
+            path.unlink()
+        if bad:
+            (folder / "dropped.txt").write_text("\n".join(p.stem for p in bad) + "\n")
+        print("抽查完，拿掉", len(bad), "個地區")
+        return None
+    bad = {"info": check_info, "shops": check_shops}[kind]()
+    for problem in bad:
+        print(f"::error::{problem}")
+    if bad:
+        sys.exit(f"{kind} 抽查沒過（{len(bad)} 個問題），不換")
+    print(kind, "抽查通過")
+    return None
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

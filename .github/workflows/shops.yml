@@ -25,6 +25,8 @@ jobs:
       - run: pip install pyarrow
       - name: 下載並產生 shops/（店數比舊的少太多就停，不換）
         run: python3 tools/gen_shops.py shops
+      - name: 抽查（有名的地方不見了、某個城市突然少很多就停，不換）
+        run: python3 tools/check_data.py shops
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
