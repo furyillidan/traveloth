@@ -4,17 +4,20 @@
 
 - 餐飲之外，2026-12-23 加了景點、廟宇、市場夜市、伴手禮、百貨、住宿（類別很亂，用「類別＋名稱」一起判斷）。OpenStreetMap（places/）的小吃店很少，這份補搜尋分頁用；自動排行程不用這份，因為會有已經歇業的店。
 - 0.05 度（約 5 公里）一塊，檔名是「緯度×20_經度×20.json」。App 搜尋時只下載附近幾塊（App 的 OpenShops.swift）。
-- 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型]。格式改了要同步改 OpenShops.swift。
+- 2026-12-23 加了日本、韓國常去的城市（ABROAD，規則在 shops_abroad.py）。加城市＝ABROAD 加一行。
+- 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 搜尋用的中文關鍵字（國外才有）]。格式改了要同步改 OpenShops.swift。
 - 授權：Overture 的地點是 CDLA-Permissive-2.0（部分 Foursquare 是 Apache-2.0、AllThePlaces 是 CC0），不含 OpenStreetMap，
   不要跟 places/ 混成同一個檔。
 """
 import collections
+import concurrent.futures
 import datetime
 import json
 import math
 import pathlib
 import re
 import sys
+import time
 import urllib.request
 
 # id: 南、西、北、東（0.05 的倍數，邊上的格子才完整）。加地區就加一行。
@@ -24,9 +27,34 @@ AREAS = {
     "kinmen": (24.35, 118.15, 24.60, 118.55),  # 框到一點廈門，靠國家欄位濾掉
     "matsu": (25.90, 119.85, 26.45, 120.55),
 }
+# 國外常去的城市（規則在 shops_abroad.py）。範圍可以重疊，重疊的格子算前面那個的。
+ABROAD = {
+    "JP": {
+        "tokyo": (35.50, 139.50, 35.85, 139.95), "yokohama": (35.30, 139.50, 35.50, 139.75), "kamakura": (35.25, 139.45, 35.40, 139.60),
+        "hakone": (35.15, 138.95, 35.30, 139.15), "atami-izu": (34.90, 138.90, 35.15, 139.15), "kawaguchiko": (35.35, 138.55, 35.55, 138.90),
+        "kawagoe": (35.85, 139.45, 35.95, 139.55), "narita": (35.70, 140.25, 35.85, 140.45), "nikko": (36.70, 139.40, 36.85, 139.75),
+        "karuizawa": (36.30, 138.50, 36.40, 138.70), "matsumoto": (36.15, 137.55, 36.30, 138.05), "osaka": (34.55, 135.35, 34.85, 135.65),
+        "kansai-airport": (34.35, 135.20, 34.50, 135.40), "kyoto": (34.90, 135.60, 35.15, 135.85), "uji": (34.85, 135.75, 34.95, 135.85),
+        "nara": (34.60, 135.75, 34.75, 135.90), "kobe": (34.60, 135.05, 34.85, 135.35), "himeji": (34.80, 134.60, 34.90, 134.75),
+        "shirahama": (33.60, 135.30, 33.75, 135.45), "nagoya": (35.05, 136.80, 35.25, 137.05), "takayama": (36.05, 136.85, 36.30, 137.35),
+        "kanazawa": (36.50, 136.55, 36.65, 136.75), "toyama": (36.65, 137.15, 36.75, 137.30), "sapporo": (42.95, 141.20, 43.15, 141.50),
+        "otaru": (43.15, 140.95, 43.25, 141.05), "chitose": (42.75, 141.60, 42.90, 141.75), "hakodate": (41.70, 140.65, 41.85, 140.80), "furano-biei": (43.30, 142.35, 43.65, 142.65),
+        "asahikawa": (43.70, 142.30, 43.85, 142.50), "toya-noboribetsu": (42.40, 140.70, 42.65, 141.20), "sendai": (38.20, 140.80, 38.45, 141.10),
+        "hiroshima": (34.25, 132.25, 34.45, 132.55), "okayama": (34.55, 133.70, 34.70, 134.00), "takamatsu": (34.25, 133.95, 34.55, 134.40),
+        "matsuyama": (33.80, 132.70, 33.90, 132.85), "fukuoka": (33.45, 130.30, 33.70, 130.60), "beppu-yufuin": (33.20, 131.30, 33.40, 131.55),
+        "kumamoto": (32.75, 130.65, 32.90, 130.80), "nagasaki": (32.70, 129.80, 32.80, 129.95), "kagoshima": (31.50, 130.50, 31.65, 130.70),
+        "okinawa": (26.05, 127.60, 26.90, 128.35), "miyako": (24.70, 125.15, 24.95, 125.50), "ishigaki": (24.30, 124.05, 24.55, 124.35),
+    },
+    "KR": {
+        "seoul": (37.40, 126.75, 37.70, 127.20), "incheon": (37.35, 126.35, 37.55, 126.75), "suwon": (37.20, 126.95, 37.35, 127.10),
+        "busan": (35.00, 128.90, 35.30, 129.30), "gyeongju": (35.75, 129.10, 35.90, 129.40), "daegu": (35.80, 128.50, 35.95, 128.75),
+        "jeonju": (35.75, 127.05, 35.90, 127.20), "gangneung": (37.70, 128.80, 37.85, 129.00), "sokcho": (38.10, 128.45, 38.25, 128.65),
+        "jeju": (33.10, 126.10, 33.60, 127.00),
+    },
+}
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 4
+REVISION = 5
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -308,29 +336,65 @@ def drop_misplaced(found):
     return [shop for shop in found if not misplaced(shop)]
 
 
+def abroad(release):
+    """國家代號 → 店。"""
+    from shops_abroad import shops as foreign
+    result, taken = {}, set()
+    pool = concurrent.futures.ThreadPoolExecutor(4)   # 下載慢，四個城市一起；用完就放掉，不要整個國家都留在記憶體
+    jobs = {(country, name): None for country, cities in ABROAD.items() for name in cities}
+    waiting = list(jobs)
+
+    def read(key):
+        for wait in (20, 60, 0):
+            try:
+                return read_area(release, ABROAD[key[0]][key[1]])
+            except OSError:
+                if not wait:
+                    raise
+                time.sleep(wait)
+    for country, cities in ABROAD.items():
+        result[country] = []
+        for name, box in cities.items():
+            for key in waiting[:4]:
+                jobs[key] = jobs[key] or pool.submit(read, key)
+            rows = jobs.pop(waiting.pop(0)).result()
+            found = [s for s in foreign(rows, country, CUISINES, box) if cell_of(s) not in taken]
+            taken |= {cell_of(s) for s in found}
+            print(name, len(found), flush=True)
+            result[country] += found
+    return result
+
+
+def cell_of(shop):
+    return f"{math.floor(shop[1] * 20 + 1e-6)}_{math.floor(shop[2] * 20 + 1e-6)}"
+
+
 def main(folder):
     release = latest_release()
     found = []
     for name, box in AREAS.items():
         rows = shops(read_area(release, box))
-        print(name, len(rows))
+        print(name, len(rows), flush=True)
         found += rows
-    write(folder, release, found)
-
-
-def write(folder, release, found):
-    folder = pathlib.Path(folder)
-    version = f"{release}-{REVISION}"
     kept = drop_misplaced(found)
     print("地址和座標對不上，不收", len(found) - len(kept), "筆")
-    cells = collections.defaultdict(list)
-    for shop in kept:
-        cells[f"{math.floor(shop[1] * 20 + 1e-6)}_{math.floor(shop[2] * 20 + 1e-6)}"].append(shop)
-    count = sum(map(len, cells.values()))
+    write(folder, release, {"TW": kept, **abroad(release)})
+
+
+def write(folder, release, countries):
+    folder = pathlib.Path(folder)
+    version = f"{release}-{REVISION}"
     index = folder / "index.json"
-    old = json.loads(index.read_text())["count"] if index.exists() else 0
-    if count < old * 0.6 or not count:
-        sys.exit(f"只有 {count} 筆，比舊的 {old} 筆少太多，不換")
+    old = json.loads(index.read_text()) if index.exists() else {}
+    olds = old.get("countries") or {"TW": old.get("count", 0)}
+    counts = {country: len(found) for country, found in countries.items()}
+    for country, count in olds.items():
+        if counts.get(country, 0) < count * 0.6 or not counts.get(country):
+            sys.exit(f"{country} 只有 {counts.get(country, 0)} 筆，比舊的 {count} 筆少太多，不換")
+    cells = collections.defaultdict(list)
+    for found in countries.values():
+        for shop in found:
+            cells[cell_of(shop)].append(shop)
     folder.mkdir(parents=True, exist_ok=True)
     for path in folder.glob("*_*.json"):
         path.unlink()
@@ -338,13 +402,13 @@ def write(folder, release, found):
         lines = ",\n".join(json.dumps(s, ensure_ascii=False, separators=(",", ":")) for s in sorted(items, key=lambda s: (s[1], s[2], s[0])))
         (folder / f"{cell}.json").write_text("[\n" + lines + "\n]\n")
     index.write_text(json.dumps({
-        "format": 1, "version": version, "updated": datetime.date.today().isoformat(), "count": count,
+        "format": 1, "version": version, "updated": datetime.date.today().isoformat(), "count": sum(counts.values()), "countries": counts,
         "source": "Overture Maps Foundation, overturemaps.org",
         "license": "https://cdla.dev/permissive-2-0/ (Foursquare: Apache-2.0, AllThePlaces: CC0-1.0)",
         # 整個範圍的格子都列（沒有店的格子也算涵蓋），App 才知道這一帶有沒有資料。
-        "areas": [{"id": k, "bbox": list(v)} for k, v in AREAS.items()],
+        "areas": [{"id": k, "bbox": list(v)} for group in (AREAS, *ABROAD.values()) for k, v in group.items()],
         "cells": {c: len(v) for c, v in sorted(cells.items())}}, ensure_ascii=False, indent=1) + "\n")
-    print("共", count, "筆，", len(cells), "塊，版本", version)
+    print("共", counts, "，", len(cells), "塊，版本", version)
 
 
 if __name__ == "__main__":
