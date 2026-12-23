@@ -9,10 +9,12 @@ import math
 import re
 
 import shops_asia as asia
+import shops_words as more
 
 MIN_CONFIDENCE = 0.7
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
 MAX_FOOD, MAX_OTHER = 9000, 1500
+MAX_STORES = 80   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家
 
 # 店名的一部分（正規表示式） → 中文關鍵字。第一個關鍵字也拿來當韓文店名的括號說明。None 前面是吃的用，後面是其他地方用。
 WORDS = {
@@ -71,6 +73,12 @@ WORDS = {
 WORDS.update(asia.WORDS)
 FOOD_WORDS = {k: [(re.compile(a, re.I if k in asia.COUNTRIES else 0), b) for a, b in v[:v.index(None)]] for k, v in WORDS.items()}
 PLACE_WORDS = {k: [(re.compile(a, re.I if k in asia.COUNTRIES else 0), b) for a, b in v[v.index(None) + 1:]] for k, v in WORDS.items()}
+for _k in WORDS:
+    _flags, _all = (re.I, "ALL") if _k in asia.COUNTRIES else (0, None)
+    FOOD_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.FOOD.get(_k, []), *more.FOOD.get(_all, [])]]
+    PLACE_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.PLACES.get(_k, []), *more.PLACES.get(_all, [])]]
+STORES = {k: [(re.compile(a, re.I if k in asia.COUNTRIES else 0), b) for a, b in v] for k, v in more.STORES.items()}
+NOT_STORES = re.compile(more.NOT_STORES, re.I)
 # 店名看不出來就用來源的類別。
 CATEGORY_WORDS = {
     "ramen_restaurant": "拉麵", "sushi_restaurant": "壽司", "barbecue_restaurant": "燒肉 烤肉", "japanese_restaurant": "日式 日本料理", "korean_restaurant": "韓式 韓國料理",
@@ -252,6 +260,22 @@ def keywords(name, path, names, country, is_food):
     return list(dict.fromkeys(w for w in found if w and w not in name)), first
 
 
+def same_things(words, name, country):
+    """同一種東西的其他叫法。"""
+    extra = [w for table in (more.SAME["ALL"], more.SAME.get(country, {})) for k, v in table.items() if k in words or k in name for w in v.split()]
+    return words + [w for w in dict.fromkeys(extra) if w not in words and w not in name]
+
+
+def store_words(path, name, confidence, country):
+    """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
+    if path[:1] in (["food_and_drink"], ["lodging"], ["education"]) or len(name) > 45 or NOT_STORES.search(name):
+        return []
+    found = [b.split() for pattern, b in STORES[country] if pattern.search(name)]
+    if not found or confidence < more.SURE.get(found[0][0], 0.75):
+        return []
+    return list(dict.fromkeys(w for words in found for w in words))
+
+
 def kind_of(path, name, confidence, country):
     if path[:1] == ["food_and_drink"]:
         if NOT_FOOD.search(name) or (country in asia.COUNTRIES and ASIA_NOT_FOOD.search(name)) or SKIP_FOOD_PATHS & set(path):
@@ -290,7 +314,7 @@ def is_minor(name, path, common, confidence):
 
 def shops(rows, country, cuisines, box):
     """整理好的店 [店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 關鍵字]；一格太多家時挑可靠的。"""
-    found, seen, nearest = [], collections.defaultdict(list), {}
+    found, stores, seen, nearest = [], [], collections.defaultdict(list), {}
     for row in sorted(rows, key=lambda r: -(r["confidence"] or 0)):
         confidence = row["confidence"] or 0
         address = (row["addresses"] or [{}])[0] or {}
@@ -301,6 +325,9 @@ def shops(rows, country, cuisines, box):
         name = clean_name(names.get("primary"))
         known = name and famous(name, path, country)
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
+        store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
+        only_store = bool(store) and not kind
+        kind = kind or (store and "gift")
         if not kind or (confidence < MIN_CONFIDENCE and not known):
             continue
         common = dict(names.get("common") or [])
@@ -314,6 +341,8 @@ def shops(rows, country, cuisines, box):
         if not known and kind in ("sight", "temple", "market") and (confidence <= 0.8 or not address.get("freeform")):
             continue
         words, first = keywords(name, path, common, country, kind in FOOD)
+        if store:
+            words, first = list(dict.fromkeys([w for w in store if w not in name] + words)), first or store[0]
         if known:
             words = list(dict.fromkeys(known[1].split() + words))
         if country == "KR":
@@ -331,6 +360,7 @@ def shops(rows, country, cuisines, box):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"
+        words = same_things(words, name, country)
         cuisine = next((cuisines[p] for p in reversed(path) if p in cuisines), "") if path[:1] == ["food_and_drink"] else ""
         shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind, phone, clean_address(address, country), cuisine, " ".join(words)]
         key = re.sub(r"\W", "", names.get("primary") or "").lower()
@@ -341,7 +371,7 @@ def shops(rows, country, cuisines, box):
             nearest[known[1]] = min(nearest.get(known[1], (away, shop)), (away, shop), key=lambda n: n[0])
             continue
         score = confidence + 0.05 * bool(phone) + 0.1 * bool(first) + 0.1 * bool(common) - 0.25 * (kind == "bar")
-        found.append((score, shop))
+        (stores if only_store else found).append((score, shop, store[0]) if only_store else (score, shop))
     for pattern, (_, (kind, words, lat, lon)) in zip(SOURCES[country], FAMOUS[country]):
         if words not in nearest and box[0] <= lat < box[2] and box[1] <= lon < box[3]:
             nearest[words] = (0, [local_name(pattern, words.split()[0], country), lat, lon, kind, "", "", "", words])
@@ -349,5 +379,11 @@ def shops(rows, country, cuisines, box):
     cells = collections.defaultdict(list)
     for score, shop in found:
         cells[math.floor(shop[1] * 20 + 1e-6), math.floor(shop[2] * 20 + 1e-6), shop[3] in FOOD].append((score, shop))
-    return [shop for (_, _, food), group in cells.items()
+    kept, each = [], collections.Counter()
+    for _, shop, what in sorted(stores, key=lambda s: -s[0]):
+        cell = math.floor(shop[1] * 20 + 1e-6), math.floor(shop[2] * 20 + 1e-6), what
+        each[cell] += 1
+        if each[cell] <= MAX_STORES:
+            kept.append(shop)
+    return kept + [shop for (_, _, food), group in cells.items()
             for _, shop in sorted(group, key=lambda g: -g[0])[:MAX_FOOD if food else MAX_OTHER]]
