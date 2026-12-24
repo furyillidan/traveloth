@@ -10,6 +10,7 @@ import re
 
 import shops_asia as asia
 import shops_europe as europe
+import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
 import shops_words as more
 
 MIN_CONFIDENCE = 0.7

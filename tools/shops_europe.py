@@ -1,4 +1,4 @@
-"""歐洲的店家規則：巴黎、倫敦、羅馬、巴塞隆納、阿姆斯特丹、布拉格、維也納（shops_abroad.py 會併進去）。
+"""歐洲的店家規則：巴黎、倫敦、羅馬、巴塞隆納、阿姆斯特丹、布拉格、維也納（shops_abroad.py 會併進去）；澳洲、美國在 shops_english.py，用同一套做法。
 
 跟亞洲不一樣：來源的分類很細也很準（法式、炸魚薯條、冰淇淋都分得出來），所以料理種類主要看分類（CATEGORIES），店名再補。
 加國家：COUNTRIES、CALLING、WORDS、OTHERS、STORES、LOCAL_AREAS、NOT_SIGHTS_HERE、OTHER_CITIES、FAMOUS 各加一份（座標先跟 OpenStreetMap 核對）。
@@ -71,8 +71,14 @@ NOT_SIGHTS_HERE = {
 OTHER_CITIES = {"FR": r"\bparis\b", "GB": r"\blondon\b", "IT": r"\brom[ae]\b", "ES": r"barcelona", "NL": r"amsterdam", "CZ": r"\b(prague|praha)\b", "AT": r"\b(vienna|wien)\b"}
 
 
+OWN_SIGHTS = {}   # 澳洲、美國用自己的一套（shops_english.py），不看 NOT_SIGHTS
+CLEAN_PHONE = {}
+
+
 def fake_sight(name, country):
     """名字像打卡亂取的：提到有名的地方卻對不上，或提到別的國家的城市。"""
+    if country in OWN_SIGHTS:
+        return any(re.search(p, name, re.I) for p in (OWN_SIGHTS[country], *(v for k, v in OTHER_CITIES.items() if k != country)))
     italian = r"delle cere|delle ill?usioni" if country != "IT" else "^$"
     return any(re.search(p, name, re.I) for p in (NOT_SIGHTS, italian, NOT_SIGHTS_HERE.get(country, "^$"), *(v for k, v in OTHER_CITIES.items() if k != country)))
 
@@ -104,7 +110,7 @@ _LUXURY = [
 ]
 _COMMON = [
     *_LUXURY, (r"\buniqlo\b", "優衣庫 UNIQLO 衣服 服飾"), (r"^muji\b", "無印良品 MUJI 生活用品"), (r"^zara( |$)|^h ?& ?m( |$)|^mango( |$)|^cos$", "衣服 服飾"), (r"^sephora", "絲芙蘭 化妝品 美妝"), (r"^primark", "平價衣服 服飾"), (r"^lush( |$)", "手工皂 浴球 伴手禮"), (r"^disney ?store", "迪士尼商店 玩具"), (r"^(the )?lego\W*$|^(the )?lego\b.*(store|shop|harrods)", "樂高 玩具"), (r"^pop ?mart", "泡泡瑪特 公仔"), (r"^(foot locker|jd sports|nike( |$)|adidas( |$))", "球鞋 鞋店"), (r"^decathlon", "迪卡儂 運動用品"),
-    (r"nannybag|luggage storage|left luggage|\bconsigne|deposito bagagli|bagbnb|stasher", "寄放行李 行李寄存 寄物"), (r"bureau de change|currency exchange|money exchange|foreign exchange|cambio (valut|val)|^change (?!ma |de |ton|day|health)|no1 currency", "換錢 換匯 匯兌"), (r"^(?!.*(tantr|naturi|[ée]roti|yoni|lingam|sensu|nuru|\bnud|adult|escort|body ?to ?body|happy|outcall|gay|for men|homme)).*(\bmassages?\b|massaggi)", "按摩 SPA"), (r"cooking class|cours de cuisine|la cuisine paris|cooking school", "料理教室"), (r"twinings|whittard|mariage fr[èe]res|kusmi|\bdammann|palais des th[ée]s|bird (&|and) blend", "茶葉 伴手禮"), (r"official.*(shop|store)|club shop|megastore", "球衣 紀念品"),
+    (r"nannybag|luggage storage|left luggage|\bconsigne|deposito bagagli|bagbnb|stasher", "寄放行李 行李寄存 寄物"), (r"bureau de change|currency exchange|money exchange|foreign exchange|cambio (valut|val)|^change (?!ma |de |ton|day|health|acc|home|assem|man|your|mak|for )|no1 currency", "換錢 換匯 匯兌"), (r"^(?!.*(tantr|naturi|[ée]roti|yoni|lingam|sensu|nuru|\bnud|adult|escort|body ?to ?body|happy|outcall|gay|for men|homme)).*(\bmassages?\b|massaggi)", "按摩 SPA"), (r"cooking class|cours de cuisine|la cuisine paris|cooking school", "料理教室"), (r"twinings|whittard|mariage fr[èe]res|kusmi|\bdammann|palais des th[ée]s|bird (&|and) blend", "茶葉 伴手禮"), (r"official.*(shop|store)|club shop|megastore", "球衣 紀念品"),
 ]
 _SUPER = "超市 伴手禮"
 STORES = {
@@ -145,6 +151,8 @@ def clean_phone(digits, country):
     code = CALLING[country]
     if not digits.startswith(code):
         return ""
+    if country in CLEAN_PHONE:
+        return CLEAN_PHONE[country](digits, country)
     local = digits[len(code):]
     if country == "IT":
         if not 8 <= len(local) <= 11:

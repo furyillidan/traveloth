@@ -47,6 +47,16 @@ on:
           - amsterdam
           - prague
           - vienna
+          - sydney
+          - melbourne
+          - queensland
+          - new-york
+          - los-angeles
+          - san-francisco
+          - las-vegas
+          - grand-canyon
+          - hawaii
+          - seattle
 
 permissions:
   contents: write

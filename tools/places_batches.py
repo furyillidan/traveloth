@@ -13,8 +13,11 @@ MIRROR_NAMES = {"china/hong-kong": "china/hong_kong", "indonesia/nusa-tenggara":
                 "../australia-oceania/american-oceania": "../oceania/guam", "../australia-oceania/palau": "../oceania/palau",
                 "../europe/france/ile-de-france": "../europe/france/ile_de_france", "../europe/united-kingdom/england/greater-london": "../europe/united_kingdom/england/greater_london",
                 "../europe/italy/centro": "../europe/italy/lazio",
-                "../europe/spain/cataluna": "../europe/spain/catalunya", "../europe/netherlands/noord-holland": "../europe/netherlands/noord_holland"}
-NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei"}
+                "../europe/spain/cataluna": "../europe/spain/catalunya", "../europe/netherlands/noord-holland": "../europe/netherlands/noord_holland",
+                "../north-america/us/new-york": "../north-america/us-northeast/new-york",
+                "../north-america/us/california/socal": "../north-america/us-west/california", "../north-america/us/california/norcal": "../north-america/us-west/california"}
+NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei",
+             "../north-america/us/nevada", "../north-america/us/arizona", "../north-america/us/hawaii", "../north-america/us/washington"}
 # 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
     "tw-north-central": ("taiwan", ["taipei", "taichung"]),
@@ -50,6 +53,17 @@ BATCHES = {
     # Geofabrik 的捷克、奧地利只有整國（快 1 GB），直接用鏡像的布拉格市、維也納市。
     "prague": (MIRROR + "../europe/czech_republic/praha", ["prague"]),
     "vienna": (MIRROR + "../europe/austria/wien", ["vienna"]),
+    # 澳洲也是整國一個大檔，用鏡像各州的。
+    "sydney": (MIRROR + "../oceania/australia/new_south_wales", ["sydney", "blue-mountains"]),
+    "melbourne": (MIRROR + "../oceania/australia/victoria", ["melbourne", "twelve-apostles", "phillip-island"]),
+    "queensland": (MIRROR + "../oceania/australia/queensland", ["brisbane", "gold-coast", "cairns"]),
+    "new-york": ("../north-america/us/new-york", ["new-york"]),
+    "los-angeles": ("../north-america/us/california/socal", ["los-angeles", "anaheim"]),
+    "san-francisco": ("../north-america/us/california/norcal", ["san-francisco", "silicon-valley"]),
+    "las-vegas": ("../north-america/us/nevada", ["las-vegas"]),
+    "grand-canyon": ("../north-america/us/arizona", ["grand-canyon"]),
+    "hawaii": ("../north-america/us/hawaii", ["oahu"]),
+    "seattle": ("../north-america/us/washington", ["seattle"]),
 }
 
 

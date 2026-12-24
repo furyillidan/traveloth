@@ -137,6 +137,23 @@ REGIONS = [
     ("贊斯堡", (52.45, 4.75, 52.50, 4.85), {"id": "zaanse-schans", "zh": True, "latin": True}),
     ("布拉格", (50.00, 14.30, 50.15, 14.60), {"id": "prague", "zh": True, "latin": True}),
     ("維也納", (48.10, 16.25, 48.30, 16.50), {"id": "vienna", "zh": True, "latin": True}),
+    ("雪梨", (-34.00, 151.05, -33.70, 151.35), {"id": "sydney", "zh": True, "latin": True}),
+    ("藍山", (-33.75, 150.25, -33.65, 150.40), {"id": "blue-mountains", "zh": True, "latin": True}),
+    ("墨爾本", (-37.95, 144.85, -37.70, 145.10), {"id": "melbourne", "zh": True, "latin": True}),
+    ("大洋路十二門徒", (-38.70, 143.05, -38.60, 143.15), {"id": "twelve-apostles", "zh": True, "latin": True}),
+    ("菲利普島", (-38.55, 145.10, -38.40, 145.40), {"id": "phillip-island", "zh": True, "latin": True}),
+    ("布里斯本", (-27.60, 152.90, -27.35, 153.15), {"id": "brisbane", "zh": True, "latin": True}),
+    ("黃金海岸", (-28.20, 153.25, -27.85, 153.55), {"id": "gold-coast", "zh": True, "latin": True}),
+    ("凱恩斯", (-17.00, 145.65, -16.80, 145.80), {"id": "cairns", "zh": True, "latin": True}),
+    ("紐約", (40.55, -74.05, 40.90, -73.75), {"id": "new-york", "zh": True, "latin": True}),
+    ("洛杉磯", (33.90, -118.55, 34.20, -118.05), {"id": "los-angeles", "zh": True, "latin": True}),
+    ("安納罕（加州迪士尼）", (33.75, -118.00, 33.90, -117.85), {"id": "anaheim", "zh": True, "latin": True}),
+    ("舊金山", (37.60, -122.55, 37.85, -122.35), {"id": "san-francisco", "zh": True, "latin": True}),
+    ("矽谷", (37.25, -122.20, 37.45, -121.85), {"id": "silicon-valley", "zh": True, "latin": True}),
+    ("拉斯維加斯", (36.00, -115.35, 36.30, -115.05), {"id": "las-vegas", "zh": True, "latin": True}),
+    ("大峽谷", (36.00, -112.20, 36.10, -111.95), {"id": "grand-canyon", "zh": True, "latin": True}),
+    ("歐胡島（檀香山）", (21.25, -158.30, 21.75, -157.65), {"id": "oahu", "zh": True, "latin": True}),
+    ("西雅圖", (47.50, -122.45, 47.70, -122.25), {"id": "seattle", "zh": True, "latin": True}),
     # 台灣既有城市以外的餐飲資料，由 gen_taiwan_food.py 從 Geofabrik PBF 產生。
     ("台灣其他餐飲", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-food", "kinds": FOOD_KINDS}),
     ("台灣其他景點住宿", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-sight", "kinds": SIGHT_KINDS}),
@@ -274,7 +291,7 @@ def pick_name(tags, zh=False):
         if _s2t is None:
             from opencc import OpenCC  # pip install opencc-python-reimplemented
             _s2t = OpenCC("s2twp")
-        return _s2t.convert(tags["name:zh"].strip())
+        return _s2t.convert(tags["name:zh"].strip()).replace("悉尼", "雪梨").replace("三藩市", "舊金山")  # 台灣的叫法
     if zh and tags.get("name:en"):
         return tags["name:en"].strip()
     return tags.get("name", "").strip() or None
