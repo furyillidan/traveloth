@@ -40,6 +40,9 @@ on:
           - bali
           - guam
           - palau
+          - paris
+          - london
+          - rome
 
 permissions:
   contents: write

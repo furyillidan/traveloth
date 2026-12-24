@@ -47,6 +47,11 @@ LANDMARKS = [
     ("帛琉國家博物館|Belau National Museum", 7.3366, 134.4763, "sp"), ("水母湖|Ongeim'l Tketau", 7.1611, 134.3785, "sp"),
     ("吳哥窟|Angkor Wat", 13.4125, 103.8666, "sp"), ("巴戎寺|巴揚寺|Bayon", 13.4412, 103.8589, "sp"), ("塔普倫寺|Ta Prohm", 13.4348, 103.8894, "sp"), ("女皇宮|Banteay Srei", 13.5989, 103.9631, "sp"), ("崩密列|Beng Mealea", 13.4756, 104.2293, "sp"), ("吳哥國家博物館|Angkor National Museum", 13.3664, 103.8595, "sp"),
     ("下龍灣", 20.9000, 107.2000, "i"), ("白廟|龍坤藝術廟|靈光寺", 19.8243, 99.7633, "i"), ("會安古鎮|會安", 15.8770, 108.3280, "s"),
+    # 歐洲（介紹還沒抓，抓好再補 i）
+    ("艾菲爾鐵塔|Tour Eiffel|Eiffel Tower", 48.8583, 2.2945, "sp"), ("羅浮宮|Musée du Louvre|Louvre Museum", 48.8611, 2.3359, "sp"), ("凱旋門|Arc de Triomphe", 48.8738, 2.2950, "sp"), ("巴黎聖母院|Notre-Dame", 48.8529, 2.3499, "sp"), ("奧賽美術館|奧賽博物館|奧塞美術館|Musée d'Orsay", 48.8599, 2.3265, "sp"),
+    ("聖心堂|聖心聖殿", 48.8868, 2.3430, "sp"), ("凡爾賽宮|Château de Versailles", 48.8044, 2.1216, "sp"), ("巴黎迪士尼|Parc Disneyland", 48.8723, 2.7761, "s"), ("Ladurée", 48.8703, 2.3032, "s"),
+    ("大笨鐘|Big Ben", 51.5007, -0.1246, "sp"), ("大英博物館|British Museum", 51.5193, -0.1269, "sp"), ("倫敦塔|Tower of London", 51.5081, -0.0763, "sp"), ("倫敦眼|London Eye", 51.5033, -0.1197, "sp"), ("白金漢宮|Buckingham Palace", 51.5008, -0.1427, "sp"), ("波羅市場|Borough Market", 51.5056, -0.0903, "s"), ("哈利波特片場", 51.6904, -0.4184, "s"),
+    ("羅馬競技場|Colosseo|Colosseum", 41.8903, 12.4924, "sp"), ("許願池|特雷維噴泉|Fontana di Trevi", 41.9010, 12.4833, "sp"), ("萬神殿|Pantheon", 41.8986, 12.4768, "sp"), ("梵蒂岡博物館|Musei Vaticani", 41.9049, 12.4546, "sp"), ("聖彼得大教堂|Basilica di San Pietro", 41.9022, 12.4537, "sp"), ("聖天使堡|Castel Sant'Angelo", 41.9031, 12.4663, "sp"),
 ]
 # 英文介面的介紹。
 ENGLISH = [("Taipei 101", 25.0339, 121.5645), ("National Palace Museum", 25.1024, 121.5485), ("Shilin Night Market", 25.0880, 121.5241), ("Tokyo Tower", 35.6586, 139.7454), ("Senso-ji", 35.7148, 139.7967),

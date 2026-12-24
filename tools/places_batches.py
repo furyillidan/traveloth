@@ -10,7 +10,9 @@ BASE = "https://download.geofabrik.de/asia/"
 # 馬來西亞和新加坡是分開的兩個檔，也不用。
 MIRROR = "https://download.openstreetmap.fr/extracts/asia/"
 MIRROR_NAMES = {"china/hong-kong": "china/hong_kong", "indonesia/nusa-tenggara": "indonesia/bali",
-                "../australia-oceania/american-oceania": "../oceania/guam", "../australia-oceania/palau": "../oceania/palau"}
+                "../australia-oceania/american-oceania": "../oceania/guam", "../australia-oceania/palau": "../oceania/palau",
+                "../europe/france/ile-de-france": "../europe/france/ile_de_france", "../europe/united-kingdom/england/greater-london": "../europe/united_kingdom/england/greater_london",
+                "../europe/italy/centro": "../europe/italy/lazio"}
 NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei"}
 # 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
@@ -39,6 +41,9 @@ BATCHES = {
     "bali": ("indonesia/nusa-tenggara", ["bali"]),
     "guam": ("../australia-oceania/american-oceania", ["guam"]),   # 大洋洲的檔不在 asia/ 下面，網址由下面整理
     "palau": ("../australia-oceania/palau", ["palau"]),
+    "paris": ("../europe/france/ile-de-france", ["paris", "versailles", "disneyland-paris"]),
+    "london": ("../europe/united-kingdom/england/greater-london", ["london"]),
+    "rome": ("../europe/italy/centro", ["rome"]),
 }
 
 

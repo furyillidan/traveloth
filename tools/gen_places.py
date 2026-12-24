@@ -125,6 +125,12 @@ REGIONS = [
     ("帛琉", (6.87, 134.12, 7.75, 134.68), {"id": "palau"}),
     # 吳哥窟；含空邦魯、崩密列、貢開。
     ("暹粒", (13.08, 103.68, 13.82, 104.58), {"id": "siem-reap", "zh": True, "latin": True}),
+    # 歐洲：有中文名的用中文，不然用英文、當地名字。
+    ("巴黎", (48.80, 2.20, 48.95, 2.45), {"id": "paris", "zh": True, "latin": True}),
+    ("凡爾賽", (48.75, 2.10, 48.85, 2.15), {"id": "versailles", "zh": True, "latin": True}),
+    ("巴黎迪士尼", (48.85, 2.75, 48.90, 2.80), {"id": "disneyland-paris", "zh": True, "latin": True}),
+    ("倫敦", (51.40, -0.35, 51.60, 0.05), {"id": "london", "zh": True, "latin": True}),
+    ("羅馬", (41.80, 12.40, 42.00, 12.60), {"id": "rome", "zh": True, "latin": True}),
     # 台灣既有城市以外的餐飲資料，由 gen_taiwan_food.py 從 Geofabrik PBF 產生。
     ("台灣其他餐飲", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-food", "kinds": FOOD_KINDS}),
     ("台灣其他景點住宿", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-sight", "kinds": SIGHT_KINDS}),
