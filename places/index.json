@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1524",
+ "version": "2026-12-24T1525",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1612,6 +1612,20 @@
    "count": 45,
    "file": "grand-canyon.json",
    "bytes": 2933
+  },
+  {
+   "id": "oahu",
+   "name": "歐胡島（檀香山）",
+   "bbox": [
+    21.25,
+    -158.3,
+    21.75,
+    -157.65
+   ],
+   "version": "2026-12-24T1525",
+   "count": 1642,
+   "file": "oahu.json",
+   "bytes": 148361
   },
   {
    "id": "taiwan-food",
