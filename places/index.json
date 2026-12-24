@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-23T1324",
+ "version": "2026-12-24T0043",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -828,6 +828,146 @@
    "count": 347,
    "file": "incheon.json",
    "bytes": 23728
+  },
+  {
+   "id": "ise-shima",
+   "name": "伊勢志摩",
+   "bbox": [
+    34.2,
+    136.65,
+    34.55,
+    136.95
+   ],
+   "version": "2026-12-24T0041",
+   "count": 552,
+   "file": "ise-shima.json",
+   "bytes": 36451
+  },
+  {
+   "id": "shizuoka",
+   "name": "靜岡",
+   "bbox": [
+    34.9,
+    138.3,
+    35.08,
+    138.55
+   ],
+   "version": "2026-12-24T0037",
+   "count": 672,
+   "file": "shizuoka.json",
+   "bytes": 47500
+  },
+  {
+   "id": "fujinomiya",
+   "name": "富士宮",
+   "bbox": [
+    35.18,
+    138.55,
+    35.35,
+    138.72
+   ],
+   "version": "2026-12-24T0037",
+   "count": 133,
+   "file": "fujinomiya.json",
+   "bytes": 8252
+  },
+  {
+   "id": "tottori",
+   "name": "鳥取",
+   "bbox": [
+    35.45,
+    134.1,
+    35.62,
+    134.38
+   ],
+   "version": "2026-12-24T0043",
+   "count": 534,
+   "file": "tottori.json",
+   "bytes": 34162
+  },
+  {
+   "id": "kurayoshi",
+   "name": "倉吉北榮",
+   "bbox": [
+    35.4,
+    133.7,
+    35.52,
+    133.92
+   ],
+   "version": "2026-12-24T0043",
+   "count": 178,
+   "file": "kurayoshi.json",
+   "bytes": 11229
+  },
+  {
+   "id": "yonago-sakaiminato",
+   "name": "米子境港大山",
+   "bbox": [
+    35.32,
+    133.2,
+    35.58,
+    133.58
+   ],
+   "version": "2026-12-24T0043",
+   "count": 379,
+   "file": "yonago-sakaiminato.json",
+   "bytes": 27704
+  },
+  {
+   "id": "yeosu",
+   "name": "麗水",
+   "bbox": [
+    34.57,
+    127.6,
+    34.83,
+    127.83
+   ],
+   "version": "2026-12-24T0042",
+   "count": 639,
+   "file": "yeosu.json",
+   "bytes": 35512
+  },
+  {
+   "id": "suncheon",
+   "name": "順天",
+   "bbox": [
+    34.85,
+    127.32,
+    34.98,
+    127.55
+   ],
+   "version": "2026-12-24T0042",
+   "count": 163,
+   "file": "suncheon.json",
+   "bytes": 9804
+  },
+  {
+   "id": "pohang",
+   "name": "浦項",
+   "bbox": [
+    35.95,
+    129.28,
+    36.28,
+    129.6
+   ],
+   "version": "2026-12-24T0042",
+   "count": 283,
+   "file": "pohang.json",
+   "bytes": 16551
+  },
+  {
+   "id": "andong",
+   "name": "安東",
+   "bbox": [
+    36.5,
+    128.5,
+    36.75,
+    128.88
+   ],
+   "version": "2026-12-24T0042",
+   "count": 123,
+   "file": "andong.json",
+   "bytes": 7226
   },
   {
    "id": "chiang-mai",
