@@ -100,6 +100,15 @@ def sparql(query, tries=6):
     return call("https://query.wikidata.org/sparql?format=json", {"query": query}, tries)["results"]["bindings"]
 
 
+def cities():
+    """台灣、日本、韓國以外的城市。"""
+    return [r for r in gen_places.REGIONS if not any(s <= r[1][0] <= n and w <= r[1][1] <= e for s, w, n, e, _ in COUNTRIES)]
+
+
+def grown(box):
+    return (round(box[0] - MARGIN, 4), round(box[1] - MARGIN, 4), round(box[2] + MARGIN, 4), round(box[3] + MARGIN, 4))
+
+
 def boxes():
     for south, west, north, east, step in COUNTRIES:
         y = south
@@ -109,10 +118,30 @@ def boxes():
                 yield y, x, min(y + step, north), min(x + step, east)
                 x += step
             y += step
-    for _, box, _ in gen_places.REGIONS:
-        if not any(s <= box[0] <= n and w <= box[1] <= e for s, w, n, e, _ in COUNTRIES):
-            yield (round(box[0] - MARGIN, 4), round(box[1] - MARGIN, 4), round(box[2] + MARGIN, 4), round(box[3] + MARGIN, 4))
+    for _, box, _ in cities():
+        yield grown(box)
     yield from TRIPS
+
+
+def inside(point, box):
+    return box[0] <= point[0] <= box[2] and box[1] <= point[1] <= box[3]
+
+
+def choose(scope, points):
+    """這次要抓哪幾塊：all 全部、new 還沒有介紹的（points 是現有的位置）、1/3 分三次的第一次、或用逗號隔開的地區 id。"""
+    every = list(boxes())
+    if scope == "all":
+        return every
+    if scope == "new":
+        return [box for box in every[-len(TRIPS) - len(cities()):] if not any(inside(p, box) for p in points)]
+    if re.fullmatch(r"[1-9]/[1-9]", scope):
+        turn, total = map(int, scope.split("/"))
+        return every[turn - 1::total]
+    ids = {i.strip() for i in scope.split(",")}
+    known = {options.get("id") for _, _, options in cities()}
+    if ids - known:
+        sys.exit(f"沒有這些地區（台灣、日本、韓國是整國抓的）：{sorted(ids - known)}")
+    return [grown(box) for _, box, options in cities() if options.get("id") in ids]
 
 
 def scan(box):
@@ -231,10 +260,10 @@ def chunks(values, size):
     return [values[i:i + size] for i in range(0, len(values), size)]
 
 
-def items(plain, clean, minimum):
+def items(plain, clean, minimum, parts):
     """回傳跟 gen_info.taiwan 一樣的項目（多了 en）。"""
     with ThreadPoolExecutor(4) as pool:
-        found = {key: value for rows in pool.map(scan, boxes()) for key, value in rows}
+        found = {key: value for rows in pool.map(scan, parts) for key, value in rows}
         for value in found.values():
             value.update(kinds=[], ended=False)
         for rows in pool.map(kinds, chunks(sorted(found), 500)):

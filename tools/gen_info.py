@@ -2,6 +2,7 @@
 
 用法：python3 tools/gen_info.py info                    （只用標準函式庫；下載觀光署的，維基百科的沿用 info/ 裡現有的）
       python3 tools/gen_info.py info --wiki             （維基百科也重抓；限制每分鐘約 10 次，要三、四個小時）
+      python3 tools/gen_info.py info --wiki=new         （只抓還沒有介紹的地區；也可以 --wiki=1/3 分三次、--wiki=paris,rome）
       python3 tools/gen_info.py info [--wiki] 某個.zip   （用已經下載好的 Attraction-json.zip）
 
 - App 只認格式、不認來源：要加國家、加英文、換來源、修名字對不上，都只改這裡，不用更新 App。
@@ -166,6 +167,19 @@ def stored(folder):
     return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in i["n"]], "id": i["w"]} for i in rows]
 
 
+def refreshed(old, scope):
+    """只重抓一部分：那幾塊用新的，其他沿用現有的。"""
+    parts = gen_wiki.choose(scope, [i["p"] for i in old])
+    print("這次抓", len(parts), "塊", flush=True)
+    if not parts:
+        return old
+    new = gen_wiki.items(plain, clean, MIN_TEXT, parts)
+    ids, before = {i["id"] for i in new}, sum(any(gen_wiki.inside(i["p"], b) for b in parts) for i in old)
+    if len(new) < before * 0.6:
+        sys.exit(f"這幾塊只抓到 {len(new)} 筆，比舊的 {before} 筆少太多，不換")
+    return [i for i in old if i["id"] not in ids and not any(gen_wiki.inside(i["p"], b) for b in parts)] + new
+
+
 def wikipedia(official, found):
     """維基百科的；觀光署已經有中文介紹的地方只補英文，也不重複列在搜尋結果。"""
     around, kept = nearby(official), []
@@ -211,12 +225,13 @@ def write(folder, items):
 
 
 def main(folder, *options):
-    archive = next((o for o in options if o != "--wiki"), None)
+    archive = next((o for o in options if not o.startswith("--wiki")), None)
     if archive is None:
         request = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
         archive = io.BytesIO(urllib.request.urlopen(request, timeout=120).read())
     official = taiwan(archive)
-    wiki = wikipedia(official, gen_wiki.items(plain, clean, MIN_TEXT) if "--wiki" in options else stored(folder))
+    scope = next((o.partition("=")[2] or "all" for o in options if o.startswith("--wiki")), None)
+    wiki = wikipedia(official, refreshed(stored(folder), scope) if scope else stored(folder))
     if len(wiki) < 10_000:
         sys.exit(f"維基百科只有 {len(wiki)} 筆，不換")
     write(folder, finish(official) + finish(wiki))

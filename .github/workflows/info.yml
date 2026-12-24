@@ -1,16 +1,19 @@
-# 每月更新景點介紹（交通部觀光署的公開資料）；維基百科每分鐘只能問約 10 次，一次要三、四個小時，每季重抓。
+# 每月更新景點介紹（交通部觀光署的公開資料）；維基百科每分鐘只能問約 10 次，全部要五個小時以上（GitHub 上限六小時），所以每季分三天重抓。
 name: 每月更新景點介紹
 
 on:
   schedule:
     - cron: "17 18 26 * *"
-    - cron: "17 18 8 1,4,7,10 *"   # 每季：維基百科也重抓
+    # 每季：維基百科分三天重抓，一天三分之一
+    - cron: "17 18 8 1,4,7,10 *"
+    - cron: "17 18 9 1,4,7,10 *"
+    - cron: "17 18 10 1,4,7,10 *"
   workflow_dispatch:
     inputs:
       wiki:
-        description: 維基百科也重抓（三、四個小時）
-        type: boolean
-        default: false
+        description: 維基百科要抓哪些：空白＝不抓，new＝還沒有介紹的地區，1/3、2/3、3/3＝分三次全部重抓，或地區 id（paris,rome）
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -30,9 +33,17 @@ jobs:
           python-version: "3.12"
       - name: 下載並產生 info/（筆數比舊的少太多就停，不換）
         env:
-          WIKI: ${{ (github.event.schedule == '17 18 8 1,4,7,10 *' || inputs.wiki) && '--wiki' || '' }}
+          SCHEDULE: ${{ github.event.schedule }}
+          SCOPE: ${{ inputs.wiki }}
           WIKI_CACHE: ${{ runner.temp }}/wiki
-        run: python3 tools/gen_info.py info $WIKI || (sleep 60 && python3 tools/gen_info.py info $WIKI)
+        run: |
+          case "$SCHEDULE" in
+            "17 18 8 "*) SCOPE=1/3 ;;
+            "17 18 9 "*) SCOPE=2/3 ;;
+            "17 18 10 "*) SCOPE=3/3 ;;
+          esac
+          run() { if [ -n "$SCOPE" ]; then python3 tools/gen_info.py info "--wiki=$SCOPE"; else python3 tools/gen_info.py info; fi; }
+          run || { sleep 60; run; }
       - name: 抽查（有名的地方不見了、某個城市突然少很多就停，不換）
         run: python3 tools/check_data.py info
       - name: Commit
