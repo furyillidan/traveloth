@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1357",
+ "version": "2026-12-24T1502",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1402,6 +1402,34 @@
    "count": 7341,
    "file": "vienna.json",
    "bytes": 697555
+  },
+  {
+   "id": "sydney",
+   "name": "雪梨",
+   "bbox": [
+    -34.0,
+    151.05,
+    -33.7,
+    151.35
+   ],
+   "version": "2026-12-24T1502",
+   "count": 6584,
+   "file": "sydney.json",
+   "bytes": 506592
+  },
+  {
+   "id": "blue-mountains",
+   "name": "藍山",
+   "bbox": [
+    -33.75,
+    150.25,
+    -33.65,
+    150.4
+   ],
+   "version": "2026-12-24T1502",
+   "count": 318,
+   "file": "blue-mountains.json",
+   "bytes": 23531
   },
   {
    "id": "taiwan-food",
