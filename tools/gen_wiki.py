@@ -175,6 +175,8 @@ def kinds(part):
 
 
 GONE = re.compile(r"destroyed|demolished|proposed|battle|siege|event|\bcity\b|country", re.I)
+# 種類只標「住宅」「郊區」「監獄」但一定要有的：美泉宮、米拉之家、邦代海灘、巴黎古監獄、三個巴黎墓園、羅浮宮金字塔、阿庇亞古道、紐約證交所。
+ALWAYS = {"Q131330", "Q207870", "Q673418", "Q138101", "Q311", "Q272208", "Q746647", "Q13397", "Q189417", "Q13677"}
 LANDMARK = re.compile(r"\barch\b|fountain|observatory", re.I)
 
 
@@ -287,7 +289,7 @@ def items(plain, clean, minimum, parts, have=()):
                 value["ended"] |= "end" in row
         print("維基資料", len(found), "筆", flush=True)
         for key in list(found):
-            found[key]["group"] = sort(found[key])
+            found[key]["group"] = "info" if key in ALWAYS else sort(found[key])
             if not found[key]["group"]:
                 if found[key]["count"] >= 40:   # 漏掉有名的地方時，看這裡就知道是哪個種類擋住的
                     print("不收：", key, found[key]["title"], found[key]["count"], "已結束" * found[key]["ended"], found[key]["kinds"])
