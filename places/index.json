@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1511",
+ "version": "2026-12-24T1515",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1528,6 +1528,34 @@
    "count": 15112,
    "file": "new-york.json",
    "bytes": 1426190
+  },
+  {
+   "id": "los-angeles",
+   "name": "洛杉磯",
+   "bbox": [
+    33.9,
+    -118.55,
+    34.2,
+    -118.05
+   ],
+   "version": "2026-12-24T1515",
+   "count": 7184,
+   "file": "los-angeles.json",
+   "bytes": 668247
+  },
+  {
+   "id": "anaheim",
+   "name": "安納罕（加州迪士尼）",
+   "bbox": [
+    33.75,
+    -118.0,
+    33.9,
+    -117.85
+   ],
+   "version": "2026-12-24T1515",
+   "count": 1023,
+   "file": "anaheim.json",
+   "bytes": 84636
   },
   {
    "id": "taiwan-food",
