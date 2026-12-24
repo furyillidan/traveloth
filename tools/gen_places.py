@@ -1,26 +1,24 @@
-# 產生 App 內建的地點資料 RoamTrip/Features/LocalPlaces.json（主題排行程用，少問 Apple 地圖）。
+# 產生地點資料（主題排行程用，少問 Apple 地圖）：網站的 places/，和 App 內建的 RoamTrip/Features/LocalPlaces/。
 # 資料來源：OpenStreetMap（ODbL 授權，App 裡要註明「© OpenStreetMap contributors」）。
-# 用法：
-#   python3 Scripts/gen_places.py RoamTrip/Features/LocalPlaces.json            # App 內建的：全部地區合成一個檔
-#   python3 Scripts/gen_places.py RoamTrip/Features/LocalPlaces.json 台北 東京  # 只重抓這幾個，其他沿用舊檔
-#   python3 Scripts/gen_places.py --bundle site/places RoamTrip/Features/LocalPlaces.json  # 用網站上的檔合成內建的
+# 更新 App 內建的（送審前）：
+#   python3 Scripts/gen_places.py --bundle <traveloth repo>/places RoamTrip/Features/LocalPlaces
 # 每月自動更新（furyillidan/traveloth 的 GitHub Actions，這個檔複製在那邊的 tools/gen_places.py，改了兩邊要一起改）：
 #   python3 gen_places.py --fetch taipei tokyo --dir out   # 抓這幾個地區，每個地區一個檔 out/<id>.json
 #   python3 gen_places.py --publish out places             # 檢查過（地點數不能比舊的少太多）才換進 places/，重寫 places/index.json
 #   App 從 https://furyillidan.github.io/traveloth/places/index.json 看哪個地區有新版，下載那個地區的檔。
 # 要加地區就在 REGIONS 加一行（南、西、北、東）。一個地區最好不要超過約 40 × 40 公里，Overpass 會逾時。
 #
-# 輸出格式（改了要同步改 RoamTrip/Features/LocalPlaces.swift）：
+# 每個地區一個檔的格式（改了要同步改 RoamTrip/Features/LocalPlaces.swift）：
 #   {"version": "2026-12-19",
-#    "regions": [{"name": "台北", "bbox": [s, w, n, e]}, {"name": "台灣露營", "bbox": […], "kinds": ["camp", …]}, …],
+#    "regions": [{"id": "taipei", "name": "台北", "bbox": [s, w, n, e]}],   （台灣露營那種多一個 "kinds": ["camp", …]）
 #    （沒有 kinds 的地區涵蓋城市用的全部種類；有的只涵蓋那幾種）
 #    "places": [[名稱, 緯度, 經度, 種類, 分數, 地址], …]}
 # 種類：food kidfood（標了兒童遊戲區／兒童座椅的餐廳） cafe bakery market sight museum zoo aquarium theme park play view onsen hotel motel
 #       露營用：camp fuel supermarket outdoor shower（沒名字的加油站／淋浴間名字是「加油站」「淋浴間」）
 # 分數：越高越有名（有維基資料 +3、有網站 +1、有營業時間 +1、有英文名 +1）。
 
-import json, os, re, sys, time, urllib.parse, urllib.request
-from datetime import date, datetime, timezone
+import json, os, re, shutil, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timezone
 
 # (名稱, (南, 西, 北, 東), 選項)
 #   kinds：只抓這幾種（沒寫＝城市用的全部種類，CITY_KINDS）；step：一格幾度（地點稀疏的大範圍用大格子）；
@@ -448,37 +446,6 @@ def fetch(bbox, options):
     return list(found.values())
 
 
-def main():
-    out_path = sys.argv[1]
-    only = set(sys.argv[2:])
-    old = {}
-    if only and os.path.exists(out_path):
-        old = json.load(open(out_path, encoding="utf-8"))
-    regions, places = [], []
-    for name, bbox, options in REGIONS:
-        s, w, n, e = bbox
-        kinds = options.get("kinds", CITY_KINDS)
-        region = {"name": name, "bbox": list(bbox)}
-        if "kinds" in options:
-            region["kinds"] = kinds
-        regions.append(region)
-        if only and name not in only and old:
-            places += [p for p in old.get("places", []) if s <= p[1] <= n and w <= p[2] <= e and p[3] in kinds]
-            continue
-        print(f"{name} {bbox}", file=sys.stderr)
-        places += fetch(bbox, options)
-    # 地區重疊時同名同位置的只留一個
-    seen, unique = set(), []
-    for p in places:
-        k = (p[0], p[1], p[2])
-        if k not in seen:
-            seen.add(k); unique.append(p)
-    result = {"version": date.today().isoformat(), "regions": regions, "places": unique}
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(result, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"共 {len(unique)} 個地點，{os.path.getsize(out_path) // 1024} KB", file=sys.stderr)
-
-
 def region_header(name, bbox, options):
     region = {"id": options["id"], "name": name, "bbox": list(bbox)}
     if "kinds" in options:
@@ -538,26 +505,16 @@ def publish(src_dir, dest_dir):
         json.dump(index, f, ensure_ascii=False, indent=1)
 
 
-def bundle(src_dir, out_path):
-    """--bundle：網站上每個地區的檔合成 App 內建的一個檔。"""
-    regions, places, versions = [], [], []
-    for name, bbox, options in REGIONS:
-        path = os.path.join(src_dir, options["id"] + ".json")
-        if not os.path.exists(path):
-            continue
-        data = json.load(open(path, encoding="utf-8"))
-        regions.append(region_header(name, bbox, options))
-        places += data["places"]
-        versions.append(data["version"])
-    seen, unique = set(), []
-    for p in places:
-        k = (p[0], p[1], p[2])
-        if k not in seen:
-            seen.add(k); unique.append(p)
-    # 版本用網站上最新的那個（帶時間）：只寫日期會比網站的小，剛裝好的手機會把同樣的資料全部再下載一次。
-    result = {"version": max(versions, default=date.today().isoformat()), "regions": regions, "places": unique}
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(result, f, ensure_ascii=False, separators=(",", ":"))
+def bundle(src_dir, out_dir):
+    """--bundle：網站上每個地區的檔和索引原封不動複製成 App 內建的資料夾（版本一樣，剛裝好的手機才不會重複下載）。"""
+    os.makedirs(out_dir, exist_ok=True)
+    files = {"index.json"} | {r["file"] for r in json.load(open(os.path.join(src_dir, "index.json"), encoding="utf-8"))["regions"]}
+    for old in set(os.listdir(out_dir)) - files:
+        if old.endswith(".json"):
+            os.remove(os.path.join(out_dir, old))
+    for file in sorted(files):
+        shutil.copyfile(os.path.join(src_dir, file), os.path.join(out_dir, file))
+    print(f"{len(files) - 1} 個地區", file=sys.stderr)
 
 
 if __name__ == "__main__":
@@ -570,4 +527,4 @@ if __name__ == "__main__":
     elif args[:1] == ["--bundle"]:
         bundle(args[1], args[2])
     else:
-        main()
+        sys.exit("用法看檔案最上面")
