@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1352",
+ "version": "2026-12-24T1354",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1346,6 +1346,34 @@
    "count": 105,
    "file": "montserrat.json",
    "bytes": 6347
+  },
+  {
+   "id": "amsterdam",
+   "name": "阿姆斯特丹",
+   "bbox": [
+    52.3,
+    4.75,
+    52.45,
+    5.05
+   ],
+   "version": "2026-12-24T1354",
+   "count": 4798,
+   "file": "amsterdam.json",
+   "bytes": 455517
+  },
+  {
+   "id": "zaanse-schans",
+   "name": "贊斯堡",
+   "bbox": [
+    52.45,
+    4.75,
+    52.5,
+    4.85
+   ],
+   "version": "2026-12-24T1354",
+   "count": 114,
+   "file": "zaanse-schans.json",
+   "bytes": 9886
   },
   {
    "id": "taiwan-food",
