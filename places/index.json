@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1354",
+ "version": "2026-12-24T1356",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1374,6 +1374,20 @@
    "count": 114,
    "file": "zaanse-schans.json",
    "bytes": 9886
+  },
+  {
+   "id": "prague",
+   "name": "布拉格",
+   "bbox": [
+    50.0,
+    14.3,
+    50.15,
+    14.6
+   ],
+   "version": "2026-12-24T1356",
+   "count": 6367,
+   "file": "prague.json",
+   "bytes": 542193
   },
   {
    "id": "taiwan-food",
