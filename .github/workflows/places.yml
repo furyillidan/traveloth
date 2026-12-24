@@ -36,6 +36,9 @@ on:
           - malaysia-singapore
           - vietnam
           - philippines
+          - bali
+          - guam
+          - palau
 
 permissions:
   contents: write

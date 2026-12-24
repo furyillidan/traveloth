@@ -120,7 +120,7 @@ OTHERS = {
     ],
 }
 OTHERS = {k: [(kind, paths, re.compile(words)) for kind, paths, words in v] for k, v in OTHERS.items()}
-OTHERS.update(dict.fromkeys(asia.COUNTRIES, [(kind, paths, re.compile(words, re.I)) for kind, paths, words in asia.OTHERS]))
+OTHERS.update({k: [(kind, paths, re.compile(words, re.I)) for kind, paths, words in [*asia.MORE_OTHERS.get(k, []), *asia.OTHERS]] for k in asia.COUNTRIES})
 NOT_PLACES = re.compile(
     "セブン-?イレブン|ローソン|ファミリーマート|ミニストップ|求人|派遣|物流|喫煙所|写真室|(?<!大)酒店$|セレモニー|斎場|住宅|展示場|전시장|세븐일레븐|GS25|웨딩|모터스|결혼|시험장|연수원|"
     "株式会社|有限会社|合同会社|㈱|\\(株\\)|（株）|事務所|協会|組合|保育|幼稚園|学校|教室|クリニック|病院|医院|歯科|接骨|整体|整骨|美容|ヘア|サロン|ネイル|マンション|駐車|パーキング|不動産|工務店|葬|霊園|墓地|自治会|管理|交番|警察|消防|"
@@ -285,6 +285,11 @@ def clean_phone(phone, country):
     if country in asia.COUNTRIES:
         code = asia.CALLING[country]
         local = digits[len(code):].lstrip("0")
+        if country in ("GU", "PW"):   # 七碼
+            return f"+{code[:1]} {code[1:]}-{local[:3]}-{local[3:]}" if country == "GU" and digits.startswith(code) and len(local) == 7 else \
+                f"+{code} {local[:3]}-{local[3:]}" if digits.startswith(code) and len(local) == 7 else ""
+        if country == "ID":   # 手機 812-xxxx-xxxx、市話 361-xxxxxx
+            return f"+{code} {local[:3]}-{local[3:-4]}-{local[-4:]}" if digits.startswith(code) and 9 <= len(local) <= 12 else ""
         if not digits.startswith(code) or not 8 <= len(local) <= 10:
             return ""
         return f"+{code} {local[:-4]}-{local[-4:]}" if len(local) == 8 else f"+{code} {local[:2]}-{local[2:-4]}-{local[-4:]}"
@@ -323,9 +328,12 @@ def same_things(words, name, country):
     return words + [w for w in dict.fromkeys(extra) if w not in words and w not in name]
 
 
+LESSONS = re.compile(r"(?<=surf) (school|camp|academy|lessons?|training)|(?<=dive) (school|academy|training)", re.I)   # 衝浪學校是給遊客去的
+
+
 def store_words(path, name, confidence, country):
     """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
-    if path[:1] in (["food_and_drink"], ["lodging"], ["education"]) or len(name) > 45 or NOT_STORES.search(name):
+    if path[:1] in (["food_and_drink"], ["lodging"], ["education"]) or len(name) > 45 or NOT_STORES.search(LESSONS.sub("", name)):
         return []
     found = [b.split() for pattern, b in STORES[country] if pattern.search(name)]
     if not found or confidence < more.SURE.get(found[0][0], 0.75):
@@ -399,6 +407,8 @@ def shops(rows, country, cuisines, box):
             continue
         words, first = keywords(name, path, common, country, kind in FOOD)
         if store:
+            if only_store:   # 「Dive Center」的 Center 不是購物中心
+                words = [w for w in words if w not in ("購物中心", "商場", "百貨")]
             words, first = list(dict.fromkeys([w for w in store if w not in name] + words)), store[0]
         if known:
             words = list(dict.fromkeys(known[1].split() + words))
@@ -411,7 +421,7 @@ def shops(rows, country, cuisines, box):
                 name = f"{name}（{hint}）"
         if country in asia.COUNTRIES:
             words += [w for w in asia.KIND_WORDS.get(kind, "").split() if w not in words and w not in name]
-            words += [w for pattern, chinese in asia.AREAS if pattern.search(name) for w in chinese.split() if w not in words]
+            words += [w for pattern, chinese in [*asia.AREAS, *asia.LOCAL_AREAS.get(country, [])] if pattern.search(name) for w in chinese.split() if w not in words]
         # 泰文看不懂，跟韓文一樣後面寫賣什麼。
         if country == "TH" and not re.search("[A-Za-z一-龥]", name):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")

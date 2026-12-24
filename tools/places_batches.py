@@ -3,12 +3,14 @@ import os
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urljoin
 
 BASE = "https://download.geofabrik.de/asia/"
 # Geofabrik 連不上時的備援（法國 OpenStreetMap）。台灣、韓國、泰國、越南那邊沒有檔，只能等補跑；
 # 馬來西亞和新加坡是分開的兩個檔，也不用。
 MIRROR = "https://download.openstreetmap.fr/extracts/asia/"
-MIRROR_NAMES = {"china/hong-kong": "china/hong_kong"}
+MIRROR_NAMES = {"china/hong-kong": "china/hong_kong", "indonesia/nusa-tenggara": "indonesia/bali",
+                "../australia-oceania/american-oceania": "../oceania/guam", "../australia-oceania/palau": "../oceania/palau"}
 NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei"}
 # 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
@@ -33,6 +35,9 @@ BATCHES = {
                                                          "kota-kinabalu", "langkawi"]),
     "vietnam": ("vietnam", ["hanoi", "ho-chi-minh", "da-nang", "nha-trang", "phu-quoc", "da-lat"]),
     "philippines": ("philippines", ["manila", "cebu", "boracay", "bohol"]),
+    "bali": ("indonesia/nusa-tenggara", ["bali"]),
+    "guam": ("../australia-oceania/american-oceania", ["guam"]),   # 大洋洲的檔不在 asia/ 下面，網址由下面整理
+    "palau": ("../australia-oceania/palau", ["palau"]),
 }
 
 
@@ -76,13 +81,13 @@ def choose(schedule="", selection="missing", versions=None, month=None):
 
 
 def mirror(source):
-    return "" if source in NO_MIRROR else f"{MIRROR}{MIRROR_NAMES.get(source, source)}-latest.osm.pbf"
+    return "" if source in NO_MIRROR else urljoin(MIRROR, f"{MIRROR_NAMES.get(source, source)}-latest.osm.pbf")
 
 
 if __name__ == "__main__":
     index = json.loads(Path("places/index.json").read_text(encoding="utf-8"))
     versions = {r["id"]: r.get("version", "") for r in index["regions"]}
     chosen = choose(os.environ.get("SCHEDULE", ""), os.environ.get("SELECTION") or "missing", versions)
-    batches = [{"name": name, "url": f"{BASE}{source}-latest.osm.pbf", "mirror": mirror(source), "regions": " ".join(regions)}
+    batches = [{"name": name, "url": urljoin(BASE, f"{source}-latest.osm.pbf"), "mirror": mirror(source), "regions": " ".join(regions)}
                for name, source, regions in chosen]
     print("batches=" + json.dumps(batches, ensure_ascii=False))
