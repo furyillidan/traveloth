@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T0759",
+ "version": "2026-12-24T0948",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1234,6 +1234,20 @@
    "count": 174,
    "file": "palau.json",
    "bytes": 9975
+  },
+  {
+   "id": "siem-reap",
+   "name": "暹粒",
+   "bbox": [
+    13.08,
+    103.68,
+    13.82,
+    104.58
+   ],
+   "version": "2026-12-24T0948",
+   "count": 1651,
+   "file": "siem-reap.json",
+   "bytes": 113054
   },
   {
    "id": "taiwan-food",
