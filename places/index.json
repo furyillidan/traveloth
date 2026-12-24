@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1155",
+ "version": "2026-12-24T1200",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1304,6 +1304,20 @@
    "count": 17940,
    "file": "london.json",
    "bytes": 1494380
+  },
+  {
+   "id": "rome",
+   "name": "羅馬",
+   "bbox": [
+    41.8,
+    12.4,
+    42.0,
+    12.6
+   ],
+   "version": "2026-12-24T1200",
+   "count": 7342,
+   "file": "rome.json",
+   "bytes": 596087
   },
   {
    "id": "taiwan-food",
