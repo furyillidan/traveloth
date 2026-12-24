@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1519",
+ "version": "2026-12-24T1521",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1584,6 +1584,20 @@
    "count": 2932,
    "file": "silicon-valley.json",
    "bytes": 295132
+  },
+  {
+   "id": "las-vegas",
+   "name": "拉斯維加斯",
+   "bbox": [
+    36.0,
+    -115.35,
+    36.3,
+    -115.05
+   ],
+   "version": "2026-12-24T1521",
+   "count": 1872,
+   "file": "las-vegas.json",
+   "bytes": 165911
   },
   {
    "id": "taiwan-food",
