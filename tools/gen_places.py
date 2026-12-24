@@ -131,6 +131,12 @@ REGIONS = [
     ("巴黎迪士尼", (48.85, 2.75, 48.90, 2.80), {"id": "disneyland-paris", "zh": True, "latin": True}),
     ("倫敦", (51.40, -0.35, 51.60, 0.05), {"id": "london", "zh": True, "latin": True}),
     ("羅馬", (41.80, 12.40, 42.00, 12.60), {"id": "rome", "zh": True, "latin": True}),
+    ("巴塞隆納", (41.30, 2.05, 41.50, 2.25), {"id": "barcelona", "zh": True, "latin": True}),
+    ("蒙塞拉特", (41.55, 1.80, 41.65, 1.90), {"id": "montserrat", "zh": True, "latin": True}),
+    ("阿姆斯特丹", (52.30, 4.75, 52.45, 5.05), {"id": "amsterdam", "zh": True, "latin": True}),
+    ("贊斯堡", (52.45, 4.75, 52.50, 4.85), {"id": "zaanse-schans", "zh": True, "latin": True}),
+    ("布拉格", (50.00, 14.30, 50.15, 14.60), {"id": "prague", "zh": True, "latin": True}),
+    ("維也納", (48.10, 16.25, 48.30, 16.50), {"id": "vienna", "zh": True, "latin": True}),
     # 台灣既有城市以外的餐飲資料，由 gen_taiwan_food.py 從 Geofabrik PBF 產生。
     ("台灣其他餐飲", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-food", "kinds": FOOD_KINDS}),
     ("台灣其他景點住宿", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-sight", "kinds": SIGHT_KINDS}),

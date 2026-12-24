@@ -133,6 +133,7 @@ NOT_PLACES = re.compile(
     "[Cc]ompany|[Cc]orporation|Co\\.|LLC|Inc|[Ss]chool|[Cc]linic|[Ss]alon")
 NOT_FOOD = re.compile("株式会社|有限会社|協会|教室|スクール|キッチンカー製作|厨房|食品工業|卸|주식회사|㈜|학원|협회|본사$|물류|PC방|피씨방|노래방|키즈카페|스터디")
 LOCAL_NOT_FOOD = {k: re.compile(rules.NOT_FOOD, re.I) for rules in (asia, europe) for k in rules.COUNTRIES}
+LOCAL_NOT_FOOD.update({k: re.compile(f"{europe.NOT_FOOD}|{v}", re.I) for k, v in europe.NOT_FOOD_HERE.items()})
 LOCAL_NOT_PLACES = {k: re.compile(rules.NOT_PLACES, re.I) for rules in (asia, europe) for k in rules.COUNTRIES}
 CONFIDENCE = {k: rules.CONFIDENCE for rules in (asia, europe) for k in rules.COUNTRIES}
 FOOD = ("food", "cafe", "bakery", "bar")
@@ -264,7 +265,7 @@ def famous(name, path, country):
         return None
     place = next((place for pattern, place in FAMOUS[country] if pattern.fullmatch(name)), None)
     # 羅浮宮旁邊也有叫 Le Louvre 的餐廳。
-    return None if place and country in europe.COUNTRIES and place[0] == "sight" and path[:1] in (["food_and_drink"], ["services_and_business"], ["shopping"]) else place
+    return None if place and country in europe.COUNTRIES and (path[:1] == ["travel_and_transportation"] or place[0] == "sight" and path[:1] in (["food_and_drink"], ["services_and_business"], ["shopping"])) else place
 
 
 def meters(a, b):
@@ -414,7 +415,7 @@ def shops(rows, country, cuisines, box):
             continue
         if not known and spot(row) in piled:
             continue
-        if not known and kind == "sight" and country in europe.COUNTRIES and re.search(europe.NOT_SIGHTS, name, re.I):
+        if not known and kind == "sight" and country in europe.COUNTRIES and europe.fake_sight(name, country):
             continue
         common = dict(names.get("common") or [])
         if not known and kind in ("sight", "temple") and (is_minor(name, path, common, confidence) or re.search("丁目|児童|어린이|근린|소공원", name)):

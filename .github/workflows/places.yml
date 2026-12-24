@@ -43,6 +43,10 @@ on:
           - paris
           - london
           - rome
+          - barcelona
+          - amsterdam
+          - prague
+          - vienna
 
 permissions:
   contents: write
