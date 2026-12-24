@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1504",
+ "version": "2026-12-24T1506",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1472,6 +1472,48 @@
    "count": 129,
    "file": "phillip-island.json",
    "bytes": 10405
+  },
+  {
+   "id": "brisbane",
+   "name": "布里斯本",
+   "bbox": [
+    -27.6,
+    152.9,
+    -27.35,
+    153.15
+   ],
+   "version": "2026-12-24T1506",
+   "count": 2492,
+   "file": "brisbane.json",
+   "bytes": 203747
+  },
+  {
+   "id": "gold-coast",
+   "name": "黃金海岸",
+   "bbox": [
+    -28.2,
+    153.25,
+    -27.85,
+    153.55
+   ],
+   "version": "2026-12-24T1506",
+   "count": 1193,
+   "file": "gold-coast.json",
+   "bytes": 88649
+  },
+  {
+   "id": "cairns",
+   "name": "凱恩斯",
+   "bbox": [
+    -17.0,
+    145.65,
+    -16.8,
+    145.8
+   ],
+   "version": "2026-12-24T1506",
+   "count": 316,
+   "file": "cairns.json",
+   "bytes": 22728
   },
   {
    "id": "taiwan-food",
