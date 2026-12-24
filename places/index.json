@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T0043",
+ "version": "2026-12-24T0759",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1192,6 +1192,48 @@
    "count": 644,
    "file": "bohol.json",
    "bytes": 41454
+  },
+  {
+   "id": "bali",
+   "name": "峇里島",
+   "bbox": [
+    -8.86,
+    114.95,
+    -8.05,
+    115.72
+   ],
+   "version": "2026-12-24T0757",
+   "count": 10635,
+   "file": "bali.json",
+   "bytes": 719105
+  },
+  {
+   "id": "guam",
+   "name": "關島",
+   "bbox": [
+    13.22,
+    144.61,
+    13.67,
+    144.97
+   ],
+   "version": "2026-12-24T0759",
+   "count": 296,
+   "file": "guam.json",
+   "bytes": 20864
+  },
+  {
+   "id": "palau",
+   "name": "帛琉",
+   "bbox": [
+    6.87,
+    134.12,
+    7.75,
+    134.68
+   ],
+   "version": "2026-12-24T0757",
+   "count": 174,
+   "file": "palau.json",
+   "bytes": 9975
   },
   {
    "id": "taiwan-food",
