@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1502",
+ "version": "2026-12-24T1504",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1430,6 +1430,48 @@
    "count": 318,
    "file": "blue-mountains.json",
    "bytes": 23531
+  },
+  {
+   "id": "melbourne",
+   "name": "墨爾本",
+   "bbox": [
+    -37.95,
+    144.85,
+    -37.7,
+    145.1
+   ],
+   "version": "2026-12-24T1504",
+   "count": 5907,
+   "file": "melbourne.json",
+   "bytes": 485074
+  },
+  {
+   "id": "twelve-apostles",
+   "name": "大洋路十二門徒",
+   "bbox": [
+    -38.7,
+    143.05,
+    -38.6,
+    143.15
+   ],
+   "version": "2026-12-24T1504",
+   "count": 14,
+   "file": "twelve-apostles.json",
+   "bytes": 950
+  },
+  {
+   "id": "phillip-island",
+   "name": "菲利普島",
+   "bbox": [
+    -38.55,
+    145.1,
+    -38.4,
+    145.4
+   ],
+   "version": "2026-12-24T1504",
+   "count": 129,
+   "file": "phillip-island.json",
+   "bytes": 10405
   },
   {
    "id": "taiwan-food",
