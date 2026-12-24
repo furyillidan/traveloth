@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       wiki:
-        description: 維基百科要抓哪些：空白＝不抓，new＝還沒有介紹的地區，1/3、2/3、3/3＝分三次全部重抓，或地區 id（paris,rome）
+        description: 維基百科要抓哪些：空白＝不抓，new＝還沒有介紹的地區，1/3、2/3、3/3＝分三次全部重抓，或地區 id（paris,rome）；前面加 +（+paris、+all）＝只補缺的
         type: string
         default: ""
 

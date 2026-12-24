@@ -37,6 +37,8 @@ TRIPS = [
 ]
 # 台灣常用、維基資料沒寫的叫法（App 用名字比對）。
 MORE_NAMES = {
+    "Q12512": ["聖彼得大教堂", "Basilica di San Pietro"], "Q1334899": ["波蓋利亞市場", "波格利亞市場", "Mercat de la Boqueria"], "Q505518": ["海洋世界", "Sea World Gold Coast"],
+    "Q126488453": ["蒙塞拉特修道院", "蒙特塞拉特修道院"], "Q641873": ["龍柏無尾熊保育區", "龍柏無尾熊保護區"], "Q729370": ["Pražský orloj"],
     "Q780905": ["鳥取砂丘"], "Q333875": ["二見夫婦岩", "二見興玉神社"], "Q19826408": ["三佛寺", "三德山三佛寺", "三徳山三佛寺"], "Q4026928": ["日本平夢テラス", "日本平夢露台"],
     "Q1068311": ["恰圖恰週末市集", "恰圖恰假日市集", "恰圖恰", "洽圖洽", "札都甲", "Chatuchak Market", "Jatujak Market", "ตลาดนัดจตุจักร"], "Q873769": ["大皇宮", "曼谷大王宮", "大王宮", "The Grand Palace"],
     "Q12498977": ["神鷹廣場", "GWK", "GWK文化公園", "Garuda Wisnu Kencana"], "Q2037360": ["象洞", "象窟", "Goa Gajah"], "Q43876": ["巴杜爾火山", "巴圖爾火山", "京打馬尼火山", "Mount Batur", "Gunung Batur"], "Q158470": ["阿貢火山", "Mount Agung", "Gunung Agung"], "Q263422": ["水母湖", "Jellyfish Lake"],
@@ -172,6 +174,10 @@ def kinds(part):
                   "OPTIONAL{?k rdfs:label ?l FILTER(LANG(?l)='en')} OPTIONAL{?i wdt:P576|wdt:P582 ?end} }")
 
 
+GONE = re.compile(r"destroyed|demolished|proposed|battle|siege|event|\bcity\b|country", re.I)
+LANDMARK = re.compile(r"\barch\b|fountain|observatory", re.I)
+
+
 def sort(item):
     """sight 列在搜尋、info 只給介紹、空的不收。"""
     kinds = item["kinds"]
@@ -181,6 +187,11 @@ def sort(item):
     if sights and not denied:
         return "sight"
     if len(sights) >= len(denied) > 0:
+        return "info"
+    # 帝國大廈、金門大橋、凱旋門：種類標了十幾種（辦公大樓、公司…），但三十種語言都有條目，一定是名勝。
+    if item["count"] >= 30 and any(SIGHT.search(k) or WEAK.search(k) or LANDMARK.search(k) for k in kinds) and not any(GONE.search(k) for k in kinds):
+        return "info"
+    if not denied and any(LANDMARK.search(k) for k in kinds):
         return "info"
     if item["count"] >= 12 and any(FAMED.search(k) for k in kinds):
         return "info"
@@ -260,10 +271,11 @@ def chunks(values, size):
     return [values[i:i + size] for i in range(0, len(values), size)]
 
 
-def items(plain, clean, minimum, parts):
-    """回傳跟 gen_info.taiwan 一樣的項目（多了 en）。"""
+def items(plain, clean, minimum, parts, have=()):
+    """回傳跟 gen_info.taiwan 一樣的項目（多了 en）；have 是已經有的編號，不再抓。"""
     with ThreadPoolExecutor(4) as pool:
         found = {key: value for rows in pool.map(scan, parts) for key, value in rows}
+        found = {k: v for k, v in found.items() if k not in have}
         for value in found.values():
             value.update(kinds=[], ended=False)
         for rows in pool.map(kinds, chunks(sorted(found), 500)):
@@ -277,6 +289,8 @@ def items(plain, clean, minimum, parts):
         for key in list(found):
             found[key]["group"] = sort(found[key])
             if not found[key]["group"]:
+                if found[key]["count"] >= 40:   # 漏掉有名的地方時，看這裡就知道是哪個種類擋住的
+                    print("不收：", key, found[key]["title"], found[key]["count"], "已結束" * found[key]["ended"], found[key]["kinds"])
                 del found[key]
         print("像景點的", len(found), "筆", flush=True)
         known, texts = remembered()

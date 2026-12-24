@@ -164,16 +164,20 @@ def finish(items):
 def stored(folder):
     """info/ 裡現有的維基百科項目（別名都在 n 裡）。"""
     rows = [i for path in sorted(pathlib.Path(folder).glob("*_*.json")) for i in json.loads(path.read_text()) if i["s"] == "wiki"]
-    return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in i["n"]], "id": i["w"]} for i in rows]
+    return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in [*i["n"], *gen_wiki.MORE_NAMES.get(i["w"], [])]], "id": i["w"]} for i in rows]
 
 
 def refreshed(old, scope):
     """只重抓一部分：那幾塊用新的，其他沿用現有的。"""
-    parts = gen_wiki.choose(scope, [i["p"] for i in old])
+    add = scope.startswith("+")   # +paris,rome、+all：只補缺的，已經有的不動也不重抓（改了收錄規則時用）
+    parts = gen_wiki.choose(scope.lstrip("+"), [i["p"] for i in old])
     print("這次抓", len(parts), "塊", flush=True)
     if not parts:
         return old
-    new = gen_wiki.items(plain, clean, MIN_TEXT, parts)
+    new = gen_wiki.items(plain, clean, MIN_TEXT, parts, {i["id"] for i in old} if add else ())
+    if add:
+        print("補了", len(new), "筆：", [i["n"][0] for i in new][:300])
+        return old + new
     ids, before = {i["id"] for i in new}, sum(any(gen_wiki.inside(i["p"], b) for b in parts) for i in old)
     if len(new) < before * 0.6:
         sys.exit(f"這幾塊只抓到 {len(new)} 筆，比舊的 {before} 筆少太多，不換")
