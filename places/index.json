@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T0948",
+ "version": "2026-12-24T1153",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1248,6 +1248,48 @@
    "count": 1651,
    "file": "siem-reap.json",
    "bytes": 113054
+  },
+  {
+   "id": "paris",
+   "name": "巴黎",
+   "bbox": [
+    48.8,
+    2.2,
+    48.95,
+    2.45
+   ],
+   "version": "2026-12-24T1153",
+   "count": 24175,
+   "file": "paris.json",
+   "bytes": 2051387
+  },
+  {
+   "id": "versailles",
+   "name": "凡爾賽",
+   "bbox": [
+    48.75,
+    2.1,
+    48.85,
+    2.15
+   ],
+   "version": "2026-12-24T1153",
+   "count": 447,
+   "file": "versailles.json",
+   "bytes": 42786
+  },
+  {
+   "id": "disneyland-paris",
+   "name": "巴黎迪士尼",
+   "bbox": [
+    48.85,
+    2.75,
+    48.9,
+    2.8
+   ],
+   "version": "2026-12-24T1153",
+   "count": 190,
+   "file": "disneyland-paris.json",
+   "bytes": 13118
   },
   {
    "id": "taiwan-food",
