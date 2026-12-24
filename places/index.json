@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1153",
+ "version": "2026-12-24T1155",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1290,6 +1290,20 @@
    "count": 190,
    "file": "disneyland-paris.json",
    "bytes": 13118
+  },
+  {
+   "id": "london",
+   "name": "倫敦",
+   "bbox": [
+    51.4,
+    -0.35,
+    51.6,
+    0.05
+   ],
+   "version": "2026-12-24T1155",
+   "count": 17940,
+   "file": "london.json",
+   "bytes": 1494380
   },
   {
    "id": "taiwan-food",
