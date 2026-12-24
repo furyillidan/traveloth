@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1200",
+ "version": "2026-12-24T1352",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1318,6 +1318,34 @@
    "count": 7342,
    "file": "rome.json",
    "bytes": 596087
+  },
+  {
+   "id": "barcelona",
+   "name": "巴塞隆納",
+   "bbox": [
+    41.3,
+    2.05,
+    41.5,
+    2.25
+   ],
+   "version": "2026-12-24T1352",
+   "count": 8638,
+   "file": "barcelona.json",
+   "bytes": 681642
+  },
+  {
+   "id": "montserrat",
+   "name": "蒙塞拉特",
+   "bbox": [
+    41.55,
+    1.8,
+    41.65,
+    1.9
+   ],
+   "version": "2026-12-24T1352",
+   "count": 105,
+   "file": "montserrat.json",
+   "bytes": 6347
   },
   {
    "id": "taiwan-food",
