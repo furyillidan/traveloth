@@ -1,4 +1,4 @@
-"""香港、澳門、泰國、越南、新加坡、馬來西亞、菲律賓、印尼（峇里島）、關島、帛琉的店家規則（shops_abroad.py 會併進去）。
+"""香港、澳門、泰國、越南、新加坡、馬來西亞、菲律賓、印尼（峇里島）、關島、帛琉、柬埔寨（暹粒）的店家規則（shops_abroad.py 會併進去）。
 
 這幾國的來源類別很亂（車行標成商場、火葬場標成公園），所以只收吃的、住宿、市場夜市、整棟的商場、藥妝伴手禮；
 景點、寺廟主要靠 info/（gen_wiki.py，App 搜尋時一起列），這裡只補 FAMOUS 和很確定的寺廟。
@@ -6,7 +6,7 @@
 """
 import re
 
-COUNTRIES = ("HK", "MO", "TH", "VN", "SG", "MY", "PH", "ID", "GU", "PW")
+COUNTRIES = ("HK", "MO", "TH", "VN", "SG", "MY", "PH", "ID", "GU", "PW", "KH")
 
 # 英文、中文店名，每一國都用。英文要整個字才算（I 不分大小寫）。
 FOOD = [
@@ -57,9 +57,14 @@ INDONESIAN = [("babi guling", "烤乳豬 烤豬飯"), ("babi", "豬肉"), ("bebe
               ("beach ?club|day ?club", "海灘俱樂部 酒吧"), ("smoothie bowl|a[cç]a[ií]|poke", "果昔碗 健康餐"), ("warung|waroeng|rumah makan|kedai|lesehan|depot|angkringan|dapoer|dapur|resto", "印尼菜 小吃"), ("muslim|halal", "清真"), ("babi|bali(nese)?\\b", "峇里島菜")]
 INDONESIAN_PLACES = [("oleh ?-?oleh", "伴手禮 名產 紀念品"), ("pasar malam", "夜市"), ("pasar seni|art market", "藝術市場 傳統市場 伴手禮"), ("pasar", "市場 傳統市場"), ("^krisna", "Krisna 伴手禮 紀念品"), ("pura\\b", "寺廟 廟"), ("penginapan|losmen|pondok|wisma|homestay|guest ?house", "民宿 住宿"), ("villas?\\b", "Villa 別墅 住宿"), ("bungalows?", "小屋 度假村 住宿"), ("glamping|camping", "露營 豪華露營"), ("\\bmal\\b", "購物中心 商場")]
 CHAMORRO = [("chamorro|chamoru|kelaguen|red rice|meskla|fiesta", "查莫洛料理 關島料理"), ("\\bribs?\\b", "烤肋排"), ("shrimp", "蝦 大蒜蝦"), ("taco|burrito|mexican", "墨西哥菜"), ("poke", "生魚丼"), ("loco moco|hawaiian", "夏威夷菜"), ("ihop|denny'?s|eggs ?'?n", "早餐 早午餐 鬆餅"), ("diner|american", "美式"), ("mai ?thai|thai", "泰式"), ("teppan", "鐵板燒"), ("bento", "便當"), ("winchell|donut", "甜甜圈"), ("hard rock", "Hard Rock 美式")]
+KHMER = [("នំបញ្ចុក|khmer noodle", "柬式米線 米線"), ("គុយទាវ|kuy ?teav|kuyteav", "粿條 金邊粿條 河粉"), ("មីហឹរ", "辣麵 韓式辣麵"), ("មី(?!ង)", "麵"), ("ស៊ុប", "火鍋 湯鍋"), ("មាន់ដុត", "烤雞"), ("មាន់", "雞肉"), ("សាច់អាំង|អាំង|bbq", "烤肉 燒烤"), ("បបរ", "粥"), ("បាយ", "飯"),
+         ("ឡុកឡាក់|lok ?lak", "柬式炒牛肉 牛肉"), ("អាម៉ុក|\\bamok", "阿莫克 椰漿蒸魚"), ("គោ", "牛肉"), ("ត្រី", "魚 海鮮"), ("បង្គា", "蝦 海鮮"), ("គ្រឿងសមុទ្រ", "海鮮"), ("ក្ដាម|ក្តាម", "螃蟹 海鮮"), ("ឆា", "熱炒"), ("ភីហ្សា", "披薩 比薩"), ("កាហ្វេ|កាហ្វែ", "咖啡 咖啡廳"), ("តែគុជ|តែទឹកដោះគោ", "珍珠奶茶 手搖"),
+         ("បង្អែម", "甜點 甜湯"), ("នំប៉័ង|នំបុ័ង|នំបុ័ង", "麵包 法國麵包"), ("នំ(?!បញ្ចុក)", "糕點 甜點"), ("ការ៉េម", "冰淇淋"), ("ម្លប់ចេក|អាហារ|ភោជ|ម្ហូប|ផ្ទះបាយ|khmer|cambodia", "柬埔寨菜 高棉菜"), ("\\bhalal|muslim", "清真"), ("crocodile", "鱷魚肉"), ("apsara|dinner show", "晚餐秀 仙女舞 表演")]
+KHMER_PLACES = [("ផ្សាររាត្រី", "夜市"), ("ផ្សារទំនើប", "超市 購物中心"), ("ផ្សារ|\\bph?sar\\b", "市場 傳統市場"), ("វត្ត|ប្រាសាទ|prasat", "寺廟"), ("សណ្ឋាគារ", "飯店 旅館 住宿"), ("ផ្ទះសំណាក់", "民宿 住宿"), ("រីសត", "度假村 住宿"), ("អនុស្សាវរីយ៍", "伴手禮 紀念品"), ("villas?\\b", "Villa 別墅 住宿"), ("ម៉ាស្សា", "按摩")]
 PALAUAN = [("bento", "便當"), ("carp", "海鮮 中式"), ("\\btaj\\b", "印度 咖哩"), ("\\bbem ?ermii", "漢堡"), ("elilai", "景觀餐廳 海鮮"), ("drop ?off", "海鮮 酒吧"), ("rock island", "披薩 美式"), ("brew", "啤酒"), ("mog mog", "海鮮")]
 WORDS = {
     "ID": [*INDONESIAN, *FOOD, None, *INDONESIAN_PLACES, *PLACES], "GU": [*CHAMORRO, *FOOD, None, *PLACES], "PW": [*PALAUAN, *FOOD, None, *PLACES],
+    "KH": [*KHMER, *FOOD, None, *KHMER_PLACES, *PLACES],
     "HK": [*FOOD, None, *PLACES], "MO": [*FOOD, None, *PLACES], "SG": [*MALAY, *FOOD, None, *PLACES], "MY": [*MALAY, *FOOD, None, *PLACES], "PH": [*FILIPINO, *FOOD, None, *PLACES],
     "TH": [*THAI, *FOOD, None, *THAI_PLACES, *PLACES],
     # 越南文的詞要整個字才算（「cá」不是「các」）。
@@ -89,6 +94,9 @@ MORE_OTHERS = {
            ("gift", {"shopping"}, r"^abc stores?|souvenir|^k-?mart$|^ross( dress.*)?$|^pay-?less super|^cost-?u-?less|don don donki"),
            ("market", {"market", "shopping", "arts_and_entertainment"}, r"night market|farmers.? market|^chamorro village$")],
     "PW": [("mall", {"department_store", "shopping_mall", "shopping"}, r"^(wctc.*|surangel.*super.*)$"), ("gift", {"shopping"}, r"souvenir|gift shop|^surangel|^wctc|storyboard")],
+    "KH": [("gift", {"market", "shopping", "food_and_beverage_store"}, r"super ?market|^triangle market"),
+           ("market", {"market", "shopping", "food_and_beverage_store"}, r"^(?!.*(supermarket|mini|ទំនើប|apsara|triangle|asia market|guest)).*(?:night market|farmers.? market|^ph?sar |^ផ្សារ(?!.*សាខា))"),
+           ("gift", {"shopping", "arts_and_entertainment", "cultural_and_historic", "lifestyle_services"}, r"souvenir|អនុស្សាវរីយ៍|artisans|^senteurs|silk (?!spa|screen)|pepper|^sombai|handicraft|villagers.? craft|gift house")],
 }
 NOT_HOTEL = re.compile(r"lounge|\bspa\b|spa$|餐廳|滑雪|restaurant|poolside|\bbar\b|afternoon tea|shenzhen", re.I)   # 飯店裡的餐廳、酒廊
 # 名字看不出種類（「Hyatt Regency」）也要搜得到。
@@ -141,19 +149,82 @@ FAMOUS = {
            ("Inarajan (Natural )?Pools?", "sight", "伊納拉漢天然池", 13.2718, 144.7481), ("Bear Rock", "sight", "熊岩", 13.2669, 144.7422), ("Tarza Water ?Park( Guam)?", "sight", "水上樂園 親子", 13.5159, 144.8095), ("Cocos Island( Resort)?", "sight", "可可島 椰子島", 13.2398, 144.6569), ("Fort Santa Agueda|Fort Apugan", "sight", "聖阿格達堡 觀景台", 13.4735, 144.7476), ("Merizo Bell Tower", "sight", "梅里索鐘樓", 13.2658, 144.6681), ("Asan (Beach( Park)?|Bay Overlook)|War in the Pacific.*", "sight", "太平洋戰爭國家歷史公園 阿桑海灘", 13.4735, 144.7146), ("Pagat Cave", "sight", "帕加特洞穴 健行", 13.4909, 144.8779),
            ("Tarzan (Falls|Pools?)", "sight", "泰山瀑布 健行", 13.3961, 144.7205), ("Valley of the Latte.*", "sight", "拉堤谷 叢林遊河", 13.3390, 144.7620), ("Matapang Beach( Park)?", "sight", "馬塔潘海灘", 13.5072, 144.7995), ("Fafai Beach|Faifai Beach", "sight", "法伊法伊海灘 私房海灘", 13.5290, 144.8033), ("Cetti Bay( Overlook)?", "sight", "塞提灣觀景台", 13.3257, 144.6662),
            ("Chamorro Village( Wednesday Night Market)?", "market", "查莫洛文化村 夜市 週三夜市", 13.4776, 144.7522), ("Micronesia Mall", "mall", "密克羅尼西亞購物中心", 13.5204, 144.8179), ("Guam Premier Outlets?|GPO", "mall", "GPO 關島名牌折扣購物中心 Outlet", 13.4895, 144.7820), ("K-?mart", "mall", "Kmart 大賣場 超市 伴手禮", 13.5001, 144.8000)],
+    "KH": [("Angkor Wat( Temple)?", "temple", "吳哥窟 小吳哥 日出", 13.4125, 103.8666),
+           ("Angkor Thom( Temple)?", "temple", "大吳哥 吳哥城 通王城", 13.4412, 103.8589),
+           ("Bayon( Temple)?|Prasat Bayon", "temple", "巴戎寺 巴揚寺 高棉的微笑 四面佛", 13.4413, 103.859),
+           ("Ta Prohm( Temple)?", "temple", "塔普倫寺 塔普隆寺 古墓奇兵 樹根", 13.4348, 103.8894),
+           ("Angkor Thom South Gate|South Gate( of)? Angkor Thom", "sight", "大吳哥南門 南城門", 13.4276, 103.8595),
+           ("Victory Gate|Angkor Thom Victory Gate", "sight", "勝利門", 13.4461, 103.8731),
+           ("Baphuon( Temple)?", "temple", "巴芳寺 巴本宮", 13.4438, 103.8562),
+           ("Phimeanakas( Temple)?", "temple", "空中宮殿 天宮", 13.4457, 103.8562),
+           ("(The )?Terrace of (the )?Elephants?|Elephants? Terrace", "sight", "鬥象台 戰象平台", 13.4458, 103.8588),
+           ("(The )?Terrace of the Leper King|Leper King Terrace", "sight", "癲王台 痲瘋王平台", 13.4477, 103.8589),
+           ("Phnom Bakheng( Temple)?", "temple", "巴肯山 夕陽 日落", 13.4238, 103.8562),
+           ("Baksei Chamkrong( Temple)?", "temple", "巴色占空寺", 13.4252, 103.8583),
+           ("Preah Khan( Temple)?", "temple", "聖劍寺 寶劍寺", 13.4619, 103.8716),
+           ("Neak (Pean|Poan|Poun)( Temple)?", "temple", "龍蟠水池 涅槃宮", 13.4632, 103.8948),
+           ("Ta Som( Temple)?", "temple", "塔遜寺 塔松寺", 13.4646, 103.9132),
+           ("(East|Eastern) Mebon( Temple)?", "temple", "東梅蓬寺 東美蓬", 13.4466, 103.9202),
+           ("Pre Rup( Temple)?", "temple", "變身塔 比粒寺 夕陽", 13.435, 103.9206),
+           ("Srah Srang", "sight", "皇家浴池 日出", 13.4309, 103.9069),
+           ("Banteay Kdei( Temple)?", "temple", "班蒂喀黛寺 僧侶城堡", 13.43, 103.8986),
+           ("Ta Keo( Temple)?", "temple", "茶膠寺 塔高寺", 13.4447, 103.8826),
+           ("Thommanon( Temple)?", "temple", "托瑪儂神廟", 13.4473, 103.8776),
+           ("(Prasat )?Chau Say Tevoda( Temple)?", "temple", "周薩神廟", 13.4454, 103.8776),
+           ("(Prasat )?Kravan( Temple)?", "temple", "荳蔻寺 豆蔻寺", 13.4197, 103.8999),
+           ("Banteay Samr[eé]( Temple)?", "temple", "班蒂色瑪寺 班提色瑪", 13.4421, 103.9591),
+           ("(Prasat )?Banteay (Srei|Srey)( Temple)?", "temple", "女皇宮 女王宮", 13.5989, 103.9631),
+           ("Kbal Spean", "sight", "高布斯濱 水底浮雕 千陽河", 13.6863, 104.0155),
+           ("Phnom Kulen( (National Park|Mountain))?|Kulen Mountain", "sight", "荔枝山 庫倫山 臥佛 千陽河", 13.5641, 104.1106),
+           ("(Phnom )?Kulen Waterfalls?", "sight", "荔枝山瀑布 瀑布", 13.5674, 104.1057),
+           ("(Prasat )?Beng Mealea( Temple)?", "temple", "崩密列 天空之城", 13.4756, 104.2293),
+           ("Koh Ker( Temple( Complex)?)?|Prasat Thom", "temple", "貢開 高蓋 金字塔", 13.7836, 104.5391),
+           ("(Prasat )?Bakong( Temple)?", "temple", "巴公寺 羅洛士遺址 羅洛斯", 13.3359, 103.9741),
+           ("Preah Koh?( Temple)?", "temple", "神牛寺 羅洛士遺址", 13.3443, 103.9712),
+           ("Lolei( Temple)?", "temple", "羅萊寺 洛雷寺 羅洛士遺址", 13.3526, 103.9744),
+           ("Phnom Krom( Temple)?", "temple", "豬山 格羅姆山 夕陽 洞里薩湖", 13.286, 103.8122),
+           ("(West|Western) Baray", "sight", "西池 西大人工湖", 13.4343, 103.7969),
+           ("Chong Kh?neas( Floating Village)?", "sight", "洞里薩湖 水上村莊 浮村 空尼村", 13.2251, 103.8254),
+           ("K[ao]mpong Phluk( Floating Village)?", "sight", "空邦魯 高腳屋村 水上村莊 洞里薩湖 紅樹林", 13.2112, 103.9739),
+           ("K[ao]mpong Khleang( Floating Village)?", "sight", "空邦克良 高腳屋村 水上村莊 洞里薩湖", 13.1064, 104.1263),
+           ("Angkor National Museum", "sight", "吳哥國家博物館 博物館", 13.3664, 103.8595),
+           ("(Cambodia )?Landmine Museum.*", "sight", "地雷博物館 博物館", 13.5396, 103.9458),
+           ("War Museum( Cambodia)?", "sight", "戰爭博物館 博物館", 13.3874, 103.8312),
+           ("MGC Asian Traditional Textiles Museum", "sight", "亞洲傳統紡織博物館 博物館", 13.3755, 103.8801),
+           ("Angkor Panorama Museum", "sight", "吳哥全景博物館 博物館", 13.3767, 103.8799),
+           ("APOPO.*", "sight", "掃雷鼠 巨鼠 親子", 13.3851, 103.8609),
+           ("Banteay Sre[iy] Butterfly Cent(re|er)", "sight", "蝴蝶園 親子", 13.5087, 103.941),
+           ("Angkor Botanical Garden", "sight", "吳哥植物園 植物園", 13.3848, 103.8623),
+           ("Artisans (d.?)?Angkor Silk Farm|Angkor Silk Farm", "sight", "絲綢農場 養蠶", 13.4372, 103.7452),
+           ("Wat Bo( Pagoda| Temple)?", "temple", "波寺", 13.3564, 103.8625),
+           ("Wat Preah Prom Rath( Pagoda| Temple)?", "temple", "普蘭羅寺 市區寺廟", 13.3549, 103.8568),
+           ("Wat Damnak( Pagoda)?", "temple", "當納寺", 13.3512, 103.8562),
+           ("Pub Street( Siem Reap)?", "sight", "酒吧街 老外街", 13.3548, 103.8548),
+           ("(Siem Reap )?Old Market|Ph?sar Chas", "market", "老市場 舊市場 伴手禮", 13.3539, 103.8552),
+           ("Ph?sar Leu( Thom Thmei)?( Market)?", "market", "羅市場 當地市場", 13.3597, 103.8746),
+           ("Angkor (Wat )?Night Market", "market", "吳哥夜市 夜市", 13.3558, 103.8521),
+           ("(Siem Reap )?Art Cent(er|re) Night Market", "market", "藝術中心夜市 夜市 河邊夜市", 13.3524, 103.8549),
+           ("Made in Cambodia Market.*", "market", "柬埔寨製造市集 文創市集 伴手禮", 13.36, 103.8569),
+           ("(The )?Heritage Walk", "mall", "傳承步道購物中心", 13.3624, 103.8572),
+           ("Lucky Mall", "mall", "幸運購物中心 超市 伴手禮", 13.362, 103.8556),
+           ("Phare,? (The )?(Cambodian )?Circus.*|Phare", "sight", "法爾馬戲團 馬戲團 表演", 13.3539, 103.8392),
+           ("(The )?Smile of Angkor.*", "sight", "吳哥的微笑 表演 晚餐秀", 13.3808, 103.8821),
+           ("Apsara Theatre", "sight", "仙女舞 阿普莎拉舞 晚餐秀 表演", 13.3538, 103.8593),
+           ("Angkor (Wat )?(Ticket (Booth|Office|Cent(er|re))|Enterprise)", "sight", "吳哥窟售票處 門票 買票", 13.3768, 103.8799)],
     "PW": [("Jellyfish Lake(, Palau)?|Ongeim'?l Tketau", "sight", "水母湖 無毒水母", 7.1611, 134.3785), ("Milky Way", "sight", "牛奶湖 火山泥", 7.2650, 134.4374), ("Rock Islands?( Southern Lagoon)?", "sight", "洛克群島 世界遺產", 7.2495, 134.4081), ("German Channel", "sight", "德國水道 鬼蝠魟 潛水", 7.1276, 134.2857), ("Blue Hole", "sight", "藍洞 潛水", 7.1430, 134.2251), ("Ngardmau Waterfalls?", "sight", "雅德貿瀑布 瀑布", 7.5912, 134.5934),
            ("Belau National Museum", "sight", "帛琉國家博物館", 7.3366, 134.4763), ("Etpison Museum", "sight", "艾比森博物館", 7.3453, 134.4832), ("Palau (International Coral Reef Center|Aquarium)", "sight", "帛琉水族館 珊瑚礁中心", 7.3385, 134.4664), ("(Koror-Babeldaob|Japan-?Palau Friendship|KB) Bridge", "sight", "日帛友誼橋 KB橋", 7.3629, 134.5061), ("Long Island Park", "sight", "長島公園 浮潛", 7.3395, 134.4612), ("(Palau )?(National )?Capitol( Building( Complex)?)?", "sight", "帛琉國會大廈 小白宮", 7.5006, 134.6240),
            ("Airai Bai", "sight", "艾萊男人會館 傳統會館", 7.3611, 134.5603), ("Peleliu Shrine", "temple", "貝里琉神社", 7.0109, 134.2357), ("Clear Lake", "sight", "清水湖", 7.1538, 134.3591), ("Natural Arch", "sight", "天然拱門 拱門島", 7.2596, 134.3865), ("Ngemelis Wall|Big Drop-?off", "sight", "大斷層 潛水 浮潛", 7.1136, 134.2410), ("Chandelier Cave", "sight", "鐘乳石洞 潛水", 7.3407, 134.4507), ("Long Beach", "sight", "長沙灘 沙洲", 7.1359, 134.3146),
            ("Ngerchelong Stone Monoliths|Badrulchau( Stone Monoliths)?", "sight", "巨石群 石柱群", 7.7099, 134.6319), ("WCTC( Shopping Cent(er|re))?", "mall", "WCTC 購物中心 超市 伴手禮", 7.3425, 134.4780), ("Surangel'?s?( and Sons| & Sons)?( Supercenter)?.*", "mall", "Surangel 超市 伴手禮", 7.3418, 134.4784)],
 }
 
-CALLING = {"HK": "852", "MO": "853", "TH": "66", "VN": "84", "SG": "65", "MY": "60", "PH": "63", "ID": "62", "GU": "1671", "PW": "680"}
+CALLING = {"HK": "852", "MO": "853", "TH": "66", "VN": "84", "SG": "65", "MY": "60", "PH": "63", "ID": "62", "GU": "1671", "PW": "680", "KH": "855"}
 # 只在那一國比對的地名（曼谷也有叫 Bali 的店）。
 LOCAL_AREAS = {
     "ID": [(r"\bkuta\b", "庫塔"), (r"seminyak", "水明漾 塞米亞克"), (r"canggu|berawa|pererenan", "倉古 長谷"), (r"\bubud\b", "烏布"), (r"uluwatu|pecatu", "烏魯瓦圖"), (r"jimbaran", "金巴蘭"), (r"nusa dua", "努沙杜瓦"), (r"\bsanur\b", "沙努爾"), (r"legian", "雷吉安"), (r"penida", "佩尼達島 珀尼達島"), (r"lembongan", "藍夢島"),
            (r"denpasar", "登巴薩 丹帕沙"), (r"kintamani", "京打馬尼 金塔馬尼"), (r"lovina", "羅威那"), (r"\bamed\b", "艾湄灣 阿湄"), (r"bedugul", "貝都古"), (r"\bbali\b", "峇里島 巴里島")],
     "GU": [(r"tumon", "杜夢灣"), (r"tamuning", "塔穆寧"), (r"hag[aå]t[nñ]a|\bagana\b", "阿加尼亞"), (r"\bguam\b", "關島")],
     "PW": [(r"koror", "科羅"), (r"peleliu", "貝里琉島"), (r"\bpalau\b", "帛琉")],
+    "KH": [(r"siem ?reap|សៀមរាប", "暹粒"), (r"\bangkor\b|អង្គរ", "吳哥"), (r"wat bo\b", "瓦波路"), (r"pub street", "酒吧街"), (r"cambodia", "柬埔寨")],
 }
 LOCAL_AREAS = {k: [(re.compile(a, re.I), b) for a, b in v] for k, v in LOCAL_AREAS.items()}
 AREAS = [("สยาม|Siam", "暹羅"), ("สุขุมวิท|Sukhumvit", "蘇坤蔚"), ("สีลม|Silom", "是隆"), ("อโศก|Asoke", "阿索克"), ("ทองหล่อ|Thong ?lo", "通羅"), ("เอกมัย|Ekkamai", "伊卡邁"), ("เยาวราช|Yaowarat", "唐人街 耀華力"), ("ประตูน้ำ|Pratunam", "水門"), ("นิมมาน|Nimman", "尼曼"), ("เชียงใหม่|Chiang ?Mai", "清邁"),

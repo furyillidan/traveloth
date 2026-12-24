@@ -237,7 +237,7 @@ FAMOUS.update(asia.FAMOUS)
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項"}
 SOURCES = {k: [v[0] for v in places] for k, places in FAMOUS.items()}
-FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
+FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*| ?[-–]? ?[\u1780-\u17ff].*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
 # 店名裡的地名：打「弘大 咖啡」「心齋橋」也找得到（日文漢字由 KANJI 換）。
 AREAS = [("홍대", "弘大"), ("명동", "明洞"), ("강남", "江南"), ("이태원", "梨泰院"), ("성수", "聖水"), ("동대문", "東大門"), ("남대문", "南大門"), ("인사동", "仁寺洞"), ("신촌", "新村"), ("이대", "梨大"), ("연남", "延南洞"), ("익선동", "益善洞"), ("북촌", "北村"),
          ("서촌", "西村"), ("삼청", "三清洞"), ("압구정", "狎鷗亭"), ("가로수길", "林蔭道 新沙洞"), ("신사", "新沙"), ("잠실", "蠶室"), ("종로", "鐘路"), ("을지로", "乙支路"), ("여의도", "汝矣島"), ("건대", "建大"), ("해운대", "海雲台"), ("광안리", "廣安里"), ("서면", "西面"), ("남포", "南浦洞"),
@@ -290,6 +290,8 @@ def clean_phone(phone, country):
                 f"+{code} {local[:3]}-{local[3:]}" if digits.startswith(code) and len(local) == 7 else ""
         if country == "ID":   # 手機 812-xxxx-xxxx、市話 361-xxxxxx
             return f"+{code} {local[:3]}-{local[3:-4]}-{local[-4:]}" if digits.startswith(code) and 9 <= len(local) <= 12 else ""
+        if country == "KH":   # 12-345-678、12-345-6789
+            return f"+{code} {local[:2]}-{local[2:5]}-{local[5:]}" if digits.startswith(code) and 8 <= len(local) <= 9 else ""
         if not digits.startswith(code) or not 8 <= len(local) <= 10:
             return ""
         return f"+{code} {local[:-4]}-{local[-4:]}" if len(local) == 8 else f"+{code} {local[:2]}-{local[2:-4]}-{local[-4:]}"
@@ -380,6 +382,9 @@ def is_minor(name, path, common, confidence):
 def shops(rows, country, cuisines, box):
     """整理好的店 [店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 關鍵字]；一格太多家時挑可靠的。"""
     found, stores, seen, nearest = [], [], collections.defaultdict(list), {}
+    # 柬埔寨很多店查不到地址，來源就全部放在市中心或巴戎寺同一點：位置是錯的，不收。
+    spot = lambda row: (round(row["bbox"]["ymin"], 4), round(row["bbox"]["xmin"], 4))
+    piled = {p for p, n in collections.Counter(map(spot, rows)).items() if n >= 20} if country == "KH" else ()
     for row in sorted(rows, key=lambda r: -(r["confidence"] or 0)):
         confidence = row["confidence"] or 0
         address = (row["addresses"] or [{}])[0] or {}
@@ -394,6 +399,8 @@ def shops(rows, country, cuisines, box):
         only_store = bool(store) and not kind
         kind = kind or (store and "gift")
         if not kind or (confidence < MIN_CONFIDENCE and not known):
+            continue
+        if not known and spot(row) in piled:
             continue
         common = dict(names.get("common") or [])
         if not known and kind in ("sight", "temple") and (is_minor(name, path, common, confidence) or re.search("丁目|児童|어린이|근린|소공원", name)):
@@ -422,8 +429,8 @@ def shops(rows, country, cuisines, box):
         if country in asia.COUNTRIES:
             words += [w for w in asia.KIND_WORDS.get(kind, "").split() if w not in words and w not in name]
             words += [w for pattern, chinese in [*asia.AREAS, *asia.LOCAL_AREAS.get(country, [])] if pattern.search(name) for w in chinese.split() if w not in words]
-        # 泰文看不懂，跟韓文一樣後面寫賣什麼。
-        if country == "TH" and not re.search("[A-Za-z一-龥]", name):
+        # 泰文、柬埔寨文看不懂，跟韓文一樣後面寫賣什麼。
+        if country in ("TH", "KH") and not re.search("[A-Za-z一-龥]", name):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"

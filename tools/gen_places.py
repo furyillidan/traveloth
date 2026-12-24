@@ -26,6 +26,7 @@ from datetime import date, datetime, timezone
 #   kinds：只抓這幾種（沒寫＝城市用的全部種類，CITY_KINDS）；step：一格幾度（地點稀疏的大範圍用大格子）；
 #   zh：名字沒有繁中時改用 name:zh 轉繁體、再沒有用英文名（韓國、泰國的名字是韓文、泰文，看不懂；日本的漢字看得懂，留原名）；
 #       吃的只有韓文名字就不收。
+#   latin：跟 zh 一起用，店名本來就是英文的也留著；每一種都要看得懂才收（柬埔寨）。
 FOOD_KINDS = ["food", "kidfood", "cafe", "bakery", "market"]
 CAMP_KINDS = ["camp", "fuel", "supermarket", "outdoor", "shower", "onsen"]
 # 台灣四個城市以外的景點和住宿（吃的在 taiwan-food）。
@@ -122,6 +123,8 @@ REGIONS = [
     ("峇里島", (-8.86, 114.95, -8.05, 115.72), {"id": "bali"}),
     ("關島", (13.22, 144.61, 13.67, 144.97), {"id": "guam"}),
     ("帛琉", (6.87, 134.12, 7.75, 134.68), {"id": "palau"}),
+    # 吳哥窟；含空邦魯、崩密列、貢開。
+    ("暹粒", (13.08, 103.68, 13.82, 104.58), {"id": "siem-reap", "zh": True, "latin": True}),
     # 台灣既有城市以外的餐飲資料，由 gen_taiwan_food.py 從 Geofabrik PBF 產生。
     ("台灣其他餐飲", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-food", "kinds": FOOD_KINDS}),
     ("台灣其他景點住宿", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-sight", "kinds": SIGHT_KINDS}),
@@ -265,9 +268,10 @@ def pick_name(tags, zh=False):
     return tags.get("name", "").strip() or None
 
 
-def has_readable_name(tags):
+def has_readable_name(tags, latin=False):
     """有中文或英文名字（韓國的店只有韓文名字的話看不懂，吃的就不收）。"""
-    return any(tags.get(k) for k in ("name:zh-Hant", "name:zh-TW", "name:zh", "name:en"))
+    return any(tags.get(k) for k in ("name:zh-Hant", "name:zh-TW", "name:zh", "name:en")) \
+        or bool(latin and re.search("[A-Za-z]{2}|[一-龥]", tags.get("name", "")))
 
 
 def address(tags):
@@ -397,7 +401,7 @@ def fetch(bbox, options):
             # 📘 連鎖店（有品牌標記的）不收吃的：排進旅程很無趣（星巴克、すき家、八方雲集）。
             if kind in EATS and (tags.get("brand") or tags.get("brand:wikidata")):
                 continue
-            if options.get("zh") and kind in EATS and not has_readable_name(tags):
+            if options.get("zh") and (kind in EATS or options.get("latin")) and not has_readable_name(tags, options.get("latin")):
                 continue
             found[f"{el['type'][0]}{el['id']}"] = [name, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
             found[f"{el['type'][0]}{el['id']}"] += extras(kind, tags)

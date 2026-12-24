@@ -87,7 +87,7 @@ def main():
                 continue
             if kind in EATS and (tags.get("brand") or tags.get("brand:wikidata")):
                 continue
-            if options.get("zh") and kind in EATS and not has_readable_name(tags):
+            if options.get("zh") and (kind in EATS or options.get("latin")) and not has_readable_name(tags, options.get("latin")):
                 continue
             row = [name, round(lat, 5), round(lon, 5), kind, score(tags), address(tags)]
             row += extras(kind, tags)

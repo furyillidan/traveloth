@@ -35,6 +35,7 @@ BATCHES = {
                                                          "kota-kinabalu", "langkawi"]),
     "vietnam": ("vietnam", ["hanoi", "ho-chi-minh", "da-nang", "nha-trang", "phu-quoc", "da-lat"]),
     "philippines": ("philippines", ["manila", "cebu", "boracay", "bohol"]),
+    "cambodia": ("cambodia", ["siem-reap"]),
     "bali": ("indonesia/nusa-tenggara", ["bali"]),
     "guam": ("../australia-oceania/american-oceania", ["guam"]),   # 大洋洲的檔不在 asia/ 下面，網址由下面整理
     "palau": ("../australia-oceania/palau", ["palau"]),
