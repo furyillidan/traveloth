@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1356",
+ "version": "2026-12-24T1357",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1388,6 +1388,20 @@
    "count": 6367,
    "file": "prague.json",
    "bytes": 542193
+  },
+  {
+   "id": "vienna",
+   "name": "維也納",
+   "bbox": [
+    48.1,
+    16.25,
+    48.3,
+    16.5
+   ],
+   "version": "2026-12-24T1357",
+   "count": 7341,
+   "file": "vienna.json",
+   "bytes": 697555
   },
   {
    "id": "taiwan-food",
