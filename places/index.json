@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1515",
+ "version": "2026-12-24T1519",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1556,6 +1556,34 @@
    "count": 1023,
    "file": "anaheim.json",
    "bytes": 84636
+  },
+  {
+   "id": "san-francisco",
+   "name": "舊金山",
+   "bbox": [
+    37.6,
+    -122.55,
+    37.85,
+    -122.35
+   ],
+   "version": "2026-12-24T1519",
+   "count": 4486,
+   "file": "san-francisco.json",
+   "bytes": 437224
+  },
+  {
+   "id": "silicon-valley",
+   "name": "矽谷",
+   "bbox": [
+    37.25,
+    -122.2,
+    37.45,
+    -121.85
+   ],
+   "version": "2026-12-24T1519",
+   "count": 2932,
+   "file": "silicon-valley.json",
+   "bytes": 295132
   },
   {
    "id": "taiwan-food",
