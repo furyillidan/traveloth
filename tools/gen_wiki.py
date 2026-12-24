@@ -37,6 +37,7 @@ TRIPS = [
 ]
 # 台灣常用、維基資料沒寫的叫法（App 用名字比對）。
 MORE_NAMES = {
+    "Q780905": ["鳥取砂丘"], "Q333875": ["二見夫婦岩", "二見興玉神社"], "Q19826408": ["三佛寺", "三德山三佛寺", "三徳山三佛寺"], "Q4026928": ["日本平夢テラス", "日本平夢露台"],
     "Q1068311": ["恰圖恰週末市集", "恰圖恰假日市集", "恰圖恰", "洽圖洽", "札都甲", "Chatuchak Market", "Jatujak Market", "ตลาดนัดจตุจักร"], "Q873769": ["大皇宮", "曼谷大王宮", "大王宮", "The Grand Palace"],
     "Q496543": ["白廟", "龍坤藝術廟", "靈光寺", "White Temple", "วัดร่องขุ่น"], "Q69134": ["南山塔", "首爾塔", "N서울타워", "N Seoul Tower", "Namsan Tower", "南山首爾塔"], "Q3232879": ["檳城市場", "濱城市場", "Ben Thanh Market", "Chợ Bến Thành"], "Q822518": ["極樂寺", "Kek Lok Si Temple"], "Q772211": ["馬尼拉王城區", "王城"],
 }
@@ -45,7 +46,8 @@ SIGHT = re.compile(r"temple|\bwat\b|shrine|jing[uū]\b|shikinai|\bchurch|cathedr
                    r"|\bfort|palace|garden|\bparks?\b|\bzoo|aquarium|historic|monument|memorial|statue|archaeological|kofun|\bruins|beach|\bcape\b"
                    r"|waterfall|\blake\b|\bpond\b|hot spring|onsen|lighthouse|\bmarkets?\b|marketplace|observation|ferris|scenic|tourist attraction|city gate|mausoleum"
                    r"|\btomb\b|\bcave|gorge|canyon|ski resort|cultural (heritage|cent|property)|arts cent|national treasure|nature reserve|protected area"
-                   r"|recreation area|geopark|walled village|world heritage|aerial tramway|science cent|architectural landmark", re.I)
+                   r"|recreation area|geopark|walled village|world heritage|aerial tramway|science cent|architectural landmark"
+                   r"|\bdunes?\b|structure of worship|rock formation|sea stack|\biwa\b|rolling country|^dō$", re.I)   # 鳥取沙丘、夫婦岩、日本平、投入堂
 WEAK = re.compile(r"mountain|volcano|\bhill\b|summit|\bisland\b|islet|\bbay\b|peninsula|valley|wetland|\briver\b|\bstreet\b|\bavenue\b|promenade|trail"
                   r"|shopping|department store|skyscraper|\btower\b|square|plaza|bridge|\bdam\b|reservoir|theat|concert hall|stadium|arena|ballpark"
                   r"|\bhouse\b|mansion|\bbuilding|\bpier\b|\bhotel\b|resort|ryokan|library|geological|plateau|marsh|canal|venue|attraction|paifang", re.I)
