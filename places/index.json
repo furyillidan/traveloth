@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1506",
+ "version": "2026-12-24T1511",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1514,6 +1514,20 @@
    "count": 316,
    "file": "cairns.json",
    "bytes": 22728
+  },
+  {
+   "id": "new-york",
+   "name": "紐約",
+   "bbox": [
+    40.55,
+    -74.05,
+    40.9,
+    -73.75
+   ],
+   "version": "2026-12-24T1511",
+   "count": 15112,
+   "file": "new-york.json",
+   "bytes": 1426190
   },
   {
    "id": "taiwan-food",
