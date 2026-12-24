@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1525",
+ "version": "2026-12-24T1529",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1626,6 +1626,20 @@
    "count": 1642,
    "file": "oahu.json",
    "bytes": 148361
+  },
+  {
+   "id": "seattle",
+   "name": "西雅圖",
+   "bbox": [
+    47.5,
+    -122.45,
+    47.7,
+    -122.25
+   ],
+   "version": "2026-12-24T1529",
+   "count": 2670,
+   "file": "seattle.json",
+   "bytes": 320175
   },
   {
    "id": "taiwan-food",
