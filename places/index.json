@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1521",
+ "version": "2026-12-24T1524",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1598,6 +1598,20 @@
    "count": 1872,
    "file": "las-vegas.json",
    "bytes": 165911
+  },
+  {
+   "id": "grand-canyon",
+   "name": "大峽谷",
+   "bbox": [
+    36.0,
+    -112.2,
+    36.1,
+    -111.95
+   ],
+   "version": "2026-12-24T1524",
+   "count": 45,
+   "file": "grand-canyon.json",
+   "bytes": 2933
   },
   {
    "id": "taiwan-food",
