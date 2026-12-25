@@ -1,6 +1,6 @@
 [
 ["Madina Halal Chinese Restaurant",40.75,-73.89874,"food","+1 718-606-8842","64-02 35th Ave, Woodside","chinese","中式 中國菜 清真 中餐 中華料理"],
-["Shake Shack",40.75,-73.88396,"food","+1 347-795-4329","82-11 37th Ave, New York","burger","SHAKE SHACK 漢堡 奶昔"],
+["Shake Shack",40.75,-73.88396,"food","+1 347-795-4329","82-11 37th Ave, New York","burger","SHAKE SHACK 漢堡 奶昔 ShakeShack 搖搖漢堡"],
 ["Wonder Jackson Heights",40.75,-73.88396,"food","+1 855-818-5755","82-11 37th Ave, Jackson Heights","",""],
 ["La Hueca Manabita",40.75,-73.88071,"food","+1 347-527-1431","85-30 37th Ave, Queens","","拉丁美洲菜"],
 ["La Nueva Bakery",40.75001,-73.88041,"bakery","+1 718-507-2339","86-10 37th Ave, New York","bakery","麵包 法國麵包"],
@@ -841,7 +841,7 @@
 ["Minute Suites",40.77395,-73.87234,"hotel","+1 718-554-9570","Bowery Bay Shops, 1 Central Terminal Dr, Flushing","","飯店 旅館 住宿"],
 ["Green Leaf's & Bananas",40.77396,-73.87192,"food","+1 718-554-9550","LaGuardia Airport, Terminal B, New York","","沙拉 輕食 健康餐"],
 ["Il Viaggio",40.77402,-73.86942,"food","","Terminal B, New York","italian","義式 義大利麵 義大利菜 義大利料理"],
-["Shake Shack",40.77407,-73.86948,"food","+1 800-937-5449","LaGuardia Rd, East Elmhurst","burger","SHAKE SHACK 漢堡 奶昔"],
+["Shake Shack",40.77407,-73.86948,"food","+1 800-937-5449","LaGuardia Rd, East Elmhurst","burger","SHAKE SHACK 漢堡 奶昔 ShakeShack 搖搖漢堡"],
 ["Irving Farm Coffee Roasters",40.77407,-73.86921,"cafe","+1 212-206-0707","LaGuardia Rd, East Elmhurst","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Air Canada Maple Leaf Lounge",40.77416,-73.86939,"bar","+1 833-435-3376","New York","",""],
 ["Talde Noodle Bar",40.77429,-73.87196,"food","+1 718-554-9550","LaGuardia Airport, Terminal B, Queens","","麵 亞洲料理"],
