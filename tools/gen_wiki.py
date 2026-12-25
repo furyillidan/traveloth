@@ -174,6 +174,15 @@ def kinds(part):
                   "OPTIONAL{?k rdfs:label ?l FILTER(LANG(?l)='en')} OPTIONAL{?i wdt:P576|wdt:P582 ?end} }")
 
 
+def counts(ids):
+    """編號 → 維基百科有幾種語言的條目，當作有不有名。"""
+    found = {}
+    for part in chunks(sorted(ids), 500):
+        for row in sparql("SELECT ?i ?c WHERE { VALUES ?i {" + " ".join("wd:" + i for i in part) + "} ?i wikibase:sitelinks ?c }"):
+            found[row["i"]["value"].rsplit("/", 1)[1]] = int(row["c"]["value"])
+    return found
+
+
 GONE = re.compile(r"destroyed|demolished|proposed|battle|siege|event|\bcity\b|country", re.I)
 # 種類只標「住宅」「郊區」「監獄」但一定要有的：美泉宮、米拉之家、邦代海灘、巴黎古監獄、三個巴黎墓園、羅浮宮金字塔、阿庇亞古道、紐約證交所。
 ALWAYS = {"Q131330", "Q207870", "Q673418", "Q138101", "Q311", "Q272208", "Q746647", "Q13397", "Q189417", "Q13677"}
@@ -335,5 +344,5 @@ def items(plain, clean, minimum, parts, have=()):
         others = [re.sub(r"\s*[（(].*?[)）]$", "", n) for n in [*value["title"].values(), *label.values(), *value.get("aliases", []), *MORE_NAMES.get(key, [])]]
         result.append({"n": [name], "names": list(dict.fromkeys(p for p in map(plain, [name, *others, *(without_marks(o) for o in others if re.match(r"[A-Za-zÀ-ỹ]", o))]) if len(p) >= 2)), "p": value["p"],
                        "r": 2500 if any(BIG.search(k) for k in value["kinds"]) else 600, "t": text, "s": "wiki",
-                       "k": "sight" if value["group"] == "sight" and chinese else "", "a": "", "city": "", "id": key})
+                       "k": "sight" if value["group"] == "sight" and chinese else "", "a": "", "city": "", "id": key, "c": value["count"]})
     return result

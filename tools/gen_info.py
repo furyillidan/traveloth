@@ -22,6 +22,7 @@
     k  種類（sight…，跟 shops/ 的種類一樣）；有寫的搜尋分頁才會列出來
     a  地址
     w  維基資料的編號（App 不讀，方便查是哪一條）
+    c  維基百科大約有幾種語言介紹它，當作有不有名（App 不讀；決定要不要列進搜尋）
 - 來源：台灣景點先用觀光署的（tad，政府資料開放授權條款第 1 版），其他地方、英文、觀光署沒有的用維基百科（wiki，CC BY-SA 4.0，見 gen_wiki.py）。
 - 介紹一定要連出處一起顯示。不要跟 places/（ODbL）、shops/（CDLA）混成同一個檔。
 """
@@ -244,7 +245,7 @@ def finish(items):
         kinds = kind_words(item) if item["k"] else []
         if kinds:
             entry["n"].append(KIND_MARK + KIND_MARK.join(kinds))
-        entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a") if item[k])
+        entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a", "c") if item.get(k))
         if "id" in item:
             entry["w"] = item["id"]
         result.append(entry)
@@ -327,7 +328,14 @@ def main(folder, *options):
         archive = io.BytesIO(urllib.request.urlopen(request, timeout=120).read())
     official = taiwan(archive)
     scope = next((o.partition("=")[2] or "all" for o in options if o.startswith("--wiki")), None)
-    wiki = wikipedia(official, refreshed(stored(folder), scope) if scope else stored(folder))
+    found = refreshed(stored(folder), scope) if scope else stored(folder)
+    unknown = [i for i in found if not i.get("c")]
+    if unknown:
+        known = gen_wiki.counts({i["id"] for i in unknown})
+        print("補知名度", len(known), "/", len(unknown), flush=True)
+        for item in unknown:
+            item["c"] = known.get(item["id"], 0)
+    wiki = wikipedia(official, found)
     if len(wiki) < 10_000:
         sys.exit(f"維基百科只有 {len(wiki)} 筆，不換")
     write(folder, finish(official) + finish(wiki))
