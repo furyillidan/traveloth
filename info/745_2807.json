@@ -1,5 +1,5 @@
 [
-{"n":["須賀川牡丹園","sukagawapeonygarden"],"p":[37.27333,140.38944],"r":600,"t":{"en":"Sukagawa Peony Garden is a nationally designated Place of Scenic Beauty in the city of Sukagawa, Fukushima Prefecture, Japan."},"s":"wiki","k":"sight","w":"Q24871474"},
-{"n":["須賀川一里塚","sukagawaichirizuka"],"p":[37.27444,140.36333],"r":600,"t":{"en":"The Sukagawa Ichirizuka is a historic Japanese distance marker akin to a milestone, comprising a pair of earthen mounds located in what is now part of the city of Sukagawa, Fukushima Prefecture in the Tōhoku region of Japan. It was designated a National Historic Site of Japan in 1936."},"s":"wiki","k":"sight","w":"Q60764982"},
-{"n":["須賀川城","sukagawacastle"],"p":[37.28736,140.37753],"r":2500,"t":{"zh-Hant":"須賀川城福島縣須賀川市存在的平山城。釈迦堂川的氾濫平原下方視差約20公尺的台地上。現在的本丸跡仍存有二階堂神社。"},"s":"wiki","w":"Q11664794"}
+{"n":["須賀川牡丹園","sukagawapeonygarden"],"p":[37.27333,140.38944],"r":600,"t":{"en":"Sukagawa Peony Garden is a nationally designated Place of Scenic Beauty in the city of Sukagawa, Fukushima Prefecture, Japan."},"s":"wiki","k":"sight","c":3,"w":"Q24871474"},
+{"n":["須賀川一里塚","sukagawaichirizuka"],"p":[37.27444,140.36333],"r":600,"t":{"en":"The Sukagawa Ichirizuka is a historic Japanese distance marker akin to a milestone, comprising a pair of earthen mounds located in what is now part of the city of Sukagawa, Fukushima Prefecture in the Tōhoku region of Japan. It was designated a National Historic Site of Japan in 1936."},"s":"wiki","k":"sight","c":3,"w":"Q60764982"},
+{"n":["須賀川城","sukagawacastle"],"p":[37.28736,140.37753],"r":2500,"t":{"zh-Hant":"須賀川城福島縣須賀川市存在的平山城。釈迦堂川的氾濫平原下方視差約20公尺的台地上。現在的本丸跡仍存有二階堂神社。"},"s":"wiki","c":2,"w":"Q11664794"}
 ]

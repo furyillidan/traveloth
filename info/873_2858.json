@@ -1,9 +1,9 @@
 [
-{"n":["白雲岳","mounthakuun","hakuundake"],"p":[43.66111,142.90583],"r":2500,"t":{"en":"Mount Hakuun is a lava dome located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6921028"},
-{"n":["小泉岳","mountkoizumi"],"p":[43.66722,142.92111],"r":2500,"t":{"en":"Mount Koizumi is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6921695"},
-{"n":["五色岳","mountgoshiki"],"p":[43.67139,142.91278],"r":2500,"t":{"en":"Mount Goshiki is a mountain located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6920944"},
-{"n":["赤岳","mountaka"],"p":[43.67444,142.92667],"r":2500,"t":{"en":"Mount Aka is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q8527518"},
-{"n":["烏帽子岳","mounteboshi","eboshidake"],"p":[43.68056,142.92194],"r":2500,"t":{"en":"Mount Eboshi is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains in central Hokkaido, Japan."},"s":"wiki","w":"Q6920534"},
-{"n":["桂月岳","mountkeigetsu"],"p":[43.69806,142.91056],"r":2500,"t":{"en":"Mount Keigetsu is located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan.\nIt sits within Daisetsuzan National Park and overlooks the town of Sounkyo."},"s":"wiki","w":"Q6921616"},
-{"n":["黒岳","mountkuro","kurodake"],"p":[43.69841,142.91994],"r":2500,"t":{"en":"Mount Kuro is a lava dome located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6921733"}
+{"n":["白雲岳","mounthakuun","hakuundake"],"p":[43.66111,142.90583],"r":2500,"t":{"en":"Mount Hakuun is a lava dome located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","c":9,"w":"Q6921028"},
+{"n":["小泉岳","mountkoizumi"],"p":[43.66722,142.92111],"r":2500,"t":{"en":"Mount Koizumi is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","c":7,"w":"Q6921695"},
+{"n":["五色岳","mountgoshiki"],"p":[43.67139,142.91278],"r":2500,"t":{"en":"Mount Goshiki is a mountain located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","c":6,"w":"Q6920944"},
+{"n":["赤岳","mountaka"],"p":[43.67444,142.92667],"r":2500,"t":{"en":"Mount Aka is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","c":7,"w":"Q8527518"},
+{"n":["烏帽子岳","mounteboshi","eboshidake"],"p":[43.68056,142.92194],"r":2500,"t":{"en":"Mount Eboshi is a stratovolcano located in the Daisetsuzan Volcanic Group of the Ishikari Mountains in central Hokkaido, Japan."},"s":"wiki","c":6,"w":"Q6920534"},
+{"n":["桂月岳","mountkeigetsu"],"p":[43.69806,142.91056],"r":2500,"t":{"en":"Mount Keigetsu is located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan.\nIt sits within Daisetsuzan National Park and overlooks the town of Sounkyo."},"s":"wiki","c":5,"w":"Q6921616"},
+{"n":["黒岳","mountkuro","kurodake"],"p":[43.69841,142.91994],"r":2500,"t":{"en":"Mount Kuro is a lava dome located in the Daisetsuzan Volcanic Group of the Ishikari Mountains, Hokkaidō, Japan."},"s":"wiki","c":8,"w":"Q6921733"}
 ]

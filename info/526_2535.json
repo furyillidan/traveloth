@@ -1,4 +1,4 @@
 [
-{"n":["久米島博物館","kumejimamuseum","久米島自然文化センター"],"p":[26.34164,126.76378],"r":600,"t":{"en":"Kumejima Museum, formerly the Kumejima Centre for Nature and Culture, opened in 2000 in Kumejima, Okinawa Prefecture, Japan. It displays exhibits relating to the natural and cultural history of Kume Island."},"s":"wiki","k":"sight","w":"Q28154171"},
-{"n":["伊敷索城","chinahacastle","ishikinawacastle"],"p":[26.34233,126.76076],"r":600,"t":{"en":"Chinaha Castle, also known as Ishikinawa Castle, is a Ryukyuan gusuku in Kumejima, Okinawa, on Kume Island. It was built on a cliff to control the Shirase River."},"s":"wiki","k":"sight","w":"Q19460970"}
+{"n":["久米島博物館","kumejimamuseum","久米島自然文化センター"],"p":[26.34164,126.76378],"r":600,"t":{"en":"Kumejima Museum, formerly the Kumejima Centre for Nature and Culture, opened in 2000 in Kumejima, Okinawa Prefecture, Japan. It displays exhibits relating to the natural and cultural history of Kume Island."},"s":"wiki","k":"sight","c":2,"w":"Q28154171"},
+{"n":["伊敷索城","chinahacastle","ishikinawacastle"],"p":[26.34233,126.76076],"r":600,"t":{"en":"Chinaha Castle, also known as Ishikinawa Castle, is a Ryukyuan gusuku in Kumejima, Okinawa, on Kume Island. It was built on a cliff to control the Shirase River."},"s":"wiki","k":"sight","c":1,"w":"Q19460970"}
 ]

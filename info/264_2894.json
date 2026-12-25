@@ -1,6 +1,6 @@
 [
-{"n":["Fofos","fofos","fotosislet","fofosisland","fofosislet"],"p":[13.24372,144.70847],"r":600,"t":{"en":"Fofos is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","w":"Q5464034"},
-{"n":["As-Gadao","asgadao","asgadaoislet","asgadaoisland"],"p":[13.24443,144.70623],"r":600,"t":{"en":"As-Gadao is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","w":"Q4802832"},
-{"n":["Liyog River","liyogriver"],"p":[13.24583,144.705],"r":2500,"t":{"en":"The Liyog River is a river in the United States territory of Guam."},"s":"wiki","w":"Q6660014"},
-{"n":["Agrigan","agrigan","agriganislet","agriganisland"],"p":[13.24762,144.71703],"r":600,"t":{"en":"Agrigan is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","w":"Q16744162"}
+{"n":["Fofos","fofos","fotosislet","fofosisland","fofosislet"],"p":[13.24372,144.70847],"r":600,"t":{"en":"Fofos is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","c":4,"w":"Q5464034"},
+{"n":["As-Gadao","asgadao","asgadaoislet","asgadaoisland"],"p":[13.24443,144.70623],"r":600,"t":{"en":"As-Gadao is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","c":5,"w":"Q4802832"},
+{"n":["Liyog River","liyogriver"],"p":[13.24583,144.705],"r":2500,"t":{"en":"The Liyog River is a river in the United States territory of Guam."},"s":"wiki","c":4,"w":"Q6660014"},
+{"n":["Agrigan","agrigan","agriganislet","agriganisland"],"p":[13.24762,144.71703],"r":600,"t":{"en":"Agrigan is a small island off the southern coast of the island of Guam. It is connected to the mainland by the Merizo Barrier Reef."},"s":"wiki","c":5,"w":"Q16744162"}
 ]

@@ -1,4 +1,4 @@
 [
-{"n":["牧田川","makitariver"],"p":[35.25636,136.61576],"r":2500,"t":{"en":"The Makita River is a river in Japan which empties into the Ibi River in Gifu Prefecture. It which ultimately flows into the Kiso River."},"s":"wiki","w":"Q11570482"},
-{"n":["杭瀬川","kuiseriver","杭瀨川"],"p":[35.29064,136.61224],"r":2500,"t":{"en":"The Kuise River is a river in Japan which has its source on Mount Ikeda in Gifu Prefecture. It drains into the Makita River, which ultimately flows into the Kiso River."},"s":"wiki","w":"Q6442282"}
+{"n":["牧田川","makitariver"],"p":[35.25636,136.61576],"r":2500,"t":{"en":"The Makita River is a river in Japan which empties into the Ibi River in Gifu Prefecture. It which ultimately flows into the Kiso River."},"s":"wiki","c":5,"w":"Q11570482"},
+{"n":["杭瀬川","kuiseriver","杭瀨川"],"p":[35.29064,136.61224],"r":2500,"t":{"en":"The Kuise River is a river in Japan which has its source on Mount Ikeda in Gifu Prefecture. It drains into the Makita River, which ultimately flows into the Kiso River."},"s":"wiki","c":5,"w":"Q6442282"}
 ]

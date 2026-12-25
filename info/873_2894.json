@@ -1,4 +1,4 @@
 [
-{"n":["標津岳","mountshibetsu","shibetsudake"],"p":[43.66811,144.70467],"r":2500,"t":{"en":"Mount Shibetsu is a volcano located on the Shiretoko Peninsula in Hokkaido, northeastern Japan. It has an elevation of 1061 meters."},"s":"wiki","w":"Q8536966"},
-{"n":["Mount Samakke Nupuri","mountsamakkenupuri","サマッケヌプリ山","samakkenupuriyama"],"p":[43.68372,144.73118],"r":2500,"t":{"en":"Mount Samakke Nupuri is a volcano located on the Shiretoko Peninsula in Hokkaido, northeastern Japan."},"s":"wiki","w":"Q6923439"}
+{"n":["標津岳","mountshibetsu","shibetsudake"],"p":[43.66811,144.70467],"r":2500,"t":{"en":"Mount Shibetsu is a volcano located on the Shiretoko Peninsula in Hokkaido, northeastern Japan. It has an elevation of 1061 meters."},"s":"wiki","c":7,"w":"Q8536966"},
+{"n":["Mount Samakke Nupuri","mountsamakkenupuri","サマッケヌプリ山","samakkenupuriyama"],"p":[43.68372,144.73118],"r":2500,"t":{"en":"Mount Samakke Nupuri is a volcano located on the Shiretoko Peninsula in Hokkaido, northeastern Japan."},"s":"wiki","c":6,"w":"Q6923439"}
 ]

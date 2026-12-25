@@ -1,6 +1,6 @@
 [
-{"n":["龍泉寺","ryūsenjitemple","松洞山大行院","竜泉寺","ryusenjitemple","｜寺廟｜佛寺"],"p":[35.22324,136.98454],"r":600,"t":{"zh-Hant":"龍泉寺，是位於日本愛知縣名古屋市守山區竜泉寺的天台宗寺院。山號為「松洞山大行院」，另外也記為「竜泉寺」。是鎮守名古屋城的尾張四觀音之一；屬於尾張三十三觀音靈場第二十五號禮所。祭祀的本尊為馬頭觀音。"},"s":"wiki","k":"sight","w":"Q11679274"},
-{"n":["強巴林寺","强巴林寺","強巴林","chambalintemple","chambalin","｜寺廟｜佛寺"],"p":[35.22578,136.99256],"r":600,"t":{"zh-Hant":"強巴林是位於日本名古屋仿照大昭寺興建的藏傳佛教寺廟，亦是全日本唯一的藏傳佛教寺廟。現任大僧正為強巴曲珍（森下永敏），住持為羅藏頓珠（森下瑞堂）。"},"s":"wiki","k":"sight","w":"Q26828299"},
-{"n":["泰岳寺","taigakujitemple","寶雲山泰岳禪寺","taigakuji","｜寺廟｜佛寺"],"p":[35.23053,136.98394],"r":600,"t":{"zh-Hant":"泰岳寺是愛知縣春日井市城上町臨濟宗妙心寺派的寺廟。山號為寶雲山。"},"s":"wiki","k":"sight","w":"Q11555708"},
-{"n":["上条城","jōjōcastle","上條城","조조성","jojocastle"],"p":[35.23944,136.98444],"r":2500,"t":{"en":"Jōjō Castle was a hirashiro located in Kasugai, Aichi Prefecture, Japan. It was built in 1218 by Osaka Kouzen. Currently only ruins are left."},"s":"wiki","k":"sight","w":"Q532489"}
+{"n":["龍泉寺","ryūsenjitemple","松洞山大行院","竜泉寺","ryusenjitemple","｜寺廟｜佛寺"],"p":[35.22324,136.98454],"r":600,"t":{"zh-Hant":"龍泉寺，是位於日本愛知縣名古屋市守山區竜泉寺的天台宗寺院。山號為「松洞山大行院」，另外也記為「竜泉寺」。是鎮守名古屋城的尾張四觀音之一；屬於尾張三十三觀音靈場第二十五號禮所。祭祀的本尊為馬頭觀音。"},"s":"wiki","k":"sight","c":3,"w":"Q11679274"},
+{"n":["強巴林寺","强巴林寺","強巴林","chambalintemple","chambalin","｜寺廟｜佛寺"],"p":[35.22578,136.99256],"r":600,"t":{"zh-Hant":"強巴林是位於日本名古屋仿照大昭寺興建的藏傳佛教寺廟，亦是全日本唯一的藏傳佛教寺廟。現任大僧正為強巴曲珍（森下永敏），住持為羅藏頓珠（森下瑞堂）。"},"s":"wiki","k":"sight","c":3,"w":"Q26828299"},
+{"n":["泰岳寺","taigakujitemple","寶雲山泰岳禪寺","taigakuji","｜寺廟｜佛寺"],"p":[35.23053,136.98394],"r":600,"t":{"zh-Hant":"泰岳寺是愛知縣春日井市城上町臨濟宗妙心寺派的寺廟。山號為寶雲山。"},"s":"wiki","k":"sight","c":2,"w":"Q11555708"},
+{"n":["上条城","jōjōcastle","上條城","조조성","jojocastle"],"p":[35.23944,136.98444],"r":2500,"t":{"en":"Jōjō Castle was a hirashiro located in Kasugai, Aichi Prefecture, Japan. It was built in 1218 by Osaka Kouzen. Currently only ruins are left."},"s":"wiki","k":"sight","c":7,"w":"Q532489"}
 ]

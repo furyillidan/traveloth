@@ -1,7 +1,7 @@
 [
-{"n":["Fintasa River","fintasariver"],"p":[13.3,144.71333],"r":2500,"t":{"en":"The Fintasa River is a river in the United States territory of Guam."},"s":"wiki","w":"Q5450983"},
-{"n":["Talofofo Falls","talofofofalls"],"p":[13.3237,144.737],"r":600,"t":{"en":"The Talofofo Falls are a scenic series of cascades on the Ugum River on the island of Guam. They are located in the southeast of the island, inland from Talofofo Bay. It is also where Shōichi Yokoi, one of the last 3 Japanese holdouts of World War 2, was discovered in Yokoi's Cave."},"s":"wiki","w":"Q7680272"},
-{"n":["Malaja River","malajariver"],"p":[13.33111,144.725],"r":2500,"t":{"en":"The Malaja River is a river in the United States territory of Guam."},"s":"wiki","w":"Q6741107"},
-{"n":["Sarasa River","sarasariver"],"p":[13.33917,144.73583],"r":2500,"t":{"en":"The Sarasa River is a river in the United States territory of Guam."},"s":"wiki","w":"Q7423183"},
-{"n":["Tinechong River","tinechongriver"],"p":[13.34694,144.72444],"r":2500,"t":{"en":"The Tinechong River is a river in the United States territory of Guam."},"s":"wiki","w":"Q7808082"}
+{"n":["Fintasa River","fintasariver"],"p":[13.3,144.71333],"r":2500,"t":{"en":"The Fintasa River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q5450983"},
+{"n":["Talofofo Falls","talofofofalls"],"p":[13.3237,144.737],"r":600,"t":{"en":"The Talofofo Falls are a scenic series of cascades on the Ugum River on the island of Guam. They are located in the southeast of the island, inland from Talofofo Bay. It is also where Shōichi Yokoi, one of the last 3 Japanese holdouts of World War 2, was discovered in Yokoi's Cave."},"s":"wiki","c":4,"w":"Q7680272"},
+{"n":["Malaja River","malajariver"],"p":[13.33111,144.725],"r":2500,"t":{"en":"The Malaja River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q6741107"},
+{"n":["Sarasa River","sarasariver"],"p":[13.33917,144.73583],"r":2500,"t":{"en":"The Sarasa River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q7423183"},
+{"n":["Tinechong River","tinechongriver"],"p":[13.34694,144.72444],"r":2500,"t":{"en":"The Tinechong River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q7808082"}
 ]

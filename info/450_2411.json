@@ -1,6 +1,6 @@
 [
-{"n":["林後四林平地森林園區","林後四林平地森林","linhousilinforestpark"],"p":[22.53869,120.59039],"r":2500,"t":{"en":"The Linhousilin Forest Park is a park in Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","w":"Q41715262"},
+{"n":["林後四林平地森林園區","林後四林平地森林","linhousilinforestpark"],"p":[22.53869,120.59039],"r":2500,"t":{"en":"The Linhousilin Forest Park is a park in Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","c":2,"w":"Q41715262"},
 {"n":["林後四林平地森林園區","林後四林平地森林"],"p":[22.53869,120.59041],"r":600,"t":{"zh-Hant":"「林後四林平地森林園區」位處屏東縣潮州鎮，為政府愛台12建設─綠色造林計畫中，所評選出三處平地森林園區的地點之一。園區期望運用森林遊憩結合綠色造林的概念，搭配符合生態、節能、減碳、健康的低密度、綠建築設計，創造一個能作為環境教育的完整生態體系，教導民眾及學童對資源環境的尊重、對生態的概念及對生活的態度；並融合屏東當地的環境特色、歷史文化、地方產業，帶動屏東地區的發展，促進區域的經濟效益並提昇傳統農業生產的價值，打造出具地方特色、導向之多元生態的知性園區，發展生態教學及深度旅遊的遊憩型態，達到綠色造林的價值。"},"s":"tad","k":"sight","a":"屏東縣潮州鎮潮義路221之1"},
-{"n":["潮州朝林宮","chaolintemple","chaozhouzhaolintemple","｜寺廟｜佛寺｜廟宇"],"p":[22.5455,120.5684],"r":600,"t":{"zh-Hant":"潮州朝林宮，是位於臺灣屏東縣潮州鎮泗林里的哪吒廟，為泗林、四春及崙東里的聯合庄廟，列屏東縣定古蹟。","en":"Chaolin Temple is a temple located in Silin Village, Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","k":"sight","w":"Q96254962"},
-{"n":["Bada Forest Paradise","badaforestparadise","8大森林樂園"],"p":[22.54822,120.5575],"r":2500,"t":{"en":"The Bada Forest Paradise is a theme park in Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","w":"Q55604672"}
+{"n":["潮州朝林宮","chaolintemple","chaozhouzhaolintemple","｜寺廟｜佛寺｜廟宇"],"p":[22.5455,120.5684],"r":600,"t":{"zh-Hant":"潮州朝林宮，是位於臺灣屏東縣潮州鎮泗林里的哪吒廟，為泗林、四春及崙東里的聯合庄廟，列屏東縣定古蹟。","en":"Chaolin Temple is a temple located in Silin Village, Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","k":"sight","c":3,"w":"Q96254962"},
+{"n":["Bada Forest Paradise","badaforestparadise","8大森林樂園"],"p":[22.54822,120.5575],"r":2500,"t":{"en":"The Bada Forest Paradise is a theme park in Chaozhou Township, Pingtung County, Taiwan."},"s":"wiki","c":1,"w":"Q55604672"}
 ]

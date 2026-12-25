@@ -1,6 +1,6 @@
 [
-{"n":["南果洲","southninepinisland","southninepin","namkwochau"],"p":[22.25616,114.35016],"r":2500,"t":{"zh-Hant":"南果洲，又稱南九柱島、南九針島、大洲，是香港的一個島嶼，地區行政上屬於西貢區。果洲群島之一，位於北果洲以南、東果洲以西。\n南果洲上並沒有居民居住。"},"s":"wiki","w":"Q10908169"},
-{"n":["果洲群島","ninepingroup","果洲群岛","果洲","九針群島","kwochauislands","kwochaukwanto"],"p":[22.26417,114.35806],"r":2500,"t":{"zh-Hant":"果洲群島位於香港東南部，西貢的東南偏南16公里處，清水灣對出海面上。果洲群島地貌豐富，擁有世上罕見的大面積六角柱狀節理火山岩，是香港聯合國教科文組織世界地質公園的重要部分，於2011年被列為果洲群島特別地區，確保其地質資源獲得更佳保護。","en":"The Ninepin Group or Kwo Chau Islands is a group of 29 islands in the easternmost waters of Hong Kong. The Ninepin Group falls under the jurisdiction of Sai Kung District of Hong Kong."},"s":"wiki","w":"Q500193"},
-{"n":["殼仔排","hoktsaipai","hokchaipai"],"p":[22.27142,114.3508],"r":2500,"t":{"zh-Hant":"殼仔排，是香港的一個島嶼，地區行政上屬於西貢區。果洲群島之一，位於北果洲以北。\n殼仔排為北果洲附屬島嶼。\n殼仔排上並沒有居民居住。"},"s":"wiki","w":"Q11125818"},
-{"n":["火燒排","fosiupai"],"p":[22.2761,114.3592],"r":2500,"t":{"zh-Hant":"火燒排，是香港的一個島嶼，地區行政上屬於西貢區。\n火燒排上並沒有居民居住。\n香港潛水協會曾介紹火燒排鄰近的果洲群島海域為適合潛水之地點。"},"s":"wiki","w":"Q15889737"}
+{"n":["南果洲","southninepinisland","southninepin","namkwochau"],"p":[22.25616,114.35016],"r":2500,"t":{"zh-Hant":"南果洲，又稱南九柱島、南九針島、大洲，是香港的一個島嶼，地區行政上屬於西貢區。果洲群島之一，位於北果洲以南、東果洲以西。\n南果洲上並沒有居民居住。"},"s":"wiki","c":5,"w":"Q10908169"},
+{"n":["果洲群島","ninepingroup","果洲群岛","果洲","九針群島","kwochauislands","kwochaukwanto"],"p":[22.26417,114.35806],"r":2500,"t":{"zh-Hant":"果洲群島位於香港東南部，西貢的東南偏南16公里處，清水灣對出海面上。果洲群島地貌豐富，擁有世上罕見的大面積六角柱狀節理火山岩，是香港聯合國教科文組織世界地質公園的重要部分，於2011年被列為果洲群島特別地區，確保其地質資源獲得更佳保護。","en":"The Ninepin Group or Kwo Chau Islands is a group of 29 islands in the easternmost waters of Hong Kong. The Ninepin Group falls under the jurisdiction of Sai Kung District of Hong Kong."},"s":"wiki","c":7,"w":"Q500193"},
+{"n":["殼仔排","hoktsaipai","hokchaipai"],"p":[22.27142,114.3508],"r":2500,"t":{"zh-Hant":"殼仔排，是香港的一個島嶼，地區行政上屬於西貢區。果洲群島之一，位於北果洲以北。\n殼仔排為北果洲附屬島嶼。\n殼仔排上並沒有居民居住。"},"s":"wiki","c":2,"w":"Q11125818"},
+{"n":["火燒排","fosiupai"],"p":[22.2761,114.3592],"r":2500,"t":{"zh-Hant":"火燒排，是香港的一個島嶼，地區行政上屬於西貢區。\n火燒排上並沒有居民居住。\n香港潛水協會曾介紹火燒排鄰近的果洲群島海域為適合潛水之地點。"},"s":"wiki","c":3,"w":"Q15889737"}
 ]

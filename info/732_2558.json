@@ -1,4 +1,4 @@
 [
-{"n":["青華山","cheonghwasan","청화산"],"p":[36.62536,127.91972],"r":2500,"t":{"en":"Cheonghwasan is a mountain between Goesan County, North Chungcheong Province and Sangju, South Korea. It has an elevation of 984 m (3,228 ft)."},"s":"wiki","w":"Q5091640"},
-{"n":["鳥項山","johangsan","조항산"],"p":[36.63333,127.93333],"r":2500,"t":{"en":"Johangsan is a mountain in South Korea. It has an elevation of 951 metres."},"s":"wiki","w":"Q12617139"}
+{"n":["青華山","cheonghwasan","청화산"],"p":[36.62536,127.91972],"r":2500,"t":{"en":"Cheonghwasan is a mountain between Goesan County, North Chungcheong Province and Sangju, South Korea. It has an elevation of 984 m (3,228 ft)."},"s":"wiki","c":1,"w":"Q5091640"},
+{"n":["鳥項山","johangsan","조항산"],"p":[36.63333,127.93333],"r":2500,"t":{"en":"Johangsan is a mountain in South Korea. It has an elevation of 951 metres."},"s":"wiki","c":5,"w":"Q12617139"}
 ]

@@ -1,4 +1,4 @@
 [
-{"n":["野方遺跡","nokatasite","｜遺址｜古蹟"],"p":[33.5554,130.30599],"r":600,"t":{"en":"Nokata Site is an archaeological site with a late Yayoi period to early Kofun period settlement located in Nishi-ku, Fukuoka, Japan. It was designated as a National Historic Site in 1975."},"s":"wiki","k":"sight","w":"Q17215101"},
-{"n":["福岡拘置所","fukuokadetentionhouse"],"p":[33.58322,130.34483],"r":600,"t":{"en":"Fukuoka Detention House is a prison in Sawara-ku, Fukuoka. A part of the penal system of Japan, it is operated by the Ministry of Justice.\nOne of Japan's seven execution chambers is in this facility."},"s":"wiki","w":"Q11592391"}
+{"n":["野方遺跡","nokatasite","｜遺址｜古蹟"],"p":[33.5554,130.30599],"r":600,"t":{"en":"Nokata Site is an archaeological site with a late Yayoi period to early Kofun period settlement located in Nishi-ku, Fukuoka, Japan. It was designated as a National Historic Site in 1975."},"s":"wiki","k":"sight","c":3,"w":"Q17215101"},
+{"n":["福岡拘置所","fukuokadetentionhouse"],"p":[33.58322,130.34483],"r":600,"t":{"en":"Fukuoka Detention House is a prison in Sawara-ku, Fukuoka. A part of the penal system of Japan, it is operated by the Ministry of Justice.\nOne of Japan's seven execution chambers is in this facility."},"s":"wiki","c":2,"w":"Q11592391"}
 ]

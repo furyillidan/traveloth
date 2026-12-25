@@ -1,4 +1,4 @@
 [
-{"n":["野田城大橋","nodajobridge"],"p":[34.8818,137.48163],"r":600,"t":{"zh-Hant":"野田城大橋是日本愛知縣新城市的一座公路橋，承載愛知縣道392號跨過豐川，連接野田與一鍬田，全長350米，寬15米，2006年3月27日通車。"},"s":"wiki","w":"Q56661292"},
-{"n":["野田城","nodacastle","노다성","根古屋城","三河野田城","negoyacastle","mikawanodacastle"],"p":[34.88204,137.46843],"r":2500,"t":{"en":"Noda Castle was a Sengoku period castle located in eastern Mikawa Province in what is today part of the city of Shinshiro, Aichi Prefecture, Japan."},"s":"wiki","k":"sight","w":"Q849200"}
+{"n":["野田城大橋","nodajobridge"],"p":[34.8818,137.48163],"r":600,"t":{"zh-Hant":"野田城大橋是日本愛知縣新城市的一座公路橋，承載愛知縣道392號跨過豐川，連接野田與一鍬田，全長350米，寬15米，2006年3月27日通車。"},"s":"wiki","c":3,"w":"Q56661292"},
+{"n":["野田城","nodacastle","노다성","根古屋城","三河野田城","negoyacastle","mikawanodacastle"],"p":[34.88204,137.46843],"r":2500,"t":{"en":"Noda Castle was a Sengoku period castle located in eastern Mikawa Province in what is today part of the city of Shinshiro, Aichi Prefecture, Japan."},"s":"wiki","k":"sight","c":7,"w":"Q849200"}
 ]

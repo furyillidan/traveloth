@@ -1,4 +1,4 @@
 [
-{"n":["仙角山","seongaksan","선각산"],"p":[35.66667,127.45],"r":2500,"t":{"en":"Seongaksan is a mountain of North Jeolla Province, western South Korea. It has an elevation of 1,141 metres."},"s":"wiki","w":"Q19940146"},
-{"n":["徳泰山","deoktaesan","덕태산"],"p":[35.68333,127.45],"r":2500,"t":{"en":"Deoktaesan is a mountain of North Jeolla Province, western South Korea. It has an elevation of 1,113 metres."},"s":"wiki","w":"Q5259971"}
+{"n":["仙角山","seongaksan","선각산"],"p":[35.66667,127.45],"r":2500,"t":{"en":"Seongaksan is a mountain of North Jeolla Province, western South Korea. It has an elevation of 1,141 metres."},"s":"wiki","c":4,"w":"Q19940146"},
+{"n":["徳泰山","deoktaesan","덕태산"],"p":[35.68333,127.45],"r":2500,"t":{"en":"Deoktaesan is a mountain of North Jeolla Province, western South Korea. It has an elevation of 1,113 metres."},"s":"wiki","c":2,"w":"Q5259971"}
 ]

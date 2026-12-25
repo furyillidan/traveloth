@@ -1,4 +1,4 @@
 [
-{"n":["百岩山","baegamsan","백암산"],"p":[37.85056,128.17056],"r":2500,"t":{"en":"Baegamsan is a mountain in the counties of Hongcheon and Inje, Gangwon Province, South Korea. It has an elevation of 1,099 m (3,606 ft)."},"s":"wiki","w":"Q4841225"},
-{"n":["可馬峰","gamabong","가마봉"],"p":[37.88611,128.17667],"r":2500,"t":{"en":"Gamabong is a mountain of South Korea. It has an elevation of 1,191 metres."},"s":"wiki","w":"Q5519541"}
+{"n":["百岩山","baegamsan","백암산"],"p":[37.85056,128.17056],"r":2500,"t":{"en":"Baegamsan is a mountain in the counties of Hongcheon and Inje, Gangwon Province, South Korea. It has an elevation of 1,099 m (3,606 ft)."},"s":"wiki","c":1,"w":"Q4841225"},
+{"n":["可馬峰","gamabong","가마봉"],"p":[37.88611,128.17667],"r":2500,"t":{"en":"Gamabong is a mountain of South Korea. It has an elevation of 1,191 metres."},"s":"wiki","c":4,"w":"Q5519541"}
 ]

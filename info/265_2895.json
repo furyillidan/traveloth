@@ -1,5 +1,5 @@
 [
-{"n":["Gadao's Cave","gadaoscave"],"p":[13.27622,144.75324],"r":600,"t":{"en":"Gadao's Cave, also known as Liyang Gadao, is a rock art site on the United States island of Guam, located near the village of Inarajan. The cave was listed on the National Register of Historic Places in 1974."},"s":"wiki","w":"Q20717704"},
-{"n":["Pauliluc River","paulilucriver"],"p":[13.28529,144.7556],"r":2500,"t":{"en":"The Pauliluc River is a river in the United States territory of Guam."},"s":"wiki","w":"Q7154906"},
-{"n":["Tinago River","tinagoriver","tinagariver"],"p":[13.28875,144.75016],"r":2500,"t":{"en":"The Tinago River is a river in the United States territory of Guam."},"s":"wiki","w":"Q7807984"}
+{"n":["Gadao's Cave","gadaoscave"],"p":[13.27622,144.75324],"r":600,"t":{"en":"Gadao's Cave, also known as Liyang Gadao, is a rock art site on the United States island of Guam, located near the village of Inarajan. The cave was listed on the National Register of Historic Places in 1974."},"s":"wiki","c":5,"w":"Q20717704"},
+{"n":["Pauliluc River","paulilucriver"],"p":[13.28529,144.7556],"r":2500,"t":{"en":"The Pauliluc River is a river in the United States territory of Guam."},"s":"wiki","c":5,"w":"Q7154906"},
+{"n":["Tinago River","tinagoriver","tinagariver"],"p":[13.28875,144.75016],"r":2500,"t":{"en":"The Tinago River is a river in the United States territory of Guam."},"s":"wiki","c":6,"w":"Q7807984"}
 ]

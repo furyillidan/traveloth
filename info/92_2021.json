@@ -1,6 +1,6 @@
 [
-{"n":["Town Padang Mosque","townpadangmosque","indianmuslimmosque"],"p":[4.60007,101.07744],"r":600,"t":{"en":"Town Padang Mosque, also known as the Indian Muslim Mosque, is situated on Jalan S.P. Seenivasagam in Ipoh, Perak, Malaysia."},"s":"wiki","w":"Q12697145"},
-{"n":["Palong Tin Museum","palongtinmuseum","近打河锡业博物馆"],"p":[4.60308,101.08094],"r":600,"t":{"en":"The Palong Tin Museum is a museum in Ipoh, Kinta District, Perak, Malaysia."},"s":"wiki","w":"Q28219623"},
-{"n":["Church of Our Lady of Lourdes, Ipoh","churchofourladyoflourdesipoh","churchofourladyoflourdesipohperakmalaysia"],"p":[4.60314,101.06869],"r":600,"t":{"en":"The Church of Our Lady of Lourdes was officially established by Father Emile Marie Henri Sausseau (MEP) in 1905 at Ipoh, Malaysia. In 2010, the Heritage Gallery was established at the church."},"s":"wiki","w":"Q19646084"},
-{"n":["Darul Ridzuan Museum","darulridzuanmuseum","达鲁利端博物馆"],"p":[4.60453,101.078],"r":600,"t":{"en":"The Darul Ridzuan Museum is a museum in Ipoh, Kinta District, Perak, Malaysia."},"s":"wiki","w":"Q7393337"}
+{"n":["Town Padang Mosque","townpadangmosque","indianmuslimmosque"],"p":[4.60007,101.07744],"r":600,"t":{"en":"Town Padang Mosque, also known as the Indian Muslim Mosque, is situated on Jalan S.P. Seenivasagam in Ipoh, Perak, Malaysia."},"s":"wiki","c":5,"w":"Q12697145"},
+{"n":["Palong Tin Museum","palongtinmuseum","近打河锡业博物馆"],"p":[4.60308,101.08094],"r":600,"t":{"en":"The Palong Tin Museum is a museum in Ipoh, Kinta District, Perak, Malaysia."},"s":"wiki","c":3,"w":"Q28219623"},
+{"n":["Church of Our Lady of Lourdes, Ipoh","churchofourladyoflourdesipoh","churchofourladyoflourdesipohperakmalaysia"],"p":[4.60314,101.06869],"r":600,"t":{"en":"The Church of Our Lady of Lourdes was officially established by Father Emile Marie Henri Sausseau (MEP) in 1905 at Ipoh, Malaysia. In 2010, the Heritage Gallery was established at the church."},"s":"wiki","c":1,"w":"Q19646084"},
+{"n":["Darul Ridzuan Museum","darulridzuanmuseum","达鲁利端博物馆"],"p":[4.60453,101.078],"r":600,"t":{"en":"The Darul Ridzuan Museum is a museum in Ipoh, Kinta District, Perak, Malaysia."},"s":"wiki","c":5,"w":"Q7393337"}
 ]

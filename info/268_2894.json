@@ -1,4 +1,4 @@
 [
-{"n":["Sigua River","siguariver"],"p":[13.42427,144.7352],"r":2500,"t":{"en":"The Sigua River is a river in the United States territory of Guam. It empties into the Pago River."},"s":"wiki","w":"Q7513190"},
-{"n":["Masso River","massoriver"],"p":[13.44917,144.70861],"r":2500,"t":{"en":"The Masso River is a river in the United States territory of Guam and empties into the western Pacific Ocean."},"s":"wiki","w":"Q6784818"}
+{"n":["Sigua River","siguariver"],"p":[13.42427,144.7352],"r":2500,"t":{"en":"The Sigua River is a river in the United States territory of Guam. It empties into the Pago River."},"s":"wiki","c":5,"w":"Q7513190"},
+{"n":["Masso River","massoriver"],"p":[13.44917,144.70861],"r":2500,"t":{"en":"The Masso River is a river in the United States territory of Guam and empties into the western Pacific Ocean."},"s":"wiki","c":3,"w":"Q6784818"}
 ]

@@ -1,6 +1,6 @@
 [
 {"n":["清水地熱公園"],"p":[24.61181,121.63657],"r":600,"t":{"zh-Hant":"清水地熱公園座落於宜蘭縣大同鄉清水村南側的清水溪谷，距離長埤湖不遠，沿台7丙線前行即可抵達，交通便利，園區也規劃停車場，方便自駕遊客停泊。"},"s":"tad","k":"sight","a":"宜蘭縣大同鄉三星路八段501巷150號"},
-{"n":["清水地熱公園","qingshuigeothermalpark"],"p":[24.61189,121.63658],"r":2500,"t":{"en":"The Qingshui Geothermal Park is a geothermal area in Datong Township, Yilan County, Taiwan."},"s":"wiki","w":"Q101429458"},
+{"n":["清水地熱公園","qingshuigeothermalpark"],"p":[24.61189,121.63658],"r":2500,"t":{"en":"The Qingshui Geothermal Park is a geothermal area in Datong Township, Yilan County, Taiwan."},"s":"wiki","c":3,"w":"Q101429458"},
 {"n":["長埤湖風景區","長埤湖"],"p":[24.64405,121.61096],"r":3000,"t":{"zh-Hant":"長埤湖風景區位於宜蘭縣三星鄉，地點鄰近台7丙省道7K+600里程樁，為前往清水地熱公園、棲蘭、明池及太平山等熱門景點的必經之路，因此成為旅客在山區深度旅遊途中最受歡迎的中繼站。"},"s":"tad","k":"sight","a":"宜蘭縣三星鄉員山村三星路八段"},
-{"n":["長埤湖","changpilake"],"p":[24.6451,121.612],"r":2500,"t":{"en":"The Changpi Lake is a lake in Sanxing Township, Yilan County, Taiwan."},"s":"wiki","w":"Q18111035"}
+{"n":["長埤湖","changpilake"],"p":[24.6451,121.612],"r":2500,"t":{"en":"The Changpi Lake is a lake in Sanxing Township, Yilan County, Taiwan."},"s":"wiki","c":2,"w":"Q18111035"}
 ]

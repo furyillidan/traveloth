@@ -1,4 +1,4 @@
 [
-{"n":["Via Anagnina","viaanagnina"],"p":[41.82072,12.61053],"r":2500,"t":{"en":"Via Anagnina is a street in Rome (Italy) which partially corresponds to the ancient via Latina.\nIts name comes from the former connection between Rome and the city of Anagni that the street provided."},"s":"wiki","w":"Q4010565"},
-{"n":["Santi Mario e Compagni Martiri","santimarioecompagnimartiri","churchsaintsmarioandcompanionmartyrs"],"p":[41.84394,12.60276],"r":600,"t":{"en":"Santi Mario e Compagni Martiri is a 20th-century parochial church and titular church in southeast Rome, dedicated to Marius, Martha, Audifax, and Abachum."},"s":"wiki","w":"Q121869879"}
+{"n":["Via Anagnina","viaanagnina"],"p":[41.82072,12.61053],"r":2500,"t":{"en":"Via Anagnina is a street in Rome (Italy) which partially corresponds to the ancient via Latina.\nIts name comes from the former connection between Rome and the city of Anagni that the street provided."},"s":"wiki","c":2,"w":"Q4010565"},
+{"n":["Santi Mario e Compagni Martiri","santimarioecompagnimartiri","churchsaintsmarioandcompanionmartyrs"],"p":[41.84394,12.60276],"r":600,"t":{"en":"Santi Mario e Compagni Martiri is a 20th-century parochial church and titular church in southeast Rome, dedicated to Marius, Martha, Audifax, and Abachum."},"s":"wiki","c":5,"w":"Q121869879"}
 ]

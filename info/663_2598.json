@@ -1,4 +1,4 @@
 [
-{"n":["Arita Porcelain Park","aritaporcelainpark","有田ポーセリンパーク"],"p":[33.16579,129.90827],"r":2500,"t":{"en":"The Arita Porcelain Park is a theme park located in Arita town, Saga Prefecture, Japan."},"s":"wiki","w":"Q3364242"},
-{"n":["肥前磁器窯跡","hizenporcelainkilnsites"],"p":[33.19417,129.91],"r":600,"t":{"en":"The Hizen Porcelain Kiln Sites refers to Edo Period kilns located in the town of Arita and cities of Takeo and Ureshino, Saga Prefecture, Japan which were designated National Historic Sites in 1980, and were re-designated as a single collective National Historic Site in 1981."},"s":"wiki","k":"sight","w":"Q105109474"}
+{"n":["Arita Porcelain Park","aritaporcelainpark","有田ポーセリンパーク"],"p":[33.16579,129.90827],"r":2500,"t":{"en":"The Arita Porcelain Park is a theme park located in Arita town, Saga Prefecture, Japan."},"s":"wiki","c":5,"w":"Q3364242"},
+{"n":["肥前磁器窯跡","hizenporcelainkilnsites"],"p":[33.19417,129.91],"r":600,"t":{"en":"The Hizen Porcelain Kiln Sites refers to Edo Period kilns located in the town of Arita and cities of Takeo and Ureshino, Saga Prefecture, Japan which were designated National Historic Sites in 1980, and were re-designated as a single collective National Historic Site in 1981."},"s":"wiki","k":"sight","c":2,"w":"Q105109474"}
 ]

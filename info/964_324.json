@@ -1,5 +1,5 @@
 [
-{"n":["沃爾弗斯貝格山","wolfersberg"],"p":[48.21084,16.2463],"r":2500,"t":{"zh-Hant":"沃爾弗斯貝格山，是奧地利的山峰，位於該國東北部，由維也納負責管轄，屬於維也納林山的一部分，海拔高度332米，每年平均降雨量904毫米。"},"s":"wiki","w":"Q21859860"},
-{"n":["埃克瑟爾貝格山","エクセルベルク","exelberg"],"p":[48.24737,16.24604],"r":2500,"t":{"zh-Hant":"埃克瑟爾貝格山，是奧地利的山峰，位於該國東北部，由下奧地利州負責管轄，屬於維也納林山的一部分，距離黑曼斯科格爾山4.1公里，海拔高度516米，每年平均降雨量904毫米。"},"s":"wiki","w":"Q548366"},
-{"n":["Exelberg Telecommunication Tower","exelbergtelecommunicationtower"],"p":[48.2487,16.2441],"r":600,"t":{"en":"Exelberg Telecommunication Tower is a 358-foot (109 m) tall tower built of reinforced concrete on Exel Mountain near Vienna, Austria. Exelberg Telecommunication Tower is used for directional radio services."},"s":"wiki","w":"Q2151345"}
+{"n":["沃爾弗斯貝格山","wolfersberg"],"p":[48.21084,16.2463],"r":2500,"t":{"zh-Hant":"沃爾弗斯貝格山，是奧地利的山峰，位於該國東北部，由維也納負責管轄，屬於維也納林山的一部分，海拔高度332米，每年平均降雨量904毫米。"},"s":"wiki","c":5,"w":"Q21859860"},
+{"n":["埃克瑟爾貝格山","エクセルベルク","exelberg"],"p":[48.24737,16.24604],"r":2500,"t":{"zh-Hant":"埃克瑟爾貝格山，是奧地利的山峰，位於該國東北部，由下奧地利州負責管轄，屬於維也納林山的一部分，距離黑曼斯科格爾山4.1公里，海拔高度516米，每年平均降雨量904毫米。"},"s":"wiki","c":7,"w":"Q548366"},
+{"n":["Exelberg Telecommunication Tower","exelbergtelecommunicationtower"],"p":[48.2487,16.2441],"r":600,"t":{"en":"Exelberg Telecommunication Tower is a 358-foot (109 m) tall tower built of reinforced concrete on Exel Mountain near Vienna, Austria. Exelberg Telecommunication Tower is used for directional radio services."},"s":"wiki","c":3,"w":"Q2151345"}
 ]

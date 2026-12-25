@@ -1,8 +1,8 @@
 [
-{"n":["Sella River","sellariver"],"p":[13.32667,144.64972],"r":2500,"t":{"en":"The Sella River is a river in the United States territory of Guam."},"s":"wiki","w":"Q16909676"},
-{"n":["Asmafines River","asmafinesriver"],"p":[13.32722,144.64917],"r":2500,"t":{"en":"The Asmafines River is a river in the United States territory of Guam."},"s":"wiki","w":"Q4807400"},
-{"n":["Agaga River","agagariver"],"p":[13.33194,144.64528],"r":2500,"t":{"en":"The Agaga River is a river in United States territory of Guam."},"s":"wiki","w":"Q4690972"},
-{"n":["Madofan River","madofanriver"],"p":[13.33444,144.64389],"r":2500,"t":{"en":"The Madofan River is a river in the United States territory of Guam."},"s":"wiki","w":"Q6728335"},
-{"n":["Facpi Point","facpipoint"],"p":[13.33972,144.63306],"r":600,"t":{"en":"Facpi Point is a headland in the south-west of the island of Guam. It is 3 km (2 mi) due west of Mount Lamlam, and 5 km (3 mi) north of Umatac village. The point was designated a National Natural Landmark in 1972. Facpi Point marks the southern end of Agat Bay, as well as an end point of the boundary between the villages of Agat and Umatac. A small islet, Facpi Island, is off the tip of the point."},"s":"wiki","w":"Q5428660"},
-{"n":["Sagua River","saguariver"],"p":[13.34631,144.64183],"r":2500,"t":{"en":"The Sagua River is a river in the United States territory of Guam."},"s":"wiki","w":"Q7399376"}
+{"n":["Sella River","sellariver"],"p":[13.32667,144.64972],"r":2500,"t":{"en":"The Sella River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q16909676"},
+{"n":["Asmafines River","asmafinesriver"],"p":[13.32722,144.64917],"r":2500,"t":{"en":"The Asmafines River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q4807400"},
+{"n":["Agaga River","agagariver"],"p":[13.33194,144.64528],"r":2500,"t":{"en":"The Agaga River is a river in United States territory of Guam."},"s":"wiki","c":3,"w":"Q4690972"},
+{"n":["Madofan River","madofanriver"],"p":[13.33444,144.64389],"r":2500,"t":{"en":"The Madofan River is a river in the United States territory of Guam."},"s":"wiki","c":3,"w":"Q6728335"},
+{"n":["Facpi Point","facpipoint"],"p":[13.33972,144.63306],"r":600,"t":{"en":"Facpi Point is a headland in the south-west of the island of Guam. It is 3 km (2 mi) due west of Mount Lamlam, and 5 km (3 mi) north of Umatac village. The point was designated a National Natural Landmark in 1972. Facpi Point marks the southern end of Agat Bay, as well as an end point of the boundary between the villages of Agat and Umatac. A small islet, Facpi Island, is off the tip of the point."},"s":"wiki","c":4,"w":"Q5428660"},
+{"n":["Sagua River","saguariver"],"p":[13.34631,144.64183],"r":2500,"t":{"en":"The Sagua River is a river in the United States territory of Guam."},"s":"wiki","c":4,"w":"Q7399376"}
 ]

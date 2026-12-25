@@ -1,5 +1,5 @@
 [
-{"n":["Mount Shibichari","mountshibichari","シビチャリ山"],"p":[42.52194,142.80222],"r":2500,"t":{"en":"Mount Shibichari is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6923602"},
-{"n":["1839峰","1839metresummit"],"p":[42.53944,142.80806],"r":2500,"t":{"en":"1839 Metre Summit is located in the Hidaka Mountains, Hokkaidō, Japan. It is 1,842 metres (6,043 ft) above sea level."},"s":"wiki","w":"Q4554510"},
-{"n":["Mount Yaoromappu","mountyaoromappu","ヤオロマップ岳","yaoromappudake"],"p":[42.54889,142.82806],"r":2500,"t":{"en":"Mount Yaoromappu is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6924688"}
+{"n":["Mount Shibichari","mountshibichari","シビチャリ山"],"p":[42.52194,142.80222],"r":2500,"t":{"en":"Mount Shibichari is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":5,"w":"Q6923602"},
+{"n":["1839峰","1839metresummit"],"p":[42.53944,142.80806],"r":2500,"t":{"en":"1839 Metre Summit is located in the Hidaka Mountains, Hokkaidō, Japan. It is 1,842 metres (6,043 ft) above sea level."},"s":"wiki","c":6,"w":"Q4554510"},
+{"n":["Mount Yaoromappu","mountyaoromappu","ヤオロマップ岳","yaoromappudake"],"p":[42.54889,142.82806],"r":2500,"t":{"en":"Mount Yaoromappu is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":7,"w":"Q6924688"}
 ]

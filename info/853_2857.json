@@ -1,4 +1,4 @@
 [
-{"n":["岩内岳","mountiwanai","iwanaidake"],"p":[42.65806,142.8625],"r":2500,"t":{"en":"Mount Iwanai is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q8526823"},
-{"n":["十勝幌尻岳","mounttokachiporoshiri","ポロシリ","ポロシㇼ","tokachiporoshiridake"],"p":[42.69566,142.85917],"r":2500,"t":{"en":"Mount Tokachiporoshiri is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6924136"}
+{"n":["岩内岳","mountiwanai","iwanaidake"],"p":[42.65806,142.8625],"r":2500,"t":{"en":"Mount Iwanai is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":7,"w":"Q8526823"},
+{"n":["十勝幌尻岳","mounttokachiporoshiri","ポロシリ","ポロシㇼ","tokachiporoshiridake"],"p":[42.69566,142.85917],"r":2500,"t":{"en":"Mount Tokachiporoshiri is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":8,"w":"Q6924136"}
 ]

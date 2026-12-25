@@ -1,5 +1,5 @@
 [
-{"n":["薊岳","mountazami","azamidake"],"p":[34.36083,136.06583],"r":2500,"t":{"en":"Mount Azami is a 1,406 m (4,613 ft) mountain, located on the border of Higashiyoshino and Kawakami, Nara, Japan."},"s":"wiki","w":"Q6919549"},
-{"n":["明神岳","mountmyōjin","mountmyojin","myojindake","myōjindake","mountmyojindake"],"p":[34.36083,136.095],"r":2500,"t":{"en":"Mount Myōjin is a 1,432 m (4,698 ft)　mountain, on the border of Matsusaka, Mie and Kawakami, Nara, Japan. This mountain is one of Daikō Mountains."},"s":"wiki","w":"Q6922333"},
-{"n":["Mount Kunimi","mountkunimi","国見山","kunimiyama"],"p":[34.37583,136.08667],"r":2500,"t":{"en":"Mount Kunimi is a 1,418.7 m (4,655 ft) tall mountain of the Daikō Mountains. It is located on the border of Higashiyoshino, Nara, and Matsusaka, Mie, Japan"},"s":"wiki","w":"Q6921722"}
+{"n":["薊岳","mountazami","azamidake"],"p":[34.36083,136.06583],"r":2500,"t":{"en":"Mount Azami is a 1,406 m (4,613 ft) mountain, located on the border of Higashiyoshino and Kawakami, Nara, Japan."},"s":"wiki","c":7,"w":"Q6919549"},
+{"n":["明神岳","mountmyōjin","mountmyojin","myojindake","myōjindake","mountmyojindake"],"p":[34.36083,136.095],"r":2500,"t":{"en":"Mount Myōjin is a 1,432 m (4,698 ft)　mountain, on the border of Matsusaka, Mie and Kawakami, Nara, Japan. This mountain is one of Daikō Mountains."},"s":"wiki","c":8,"w":"Q6922333"},
+{"n":["Mount Kunimi","mountkunimi","国見山","kunimiyama"],"p":[34.37583,136.08667],"r":2500,"t":{"en":"Mount Kunimi is a 1,418.7 m (4,655 ft) tall mountain of the Daikō Mountains. It is located on the border of Higashiyoshino, Nara, and Matsusaka, Mie, Japan"},"s":"wiki","c":5,"w":"Q6921722"}
 ]

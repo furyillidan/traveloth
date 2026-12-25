@@ -1,4 +1,4 @@
 [
-{"n":["Mount Okishimappu","mountokishimappu","オキシマップ山","okishimappuyama"],"p":[42.05806,143.22],"r":2500,"t":{"en":"Mount Okishimappu is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6922492"},
-{"n":["豊似岳","mounttoyoni","toyonidake"],"p":[42.07694,143.23306],"r":2500,"t":{"en":"Mount Toyoni is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","w":"Q6924172"}
+{"n":["Mount Okishimappu","mountokishimappu","オキシマップ山","okishimappuyama"],"p":[42.05806,143.22],"r":2500,"t":{"en":"Mount Okishimappu is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":6,"w":"Q6922492"},
+{"n":["豊似岳","mounttoyoni","toyonidake"],"p":[42.07694,143.23306],"r":2500,"t":{"en":"Mount Toyoni is located in the Hidaka Mountains, Hokkaidō, Japan."},"s":"wiki","c":7,"w":"Q6924172"}
 ]
