@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-24T1529",
+ "version": "2026-12-25T1346",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -194,10 +194,10 @@
     13.94,
     100.75
    ],
-   "version": "2026-12-23T0128",
-   "count": 5093,
+   "version": "2026-12-25T1346",
+   "count": 5095,
    "file": "bangkok.json",
-   "bytes": 420826
+   "bytes": 420992
   },
   {
    "id": "singapore",
@@ -978,10 +978,38 @@
     18.86,
     99.06
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1346",
    "count": 2700,
    "file": "chiang-mai.json",
-   "bytes": 183258
+   "bytes": 183322
+  },
+  {
+   "id": "chiang-rai",
+   "name": "清萊",
+   "bbox": [
+    19.8,
+    99.7,
+    20.05,
+    99.95
+   ],
+   "version": "2026-12-25T1346",
+   "count": 552,
+   "file": "chiang-rai.json",
+   "bytes": 34913
+  },
+  {
+   "id": "maeklong",
+   "name": "美功丹嫩莎多",
+   "bbox": [
+    13.35,
+    99.9,
+    13.55,
+    100.05
+   ],
+   "version": "2026-12-25T1346",
+   "count": 126,
+   "file": "maeklong.json",
+   "bytes": 8828
   },
   {
    "id": "phuket",
@@ -992,7 +1020,7 @@
     8.2,
     98.45
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1346",
    "count": 2296,
    "file": "phuket.json",
    "bytes": 152723
@@ -1006,10 +1034,10 @@
     13.02,
     101.02
    ],
-   "version": "2026-12-23T0128",
-   "count": 1659,
+   "version": "2026-12-25T1346",
+   "count": 1660,
    "file": "pattaya.json",
-   "bytes": 99662
+   "bytes": 99763
   },
   {
    "id": "krabi",
@@ -1020,7 +1048,7 @@
     8.12,
     98.95
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1346",
    "count": 502,
    "file": "krabi.json",
    "bytes": 31264
@@ -1034,7 +1062,7 @@
     9.6,
     100.1
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1346",
    "count": 797,
    "file": "samui.json",
    "bytes": 51495
@@ -1048,7 +1076,7 @@
     14.4,
     100.62
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1346",
    "count": 469,
    "file": "ayutthaya.json",
    "bytes": 27651
@@ -1114,8 +1142,8 @@
    "name": "峴港會安",
    "bbox": [
     15.85,
-    108.1,
-    16.15,
+    107.95,
+    16.25,
     108.4
    ],
    "version": "2026-12-23T0129",
