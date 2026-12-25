@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-25T1351",
+ "version": "2026-12-25T1710",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1538,7 +1538,7 @@
     -27.35,
     153.15
    ],
-   "version": "2026-12-24T1506",
+   "version": "2026-12-25T1710",
    "count": 2492,
    "file": "brisbane.json",
    "bytes": 203747
@@ -1552,24 +1552,24 @@
     -27.85,
     153.55
    ],
-   "version": "2026-12-24T1506",
+   "version": "2026-12-25T1710",
    "count": 1193,
    "file": "gold-coast.json",
-   "bytes": 88649
+   "bytes": 88601
   },
   {
    "id": "cairns",
    "name": "凱恩斯",
    "bbox": [
     -17.0,
-    145.65,
-    -16.8,
-    145.8
+    145.55,
+    -16.65,
+    146.05
    ],
-   "version": "2026-12-24T1506",
-   "count": 316,
+   "version": "2026-12-25T1710",
+   "count": 432,
    "file": "cairns.json",
-   "bytes": 22728
+   "bytes": 30267
   },
   {
    "id": "new-york",
