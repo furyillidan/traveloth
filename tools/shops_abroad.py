@@ -10,6 +10,7 @@ import re
 
 import shops_asia as asia
 import shops_europe as europe
+import shops_names as called
 import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
 import shops_words as more
 
@@ -83,7 +84,7 @@ for _k in WORDS:
     PLACE_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.PLACES.get(_k, []), *more.PLACES.get(_all, [])]]
 STORES = {k: [(re.compile(a, re.I if k in WEST_AND_ASIA else 0), b) for a, b in v] for k, v in {**more.STORES, **europe.STORES}.items()}
 for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
-    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_FOOD]
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"]]]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
 SHARED_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.SHARED_PATHS.items()}
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
@@ -158,7 +159,7 @@ FAMOUS = {
         ("浅草寺|Senso-?ji", "temple", "淺草寺 雷門", 35.7148, 139.7967), ("雷門", "sight", "雷門 淺草", 35.711, 139.7964), ("明治神宮", "temple", "明治神宮", 35.6764, 139.6993), ("東京タワー|Tokyo Tower", "sight", "東京鐵塔", 35.6586, 139.7454), ("東京スカイツリー|Tokyo Skytree", "sight", "晴空塔 天空樹", 35.7101, 139.8107),
         ("築地場外市場|Tsukiji Outer Market", "market", "築地場外市場", 35.6655, 139.7707), ("豊洲市場", "market", "豐洲市場", 35.6455, 139.785), ("アメ横(商店街|丁)?|アメヤ横丁|Ameyoko", "market", "阿美橫町 阿美橫丁", 35.7095, 139.7745), ("上野(恩賜)?公園", "sight", "上野公園", 35.7148, 139.774), ("代々木公園", "sight", "代代木公園", 35.6717, 139.6949),
         ("新宿御苑", "sight", "新宿御苑", 35.6852, 139.71), ("東京ディズニーランド|Tokyo Disneyland", "sight", "東京迪士尼樂園", 35.6329, 139.8804), ("東京ディズニーシー|Tokyo DisneySea", "sight", "東京迪士尼海洋", 35.6267, 139.885), ("teamLab Planets|チームラボ ?プラネッツ", "sight", "teamLab 豐洲", 35.649, 139.7898),
-        ("teamLab Borderless|チームラボ ?ボーダレス", "sight", "teamLab 麻布台", 35.6605, 139.7405), ("SHIBUYA ?SKY|渋谷スカイ", "sight", "澀谷 SKY 觀景台", 35.6585, 139.702), ("SHIBUYA ?109", "mall", "澀谷109", 35.6595, 139.6988), ("忠犬ハチ公像?|Hachiko", "sight", "忠犬八公像 澀谷", 35.659, 139.7006), ("サンシャインシティ|サンシャイン水族館", "sight", "陽光城 水族館 池袋", 35.7289, 139.7195),
+        ("teamLab Borderless|チームラボ ?ボーダレス", "sight", "teamLab 麻布台", 35.6605, 139.7405), ("SHIBUYA ?SKY|渋谷スカイ", "sight", "澀谷SKY 澀谷 SKY 觀景台", 35.6585, 139.702), ("SHIBUYA ?109", "mall", "澀谷109", 35.6595, 139.6988), ("忠犬ハチ公像?|Hachiko", "sight", "忠犬八公像 澀谷", 35.659, 139.7006), ("サンシャインシティ|サンシャイン水族館", "sight", "陽光城 水族館 池袋", 35.7289, 139.7195),
         ("東京都庁|Tokyo Metropolitan Government", "sight", "東京都廳 觀景台", 35.6896, 139.6917), ("三鷹の森ジブリ美術館|Ghibli Museum", "sight", "吉卜力美術館", 35.6962, 139.5704), ("豪徳寺", "temple", "豪德寺 招財貓", 35.6486, 139.6474), ("高徳院|鎌倉大仏", "temple", "鎌倉大佛", 35.3167, 139.5357), ("鶴岡八幡宮", "temple", "鶴岡八幡宮", 35.3258, 139.5563),
         ("新横浜ラーメン博物館", "sight", "新橫濱拉麵博物館", 35.5099, 139.6147), ("横浜赤レンガ倉庫", "mall", "橫濱紅磚倉庫", 35.4526, 139.6429), ("カップヌードルミュージアム.*", "sight", "杯麵博物館 日清", 35.4553, 139.6389), ("八景島シーパラダイス", "sight", "八景島海島樂園", 35.3372, 139.6455),
         ("箱根神社", "temple", "箱根神社", 35.2048, 139.0253), ("彫刻の森美術館", "sight", "雕刻之森美術館", 35.2447, 139.0516), ("大涌谷", "sight", "大涌谷", 35.2439, 139.0197), ("忍野八海", "sight", "忍野八海", 35.4602, 138.8327), ("富士急ハイランド", "sight", "富士急樂園", 35.487, 138.7805), ("新倉山浅間公園", "sight", "新倉山淺間公園 富士山", 35.5008, 138.8015), ("日光東照宮", "temple", "日光東照宮", 36.7581, 139.5989),
@@ -247,6 +248,7 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項"}
