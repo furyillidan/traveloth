@@ -317,7 +317,9 @@ def wikipedia(official, found):
         same = [o for o in around(item["p"]) if meters(o["p"], item["p"]) <= max(o["r"], item["r"])
                 and names & {v for n in o["names"] for v in (n, core(n))}]
         if same:
-            item["k"] = ""
+            # 名單上的、觀光署用別的名字（「二二八和平公園」），照樣列出來，不然用這個名字搜不到。
+            if item["n"][0] not in LISTED or any(plain(item["n"][0]) in plain(o["n"][0]) for o in same):
+                item["k"] = ""
             # 觀光署的叫「西門町商圈」、維基百科叫「西門町」：兩個名字都要查得到，就兩份都留。
             if {plain(item["n"][0]), core(plain(item["n"][0]))} & {v for o in same for n in o["names"] for v in (n, core(n))}:
                 item["t"].pop("zh-Hant", None)
