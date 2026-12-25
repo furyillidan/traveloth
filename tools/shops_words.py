@@ -168,7 +168,7 @@ NATURE = [
     (None, r"\b(scenic )?(lookout|viewpoint|observation deck|skydeck)\b|展望[台臺所]$|전망대|จุดชมวิว|觀景[台臺]|瞭望[台臺]", 0.8, "觀景台 展望台"),
     (None, r"(?<!classic )cable ?car( (station|terminal|museum|turnaround))?$|\bcableway\b|aerial tram(way)?|\bropeway\b|ロープウ[ェエ][イー]|ケーブルカー|케이블카|กระเช้าลอย|纜車|\bfuni(cular|colare|kul[áa]r)|t[ée]l[ée]ph[ée]rique|\bteleferic|^cáp treo", 0.75, "纜車"),
 ]
-NOT_NATURE = (r"hotel|hostel|resort|villa|bungalow|\binn\b|suites?\b|apartment|condo|residen|homestay|guest ?house|airbnb|ホテル|旅館|民宿|호텔|펜션|โรงแรม|khách sạn|酒店"
+NOT_NATURE = (r"corporation|research|บริษัท|ร้าน|hotel|hostel|resort|villa|bungalow|\binn\b|suites?\b|apartment|condo|residen|homestay|guest ?house|airbnb|ホテル|旅館|民宿|호텔|펜션|โรงแรม|khách sạn|酒店"
               r"|\bclub\b|\bbars?\b|\bcaf[eé]\b|coffee|restaurant|grill|kitchen|pizza|\btours?\b|travel|ticket|\bvé\b|giá|đại lý|rental|parking|駐車場|停車場|주차장|\bshop\b|store|market|surf|school|\bspa\b|massage"
               r"|volley|tennis|soccer|football|bowling|basketball|court|playground|toilet|restroom|shower|bathroom|life ?(guard|saving)|patrol|church|clinic|dental|office|real estate|realty|\binc\b|\bllc\b|\bltd\b|株式会社|公司"
               r"|\broad\b|\brd\.?$|street|\bst\.?$|avenue|blvd|boulevard|highway|bus stop|駅$|\bstation \d|zone ?\d|\btower \d|soi |dog|wedding|festival|party|sunset$|sunrise$|cruise|tailor|liquor|chorus|souvenir|救援|\bnear\b|\bmy\b|\bour\b|\bhome\b|\blife\b|\bwith\b|[!?~。，,：:#@❤️…]"
