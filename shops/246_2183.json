@@ -1,12 +1,12 @@
 [
-["Homita Coffee & Tea House",12.3049,109.16878,"cafe","+84 93-508-3565","1 Đường Bắc Sơn, Nha Trang","coffee_shop","咖啡 咖啡廳 珍珠奶茶 手搖 咖啡店"],
+["Homita Coffee & Tea House",12.3049,109.16878,"cafe","+84 93-508-3565","1 Đường Bắc Sơn, Nha Trang","coffee_shop","咖啡 咖啡廳 珍珠奶茶 手搖 咖啡店 手搖飲 飲料店"],
 ["Nicoba pickleball & coffee",12.30507,109.17184,"cafe","+84 98-547-1191","4 Đường Số 5, Nha Trang","","咖啡 咖啡廳 咖啡店"],
-["Nhà Hàng Hồng Phát",12.30549,109.17146,"food","+84 88-877-9168","Cuối đường Nguyễn Xiển ( Ngã Ba Nhà Máy Sợi ), Nha Trang","","越式 餐廳"],
+["Nhà Hàng Hồng Phát",12.30549,109.17146,"food","+84 88-877-9168","Cuối đường Nguyễn Xiển ( Ngã Ba Nhà Máy Sợi ), Nha Trang","","越式 餐廳 越南料理 越南菜"],
 ["Napoli Coffee",12.3131,109.15214,"cafe","+84 35-802-0206","Thôn Như Xuân, Vĩnh Phương, Nha Trang, Khánh Hòa","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Rong nho Khánh Hòa - Okinawa",12.31888,109.18781,"food","+84 91-441-1183","315 QL.1A, Nha Trang","",""],
 ["Gia viên tây hồ",12.33346,109.19923,"food","+84 58-383-9199","82 Đ. Nguyễn Phan Chánh, Nha Trang","",""],
 ["Cà phê Sen Đá",12.33398,109.19481,"cafe","+84 93-281-7523","Đối diện UBND xã Vĩnh Lương, Tp Nha Trang, Khánh Hòa","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Cối đá quán",12.3342,109.1958,"food","+84 97-834-2889","118/8 Đ. Nguyễn Phan Chánh, Nha Trang","","越式 餐廳"],
+["Cối đá quán",12.3342,109.1958,"food","+84 97-834-2889","118/8 Đ. Nguyễn Phan Chánh, Nha Trang","","越式 餐廳 越南料理 越南菜"],
 ["Pisu Cake",12.33436,109.19781,"bakery","+84 77-740-7796","Pisu Bakery, Nha Trang","bakery","蛋糕 甜點 麵包"],
 ["Cafe Đồ Rê Mí",12.33495,109.19833,"cafe","+84 98-639-1000","38 Đường Giáp Văn Cương, Nha Trang","","咖啡 咖啡廳 咖啡店"],
 ["Café Son Tung",12.33572,109.19963,"cafe","+84 90-565-6797","129 Đường Giáp Văn Cương, Nha Trang","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -15,7 +15,7 @@
 ["Bún Cá Cô Dân",12.33667,109.19795,"food","+84 90-525-5197","192 Đường Giáp Văn Cương, Nha Trang","","米線 魚 海鮮"],
 ["Sophie Cafe",12.33671,109.19772,"cafe","+84 58-650-6066","202 Đường Giáp Văn Cương, Nha Trang","","咖啡 咖啡廳 咖啡店"],
 ["Ốc Phương Anh - VĨnh Lương, Nha Trang",12.33706,109.19895,"food","+84 12-0807-9414","56 Đường Chính Hữu, Nha Trang","seafood","螺 海鮮 芽莊"],
-["Nhà hàng Quỳnh Anh",12.33901,109.19806,"food","+84 90-542-2005","Vĩnh Lương, Nha Trang","","越式 餐廳"],
-["Quán Ốc Nhưng",12.33942,109.19829,"food","+84 98-740-0220","6 Đường Thu Bồn, Nha Trang","seafood","螺 海鮮 越式 餐廳"],
-["Đại Dương Quán",12.34542,109.19925,"food","+84 90-544-0045","Phạm Văn Đồng, Nha Trang","seafood","越式 餐廳 海鮮"]
+["Nhà hàng Quỳnh Anh",12.33901,109.19806,"food","+84 90-542-2005","Vĩnh Lương, Nha Trang","","越式 餐廳 越南料理 越南菜"],
+["Quán Ốc Nhưng",12.33942,109.19829,"food","+84 98-740-0220","6 Đường Thu Bồn, Nha Trang","seafood","螺 海鮮 越式 餐廳 越南料理 越南菜"],
+["Đại Dương Quán",12.34542,109.19925,"food","+84 90-544-0045","Phạm Văn Đồng, Nha Trang","seafood","越式 餐廳 海鮮 越南料理 越南菜"]
 ]

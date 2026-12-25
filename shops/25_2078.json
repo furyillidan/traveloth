@@ -1,15 +1,15 @@
 [
 ["OLDTOWN White Coffee Singapore",1.29788,103.90212,"cafe","+65 6592-6276","PS Cafe East Coast Park, 1110, Singapore","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Sandbank Eat.Drink.Plunge",1.29828,103.90594,"bar","","#01-28/32 Parkland Green, Singapore","","酒吧"],
+["Sandbank Eat.Drink.Plunge",1.29828,103.90594,"bar","","#01-28/32 Parkland Green, Singapore","","酒吧 運動酒吧"],
 ["Atmosphere Bistro",1.29836,103.90623,"food","+65 6440-9705","#01-25/26/27 Parkland Green, Singapore","seafood","海鮮"],
-["Cafe Football",1.29843,103.90593,"bar","","920 East Coast Park #01-28/32, Singapore","","咖啡 咖啡廳 酒吧 咖啡店"],
-["Jypsy Parkland Green",1.29853,103.90622,"food","+65 6708-9288","920 ECP, #01-25/26/27, Singapore","japanese","日式 日本料理"],
-["Basil & Thyme",1.29873,103.90638,"food","+65 6286-7266","Parkland Green, 920 East Coast Pkwy, Singapore","thai","泰式"],
-["ARFC",1.29881,103.90676,"bar","","920 East Coast Park Service Rd, Singapore","","酒吧"],
+["Cafe Football",1.29843,103.90593,"bar","","920 East Coast Park #01-28/32, Singapore","","咖啡 咖啡廳 酒吧 運動酒吧 咖啡店"],
+["Jypsy Parkland Green",1.29853,103.90622,"food","+65 6708-9288","920 ECP, #01-25/26/27, Singapore","japanese","日式 日本料理 日式料理"],
+["Basil & Thyme",1.29873,103.90638,"food","+65 6286-7266","Parkland Green, 920 East Coast Pkwy, Singapore","thai","泰式 泰式料理 泰國菜"],
+["ARFC",1.29881,103.90676,"bar","","920 East Coast Park Service Rd, Singapore","","酒吧 運動酒吧"],
 ["Starbucks - Parkland Green",1.29902,103.90672,"cafe","+65 6910-1211","920 ECP, #01-17 Parkland Green, Singapore","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["Patro's Sports Bar and Restaurant",1.29905,103.90661,"bar","+65 9451-6650","920 ECP, Singapore","","酒吧"],
-["Manzhu Chinese Swimming Club",1.29966,103.90124,"food","","Singapore","",""],
-["Turkish Cafe East Coast",1.29974,103.9072,"food","","Singapore","","咖啡 咖啡廳 咖啡店"],
+["Patro's Sports Bar and Restaurant",1.29905,103.90661,"bar","+65 9451-6650","920 ECP, Singapore","","酒吧 運動酒吧"],
+["Manzhu Chinese Swimming Club",1.29966,103.90124,"food","","Singapore","","自助餐"],
+["Turkish Cafe East Coast",1.29974,103.9072,"food","","Singapore","","咖啡 咖啡廳 沙威瑪 土耳其烤肉 咖啡店"],
 ["Man Zhu Café",1.29977,103.90057,"cafe","+65 6885-0230","21 Amber Rd, Singapore","","咖啡 咖啡廳 咖啡店"],
-["Fu Lin Men Cantonese Dining",1.2999,103.90045,"food","+65 6282-0810","21 Amber Rd, Level 3 Chinese Swimming Club, Singapore","chinese","粵菜 中式"]
+["Fu Lin Men Cantonese Dining",1.2999,103.90045,"food","+65 6282-0810","21 Amber Rd, Level 3 Chinese Swimming Club, Singapore","chinese","粵菜 中式 中餐 中華料理"]
 ]

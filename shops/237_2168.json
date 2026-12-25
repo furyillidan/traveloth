@@ -2,7 +2,7 @@
 ["Sacom Tuyen Lam Golf Resort",11.88259,108.44955,"hotel","+84 93-866-6163","3 Đường Đống Đa, Đà Lạt","","度假村 住宿 飯店 旅館"],
 ["Happy Star Dalat Hotel",11.88357,108.40969,"hotel","+84 90-382-2203","Khu đường hầm đất sét, đà lạt","","飯店 旅館 住宿 大叻"],
 ["Happy Hill Coffee ( Đảo trái tim Hồ Tuyền Lâm )",11.88386,108.41837,"cafe","+84 91-873-3113","Cuối đường Hoa Phượng Tím,Hồ Tuyền Lâm, Phường 4\\n, Đà Lạt","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Shancha",11.88535,108.42426,"cafe","+84 39-799-9949","2 Đường Hồ Xuân Hương, Đà Lạt","tea","珍珠奶茶 手搖"],
+["Shancha",11.88535,108.42426,"cafe","+84 39-799-9949","2 Đường Hồ Xuân Hương, Đà Lạt","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Dalat Edensee",11.88678,108.42349,"hotel","+84 26-3383-1515","Tuyen Lam Lake, Zone VII.2, Phường Xuân Hương - Đà Lạt","","飯店 旅館 住宿 大叻"],
 ["Cầu Đất Farmer",11.8877,108.4177,"cafe","+84 98-796-2052","Cầu Đất, Đà Lạt","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Đà Lạt Starhill Hotel",11.8877,108.4177,"hotel","+84 93-203-2425","Dalat, Đà Lạt","","飯店 旅館 住宿 大叻"],
@@ -22,10 +22,10 @@
 ["Reo",11.88983,108.41093,"cafe","+84 26-3650-6868","Đ. Hoa Hồng, Phường Xuân Hương - Đà Lạt","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Rừng Thông Mơ Farm & Bistro",11.89009,108.41037,"food","+84 26-3888-9986","Đ. Hoa Hồng, Phường Xuân Hương - Đà Lạt","",""],
 ["Kim Nhung Quan",11.89053,108.43592,"food","+84 35-801-1139","Đà Lạt","",""],
-["Tuyền Lâm Phong Lữ Quán",11.89065,108.43625,"food","+84 91-366-8040","266 Phường 3, Hồ Tuyền Lâm, Dalat, Lâm Đồng, Đà Lạt","","越式 餐廳"],
+["Tuyền Lâm Phong Lữ Quán",11.89065,108.43625,"food","+84 91-366-8040","266 Phường 3, Hồ Tuyền Lâm, Dalat, Lâm Đồng, Đà Lạt","","越式 餐廳 越南料理 越南菜"],
 ["Cá Tầm Việt Nam",11.8907,108.43694,"food","","30 Đường Triệu Việt Vương, Đà Lạt","seafood","魚 海鮮"],
 ["Les Rêveurs Dalat",11.89072,108.41017,"hotel","+84 78-571-7468","Đường Hoa Hồng, Đà Lạt","","飯店 旅館 住宿 大叻"],
-["Chung Hoa Quán",11.89074,108.43605,"food","+84 37-888-4623","Đà Lạt","vietnamese","越式 餐廳"],
+["Chung Hoa Quán",11.89074,108.43605,"food","+84 37-888-4623","Đà Lạt","vietnamese","越式 餐廳 越南料理 越南菜"],
 ["Vườn Ông Ngoại",11.89382,108.40737,"food","+84 33-312-0000","23 Đường Quang Trung, Đà Lạt","","速食"],
 ["Đà Lạt Starhill Hotel",11.89426,108.43758,"hotel","+84 93-203-2425","Dalat, Đà Lạt","","飯店 旅館 住宿 大叻"],
 ["Cầu Đất Farmer",11.8943,108.43949,"cafe","+84 98-796-2052","Cầu Đất, Đà Lạt","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -33,6 +33,6 @@
 ["Montagne Restaurant",11.89489,108.43805,"food","","Đà Lạt","",""],
 ["Terracotta Hotel & Resort Dalat",11.89489,108.43805,"hotel","+84 26-3388-3838","Phân khu chức năng 7.9 KDL hồ Tuyền Lâm, Đà Lạt","","度假村 住宿 飯店 旅館 大叻"],
 ["Dalat Wonder Resort",11.89545,108.41579,"hotel","+84 26-3380-0099","19 Đường Hồ Xuân Hương, Đà Lạt","","度假村 住宿 飯店 旅館 大叻"],
-["Sơn Lâm quán",11.89616,108.4108,"food","+84 33-373-5868","Đ. Hoa Hồng, Phường Xuân Hương - Đà Lạt","","越式 餐廳"],
-["Quán Ăn Thanh Nga",11.8986,108.43791,"food","","Đà Lạt","","越式 餐廳"]
+["Sơn Lâm quán",11.89616,108.4108,"food","+84 33-373-5868","Đ. Hoa Hồng, Phường Xuân Hương - Đà Lạt","","越式 餐廳 美式 越南料理 越南菜 美式餐廳"],
+["Quán Ăn Thanh Nga",11.8986,108.43791,"food","","Đà Lạt","","越式 餐廳 越南料理 越南菜"]
 ]

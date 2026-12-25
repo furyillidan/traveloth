@@ -1,7 +1,7 @@
 [
 ["Sanghyang Bay Villa Lembongan",-8.74557,115.53483,"hotel","+62 821-4703-7448","80771, Klungkung, Indonesia","","別墅 住宿 飯店 旅館 藍夢島"],
-["Warung Kembar",-8.74337,115.51016,"food","","Desa Batumadeg br.Penutuk Nusapenida Bali, Klungkung","","印尼菜 小吃 印尼料理 當地小吃"],
-["Warung Nengah Mesin",-8.74246,115.51107,"food","+62 822-3616-5669","Nusapenida","","印尼菜 小吃 印尼料理 當地小吃"],
+["Warung Kembar",-8.74337,115.51016,"food","","Desa Batumadeg br.Penutuk Nusapenida Bali, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
+["Warung Nengah Mesin",-8.74246,115.51107,"food","+62 822-3616-5669","Nusapenida","","印尼菜 小吃 印尼料理 當地小吃 亞洲料理 街頭小吃"],
 ["The Mesare Resort",-8.73894,115.5405,"hotel","+62 857-3718-2313","Dusun Batu Guling, Batukandik, Nusa Penida, Klungkung","","度假村 住宿 飯店 旅館"],
 ["Simpang Inn Hostel Nusa Penida",-8.73534,115.51663,"hotel","+62 853-3352-3078","jl raya klumpu - toya pakeh, sakti kec Nusa Penida, Klungkung","","青旅 民宿 住宿 飯店 旅館 佩尼達島 珀尼達島"],
 ["Villa Gede 888",-8.73423,115.52744,"hotel","+62 821-4615-1133","888 Seaweed rd Nusa Lembongan, Klungkung","","別墅 住宿 飯店 旅館"],
@@ -13,11 +13,11 @@
 ["Belvilla The Tamarin Villas",-8.72403,115.52666,"hotel","","Jalan Raya Baledan, Klumpu, Nusa Penida, Klungkung, Bali, 80771, Indon","","別墅 住宿 飯店 旅館"],
 ["Puncak Mundi Resort Penida",-8.72104,115.52752,"hotel","+62 823-4252-3773","Nusa Penida, Banjar, Rata, Klumpu, Kec. Nusa Penida, Kabupaten Klungku","","度假村 住宿 飯店 旅館 佩尼達島 珀尼達島"],
 ["bhavanacottage",-8.72054,115.52683,"hotel","+62 823-4003-0681","Klumpu, Nusapenida, Kabupaten Klungkung, Bali 80771","","飯店 旅館 住宿"],
-["Rumah Makan Btm Bali",-8.72009,115.50525,"food","+62 813-3747-0809","Jl. Raya Menuju Kelingking Beach – Angel’s Billabong, Br. Bucang, Ds.","","印尼菜 小吃 峇里島菜 峇里島 巴里島"],
+["Rumah Makan Btm Bali",-8.72009,115.50525,"food","+62 813-3747-0809","Jl. Raya Menuju Kelingking Beach – Angel’s Billabong, Br. Bucang, Ds.","","印尼菜 小吃 峇里島菜 峇里島 巴里島 街頭小吃 印尼料理"],
 ["Simpang Inn",-8.7197,115.53116,"hotel","","Jalan Klumpu Buyuk, Klumpu, Nusapenida, Kabupaten Klungkung","","飯店 旅館 住宿"],
 ["NG Sweet Home",-8.7169,115.50375,"hotel","+62 853-3386-1755","Jalan Raya Pangket Banjar Cemulik, Sakti","","飯店 旅館 住宿"],
-["Warung NG",-8.71679,115.50352,"food","+62 853-3386-1755","Jl. Raya Pangket, Dusun Cemulik, Desa Sakti, Nusa Penida","","印尼菜 小吃 印尼料理 當地小吃"],
-["CastAway Semabu Hills",-8.71463,115.5094,"food","+62 823-4069-9007","Jalan Raya Toya Pakeh - Ped, Sakti","",""],
+["Warung NG",-8.71679,115.50352,"food","+62 853-3386-1755","Jl. Raya Pangket, Dusun Cemulik, Desa Sakti, Nusa Penida","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
+["CastAway Semabu Hills",-8.71463,115.5094,"food","+62 823-4069-9007","Jalan Raya Toya Pakeh - Ped, Sakti","","亞洲料理"],
 ["The Kleep Jungle Resort",-8.71405,115.50472,"hotel","","Sakti, Nusa Penida, Klungkung Regency","","度假村 住宿 飯店 旅館"],
 ["Villa Ume Tenang",-8.71317,115.54075,"hotel","+62 877-6534-3367","Klungkung","","別墅 住宿 飯店 旅館"],
 ["GM Bungalow",-8.71279,115.50099,"hotel","+62 852-3757-4613","Jalan Raya Pangket, Desa Sakti, Nusa Penida, Klungkung","","小屋 度假村 住宿 飯店 旅館"],
@@ -26,6 +26,6 @@
 ["Bagia Bungalows",-8.71188,115.50233,"hotel","+62 852-3784-3891","Jln raya pangket, Sakti","","小屋 度假村 住宿 飯店 旅館"],
 ["Red Pomelo Bar and Restaurant",-8.71169,115.50111,"food","+62 821-4486-0335","Jalan Raya Pangket, Cemulik, Sakti","",""],
 ["Bila Penida Resort and Farm",-8.71132,115.53502,"hotel","+62 812-3759-9567","Jalan Bila, Klungkung","","度假村 住宿 飯店 旅館 佩尼達島 珀尼達島"],
-["Vegan soul kitchen",-8.70725,115.50448,"food","+62 823-3995-4224","Tiing jajang, Klungkung","vegetarian","素食"],
+["Vegan soul kitchen",-8.70725,115.50448,"food","+62 823-3995-4224","Tiing jajang, Klungkung","vegetarian","素食 蔬食"],
 ["Penida Enjy",-8.70411,115.54165,"food","","Jl raya ped telaga nusa penida, Klungkung","breakfast","早餐 早午餐 佩尼達島 珀尼達島"]
 ]

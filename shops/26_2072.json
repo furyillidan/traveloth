@@ -5,8 +5,8 @@
 ["Design Hub",1.31509,103.63175,"food","","30 Tuas Bay Drive, #01-1B, Singapore","","三明治"],
 ["Subway",1.31513,103.63221,"food","+65 6592-4911","30 Tuas Bay Drive #01-1B, Singapore","","速食"],
 ["Greenhouse Bistro",1.31558,103.63125,"food","+65 9822-0053","30 Tuas Bay Dr, Singapore","",""],
-["iEat Canteen",1.31881,103.62893,"food","+65 8486-1721","47 Tuas South Ave 1, Singapore","",""],
-["Family Food Court",1.32225,103.64034,"cafe","+65 6898-9731","21 Tuas Ave 13, Singapore","coffee_shop","美食街 咖啡 咖啡廳 咖啡店"],
+["iEat Canteen",1.31881,103.62893,"food","+65 8486-1721","47 Tuas South Ave 1, Singapore","","亞洲料理"],
+["Family Food Court",1.32225,103.64034,"cafe","+65 6898-9731","21 Tuas Ave 13, Singapore","coffee_shop","美食街 美食廣場 咖啡 咖啡廳 咖啡店"],
 ["Tuas Kampung",1.33188,103.63811,"food","+65 6468-0331","29 Tuas W Ave, Singapore","",""],
 ["Orange 7 Big Canteen",1.33294,103.64462,"cafe","","18 Tuas Ave 7, Singapore","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Aalst Chocolate",1.33468,103.64301,"food","+65 6863-2626","26 Tuas Ave 7, Singapore","","巧克力"],
@@ -14,7 +14,7 @@
 ["Tiger Tavern",1.33821,103.64689,"bar","","459 Jalan Ahmad Ibrahim, Singapore","","酒吧"],
 ["Brewlander",1.33963,103.63703,"bar","+65 6816-2966","21 Tuas West Dr, #02-02A, Singapore","","啤酒"],
 ["Marina Bistro",1.34222,103.63525,"food","+65 6869-2299","10 Tuas West Dr, Singapore","",""],
-["Captain's Table",1.3425,103.63548,"food","+65 6869-2288","10 Tuas West Dr, Singapore","chinese","中式"],
+["Captain's Table",1.3425,103.63548,"food","+65 6869-2288","10 Tuas West Dr, Singapore","chinese","中式 中餐 中華料理"],
 ["Discovery Pub @ Raffles Marina",1.34291,103.63535,"bar","+65 6869-2277","10 Tuas West Rd, Singapore","","啤酒 酒吧"],
-["Cafeteria Tuas Checkpoint",1.34623,103.63544,"food","","501 Jalan Ahmad Ibrahim, Tuas","",""]
+["Cafeteria Tuas Checkpoint",1.34623,103.63544,"food","","501 Jalan Ahmad Ibrahim, Tuas","","自助餐"]
 ]
