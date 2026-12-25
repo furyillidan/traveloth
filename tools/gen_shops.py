@@ -5,7 +5,7 @@
 - 餐飲之外，2026-12-23 加了景點、廟宇、市場夜市、伴手禮、百貨、住宿（類別很亂，用「類別＋名稱」一起判斷）。OpenStreetMap（places/）的小吃店很少，這份補搜尋分頁用；自動排行程不用這份，因為會有已經歇業的店。
 - 0.05 度（約 5 公里）一塊，檔名是「緯度×20_經度×20.json」。App 搜尋時只下載附近幾塊（App 的 OpenShops.swift）。
 - 2026-12-23 加了日本、韓國，和香港、澳門、泰國、越南、新加坡、馬來西亞、菲律賓常去的城市，2026-12-24 加了峇里島、關島、帛琉、暹粒（ABROAD，規則在 shops_abroad.py、shops_asia.py、shops_europe.py），接著加了巴黎、倫敦、羅馬、巴塞隆納、阿姆斯特丹、布拉格、維也納，還有澳洲、美國的大城市（shops_english.py）。加城市＝ABROAD 加一行。
-- 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 搜尋用的中文關鍵字（國外才有）]。格式改了要同步改 OpenShops.swift。
+- 每一筆：[店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 搜尋用的中文關鍵字（沒有就不寫；台灣的規則在 shops_taiwan.py）]。格式改了要同步改 OpenShops.swift。
 - 授權：Overture 的地點是 CDLA-Permissive-2.0（部分 Foursquare 是 Apache-2.0、AllThePlaces 是 CC0），不含 OpenStreetMap，
   不要跟 places/ 混成同一個檔。
 """
@@ -21,6 +21,7 @@ import time
 import urllib.request
 
 import shops_merge
+import shops_taiwan
 
 # id: 南、西、北、東（0.05 的倍數，邊上的格子才完整）。加地區就加一行。
 AREAS = {
@@ -128,7 +129,7 @@ ABROAD = {
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 16
+REVISION = 17
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -371,17 +372,22 @@ def shops(rows):
             continue
         name = with_brand(name, row.get("brand"))
         kind = other_kind(name, path, row["confidence"]) or (kind_of(path, name) if is_food(name, path) else None)
+        store = [] if kind else shops_taiwan.store(name, path, row["confidence"])
+        kind = kind or (store and "gift")
         if not kind:
             continue
         cuisine = next((CUISINES[p] for p in reversed(path) if p in CUISINES), "") if path[:1] == ["food_and_drink"] else ""
         shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind,
                 clean_phone(row["phones"]), clean_address((row["addresses"] or [{}])[0] or {}), cuisine]
+        words = shops_taiwan.trim(name, store) if store else shops_taiwan.keywords(name, path, kind)
+        if words:
+            shop.append(" ".join(words))
         key = re.sub(r"\W", "", name).lower()
         if any(meters(shop, other) < 80 for other in seen[key]):
             continue
         seen[key].append(shop)
-        result.append(shop)
-    return result
+        result.append((shop, store[0] if store else None))
+    return shops_taiwan.limit(result, cell_of)
 
 
 COUNTY = re.compile(r"\s*\d{0,6}\s*(?:台灣(?:省)?)?\s*(" + "|".join(sorted({v[:3] for v in DISTRICTS.values()})) + ")")
