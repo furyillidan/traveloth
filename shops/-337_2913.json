@@ -1,7 +1,9 @@
 [
 ["Canopy Cafe",-16.84773,145.69511,"cafe","+61 7-4038-5555","6 Skyrail Dr, Caravonica","","咖啡 咖啡廳 咖啡店"],
 ["Skyrail",-16.8477,145.6951,"sight","","","","雨林纜車 庫蘭達纜車 纜車"],
+["Skyrail Cairns Rainforest Cableway",-16.84755,145.6904,"sight","+61 7-4038-5555","6 Skyrail Dr, Cairns","","纜車 凱恩斯"],
 ["Smithfield Tavern",-16.84535,145.69785,"bar","+61 7-4038-8100","Smithfield Shopping Centre","","澳洲酒館 酒吧 啤酒 英式酒吧"],
+["Ellis Beach",-16.84517,145.66324,"sight","","Captain Cook Highway, Cairns","","海灘 沙灘"],
 ["Spicy Bite Smithfield",-16.84517,145.66324,"food","+61 422-723-687","Kennedy Hwy &, Captain Cook Hwy, Cairns","indian","印度 咖哩 印度料理 印度菜"],
 ["Coles Express",-16.84241,145.69484,"gift","+61 7-4285-9569","Lot 1 Captain Cook Hwy, Cairns","","超市 伴手禮 Tim Tam"],
 ["McCafé",-16.83965,145.69377,"cafe","","Smithfield, 1 Mt Milman Dr","coffee_shop","咖啡 咖啡廳 麥當勞 咖啡店"],
@@ -42,6 +44,7 @@
 ["Donut King Smithfield Centre R00-145",-16.83467,145.69193,"food","+61 401-724-468","Shop R00-145, Smithfield Shopping Centre Kennedy Hwy &, Captain Cook H","dessert","甜甜圈"],
 ["Bakers Delight",-16.83135,145.69102,"bakery","+61 7-4038-3104","Shop 85 Smithfield Centre Cnr Cook & Kennedy Hwy","bakery","麵包 法國麵包"],
 ["Donut King",-16.8305,145.69325,"food","+61 401-724-468","154 Kennedy Hwy, Cairns","dessert","甜甜圈"],
+["Ellis Beach",-16.8304,145.69373,"sight","","Captain Cook Highway, Cairns","","海灘 沙灘"],
 ["Spicy Bite Smithfield",-16.82946,145.69345,"food","+61 422-723-687","Kennedy Hwy &, Captain Cook Hwy, Cairns","indian","印度 咖哩 印度料理 印度菜"],
 ["Rainforestation Nature Park",-16.82395,145.6517,"sight","+61 7-4085-5008","1030 Kennedy Hwy, Kuranda","","熱帶雨林自然公園 水陸兩用車 抱無尾熊"],
 ["Outback Restaurant",-16.82384,145.65204,"food","","1030 Kennedy Hwy, Kuranda","","澳洲菜"],

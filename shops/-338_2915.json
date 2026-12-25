@@ -1,14 +1,18 @@
 [
 ["Hotel Tropiq",-16.89989,145.75572,"hotel","+61 7-4051-1022","179 Sheridan St, Cairns","","飯店 旅館 住宿"],
 ["Pizza Hut Cairns (Sheridan St.)",-16.89989,145.75572,"food","","3/213 Sheridan Street, Cairns North","","披薩 比薩 速食 凱恩斯"],
+["Cairns Botanical Gardens",-16.89933,145.7538,"sight","","Cairns","","植物園 花園 凱恩斯"],
+["Red Arrow Track",-16.89919,145.75165,"sight","+61 7-4032-6650","47 Collins Ave, Cairns","","步道 健行"],
 ["Reef Lounge",-16.89785,145.75784,"bar","+61 7-4034-9281","Airport Ave, Cairns","",""],
 ["Backpacker Campervans",-16.89654,145.75439,"gift","+61 7-4032-4197","411 Sheridan St, Cairns","","露營車 租車 青旅 青年旅館 住宿"],
 ["East Coast Car Rentals - Cairns Airport",-16.89642,145.75438,"gift","","411 Sheridan Street, Cairns North","","租車 凱恩斯"],
 ["Britz Campervan Hire Cairns",-16.8959,145.75415,"gift","+61 7-4032-2611","419 Sheridan Street, Cairns","","露營車 租車 凱恩斯"],
+["Yellow Arrow Walking Track",-16.89294,145.75121,"sight","","Aeroglen Dr, Cairns","","步道 健行"],
 ["Qantas Club Cairns",-16.87768,145.75385,"bar","+61 7-4050-4270","Cairns Airport","","凱恩斯"],
 ["Virgin Australia Lounge",-16.87739,145.75407,"bar","","Cairns Airport","",""],
 ["Mr. Green’s Kitchen",-16.87718,145.7534,"cafe","","T2 Domestic Terminal, Cairns Airport, Aeroglen","","果汁 冰沙"],
 ["Bistrot",-16.87709,145.75356,"food","","Cairns Domestic Airport, Cairns City","","小酒館 餐酒館"],
+["Whiteheaven Beach",-16.87699,145.75345,"sight","","Cairns","","海灘 沙灘"],
 ["Urban Food Market",-16.87697,145.75166,"food","","T2 Domestic Terminal, Aeroglen","","小酒館 餐酒館"],
 ["World of Chocolate",-16.8768,145.75334,"food","","T2, Aeroglen","","巧克力 伴手禮"],
 ["T2 Domestic Terminal",-16.87677,145.75349,"gift","+61 7-4080-6703","Cairns Airport (CNS), Aeroglen","","茶葉 伴手禮"],
@@ -23,5 +27,6 @@
 ["Roll'd",-16.8742,145.75174,"food","","Cairns Airport, T2 Domestic Terminal, Aeroglen","","速食"],
 ["Surf Dive n Ski Cairns Airport",-16.8732,145.75484,"gift","+61 7-4035-9724","Terminal 2b, Cairns Domestic Airport, Airport Ave","","衝浪品牌 衣服 凱恩斯"],
 ["The Crafty Cassowary Kitchen & Bar",-16.87303,145.75526,"cafe","+61 428-621-143","Cairns Airport, Terminal 1, Aeroglen","","咖啡廳 咖啡 咖啡店"],
-["Travelex",-16.873,145.75639,"gift","","T1, International, Aeroglen","","換錢 換匯 匯兌"]
+["Travelex",-16.873,145.75639,"gift","","T1, International, Aeroglen","","換錢 換匯 匯兌"],
+["Barron Beach",-16.86571,145.76517,"sight","","Cairns","","海灘 沙灘"]
 ]

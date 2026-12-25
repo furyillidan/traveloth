@@ -1,6 +1,7 @@
 [
 ["Restoran Benasir",3.00052,101.60954,"food","+60 38-051-8304","1, Jalan Utama 1/6, Puchong","indian","飯 馬來菜 小吃 印度 咖哩 印度料理 印度菜 街頭小吃 馬來西亞料理"],
 ["Tung Tung Restaurant",3.0012,101.60725,"food","","12, Jalan Utama 1/11, Puchong","",""],
+["Batu Caves KL.",3.00131,101.63958,"sight","","Seri Kembangan","","洞穴"],
 ["La Padella",3.00206,101.61015,"food","+60 13-317-6050","Jalan Utama 1/4, Puchong","",""],
 ["Adwa Pet Hotel n Grooming",3.0021,101.61408,"hotel","+60 12-903-6787","10b Jalan PP 14/1, Puchong","","飯店 旅館 住宿"],
 ["和乐屋 Warakuya Puchong",3.0023,101.61378,"food","","Puchong","japanese","日式 日本料理 和樂屋 Warakuya Puchong 日式料理"],
@@ -205,6 +206,7 @@
 ["Ah Ma Mookata",3.01613,101.61337,"food","+60 11-6164-9727","30g, Jalan Puteri 4/8, Puchong","thai","泰式 泰式料理 泰國菜"],
 ["Hotpot Station",3.01615,101.61659,"food","+60 18-205-0079","68-1, Jalan Puteri 5/5, Puchong","","火鍋 涮涮鍋"],
 ["Ngong Dog Dog",3.01616,101.61326,"cafe","","G29 & G31 ,Jalan Puteri 4/8,Bandar Puteri 47100 Puchong,Selangor.","","咖啡 咖啡廳 咖啡店"],
+["Bukit Wawasan Waterfall",3.01618,101.64881,"sight","","Puchong","","瀑布"],
 ["Fourteen Steam Roll 石磨肠粉王",3.01621,101.61549,"food","+60 19-684-7168","No. 64, Jalan Puteri 5/8, Bandar Puteri Puchong","chinese","中式 Fourteen Steam Roll 石磨腸粉王 中餐 中華料理"],
 ["Alfa Bless Cafe",3.01622,101.61591,"cafe","+60 38-052-2744","48G, Jalan Puteri 5/5, Puchong","","咖啡 咖啡廳 咖啡店"],
 ["77 猪肉粉 Pork Noodle",3.01631,101.6159,"food","","63G Jalan Puteri 5/10, Bandar Puteri, 47100 Puchong","breakfast","麵 早餐 早午餐 77 豬肉粉 Pork Noodle"],

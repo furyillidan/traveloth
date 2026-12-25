@@ -107,6 +107,7 @@
 ["The Lodge, West Seattle",47.56091,-122.38599,"food","","Alaska St., Seattle","american","美式 西雅圖 美式餐廳"],
 ["The Missing Piece",47.56095,-122.38741,"cafe","+1 206-420-8960","4707 California Ave SW B, Seattle","","咖啡廳 咖啡 咖啡店"],
 ["Kizuki Ramen & Izakaya",47.56098,-122.38574,"food","+1 877-839-0592","4203 SW Alaska St, Seattle","japanese","拉麵 居酒屋 日式 日本料理 日式料理"],
+["Rotary Viewpoint",47.56099,-122.3757,"sight","+1 206-684-4075","4622 35th Ave SW, Seattle","","觀景台 展望台"],
 ["A la Mode Pies West Seattle",47.56102,-122.38625,"bakery","+1 206-456-4343","4225 SW Alaska St, Seattle","bakery","派 麵包 西雅圖"],
 ["QFC",47.56118,-122.38524,"gift","+1 206-923-6390","4550 42nd Ave Sw, Seattle","","超市 伴手禮"],
 ["Starbucks",47.56118,-122.3849,"cafe","+1 206-923-6390","4550 42nd Ave Sw, Seattle","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
@@ -272,6 +273,7 @@
 ["ZENSHI Handcrafted Sushi",47.5799,-122.38617,"food","+1 206-937-2272","2622 California Ave SW, Seattle","sushi","壽司 生魚片 日式料理"],
 ["Vital Health Massage Therapy",47.58007,-122.39399,"gift","+1 206-395-6639","2640 49th Ave SW, Seattle","","按摩 SPA"],
 ["Safeway",47.58012,-122.38615,"gift","+1 858-324-4111","2622 California Ave SW, Seattle","","超市 伴手禮"],
+["Admiral Viewpoint",47.58052,-122.3765,"sight","","3600-3604 SW Admiral Wy, Seattle","","觀景台 展望台"],
 ["Menchie's Admiral",47.58055,-122.38615,"food","+1 206-935-3816","2620 California Ave SW, Seattle","dessert","優格冰"],
 ["Massage Practice 101",47.58086,-122.39211,"gift","","4701 SW Admiral Way, Seattle","","按摩 SPA"],
 ["Admiral Bird",47.58091,-122.38625,"cafe","","2600 California Ave SW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -325,7 +327,12 @@
 ["Natural Flow Massage @ Admiral Healing Arts",47.5844,-122.38721,"gift","+1 206-261-0160","2132 44th Ave SW, Seattle","","按摩 SPA"],
 ["Crab Fresh",47.58458,-122.37392,"food","+1 206-933-8433","2130 Harbor Ave SW, Seattle","seafood","海鮮 蝦蟹"],
 ["Salty's on Alki",47.58654,-122.37646,"food","+1 206-937-1600","1936 Harbor Ave SW, Seattle","seafood","海鮮"],
+["Alki Beach Bike Path",47.58834,-122.39538,"sight","","1600 Alki Ave SW, Seattle","","海灘 沙灘"],
 ["Unwind Cafe",47.58913,-122.38142,"cafe","+1 206-350-0987","1619 Harbor Ave SW, Seattle","","咖啡 咖啡廳 咖啡店"],
+["Sunset and Seattle Viewpoint",47.58925,-122.3913,"sight","","1600 SW Seattle St","","觀景台 展望台 西雅圖"],
 ["Moondrop Coffee & Tea",47.58929,-122.38103,"cafe","+1 206-430-5839","1619 Harbor Ave SW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Marination Ma Kai",47.58939,-122.38052,"food","+1 206-328-8226","1660 Harbor Ave SW, Seattle","","亞洲料理"]
+["Marination Ma Kai",47.58939,-122.38052,"food","+1 206-328-8226","1660 Harbor Ave SW, Seattle","","亞洲料理"],
+["Alki Beach Seattle",47.59239,-122.38337,"sight","","Seattle","","海灘 沙灘 西雅圖"],
+["Hamilton Viewpoint Park",47.59321,-122.38611,"sight","+1 206-684-4075","1120 California Way SW, Seattle","","觀景台 展望台 Alki Beach Viewpoint Lookout"],
+["Alki Beach Pier",47.59533,-122.38754,"sight","+1 206-684-4075","37 Alki Trl, Seattle","","海灘 沙灘"]
 ]

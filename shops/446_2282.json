@@ -1,4 +1,5 @@
 [
+["Townplace Pier 本舍碼頭",22.32584,114.14912,"sight","","10 Lai Ying St, Kowloon","",""],
 ["Zoie Seafood & Grill",22.32645,114.14925,"food","+852 6604-2134","Shop G02, G/F, Soho West, 10 Lai Ying St, Cheung Sha Wan","seafood","海鮮 燒烤 烤肉"],
 ["Arabica Hong Kong SOHO WEST",22.32654,114.14914,"cafe","+852 2212-4500","Shop No.G05,G/F,SOHO West,10 Lai Ying Street, west kowloon","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Milk Café 牛奶冰室",22.32658,114.14945,"food","+852 2347-5298","Shop 105, 1/F, SOHO West, 10 Lai Ying St, Cheung Sha Wan","chinese","茶餐廳 咖啡 咖啡廳 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治 粵菜 港式 咖啡店"],
@@ -49,6 +50,7 @@
 ["泓景臺關注組 Banyan Garden Concern Group",22.33442,114.14751,"food","+852 3528-0550","863 Lai Chi Kok Rd, Kowloon","chinese","中式 中餐 中華料理"],
 ["德福海洋酒家",22.33443,114.14748,"food","","洪水橋","seafood","飲茶 港點 腸粉 蝦餃 海鮮"],
 ["King's Fortune Banquet Hall",22.33443,114.14806,"food","+852 2398-8228","863 Lai Chi Kok Rd, Kowloon","chinese","中式 中餐 中華料理"],
+["Saint Stephen Stanley Beach",22.33449,114.14741,"sight","","Kowloon","","海灘 沙灘"],
 ["泓景台君臨酒樓",22.3345,114.14783,"food","","長沙灣","chinese","飲茶 港點 腸粉 蝦餃 中式 中餐 中華料理"],
 ["Rich Garden Restaurant 富園海鮮酒家",22.33461,114.14113,"food","+852 2792-3303","C2/F, Mei Foo Sun Chuen Stage 8, 114 Broadway St, Lai Chi Kok","seafood","飲茶 港點 腸粉 蝦餃"],
 ["齊記美食",22.33462,114.14724,"food","","元朗洪水橋","",""],
@@ -389,6 +391,7 @@
 ["喜悅皇宮",22.34896,114.10561,"food","","長康邨第一商場2樓","",""],
 ["McDonald's",22.34907,114.10612,"food","+852 2146-6914","Ching Hong Rd, Cheung Hong Estate Hong Shun House, 長康商場一期地下101號舖","","麥當勞 速食"],
 ["Carnival Restaurant",22.3491,114.12606,"food","+852 2310-9098","葵涌 荔景邨荔景酒樓地下至3樓","chinese","中式 中餐 中華料理"],
+["Butterfly Beach Tuenmun",22.34921,114.1298,"sight","","New Territories","","海灘 沙灘"],
 ["金隆飯店",22.34927,114.11025,"cafe","+852 2431-9139","長達路熟食中心7-10號","","茶餐廳 冰室"],
 ["長康一期麥當勞",22.34929,114.1059,"food","","New Territories","","速食"],
 ["新金富飯店",22.34932,114.11008,"food","+852 2431-0555","Cheung Tat Rd, 11號12舖","chinese","中式 中餐 中華料理"],

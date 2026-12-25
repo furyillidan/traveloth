@@ -1,9 +1,11 @@
 [
 ["Villa Bayu Gita",-8.62759,115.30075,"hotel","+62 851-0054-0600","Jalan Pantai Pabean, Gianyar","","別墅 住宿 飯店 旅館"],
 ["Villa Pushpapuri",-8.62672,115.30074,"hotel","+62 361-73-7498","Banjar Pabean Desa Ketewel, Gianyar","","別墅 住宿 飯店 旅館"],
+["Pantai Rangkan",-8.62469,115.30237,"sight","","Jalan bypass Ida bagus mantra br. Rangkan ketewel","","海灘 沙灘"],
 ["Agra's Kitchen",-8.62267,115.30179,"food","+62 813-3916-2789","Jl. Pantai Rangkan, Gianyar","",""],
 ["Agrapana Beach Villa",-8.62263,115.30183,"hotel","+62 813-3916-2789","Jl. Pantai Rangkan, Gianyar","","別墅 住宿 飯店 旅館"],
 ["Standing Stones Restaurant and Beach Lounge",-8.61927,115.30869,"food","+62 878-0013-2000","Jl. Pantai Purnama, Gianyar","",""],
+["Pantai Purnama",-8.61922,115.30992,"sight","","Gianyar","","海灘 沙灘"],
 ["The Royal Purnama",-8.61867,115.30865,"hotel","+62 361-849-3706","Jl. Pantai Purnama, Gianyar","","飯店 旅館 住宿"],
 ["Villa Purnama",-8.61843,115.30978,"hotel","","Pantai Rangkan, Ketewel, Gianyar","","別墅 住宿 飯店 旅館"],
 ["Purnama Beach Villas",-8.61824,115.30883,"hotel","+62 882-2193-9267","Pantai Purnama Jl. Ida Bagus Mantra, Gianyar","","別墅 住宿 飯店 旅館"],
@@ -11,6 +13,7 @@
 ["The Ylang Ylang",-8.61485,115.31713,"hotel","+62 361-73-7498","Jalan Pantai Saba, Gianyar","","飯店 旅館 住宿"],
 ["Villa casablanca surf keramas",-8.61454,115.30815,"hotel","+62 812-3702-4467","Jl Pantai Keramas , Gianyar","","別墅 住宿 飯店 旅館"],
 ["Saba Estate Luxury Villa Bali",-8.61453,115.31741,"hotel","+62 811-3970-4443","Saba, Kecamatan Blahbatuh, Kabupaten Gianyar","","別墅 住宿 飯店 旅館 峇里島 巴里島"],
+["Pantai Pering",-8.61427,115.31732,"sight","","Pering, Blahbatuh, Gianyar","","海灘 沙灘"],
 ["Puri Angsa Saba",-8.61393,115.31641,"hotel","+62 812-360-2991","Jl. Pantai Saba, Gianyar","","飯店 旅館 住宿"],
 ["Saba Garden Villa",-8.61333,115.31559,"hotel","+62 361-29-2629","Jalan Pantai Saba, Gianyar","","別墅 住宿 飯店 旅館"],
 ["The Segara Seaview Pool Garden and Eatery",-8.61206,115.31706,"food","+62 813-5327-8877","Gn. Kaba, Gianyar","",""],
@@ -22,6 +25,7 @@
 ["Warung RICCO",-8.60849,115.31562,"food","+62 361-479-1133","BYPASS, Jl. Prof. Dr. Ida Bagus Mantra Jl. Pantai Saba No.PEREMPATAN","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Gudang ketewel",-8.6084,115.31475,"cafe","","Jalan Prof. Dr. Ida Bagus Mantra 777, Gianyar","","海鮮 咖啡 咖啡廳 咖啡店"],
 ["Villa Rumah Bunga",-8.60769,115.3237,"hotel","+62 812-3600-8333","Jl. Pantai Saba, Gianyar","","別墅 住宿 飯店 旅館"],
+["Pantai Segara Wilis",-8.60767,115.32331,"sight","","Jl. Pantai Saba, Gianyar","","海灘 沙灘"],
 ["Warung Lesehan Bu Mangku",-8.60765,115.31535,"food","+62 812-394-9227","Jl. Pantai Saba, Gianyar","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Bonsai Kopi",-8.60739,115.30215,"cafe","+62 895-32195-8630","Jl. Pantai Purnama No.35, Gianyar","","咖啡 咖啡廳 咖啡店"],
 ["Padi Buffet and Ala Carte",-8.60713,115.31481,"food","+62 361-29-2514","Jalan Pantai Saba, Bona, Gianyar","","吃到飽 自助餐"],
@@ -39,5 +43,6 @@
 ["KayuKayu",-8.6016,115.3168,"food","+62 823-4125-0999","Jalan Tjampuhan Utama 10, Gianyar","",""],
 ["Timur Kitchen",-8.60073,115.33338,"food","+62 813-3716-0676","Jl. Prof. Dr. Ida Bagus Mantra, Gianyar","","印尼菜 印尼料理"],
 ["Kutus Kutus Keramas Villa",-8.60049,115.33517,"hotel","+62 852-8888-8085","Pantai Keramas St No.88, Gianyar","","別墅 住宿 飯店 旅館"],
+["Keramas Beach",-8.60013,115.33514,"sight","+62 813-3958-7473","Pantai Keramas St No.80551, Gianyar","","海灘 沙灘"],
 ["Swan Restaurant Keramas",-8.60006,115.33593,"food","+62 361-479-1008","Pantai Keramas St, Gianyar","",""]
 ]

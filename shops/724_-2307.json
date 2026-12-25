@@ -22,6 +22,7 @@
 ["Twin Towers Trading Site Manag",36.21983,-115.31277,"food","","9960 W Cheyenne Ave, Las Vegas","",""],
 ["Subway",36.21986,-115.32554,"food","+1 702-804-5271","10470 W Cheyenne Suite 155, Las Vegas","","潛艇堡 三明治"],
 ["China A Go Go",36.22035,-115.32531,"food","+1 702-684-6666","10450 W Cheyenne Ave, Las Vegas","chinese","中式 中餐 中華料理"],
+["Hidden Canyon Trail",36.22073,-115.33325,"sight","","Cliff Shadows Pkwy, Las Vegas","","步道 健行 Buckskin Cliff Shadows Trailhead"],
 ["Namu Korean Tapas & BBQ",36.22106,-115.32869,"food","","3350 Novat St Ste 130, Las Vegas","korean","韓式 西班牙小菜 燒烤 烤肉 韓式烤肉 韓國料理 韓式料理 韓國菜"],
 ["Convo Coffee House",36.22114,-115.32863,"cafe","+1 702-268-7715","3350 Novat St #135, Las Vegas","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Ramen Noodle",36.22118,-115.32882,"food","+1 702-909-8798","3350 Novat St, Las Vegas","japanese","拉麵 麵 日式 日本料理 日式料理"],
@@ -35,5 +36,7 @@
 ["Onion Steak&Sub",36.22158,-115.32898,"food","+1 702-534-7681","3390 Novat St #120, Las Vegas","","牛排 三明治"],
 ["Timbers Bar And Grill",36.22162,-115.32829,"food","+1 702-255-0806","3370 Novat St, Las Vegas","american","燒烤 烤肉 美式 美式餐廳"],
 ["Panic at the Disco",36.22525,-115.30243,"gift","+1 702-646-9039","Las Vegas","","夜店 夜總會"],
-["Martin Bleu",36.23076,-115.30785,"food","","9721 Maywood Ct, Las Vegas","","美式 燒烤 美式餐廳"]
+["Martin Bleu",36.23076,-115.30785,"food","","9721 Maywood Ct, Las Vegas","","美式 燒烤 美式餐廳"],
+["Cheyenne Mountain Trail",36.23222,-115.3346,"sight","","Las Vegas","","步道 健行"],
+["Lone Mountain Trailhead",36.24021,-115.31984,"sight","+1 702-455-8200","Las Vegas","","步道 健行"]
 ]

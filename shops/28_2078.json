@@ -236,6 +236,7 @@
 ["Chao Qian Seafood & BBQ Restaurant 潮签海鲜烧烤大排档",1.41036,103.90652,"food","","9 Sentul Cres, #02-05, Singapore 828654","chinese","海鮮 燒烤 烤肉 大排檔 小吃 熱炒 煮炒 串燒 中式燒烤 中式 Chao Qian Seafood & BBQ Restaurant 潮签海鮮燒烤大排檔 中餐 中華料理 街頭小吃"],
 ["Huo Guo Kung Fu",1.41038,103.90647,"food","+65 6951-7134","SAFRA Clubhouse (Punggol), 9 Sentul Cres, Singapore","chinese","中式 中餐 中華料理"],
 ["Jack's Place",1.4104,103.90607,"food","+65 6386-3200","9 Sentul Crescent, Punggol, #01, #01 SAFRA, Singapore","steak_house","牛排"],
+["Coney Island Beach",1.41041,103.9237,"sight","","Singapore","","海灘 沙灘"],
 ["潮八八现切鸡煲 CHAO BABA FRESHLY CUT CHICKEN POT@PUNGGOL",1.41043,103.90659,"food","","9 Sentul Cres, #02-05, Singapore 828654, Punggol","","湯 潮八八现切雞煲 CHAO BABA FRESHLY CUT CHICKEN POT@PUNGGOL"],
 ["Wingstop Punggol Safra",1.41057,103.90602,"food","+65 6977-7114","9 Sentul Crescent, #02-02 SAFRA, Singapore","","雞翅 炸雞"],
 ["7 Stars (Food Court)",1.41069,103.90041,"food","","312A Sumang Link, Singapore","","美食街 美食廣場"],
@@ -349,5 +350,7 @@
 ["Horizon Bistronomy",1.42091,103.9122,"food","+65 6702-2855","The Punggol Settlement, 3 Punggol Point Rd, Singapore","french","法式 法國料理"],
 ["Siam Square Mookata",1.42096,103.9119,"food","+65 8119-6664","500 New Punggol Rd, #02-01 The Punggol Settlement, Singapore","barbecue","燒肉 烤肉 暹羅"],
 ["Kampong Chai Chee at Pasir Ris",1.42099,103.9119,"food","+65 6385-8005","Heritage Port, Heritage Chalet, 125 Pasir Ris Rd, Singapore","",""],
-["JB Dai Tao Lala Pot 新山大头啦啦",1.42101,103.9118,"food","+65 9003-9000","500 New Punggol Rd, #01-01, Singapore","chinese","中式 JB Dai Tao Lala Pot 新山大頭啦啦 中餐 中華料理"]
+["JB Dai Tao Lala Pot 新山大头啦啦",1.42101,103.9118,"food","+65 9003-9000","500 New Punggol Rd, #01-01, Singapore","chinese","中式 JB Dai Tao Lala Pot 新山大頭啦啦 中餐 中華料理"],
+["Punggol Beach",1.42108,103.91072,"sight","","Singapore","","海灘 沙灘"],
+["Punggol Jetty",1.42141,103.91064,"sight","","Singapore","","碼頭"]
 ]

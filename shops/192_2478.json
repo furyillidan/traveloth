@@ -1,11 +1,14 @@
 [
 ["AGAPE Coffee and Grill",9.61162,123.94761,"cafe","+63 91-7633-0353","255 Tagbilaran E Rd, Tagbilaran City, Bohol, Baclayon","coffee_shop","燒烤 烤肉 咖啡 咖啡廳 咖啡店"],
+["Santa Fe Beach Albur",9.61452,123.93935,"sight","","Baclayon","","海灘 沙灘"],
 ["Hilario's Place Travellers Inn",9.6158,123.93455,"hotel","+63 92-8761-5674","Brgy, Baclayon","","飯店 旅館 住宿"],
+["Laya Beach Baclayon Bohol",9.61635,123.9323,"sight","","Baclayon","","海灘 沙灘"],
 ["MUNI - Beach Cocktail Bar",9.61665,123.93154,"food","+63 91-7875-8802","Laya, Baclayon","",""],
 ["Jollibee Foods, Inc. - Alturas Mall",9.61724,123.9304,"food","+63 93-6734-8825","Montana, Baclayon, Bohol, Tagbilaran City","","快樂蜂 炸雞"],
 ["Genaro's Grill",9.62127,123.91339,"food","+63 91-0784-4034","Baluarte Reclamation Area, Baclayon","barbecue","燒烤 烤肉 燒肉"],
 ["SeanabaW",9.62202,123.91296,"food","+63 93-3971-4212","Poblacion, Baclayon 6301 Bohol, Philippines","barbecue","燒肉 烤肉"],
 ["Homestay de Bai",9.62236,123.9125,"hotel","+63 38-540-9056","Poblacion, Baclayon","","青旅 民宿 飯店 旅館 住宿"],
+["Kangcaramel Cave",9.62241,123.91355,"sight","","Edith Grand Garden Resort and Adventure Park, Tanday, Saragosa Rd, Bac","","洞穴"],
 ["Crescencia Food and Coffee",9.62245,123.91422,"cafe","+63 38-540-9028","Poblacion, Baclayon","","咖啡 咖啡廳 咖啡店"],
 ["Bean Breeze Coffee n' Food",9.62313,123.90757,"cafe","+63 91-7117-0987","Tagbilaran East Road, Baclayon","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Freshzy",9.62313,123.90757,"bar","+63 99-5740-6967","Bali- Aut Poblacion Baclayon Bohol","","酒吧"],
@@ -15,5 +18,6 @@
 ["Azotea de Pamujo Restobar",9.62448,123.90632,"bar","+63 92-6027-9016","Emilio Jacinto Street corner Burgos Street, Baclayon","","酒吧"],
 ["Marbezen Inn and Multipurpose Hall",9.63191,123.90102,"hotel","+63 91-7311-0723","Beside Carmen Gymnasium, Poblacion Sur, Carmen, Bohol, Baclayon","","飯店 旅館 住宿"],
 ["Marquis Sunrise Sunset Residential Cottages",9.63275,123.93506,"hotel","+63 38-510-6146","Cambanac","","飯店 旅館 住宿"],
+["Taguihon Beach",9.63333,123.917,"sight","","Baclayon","","海灘 沙灘"],
 ["Alta Bohol Garden Resort & Convention Center",9.63707,123.90816,"hotel","+63 91-6126-3318","San Isidro, Baclayon, Bohol","","購物中心 商場 百貨 度假村 住宿 飯店 旅館"]
 ]

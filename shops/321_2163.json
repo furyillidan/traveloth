@@ -738,6 +738,7 @@
 ["Whale Hotel",16.07251,108.19064,"hotel","+84 23-6377-1168","1001 Nguyễn Tất Thành, Quận Thanh Khê","","飯店 旅館 住宿"],
 ["Chay Âu Lạc",16.07253,108.15715,"food","+84 90-567-2949","Phú Thạnh 7","","素食 美式 美式餐廳 蔬食"],
 ["Khách Sạn Phương Anh",16.07254,108.19024,"hotel","+84 91-545-6445","1015 Nguyễn Tất Thành, Quận Thanh Khê","","飯店 旅館 住宿"],
+["Bãi Biển Thiên Đường",16.07255,108.1946,"sight","+84 93-199-2199","Quận Thanh Khê","","海灘 沙灘"],
 ["Hải sản quán Có",16.07258,108.19078,"food","+84 91-473-8619","997 Nguyễn Tất Thành, Quận Thanh Khê","seafood","海鮮 越式 餐廳 越南料理 越南菜"],
 ["Rảnh Rảnh BBQ",16.07259,108.15749,"food","+84 90-529-8885","60 Đỗ Năng Tế, Quận Liên Chiểu","","燒烤 烤肉"],
 ["Gravel - Coffee Pub",16.07259,108.19472,"cafe","","845 Đường Nguyễn Tất Thành, Quận Thanh Khê","coffee_shop","咖啡 咖啡廳 啤酒 酒吧 咖啡店"],
@@ -765,6 +766,7 @@
 ["Khèee Quán - Chill Glamping House",16.07304,108.18781,"food","+84 90-775-5551","1115 Nguyễn Tất Thành, Quận Thanh Khê","","越式 餐廳 越南料理 越南菜"],
 ["Quán Ăn Ngọc Biển",16.07304,108.18797,"food","+84 93-340-5268","1109 Đường Nguyễn Tất Thành, Quận Thanh Khê","vietnamese","越式 餐廳 越南料理 越南菜"],
 ["Rose Hotel",16.07306,108.1883,"hotel","+84 90-353-3616","1089 Nguyễn Tất Thành, Quận Thanh Khê","","飯店 旅館 住宿"],
+["Bãi Biển Nguyễn Tất Thành-Đà Nẵng",16.07306,108.19666,"sight","","Quận Thanh Khê","","海灘 沙灘 峴港"],
 ["Trà Sữa & Ăn Vặt COCA",16.07309,108.16553,"food","+84 39-859-1236","269 Bà Liêm, Hòa Minh, Quận Liên Chiểu","","珍珠奶茶 手搖 茶飲 速食 手搖飲 飲料店"],
 ["PHỐ CỔ HÀ NỘI - Nem chua rán số 1",16.07311,108.18665,"food","+84 93-663-5966","Quận Thanh Khê","vietnamese","春捲 炸春捲 越式 河內 越南料理 越南菜"],
 ["Quán nhậu OISHII BEER",16.07314,108.17461,"food","+84 32-627-2266","117 Lý Thái Tông, Quận Thanh Khê","","熱炒 啤酒 越式 餐廳 酒吧 越南料理 越南菜"],
@@ -860,6 +862,7 @@
 ["Bo Bo Quán _01 Lý Thái Tông_ Đà Nẵng",16.07611,108.17651,"food","+84 91-466-6745","1 Đường Lý Thái Tông, Quận Thanh Khê","","越式 餐廳 泰式 峴港 泰式料理 泰國菜 越南料理 越南菜"],
 ["Vy Coffee Playkids",16.07612,108.17561,"cafe","+84 90-510-4449","71 Vũ Quỳnh, Quận Thanh Khê","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["VÂN Anh Relax & Spa",16.07616,108.1753,"gift","+84 93-583-3363","83 Vũ Quỳnh, Quận Thanh Khê","","按摩 腳底按摩 SPA"],
+["Bãi Biển Nguyễn Tất Thành",16.07618,108.17638,"sight","+84 93-440-5601","Dung Si Thanh Khe, Quận Thanh Khê","","海灘 沙灘"],
 ["Quán nhậu Bo Bo",16.0762,108.17658,"food","+84 90-566-9505","ngã 3 Lý Thái Tông-Nguyễn Tất Thành,cạnh ks Phú Lộc Phát, Đà Nẵng","seafood","熱炒 啤酒 越式 餐廳 海鮮 炸魚薯條 越南料理 越南菜"],
 ["Coffee 195",16.07624,108.1595,"cafe","+84 94-792-9193","195 Hồ Tùng Mậu, Quận Liên Chiểu","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Cơm tấm sường bì chỏa",16.07626,108.16235,"food","+84 90-551-3215","9 Đường Đặng Dung, Quận Liên Chiểu","","碎米飯 排骨飯 飯 便當 美式 美式餐廳"],
@@ -944,5 +947,6 @@
 ["On Roastery",16.08702,108.15272,"cafe","+84 90-534-8343","2 Đường Bàu Mạc 2, Quận Liên Chiểu","","咖啡 咖啡廳 咖啡店"],
 ["Bảo Thạch Lâm Coffee",16.08769,108.15346,"cafe","+84 90-555-0634","179 Nguyễn Chánh, Quận Liên Chiểu","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Quán Thu Hiền",16.08852,108.15441,"food","+84 98-850-1080","ĐƯỜNG Nguyễn Tất Thành, Quận Liên Chiểu","vietnamese","越式 餐廳 越南料理 越南菜"],
-["Ốc Hương",16.08871,108.15402,"food","+84 79-794-3943","Ngã ba, Nguyễn Chánh Nguyễn Tất Thành, Quận Liên Chiểu","seafood","螺 海鮮"]
+["Ốc Hương",16.08871,108.15402,"food","+84 79-794-3943","Ngã ba, Nguyễn Chánh Nguyễn Tất Thành, Quận Liên Chiểu","seafood","螺 海鮮"],
+["Bãi tắm Liên Chiểu",16.08871,108.15481,"sight","+84 91-341-4091","Nguyễn Tất Thành, Quận Liên Chiểu","","海灘 沙灘"]
 ]

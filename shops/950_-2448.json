@@ -6,6 +6,7 @@
 ["Thai Thai",47.50265,-122.35526,"food","+1 206-246-2246","11205 16th Ave SW, Seattle","thai","泰式 泰式料理 泰國菜"],
 ["Taqueria Vellavista",47.50303,-122.35469,"food","+1 206-697-9284","11066 16th Ave SW, Seattle","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Wendys",47.5038,-122.3549,"food","+1 206-244-7326","11060 16th Ave SW, Seattle","","漢堡 速食"],
+["Arroyo Beach",47.50501,-122.3886,"sight","","Arroyo Beach Pl SW, Seattle","","海灘 沙灘"],
 ["Taco Bell",47.50684,-122.3554,"food","+1 206-431-0915","10711 16th Ave SW, Seattle","","墨西哥菜 塔可 速食 墨西哥料理 塔可餅 捲餅"],
 ["Yum Yum Teriyaki",47.50748,-122.35545,"food","+1 206-277-7901","10641 16th Ave SW, Seattle","japanese","照燒 日式 日本料理 日式料理"],
 ["Godfathers Pizza",47.50749,-122.35565,"food","+1 206-431-9610","10641 16th Ave SW, Seattle","pizza","披薩 比薩"],
@@ -263,6 +264,7 @@
 ["Tully's Coffee - West Seattle",47.54764,-122.37395,"cafe","+1 206-938-4450","4201 SW Morgan St, Seattle","coffee_shop","咖啡 咖啡廳 西雅圖 咖啡店"],
 ["3rd Stone Massage",47.54778,-122.38708,"gift","+1 206-718-5042","6026 #1 California Ave SW, Seattle","","按摩 SPA"],
 ["SSCC Cafeteria",47.54789,-122.3526,"food","","6000 16th Ave SW, Seattle","","自助餐"],
+["Viewpoint Park",47.54852,-122.37144,"sight","","3010 SW Raymond St, Seattle","","觀景台 展望台"],
 ["Guadalajara",47.54992,-122.38684,"food","+1 206-932-2803","5923 California Ave SW, Seattle","mexican","墨西哥菜 墨西哥料理"],
 ["Viscon Cellars",47.54998,-122.38702,"bar","+1 206-419-0468","5910 California Ave SW B, Seattle","","葡萄酒 紅酒"]
 ]

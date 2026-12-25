@@ -1,4 +1,6 @@
 [
+["Elliott Bay Marina Trail",47.65145,-122.40546,"sight","","Elliott Bay Marina Trail, Seattle","","步道 健行"],
+["South Beach Trail",47.65947,-122.4264,"sight","","Seattle","","步道 健行"],
 ["Naturally Nirvana",47.67217,-122.40273,"food","+1 206-390-2201","3528 NW 60th St, Seattle","mexican","墨西哥菜 墨西哥料理"],
 ["Ray's Boathouse",47.67336,-122.40764,"food","+1 206-789-3770","6049 Seaview Ave NW, Seattle","seafood","海鮮"],
 ["Ray's Cafe",47.67337,-122.40769,"food","+1 206-789-3770","6049 Seaview Ave NW, Seattle","seafood","咖啡 咖啡廳 海鮮 咖啡店"],
@@ -6,11 +8,14 @@
 ["Happy Crab",47.67402,-122.40794,"food","+1 206-360-7777","6135 Seaview Ave NW, Seattle","seafood","海鮮 蝦蟹"],
 ["Secret Congee",47.67439,-122.40662,"food","+1 206-556-6498","6301 Seaview Ave NW, Seattle","","亞洲料理"],
 ["The Purple Cow",47.6744,-122.40653,"cafe","+1 206-784-1417","6301 Seaview Ave NW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Point Shilshole Beach",47.67468,-122.40807,"sight","","6321 Seaview Ave NW, Seattle","","海灘 沙灘 Secret Beach"],
 ["Tortuga",47.67474,-122.40608,"cafe","+1 206-501-8153","6300 Seaview Ave NW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Un Bien",47.67483,-122.40626,"food","+1 206-420-7545","6226 Seaview Ave NW, Seattle","","加勒比菜 牙買加烤雞"],
 ["The Mini Beach",47.67488,-122.40826,"bar","+1 206-484-9120","6413 Seaview Ave NW, Seattle","","酒吧"],
 ["Jibe Espresso Bar",47.68058,-122.40462,"cafe","+1 206-494-3361","7001 Seaview Ave NW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Amelia Catamaran Charters",47.6806,-122.40485,"gift","+1 206-319-8775","7001 Seaview Ave Nw Ste 180, Seattle","","遊船 夕陽遊船"],
 ["Little Coney",47.68659,-122.40314,"food","+1 206-782-6598","8003 Seaview Ave NW, Seattle","american","美式 美式餐廳"],
+["Shilshole Beach",47.68789,-122.40356,"sight","","Seattle","","海灘 沙灘"],
+["Golden Gardens Beach",47.69153,-122.40398,"sight","+1 206-684-4075","Seaview Pl NW, Seattle","","海灘 沙灘"],
 ["The Kite Cafe",47.69156,-122.40385,"cafe","","8498 Seaview PL. NW, Seattle","","咖啡 咖啡廳 咖啡店"]
 ]

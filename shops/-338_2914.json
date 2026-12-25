@@ -1,6 +1,6 @@
 [
 ["TANK sixtyfour",-16.89934,145.74915,"cafe","+61 434-633-188","64 Collins Ave, Cairns","","咖啡廳 咖啡 咖啡店"],
-["Flecker Botanic Gardens",-16.8991,145.74759,"sight","+61 7-4044-3398","Collins Ave, Cairns","",""],
+["Flecker Botanic Gardens",-16.8991,145.74759,"sight","+61 7-4044-3398","Collins Ave, Cairns","","植物園 花園 Botanical Gardens"],
 ["The Villas of Cairns",-16.89819,145.74631,"hotel","+61 400-115-748","535 McCormack St, Cairns","","飯店 旅館 住宿 凱恩斯"],
 ["IGA X-press Bella Vista",-16.89787,145.71432,"gift","+61 7-4055-1411","77 Loridan Drive, Bella Vista","","超市 伴手禮 Tim Tam"],
 ["Galvin's Edge Hill Bed & Breakfast",-16.89765,145.74318,"hotel","+61 7-4032-1308","61 Walsh St, Cairns","","民宿 住宿 飯店 旅館"],
@@ -46,6 +46,7 @@
 ["Mayhem At Machans",-16.85178,145.74925,"cafe","+61 7-4055-9609","10 Machans St, Cairns","","咖啡廳 咖啡 咖啡店"],
 ["O'Sheas Restaurant",-16.85144,145.74989,"food","+61 438-094-914","169 Oshea Esplanade, Cairns","","澳洲菜"],
 ["Osheas beachrfont restaurant and bar",-16.85143,145.74979,"food","+61 404-487-878","169 Oshea Espl, Cairns","","美國南方菜 炸雞"],
+["Cairns Machans Beach",-16.85138,145.74977,"sight","","Cairns","","海灘 沙灘 凱恩斯"],
 ["Richards Salt And Pepper",-16.85112,145.73677,"food","+61 438-109-021","149-153/149-153 holloways access road, Cairns","",""],
 ["IGA Holloways Beach",-16.85111,145.73657,"gift","+61 7-4055-0000","Olenader Street, Holloways Beach","","超市 伴手禮 Tim Tam"]
 ]

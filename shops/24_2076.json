@@ -1,10 +1,13 @@
 [
+["St John Beach",1.22224,103.84592,"sight","","Singapore","","海灘 沙灘"],
+["Sentosa Tanjong Beach",1.24165,103.82936,"sight","+65 6270-1355","Singapore","","海灘 沙灘 聖淘沙"],
 ["The Dining Room @ Tanjong Beach Club",1.24314,103.82799,"food","+65 6270-1355","120 Tanjong Beach Walk, Sentosa Island","seafood","海鮮"],
 ["Fico at Tanjong Beach Club",1.24319,103.82807,"food","","120 Tanjong Beach Walk, Singapore","italian","義式 義大利麵 義大利料理"],
 ["Panamericana",1.24329,103.8293,"food","+65 6253-8182","27 Bukit Manis Rd, Sentosa Golf Club, Singapore","american","美式 美式餐廳"],
 ["Golfer's Terrace",1.24374,103.8296,"cafe","+65 6373-7151","Sentosa Golf Club, Singapore","","咖啡 咖啡廳 咖啡店"],
 ["Sushi Kondo",1.24386,103.82944,"food","+65 6373-7120","Sentosa Golf Club","japanese","壽司 日式 日本料理 生魚片 日式料理"],
 ["Members' Bar",1.24405,103.82973,"bar","+65 6373-7172","Sentosa Golf Club, Singapore","",""],
+["Palawan Beach Sentosa",1.24413,103.82735,"sight","","Singapore","","海灘 沙灘 聖淘沙"],
 ["KWEE ZEEN",1.245,103.82788,"food","+65 6708-8366","2 Bukit Manis Road, Sentosa, Singapore","","亞洲料理"],
 ["LEBAR",1.245,103.82788,"bar","+65 6708-8362","2 Bukit Manis Road, Sentosa, Singapore","","酒吧"],
 ["Bar Nebula",1.24537,103.83993,"bar","+65 6305-6984","#01-01 One° Marina Club, Sentosa Cove","","葡萄酒 紅酒"],
@@ -47,6 +50,7 @@
 ["Cold Storage Singapore",1.24777,103.84196,"gift","+65 6268-9986","Quayside Isle, 31 Ocean Way, Singapore","","超市 大賣場 伴手禮"],
 ["Miska",1.24777,103.84196,"food","+65 6339-0903","W Hotels, W Singapore-Sentosa Cove, 21 Ocean Way, Singapore 098374, Si","","地中海料理"],
 ["Raffles Sentosa Singapore",1.24804,103.82751,"hotel","+65 6032-4688","4 Bukit Manis Rd, Sentosa, Singapore","","飯店 旅館 住宿 聖淘沙"],
+["Palawan Beach",1.24827,103.82253,"sight","","Singapore","","海灘 沙灘 Sentosa Pahlawan Beach"],
 ["The Garden @ The Sentosa Resort & Spa",1.24872,103.82684,"food","","SOFITEL Sentosa Resort & Spa, 2 Bukit Manis Rd, Singapore","","聖淘沙"],
 ["Fiamma",1.24925,103.82446,"food","+65 6591-5046","1 The Knolls, Singapore","italian","義式 義大利麵 義大利料理"],
 ["The Knolls",1.24928,103.82436,"food","+65 6377-8888","1 The Knolls, Singapore","",""],
@@ -57,5 +61,6 @@
 ["Samundar Restaurant Palawan Beach",1.2497,103.82156,"food","+65 6276-8891","85 Palawan Beach Walk, Singapore","indian","印度 咖哩 印度料理 印度菜"],
 ["Capella Singapore",1.24973,103.8241,"hotel","+65 6377-8888","Capella Singapore, 1 The Knolls, Singapore 098297, Singapore","","飯店 旅館 住宿"],
 ["Auriga Spa",1.24983,103.82413,"gift","+65 6591-5075","1 The Knolls, Sentosa Island, Singapore","","按摩 腳底按摩 SPA"],
-["Chef's Table",1.24985,103.82414,"food","+65 6591-5089","1 The Knolls, Singapore","",""]
+["Chef's Table",1.24985,103.82414,"food","+65 6591-5089","1 The Knolls, Singapore","",""],
+["巴拉灣海灘",1.2499,103.81973,"sight","","Singapore","","沙灘"]
 ]

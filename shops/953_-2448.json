@@ -365,7 +365,7 @@
 ["Snack Shack",47.66671,-122.35091,"food","","5500 Phinney Ave N, Seattle","","速食"],
 ["Shiku Sushi",47.66673,-122.38344,"food","+1 206-588-2151","5310 Ballard Ave NW, Seattle","sushi","壽司 生魚片 日式料理"],
 ["di Vino",47.66675,-122.38333,"bar","+1 206-297-0143","5310 Ballard Ave NW, Seattle","","葡萄酒 酒吧 紅酒"],
-["Carl S. English Jr. Botanical Garden",47.66676,-122.39745,"sight","+1 206-783-7059","3015 NW 54th St, Seattle","",""],
+["Carl S. English Jr. Botanical Garden",47.66676,-122.39745,"sight","+1 206-783-7059","3015 NW 54th St, Seattle","","植物園 花園"],
 ["The Noble Fir",47.66679,-122.3837,"bar","+1 206-420-7425","5316 Ballard Ave NW, Seattle","","英式酒吧 酒吧 啤酒"],
 ["Massage Heights Ballard",47.66679,-122.38273,"gift","+1 206-623-0373","5401 Leary Ave NW, Seattle","","按摩 SPA 巴拉德"],
 ["Patxi's Pizza",47.66684,-122.38414,"food","+1 206-946-1512","5323 Ballard Ave NW, Seattle","pizza","披薩 比薩"],
@@ -847,6 +847,7 @@
 ["Italio Pizza & Pasta",47.69034,-122.36108,"food","+1 206-556-4174","305 NW 85th St, Seattle","","披薩 比薩 義大利麵 義大利料理"],
 ["Neptune",47.69034,-122.35545,"cafe","+1 206-599-8822","8415 Greenwood Ave N, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Taqueria Tequila",47.69037,-122.36092,"food","+1 206-784-4699","301 NW 85th St, Seattle","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
+["Golden Garden's Beach",47.69038,-122.35964,"sight","","8498 Seaview Place Northwest, Seattle","","海灘 沙灘"],
 ["Magic Masala Indian Cuisine",47.69038,-122.35779,"food","+1 206-566-5970","101 N 85th St #102, Seattle","indian","印度 咖哩 印度料理 印度菜"],
 ["Ruby",47.6904,-122.35951,"bar","","135 NW 85th St #4, Seattle","","調酒 酒吧 雞尾酒"],
 ["Yu Massage",47.6904,-122.35696,"gift","+1 206-687-3737","121 N 85th St, Seattle","","按摩 SPA"],
@@ -956,5 +957,6 @@
 ["Dick's Drive-In",47.69646,-122.3717,"food","+1 206-783-5233","9208 Holman Rd NW, Seattle","","漢堡 平價漢堡 速食"],
 ["Tacos and beer",47.69684,-122.37218,"food","+1 206-556-4452","9211 Holman Rd NW, Seattle","mexican","墨西哥菜 塔可 啤酒 酒吧 墨西哥料理 塔可餅 捲餅"],
 ["Burrito Loco",47.69685,-122.37235,"food","+1 206-783-0719","9211 Holman Rd NW, Seattle","mexican","墨西哥菜 塔可 捲餅 墨西哥料理 塔可餅"],
-["OG Coffee",47.69709,-122.37198,"cafe","+1 206-822-3698","9229 Holman Rd NW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"]
+["OG Coffee",47.69709,-122.37198,"cafe","+1 206-822-3698","9229 Holman Rd NW, Seattle","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Blue Ridge Beach Park",47.69901,-122.39415,"sight","","Seattle","","海灘 沙灘"]
 ]

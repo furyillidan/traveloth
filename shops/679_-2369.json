@@ -1,4 +1,6 @@
 [
+["Walking Trail Playa Del Rey",33.95143,-118.44461,"sight","","Los Angeles","","海灘 沙灘"],
+["Playa Del Rey Beach",33.9518,-118.44885,"sight","+1 310-322-4951","7313-7351 S Marine Ave, Los Angeles","","海灘 沙灘"],
 ["Tacos Ortiz",33.95296,-118.40015,"food","+1 323-922-8454","6933 La Tijera Blvd, Los Angeles","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Carl's Jr.",33.95362,-118.40175,"food","+1 310-890-3363","Los Angeles Int'l-T2 Departures, 1 World Way","","漢堡 速食"],
 ["Mastros Steak House Beverly Hills",33.95548,-118.4397,"food","","Los Angeles","steak_house","牛排館 牛排 比佛利山莊"],
@@ -43,6 +45,7 @@
 ["The Harbor Room",33.95913,-118.44863,"bar","+1 310-821-6550","195 Culver Blvd, Playa del Rey","","酒吧"],
 ["Playa Cantina",33.95913,-118.44854,"food","+1 310-823-6800","119 Culver Blvd, Playa del Rey","mexican","墨西哥菜 墨西哥料理"],
 ["Outlaws Bar & Grill",33.95921,-118.44786,"bar","+1 310-822-4040","230 Culver Blvd, Playa del Rey","","燒烤 烤肉 酒吧"],
+["Los Angeles Playa Del Rey",33.9593,-118.43022,"sight","","Los Angeles","","海灘 沙灘 洛杉磯"],
 ["123 Pho Playa Vista",33.95933,-118.41926,"food","+1 424-309-9011","8601 Lincoln Blvd Ste 120, Los Angeles","vietnamese","越南河粉 河粉 越式 越南料理 越南菜"],
 ["Mo's Place",33.95937,-118.44852,"bar","+1 310-822-6422","203 Culver Blvd, Playa del Rey","","酒吧"],
 ["The Tavern",33.95938,-118.42023,"bar","","8331 Gonzaga Ave, Los Angeles","","酒吧 啤酒"],
@@ -163,6 +166,7 @@
 ["Mom, Please Ukrainian food, Playa Vista",33.97461,-118.42988,"food","+1 310-901-8664","13151 Fountain Park Dr, Los Angeles","","烏克蘭菜"],
 ["The Slice by Mom, Please",33.97468,-118.42992,"food","+1 310-437-7499","13151 Fountain Park Dr, Playa Vista","pizza","披薩 比薩 Pizza"],
 ["Urban Plates",33.97469,-118.42896,"food","+1 424-256-7274","12746-3 W Jefferson Blvd Ste 3140, Playa Vista","","沙拉 輕食 健康餐"],
+["Bluff Creek Trail",33.97505,-118.41019,"sight","","Unnamed Road, Los Angeles","","步道 健行"],
 ["Mrkt At The Reserve",33.97541,-118.42619,"food","+1 310-301-8072","13031 W Jefferson Blvd Ste 120, Los Angeles","american","美式 美式餐廳"],
 ["Frankie's Tiki Oasis",33.97548,-118.43781,"bar","+1 310-666-1313","666 Tiki Way, Los Angeles","","酒吧"],
 ["Razo's Fish Tacos",33.97572,-118.41685,"food","","12760 Millennium Dr, Los Angeles","","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],

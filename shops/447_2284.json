@@ -1,6 +1,7 @@
 [
 ["禾味家",22.35123,114.20031,"food","+852 2326-9797","慈正村慈正商場","chinese","中式 中餐 中華料理"],
 ["九龍西",22.35217,114.24841,"food","+852 2397-6618","10 Anton St, Hong Kong","",""],
+["飛鵝山觀景台",22.35518,114.21957,"sight","","香港飛鵝山道","","展望台"],
 ["Tin Liu Village, Sai Kung, N.T., Hong Kong",22.35785,114.23809,"hotel","","New Territories","","飯店 旅館 住宿"],
 ["沙田廣源邨",22.3776,114.21175,"food","","New Territories","","美式 美式餐廳"],
 ["Main Block Staff Canteen",22.37923,114.20186,"food","+852 2646-1132","2/F, Main Block, Prince of Wales Hospital, 30-32 Ngan Shing St, Sha Ti","","速食"],
@@ -134,6 +135,7 @@
 ["The Steam Hut",22.38823,114.20779,"food","+852 3460-3411","On Kwan St, 沙田石門京瑞廣場一期2樓215號","dim_sum","點心 港式飲茶"],
 ["HENRY PUB",22.38824,114.20791,"bar","+852 6388-9388","96 How Ming St, Kowloon","","啤酒 酒吧"],
 ["Cyprium Cafe",22.38831,114.20805,"food","+852 3705-2715","On Kwan St, 石門京瑞廣場一期 1樓133及135號","","咖啡 咖啡廳 咖啡店"],
+["黃金海岸",22.38832,114.20024,"sight","","New Territories","","海灘 沙灘"],
 ["Chrisly Cafe 華星冰室",22.38834,114.20824,"food","+852 2804-6666","Shop 136, 1/F, Kings Wing Plaza, 3 On Kwan St, Sha Tin","breakfast","茶餐廳 咖啡 咖啡廳 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治 早餐 早午餐 咖啡店"],
 ["Ca-Tu-Ya 吉豚屋",22.38835,114.20802,"food","+852 2811-3306","G08, Kings Wing Plaza 1, Shek Mun","japanese","日式 日本料理 日式料理"],
 ["Han and He Korean Cuisine",22.38844,114.20804,"food","+852 3621-0787","3 On Kwan St, New Territories","korean","韓式 韓國料理 韓式料理 韓國菜"],

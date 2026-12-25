@@ -771,6 +771,7 @@
 ["Vida Saludable Club",34.02941,-118.29205,"bar","+1 323-620-6140","2801 S Vermont Ave, Los Angeles","","酒吧"],
 ["Lindo Oaxaca",34.02967,-118.26218,"food","+1 213-749-8723","322 E Washington Blvd, Los Angeles","",""],
 ["Wings Empire | Buffalo Fries",34.0297,-118.29183,"food","+1 323-734-4071","2719 S Vermont Ave, Los Angeles","","雞翅 炸雞 薯條"],
+["Dockweiler Beach",34.02973,-118.27446,"sight","","Los Angeles","","海灘 沙灘"],
 ["La Valentina Mexican Grill",34.02977,-118.29179,"food","+1 323-734-4071","2719 S Vermont Ave, Los Angeles","mexican","墨西哥菜 塔可 燒烤 烤肉 墨西哥料理 塔可餅 捲餅"],
 ["Bird's Nest Cafe",34.02985,-118.26888,"food","+1 213-587-8324","2106 S Olive St, Los Angeles","","咖啡 咖啡廳 美式 咖啡店 美式餐廳"],
 ["Food Haus Cafe",34.02988,-118.2687,"food","+1 213-741-0007","2106 S Olive St, Los Angeles","american","咖啡 咖啡廳 美式 咖啡店 美式餐廳"],
@@ -1662,6 +1663,7 @@
 ["Draftkings Fantasy Sports Bar & Lounge",34.04345,-118.26634,"food","","1111 S Figueroa St, Los Angeles","",""],
 ["Kreation Juicery & Avoholic Bar - 8th Street LA",34.04346,-118.25392,"cafe","+1 213-537-0541","227 W 8th St, Los Angeles","","果汁 冰沙"],
 ["Carnitas Michoacan",34.04347,-118.28454,"food","+1 213-748-1809","1605 S Hoover St #103, Los Angeles","mexican","墨西哥菜 墨西哥料理"],
+["Palm Springs Aerial Tramway",34.04348,-118.29369,"sight","+1 760-325-1449","Los Angeles","","纜車"],
 ["Lexus Arena Club Restaurant",34.04348,-118.26609,"bar","+1 213-742-7480","1111 S Figueroa St, Los Angeles","",""],
 ["Staples Center - Bus Stop",34.04348,-118.26551,"food","","1111 S Figueroa St, Los Angeles, California, 90015","","速食"],
 ["Staples Center - Cook's Corner",34.04348,-118.26551,"food","","1111 S Figueroa St, Los Angeles, California, 90015","","速食"],
@@ -2680,5 +2682,6 @@
 ["JR's Pizza",34.04994,-118.27338,"food","+1 323-795-3154","2311 San Marino Dr, Bakersfield","","披薩 比薩"],
 ["Elsinrivallosangeles",34.04996,-118.29186,"food","+1 323-527-8654","1133 S Vermont Ave, Los Angeles","ice_cream","冰淇淋"],
 ["Tortas el gordito fiu fiu",34.04997,-118.27401,"food","+1 323-762-0655","941 S Union Ave, Los Angeles","mexican","墨西哥菜 墨西哥料理"],
-["Arepa Kitchen",34.04998,-118.27399,"food","","941 S Union Ave, Los Angeles","",""]
+["Arepa Kitchen",34.04998,-118.27399,"food","","941 S Union Ave, Los Angeles","",""],
+["ViewPoint Cloud",34.04998,-118.25332,"sight","+1 213-207-6617","555 W 5th St 35th floor, Los Angeles","","觀景台 展望台"]
 ]

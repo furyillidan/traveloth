@@ -9,6 +9,7 @@
 ["Sungai Itau",6.41711,99.82809,"food","","Jalan Ayer Hangat","",""],
 ["De Langkawi Resort and Convention Centre",6.41745,99.82571,"hotel","+60 4963-6102","De Langkawi Resort & Convention Centre (1101583-H)\\n\\nNo 133 Jalan Dur","","購物中心 商場 百貨 度假村 住宿 飯店 旅館"],
 ["Pakteh Bihun Sup",6.4183,99.82545,"food","+60 12-405-1621","No.161 simpang durian perangin, mukim, Ayer Hangat","",""],
+["Gua Cherita",6.41874,99.82096,"sight","","Ayer Hangat","","洞穴"],
 ["Sungai Itau",6.41914,99.82189,"food","","Jalan Ayer Hangat","",""],
 ["Lis Cakery",6.42112,99.80317,"cafe","","Lot 679, Rouhi Retreat, Langkawi","","咖啡 咖啡廳 咖啡店"],
 ["Rouhi Retreats",6.42117,99.80316,"hotel","+60 19-280-7301","Lot 679, Jalan Ulu Melaka, Ayer Hangat","","飯店 旅館 住宿"],
@@ -18,6 +19,7 @@
 ["Lala Cafe",6.42548,99.80235,"cafe","+60 11-1145-0525","Jalan Ayer Hangat","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Kak Anee Thai Food",6.42567,99.80247,"food","+60 17-561-2824","76, Jalan Ulu Melaka, Ayer Hangat","thai","泰式 泰式料理 泰國菜"],
 ["Aneeq's Corner",6.42608,99.80239,"food","","Jalan Ulu Melaka, 07000 Langkawi, Kedah","","馬來菜 馬來西亞料理"],
+["หาดทรายดำเกาะลังกาวี",6.42655,99.8015,"sight","","Ayer Hangat","","海灘 沙灘"],
 ["Rejab Corner",6.42668,99.80228,"food","","Kg Pdg Lalang, Langkawi","","馬來菜 馬來西亞料理"],
 ["Kak Nass Mee Rebus Penang",6.42669,99.80339,"food","+60 19-515-5360","Ayer Hangat","","麵 檳城"],
 ["Bubble White Laundry",6.42672,99.8034,"gift","+60 12-535-1753","D lot pt 214...No3.bulatan padang lalang.ayer hangat.07000 langkawi pe","","自助洗衣 洗衣店"],
@@ -35,6 +37,7 @@
 ["Scarborough Fish & Chips",6.43823,99.80181,"food","+60 4959-4667","Lot 1388, Jalan Tanjung Rhu, Ayer Hangat","seafood","海鮮 炸魚薯條"],
 ["Langkawi Primrose Seaview",6.43867,99.80202,"hotel","+60 11-1850-1366","Jalan Tanjung Rhu, Ayer Hangat","","飯店 旅館 住宿"],
 ["De Balqis Chalet",6.43909,99.80236,"hotel","+60 17-414-0002","Jalan Tanjung Rhu, Ayer Hangat","","飯店 旅館 住宿"],
+["Pantai Labi Labi",6.44021,99.80295,"sight","","Ayer Hangat","","海灘 沙灘"],
 ["Four Season Langkawi Villa 402",6.44459,99.80554,"hotel","","Ayer Hangat","","飯店 旅館 住宿"],
 ["Four Seasons Resort Langkawi",6.44644,99.80795,"hotel","+60 4950-8888","Jalan Tanjung Rhu, Ayer Hangat","","度假村 住宿 飯店 旅館"],
 ["Rhu Bar",6.44666,99.80647,"bar","+60 4950-8888","Jalan Tanjung Rhu, Ayer Hangat","","酒吧"],
@@ -43,5 +46,6 @@
 ["The Geo Spa",6.44675,99.81074,"gift","+60 4950-8888","Jalan Tanjung Rhu, Ayer Hangat","","按摩 腳底按摩 SPA"],
 ["Ikan-Ikan",6.44677,99.81071,"bar","+60 4950-8888","Four Seasons Resort Langkawi, Jalan Tanjung Rhu, Alor Star","","烤魚 海鮮 酒吧"],
 ["Ikan-Ikan Restaurant Four Seasons Resort Langkawi",6.44797,99.80751,"food","+60 4950-8800","Ayer Hangat","","烤魚 海鮮 亞洲料理"],
-["Kelapa Grill",6.44902,99.80855,"food","+60 4950-8888","Jalan Tanjung Rhu, Ayer Hangat","","燒烤 烤肉 美式 美式餐廳"]
+["Kelapa Grill",6.44902,99.80855,"food","+60 4950-8888","Jalan Tanjung Rhu, Ayer Hangat","","燒烤 烤肉 美式 美式餐廳"],
+["Langkawi Beach",6.44922,99.80869,"sight","","Ayer Hangat","","海灘 沙灘"]
 ]

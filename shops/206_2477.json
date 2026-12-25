@@ -50,6 +50,7 @@
 ["Pour Coffee",10.30154,123.87592,"cafe","+63 96-8612-0459","1 Tanguile St, Cebu City","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Bean Awake Lite - Labangon",10.30154,123.87819,"cafe","+63 93-2947-3954","Ext, Salvador St, Cebu City","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Sol's Halohalo",10.30158,123.87989,"food","+63 32-517-8419","8 Cabarrubias St.,Tisa, Cebu City","dessert","刨冰 甜點 Halo-Halo 剉冰"],
+["Kawasan Falls Badian",10.3016,123.88746,"sight","+63 92-1997-1988","Badian, Cebu City","","瀑布"],
 ["Alberto's Pizza Tisa",10.30163,123.87064,"food","+63 91-7849-2922","Katipunan St, Corner Francisco Llamas St, Cebu City","pizza","披薩 比薩"],
 ["Mang Tinapay",10.30165,123.87039,"bakery","+63 32-261-0997","829 Katipunan St, Cebu City","bakery","麵包"],
 ["Chikaan, Parkmall, Mandaue",10.30168,123.89466,"food","","Cebu City","",""],
@@ -126,6 +127,7 @@
 ["Lavada Cafe",10.30418,123.89812,"cafe","+63 92-6084-6943","Madarang Building, 332 Junquera St, Cebu City","","咖啡 咖啡廳 咖啡店"],
 ["Larangan sa Ramos",10.30425,123.89979,"food","","F. Ramos Ext, Cebu City","barbecue","燒肉 烤肉"],
 ["Papsy’s Bbq",10.30428,123.86238,"food","+63 96-1537-7334","Gaisano Capital Tisa, Cebu City","barbecue","燒烤 烤肉 燒肉"],
+["Talisay Malayan Beach",10.30442,123.86962,"sight","","Cebu City","","海灘 沙灘"],
 ["Cole's Cansi",10.30453,123.877,"food","+63 96-7245-8241","101 Salvador St, Cebu City","",""],
 ["Laundry Hand",10.30453,123.89075,"gift","+63 32-402-3272","Urgello St 16, Cebu City","","自助洗衣 洗衣店"],
 ["Ditoy's Eatery",10.30453,123.89837,"food","","84 F. Ramos St, Cebu City","","小吃 菲律賓菜 街頭小吃"],
@@ -639,6 +641,7 @@
 ["OYO 443 Maria Cristina Arcade Suites",10.31327,123.89292,"hotel","+63 28-540-0051","M. Yap St. Cebu City","","飯店 旅館 住宿"],
 ["Cebu Guesthouse - Fuente",10.31329,123.89175,"hotel","+63 32-273-8682","Osmeña Blvd, Cebu City","","青旅 民宿 住宿 飯店 旅館 宿霧"],
 ["Radisson Hotel Cebu",10.31329,123.89175,"hotel","+63 32-505-1700","Serging Osmena Boulevard; Corner, Cebu City","","飯店 旅館 住宿 宿霧"],
+["Spartan Trailhead",10.31332,123.867,"sight","","Unnamed Road, Cebu City","","步道 健行"],
 ["Tai Arin Philippines",10.31334,123.88255,"food","+63 91-7120-1751","Greenview Homes Subdivision Sitio Lupa Sapangdaku Cebu City","",""],
 ["Bucket Shrimps",10.31335,123.89028,"food","+63 32-260-3907","11 Orchid Street, Cebu City","seafood","蝦 海鮮"],
 ["Flinders Lane Cafe",10.31336,123.89622,"food","+63 96-8481-0522","Unit 10, St. Patrick's Square, R Aboitiz St, Cebu City","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -949,6 +952,7 @@
 ["Pan de Manila",10.32396,123.87938,"bakery","","V. Rama Ave., Guadalupe, Cebu City","bakery","麵包"],
 ["K&N Tea House",10.32401,123.89061,"cafe","+63 92-2404-6074","Villalon Drive Ponce Capitol Site, Cebu City","tea","珍珠奶茶 手搖 茶館 手搖飲 飲料店"],
 ["Simplicitea Milktea Bar",10.32405,123.88433,"cafe","+63 94-2014-0939","2683 V. Rama Ave., Guadalupe, Cebu City","","珍珠奶茶 手搖 咖啡 咖啡廳 咖啡店 手搖飲 飲料店"],
+["Liloan Public Beach",10.32417,123.89777,"sight","","Liloan, Cebu City","","海灘 沙灘"],
 ["Crown Regency Residences",10.32428,123.88306,"hotel","+63 32-255-7541","V Rama Ave, Cebu City","","飯店 旅館 住宿"],
 ["3rd Degree Charred Bar & Grill",10.32441,123.87856,"food","+63 32-415-7798","Singson St., Cebu City","","燒烤 烤肉 美式 美式餐廳"],
 ["AllSpice Bistro",10.32476,123.88316,"food","","Guadalupe, Cebu City","american","美式 美式餐廳"],
@@ -1098,5 +1102,6 @@
 ["Bukid Tres",10.34728,123.89207,"food","","Nivel Hills, Busay, Cebu City","",""],
 ["Boybangs Pungko2x",10.34774,123.89164,"food","+63 97-7601-5066","Across Busay Birthing Center TCH, PBN Housing Chapel, Corner, 815 Cebu","","速食"],
 ["Lechon CEBU",10.34834,123.88705,"food","+63 32-233-1340","227 Gardenville II Subd., Nivel Hills, Busay, Cebu City","","烤乳豬 宿霧"],
-["Rumah Highlands Hotel",10.34846,123.89088,"hotel","+63 32-263-3129","Nivel Hills, Busay, Cebu City","","飯店 旅館 住宿"]
+["Rumah Highlands Hotel",10.34846,123.89088,"hotel","+63 32-263-3129","Nivel Hills, Busay, Cebu City","","飯店 旅館 住宿"],
+["Sugar Beach",10.34983,123.8903,"sight","","Cebu City","","海灘 沙灘"]
 ]

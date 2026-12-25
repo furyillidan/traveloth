@@ -1,10 +1,13 @@
 [
+["Tally Beach",-28.09921,153.45467,"sight","","Gold Coast","","海灘 沙灘"],
 ["Neptune Kiosk",-28.09839,153.45847,"bakery","+61 7-5526-5218","Tallebudgera Beach Oec, 1511-1525 Gold Coast Hwy","bakery","麵包"],
+["Tallebudgera Creek Beach",-28.09816,153.4583,"sight","+61 7-5581-6984","218 Tallebudgera Dr, Gold Coast","","海灘 沙灘 Tally Beach"],
 ["George's Paragon",-28.09748,153.45609,"food","+61 7-5576-1312","1705 Gold Coast Hwy","","希臘菜 希臘料理"],
 ["Hidden Perk",-28.09735,153.45387,"cafe","+61 7-5520-6859","15 Ikkina Rd, Gold Coast","","咖啡廳 咖啡 咖啡店"],
 ["Koala Park Laundromat",-28.09734,153.45386,"gift","+61 400-211-622","17 Ikkina Rd, Gold Coast","","自助洗衣 洗衣店 無尾熊 袋鼠 親子"],
 ["George’s Pizza & Wine Bar",-28.0972,153.45605,"food","+61 7-5576-1312","Burleigh Heads","pizza","披薩 比薩 葡萄酒 紅酒"],
 ["Koala Cove Holiday Apartments",-28.0969,153.45396,"hotel","+61 422-050-919","16 Djerral Ave, Gold Coast","","無尾熊 袋鼠 親子 公寓式酒店 住宿 飯店 旅館"],
+["Tumgun Lookout",-28.09196,153.45924,"sight","","Burleigh Head National Park, Gold Coast","","觀景台 展望台"],
 ["Burleigh Head National Park",-28.09182,153.45915,"sight","","Goodwin Terrace, Gold Coast","","伯利角國家公園 步道 海景 伯利角"],
 ["Swell Resort",-28.09126,153.45293,"hotel","+61 7-5586-0500","Swell Residences, 1 Ocean St, Gold Coast","","渡假村 飯店 住宿 度假村 旅館"],
 ["Club Burleigh",-28.09126,153.45355,"bar","+61 7-5655-0140","1640 Gold Coast Hwy","","英式酒吧 酒吧 啤酒 伯利角"],
@@ -17,6 +20,7 @@
 ["Connors",-28.09009,153.45135,"cafe","+61 7-5535-6980","3/37 Connor St, Burleigh Heads","","咖啡廳 咖啡 咖啡店"],
 ["Canteen Coffee",-28.09001,153.45006,"cafe","+61 415-241-677","23 Park Ave, Gold Coast","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Bujerum Apartments on Burleigh",-28.09,153.45609,"hotel","+61 7-5535-3335","26 Goodwin Ter, Gold Coast","","公寓式酒店 住宿 飯店 旅館 伯利角"],
+["Burleigh Heights Beach - Gold Coast",-28.08995,153.45682,"sight","","Gold Coast","","海灘 沙灘 伯利角 黃金海岸"],
 ["Chilli N Spicy Hut",-28.08994,153.45355,"food","+61 7-5576-8025","13 Old Burleigh Theatre Arcade, Burleigh Heads","","馬來西亞菜"],
 ["Canteen Kitchen",-28.08993,153.45004,"cafe","+61 7-5534-3877","23 Park Ave, Burleigh Heads","","咖啡廳 咖啡 咖啡店"],
 ["Koffee Shack",-28.0899,153.45161,"cafe","+61 7-5518-3638","31 Connor St, Gold Coast","","咖啡廳 咖啡 咖啡店"],
@@ -132,6 +136,7 @@
 ["BLENDS Coffee Burleigh",-28.08822,153.45074,"cafe","+61 438-743-258","Shop 5/1837 Gold Coast Hwy","coffee_shop","咖啡 咖啡廳 伯利角 咖啡店"],
 ["Rabbath Burleigh",-28.08821,153.45094,"food","+61 7-5535-4141","1837 Gold Coast Hwy","","黎巴嫩菜 中東菜 伯利角 中東料理"],
 ["Masu Izakaya",-28.08819,153.4507,"food","+61 468-185-971","2B Ambience, 1837 Gold Coast Hwy","japanese","居酒屋 日式 日本料理 日式料理"],
+["Berleigh Beach",-28.08817,153.45317,"sight","+61 404-314-225","Gold Coast","","海灘 沙灘 Burliegh Beach"],
 ["Oh My Waffle",-28.08815,153.45085,"food","+61 7-5576-5763","1837 Gold Coast Hwy, Burleigh Heads","breakfast","鬆餅 早午餐 早餐"],
 ["BWS",-28.08815,153.45126,"gift","+61 7-5576-4450","4 The Esplanade, Gold Coast","","酒專賣 葡萄酒 紅酒"],
 ["Apres Surf",-28.0881,153.45052,"food","+61 7-5518-4866","1837 Gold Coast Hwy","","美式 燒烤 美式餐廳"],
@@ -141,5 +146,6 @@
 ["Borough Barista",-28.08747,153.45117,"cafe","+61 7-5520-4089","14 The Esplanade, Burleigh Heads","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Oceania Apartments",-28.08729,153.45099,"hotel","+61 7-5535-6700","22 The Esplanade, Gold Coast","","公寓式酒店 住宿 飯店 旅館"],
 ["Haven Burleigh Heads",-28.08602,153.45042,"food","+61 7-5520-5930","Burleigh Court, 5 First Ave, Gold Coast","","伯利角"],
-["Lito Burleigh Heads",-28.08597,153.4502,"food","","Burleigh Court, 5 First Ave, Gold Coast","","伯利角"]
+["Lito Burleigh Heads",-28.08597,153.4502,"food","","Burleigh Court, 5 First Ave, Gold Coast","","伯利角"],
+["2Nd Ave Burleigh Beach",-28.0848,153.45021,"sight","","Gold Coast","","海灘 沙灘 伯利角"]
 ]

@@ -1,4 +1,5 @@
 [
+["Makaua Falls Trail Kaaawa",21.55516,-157.85539,"sight","","Kaaawa","","步道 健行"],
 ["Windward Retreat Center",21.55555,-157.85512,"hotel","+1 808-551-1929","51-030 Huamalani Rd, Kaaawa","","飯店 旅館 住宿"],
 ["Uncle Bobo's",21.55561,-157.85283,"food","+1 808-237-1000","51-480 Kamehameha Hwy, Kaaawa","barbecue","燒肉 烤肉"],
 ["The Crouching Lion",21.55935,-157.86298,"food","+1 808-830-5025","51-666 Kamehameha Hwy, Kaaawa","","夏威夷菜 夏威夷料理"],
@@ -7,8 +8,10 @@
 ["Aloha Forever Shave Ice",21.57193,-157.87634,"food","","53-138 Kamehameha Hwy, Hau‘ula","dessert","刨冰 彩虹冰 甜點"],
 ["Keneke's Grill at Punaluu",21.57197,-157.87625,"food","+1 808-237-1010","53-138 Kamehameha Hwy, Hauula","","燒烤 烤肉 夏威夷菜 夏威夷料理"],
 ["Shrimp Shack",21.57545,-157.87927,"food","+1 808-256-5589","53-360 Kamehameha Highway, Hauula","","蒜蓉蝦 蝦餐車 海鮮 蝦蟹 大蒜蝦"],
+["Punaluu Beach",21.57933,-157.88437,"sight","","Hauula","","海灘 沙灘"],
 ["Keao's Coffee Company",21.57945,-157.8856,"cafe","+1 808-371-5587","53-360 Kamehameha Hwy, Hauula","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Shrimp Shack",21.57961,-157.88576,"food","+1 808-256-5589","53-360 Kamehameha Hwy, Hauula","seafood","蒜蓉蝦 蝦餐車 海鮮 蝦蟹 大蒜蝦"],
+["Linuluu Beach",21.58173,-157.88693,"sight","","Hauula","","海灘 沙灘"],
 ["Pho Vientiane Truck",21.58801,-157.88931,"food","+1 808-492-7836","53-534 Kamehameha Hwy, Hauula","vietnamese","越南河粉 河粉 越式 越南料理 越南菜"],
 ["Thai Food Express",21.58806,-157.88969,"food","+1 808-308-4392","53-534 Kamehameha Hwy, Hauula","thai","泰式 泰式料理 泰國菜"],
 ["Original thaifood",21.58809,-157.8893,"food","","53-534 Kamehameha Hwy, Hau‘ula","thai","泰式 泰式料理 泰國菜"],
@@ -16,5 +19,7 @@
 ["Kaya’s Kitchen",21.5881,-157.88922,"food","+1 808-293-9095","53-534 Kamehameha Hwy, Hauula","","夏威夷菜 夏威夷料理"],
 ["Subway",21.58817,-157.88966,"food","+1 808-293-7827","53-534 Kamehameha Hwy, Punaluu","","潛艇堡 三明治"],
 ["Aloha Shrimp",21.58845,-157.88933,"food","+1 808-387-7394","53-534 Kamehameha Hwy, Hauula","seafood","海鮮 蝦蟹"],
-["Turtle Bay Resort",21.59083,-157.8905,"hotel","","Hauula","","渡假村 飯店 住宿 度假村 旅館"]
+["Hau'ula Beach Park",21.59078,-157.89046,"sight","","Hauula","","海灘 沙灘"],
+["Turtle Bay Resort",21.59083,-157.8905,"hotel","","Hauula","","渡假村 飯店 住宿 度假村 旅館"],
+["Kaluanui Beach",21.59751,-157.8978,"sight","","Hauula","","海灘 沙灘"]
 ]

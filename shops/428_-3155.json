@@ -1,13 +1,21 @@
 [
+["Banyan Beach",21.40013,-157.73311,"sight","","Kailua","","海灘 沙灘 Secret Beach"],
 ["Kailua Brewing Company",21.40081,-157.74333,"bar","","251 Mookua St, Kailua","","啤酒 精釀啤酒 酒吧 凱魯瓦"],
 ["Strikers grill & tap (@ K-Bay Lanes)",21.40086,-157.74561,"food","+1 808-254-7663","1196 Fifth St, Kailua","american","燒烤 烤肉 美式 美式餐廳"],
 ["Coconut Grove Massage",21.40139,-157.74628,"gift","+1 808-371-1394","522 Maluniu Ave, Kailua","","按摩 SPA"],
+["Kailua Beach - Flagpoles",21.40145,-157.73584,"sight","","Kailua","","海灘 沙灘 凱魯瓦"],
 ["Ko'olau Distillery",21.40397,-157.7424,"bar","+1 808-261-0685","905 Kalanianaole Hwy Spc 5014, Kailua","","酒廠"],
+["Dunes Beach Kailua",21.40633,-157.7399,"sight","","Kailua","","海灘 沙灘 凱魯瓦"],
 ["L & L Hawaiian Barbecue",21.40641,-157.74496,"food","+1 808-744-4238","1255000 Fifth St, Kailua","barbecue","夏威夷漢堡飯 夏威夷菜 夏威夷烤肉 美式烤肉 烤肉 豬肋排 燒烤 燒肉 夏威夷料理 肋排"],
 ["Hacienda Spiffy Lane",21.40687,-157.74522,"bar","","445 N Kainalu Dr, Kailua","","酒吧"],
+["Sunset Beach North Shore",21.41015,-157.74501,"sight","","Kailua","","海灘 沙灘 北海岸 哈雷瓦"],
+["Kai One beach",21.41086,-157.74252,"sight","","Kai One Pl, Kailua","","海灘 沙灘"],
+["Kailuana Beach Public Access",21.41765,-157.74716,"sight","+1 808-768-8980","850 N Kalāheo Ave, Kailua","","海灘 沙灘 凱魯瓦"],
 ["Manu Mele Bed and Breakfast",21.41796,-157.74683,"hotel","+1 808-262-0016","153 Kailuana Pl","","民宿 住宿 飯店 旅館"],
+["Beach Entrance 89A",21.41803,-157.74513,"sight","","Kailua","","海灘 沙灘"],
 ["Tiffany Brewster RA",21.42021,-157.7477,"gift","+1 808-777-9075","970 N Kalāheo Ave, Kailua","","蒂芙尼 珠寶 首飾"],
 ["Nico's Kailua",21.42055,-157.74785,"food","+1 808-263-3787","970 N Kalaheo Ave, Kailua","seafood","海鮮 凱魯瓦"],
+["Oneawa Beach",21.42167,-157.74751,"sight","","Kailua","","海灘 沙灘"],
 ["Paradise Palms Bed and Breakfast",21.42191,-157.74709,"hotel","+1 808-450-2878","804 Mokapu Rd, Kailua","","民宿 住宿 飯店 旅館"],
 ["Burger King",21.42255,-157.74777,"food","+1 808-254-2739","25 Kaneohe Bay Drive, Kailua","","漢堡 漢堡王 速食"],
 ["Starbucks Coffee Company",21.4226,-157.7482,"cafe","+1 808-867-1026","25 Kaneohe Bay Dr, Kailua","coffee_shop","咖啡 咖啡廳 星巴克 咖啡店"],
@@ -22,6 +30,7 @@
 ["Willow Tree",21.42346,-157.74864,"food","+1 808-254-1139","25 Kaneohe Bay Dr, Kailua","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["Sizzler",21.42366,-157.74925,"food","+1 808-254-3727","25 Kaneohe Bay Dr, Kailua","seafood","海鮮"],
 ["ZENSHI Handcrafted Sushi",21.4237,-157.74889,"food","+1 808-254-2597","25 Kaneohe Bay Dr, Kailua","sushi","壽司 生魚片 日式料理"],
+["Castles Beach",21.42525,-157.73964,"sight","","610 Kaimalino St, Kailua","","海灘 沙灘 城堡"],
 ["Kaimalino Homestay Bed and Breakfast",21.42831,-157.74113,"hotel","+1 808-254-2920","656 Old Mokapu Rd, Kailua","","民宿 住宿 青旅 飯店 旅館"],
 ["Panda Express",21.43946,-157.74857,"food","+1 808-200-5987","6919 Selden St Unit #118, Mcbh Kaneohe Bay","","熊貓快餐 中式 速食 中餐 中華料理"],
 ["Papa John's Pizza",21.4396,-157.74625,"food","+1 808-254-4005","Building 6477, Bldg 1090, Kailua","pizza","披薩 比薩"],
@@ -32,5 +41,6 @@
 ["L&L Hawaiian Barbecue",21.44403,-157.74391,"food","+1 808-386-9787","6109 Mokapu Rd, Kailua","","夏威夷漢堡飯 夏威夷菜 夏威夷烤肉 美式烤肉 烤肉 豬肋排 燒烤 夏威夷料理 肋排"],
 ["Papa Johns Pizza",21.44408,-157.74341,"food","+1 808-254-4005","6109 Mokapu Rd Bldg 1090, Kailua","pizza","披薩 比薩"],
 ["Taco Bell",21.4442,-157.74384,"food","+1 808-254-7090","Mokapu Rd, Bldg 6109 MCBH, Kailua","","墨西哥菜 塔可 速食 墨西哥料理 塔可餅 捲餅"],
-["Subway",21.44421,-157.74422,"food","+1 808-254-1688","Cushman Ave, BLDG 6477, Kailua","","潛艇堡 三明治"]
+["Subway",21.44421,-157.74422,"food","+1 808-254-1688","Cushman Ave, BLDG 6477, Kailua","","潛艇堡 三明治"],
+["Fort Hase Beach Pavilion",21.4443,-157.73689,"sight","","Fort Hase Beach, Kailua","","海灘 沙灘 Fort Hase Beach"]
 ]

@@ -17,7 +17,7 @@
 ["Lousin's Arakadz Cuisine",34.15142,-118.11264,"food","+1 626-793-9955","336 N Allen Ave, Pasadena","",""],
 ["The Laundry Room on Allen",34.15154,-118.11312,"gift","+1 626-200-8078","366 N Allen Ave, Pasadena","","自助洗衣 洗衣店 民宿 住宿"],
 ["Howlin' Ray's",34.15166,-118.11216,"food","+1 213-935-8399","296 N Allen Ave Ste 1, Pasadena","","炸雞"],
-["Descanso Botanical Gardens",34.15249,-118.13718,"sight","","I-210, Pasadena","",""],
+["Descanso Botanical Gardens",34.15249,-118.13718,"sight","","I-210, Pasadena","","植物園 花園"],
 ["Stomping Grounds Beverage Co",34.15391,-118.10795,"bar","+1 626-683-0710","447 N Oak Ave, Pasadena","","葡萄酒 酒吧 紅酒"],
 ["Baja Cali Fish & Tacos",34.15442,-118.13217,"food","+1 626-529-5948","490 N Lake Ave, Pasadena","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Pasadena Certified Farmers' Market",34.15444,-118.14281,"market","+1 626-449-0179","363 E Villa St, Pasadena","","市集 市場 帕薩迪納"],
@@ -246,6 +246,8 @@
 ["Nancy's Greek Cafe",34.19065,-118.132,"food","+1 626-794-0050","763 E Altadena Dr","","希臘菜 希臘烤肉捲 咖啡 咖啡廳 咖啡店 希臘料理"],
 ["Bulgarini Gelato",34.19072,-118.13217,"food","+1 626-791-6174","749 E Altadena Dr","italian","冰淇淋 義式 義大利麵 義大利菜 義大利料理"],
 ["Pastries by Nancy",34.19087,-118.13233,"bakery","+1 626-794-9839","761 E Altadena Dr","bakery","麵包"],
+["Idlehour Trail Camp",34.1915,-118.10589,"sight","","2260 Pinecrest Dr, Altadena","","步道 健行"],
 ["The Little Red Hen Coffee Shop",34.19168,-118.14886,"food","+1 626-791-1614","2697 N Fair Oaks Ave, Altadena","","咖啡 咖啡廳 美國南方菜 炸雞 咖啡店"],
+["Altadena Crest Trail Tanoble Trailhead",34.1955,-118.11456,"sight","+1 626-588-5364","Tanoble Dr, Altadena","","步道 健行"],
 ["Kat's Macarons",34.1998,-118.13052,"bakery","","914 Parkman St, Altadena","bakery","馬卡龍 伴手禮 麵包"]
 ]

@@ -58,12 +58,14 @@
 ["McDonald's",-33.72954,151.15868,"food","+61 2-9449-1579","St Ives Shopping Village, Mona Vale Rd, Sydney","","麥當勞 速食"],
 ["The Living Room Cafe",-33.72952,151.15863,"cafe","+61 2-9488-8232","166 Mona Vale Rd, Sydney","","咖啡 咖啡廳 咖啡店"],
 ["McCafé",-33.72951,151.15892,"cafe","","St Ives, Shop 14 St Ives Shopping Village","coffee_shop","咖啡 咖啡廳 麥當勞 咖啡店"],
+["Cascades trail",-33.72951,151.18932,"sight","+61 2-9451-3479","Douglas Street, St Ives","","步道 健行"],
 ["Resunga Indian Curry",-33.72947,151.16225,"food","+61 2-9440-4588","2/235 Mona Vale Rd, Sydney","indian","印度 咖哩 印度料理 印度菜"],
 ["Abbys Beer N Burgers",-33.72942,151.16217,"food","","235 Mona Vale Rd, St Ives","burger","漢堡 啤酒 酒吧"],
 ["Papa's Gourmet Pizza & Pasta",-33.72937,151.15857,"food","+61 2-9988-3200","166 Mona Vale Rd, Saint Ives","italian","披薩 比薩 義大利麵 義式 義大利菜 義大利料理"],
 ["Pattisons Patisserie St Ives",-33.72935,151.1624,"bakery","+61 436-318-363","237 Mona Vale Rd, Sydney","bakery","甜點 蛋糕 麵包"],
 ["The St Ives Club Restaurant",-33.72702,151.16052,"food","+61 481-818-313","100 Killeaton St, Sydney","","美式 燒烤 美式餐廳"],
 ["The Ivers",-33.72695,151.16055,"food","+61 2-9061-9090","100 Killeaton St, Sydney","",""],
+["Cascades trail",-33.72405,151.16592,"sight","+61 2-9451-3479","Douglas Street, St Ives","","步道 健行"],
 ["IGA Liquor",-33.71745,151.17329,"gift","+61 2-9983-9206","9/351 Mona Vale Rd, Sydney","","超市 伴手禮 Tim Tam"],
 ["IGA Local Grocer St Ives North",-33.71741,151.17336,"gift","+61 2-8405-6860","9/351 Mona Vale Rd, Sydney","","超市 伴手禮 Tim Tam"],
 ["Bellini's Fine Italian Food Restaurant",-33.71741,151.17355,"food","+61 2-9488-8332","351 Mona Vale Rd, St Ives","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -73,5 +75,6 @@
 ["BoVine Brasserie",-33.71713,151.17374,"food","+61 2-8068-9892","351 Mona Vale Rd, Sydney","steak_house","牛排"],
 ["Somewhere North",-33.71127,151.15979,"cafe","+61 422-186-807","Shop 2/160 Warrimoo Ave, Sydney","","咖啡廳 咖啡 咖啡店"],
 ["4 Seven Day Food",-33.71123,151.15967,"food","+61 2-9449-5137","160 Warrimoo Ave, Sydney","ice_cream","冰淇淋"],
-["St Ives Therapeutic Massage",-33.70744,151.15927,"gift","+61 404-104-827","29 Waipori St, Sydney","","按摩 SPA"]
+["St Ives Therapeutic Massage",-33.70744,151.15927,"gift","+61 404-104-827","29 Waipori St, Sydney","","按摩 SPA"],
+["Warrimoo Track",-33.70065,151.16576,"sight","","8/36 Timbarra Rd, Sydney","","步道 健行"]
 ]

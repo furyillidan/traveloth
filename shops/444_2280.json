@@ -1,4 +1,5 @@
 [
+["Cheung Po Tsai Cave 張保仔洞",22.20035,114.01755,"sight","","New Territories","","洞穴"],
 ["heima heima",22.20058,114.01983,"food","+852 6078-3417","Tsan Tuen Rd, New Territories","",""],
 ["Pirate Bay",22.20059,114.02006,"food","+852 9664-0699","13 Tsan Tuen Rd, New Territories","french","法式 法國料理"],
 ["明愛賽馬會長洲青少年綜合服務",22.20326,114.02713,"food","+852 2981-1441","長洲雅寧苑豪澤閣地下","",""],
@@ -55,6 +56,7 @@
 ["Hing Kee Beach Bar",22.20709,114.03509,"bar","","New Territories","","酒吧"],
 ["江記",22.20711,114.02868,"food","+852 2981-8287","New Territories","",""],
 ["長洲七月日本料理 July Japanese Restaurant",22.20712,114.02949,"food","+852 2981-6557","141 Tai San Back Street, New Territories","japanese","日式 日式料理"],
+["長洲海灘",22.20712,114.03432,"sight","","New Territories","","沙灘 Kwun Yam Wan Beach"],
 ["漁樂",22.20714,114.02868,"food","+852 3565-4518","長州大新海傍路81B","",""],
 ["週記茗點居",22.20718,114.02876,"food","","New Territories","dim_sum","點心 港式飲茶"],
 ["根記粥麵店",22.20719,114.02869,"food","","海傍街2號","chinese","中式 中餐 中華料理 粥粉麵"],
@@ -83,6 +85,7 @@
 ["Sunny Alley Bakery",22.20785,114.02896,"bakery","+852 6173-5137","昇昌里","bakery","麵包"],
 ["亞倫冰室",22.20789,114.02888,"food","+852 2981-1701","海傍街39號","chinese","茶餐廳 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治 中式 中餐 中華料理"],
 ["開心食堂",22.20791,114.0296,"food","+852 2981-3929","59號 Hing Lung Back St","",""],
+["Chi Ma Hang Lookout Pavilion 芝麻坑觀景臺",22.20792,114.0375,"sight","","New Territories","","觀景台 展望台"],
 ["Lychee Sunset Hotel",22.20793,114.02999,"hotel","+852 2986-9990","94-95號地下茘枝園","","飯店 旅館 住宿"],
 ["長洲小島市集 Cheung Chau Market",22.20807,114.02873,"market","","33 Praya St, New Territories","","市場"],
 ["興隆茶餐廳",22.20807,114.02939,"food","+852 2981-8869","興隆後街50號","chinese","冰室 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治 中式 中餐 中華料理"],
@@ -93,10 +96,12 @@
 ["金冠大酒樓",22.20842,114.02931,"food","+852 2981-9396","東灣路80號","dim_sum","飲茶 港點 腸粉 蝦餃 點心 港式飲茶"],
 ["明愛賽馬會長洲青少年綜合服務",22.20845,114.02869,"food","+852 2981-1441","長洲雅寧苑豪澤閣地下","",""],
 ["ParknShop",22.2085,114.02953,"gift","+852 2981-7169","地下 G/F, Eastern Commercial Plaza, 長洲東灣路80號, 80 Tung Wan Rd","","超市 大賣場 零食"],
+["Cheung Chau Ferry Pier",22.20856,114.02837,"sight","","New Territories","","碼頭 Cheung Chau Public Pier"],
 ["日光便利店",22.20858,114.02834,"cafe","","2 Cheung Hong St, Hong Kong","","咖啡 咖啡廳 咖啡店"],
 ["McDonald's",22.20863,114.02888,"food","+852 2981-7533","San Hing St, 103號前部地下及一樓","","麥當勞 速食"],
 ["thenutshell_island",22.20865,114.02964,"cafe","+852 9682-6592","174 San Hing Back St, New Territories","","咖啡 咖啡廳 咖啡店"],
 ["和屋",22.20866,114.0293,"food","+852 6156-6437","Sun Hing Back St, New Territories","",""],
+["長洲東灣海灘",22.20872,114.03002,"sight","","New Territories","","沙灘"],
 ["Summer and Autumn Cheung Chau",22.20873,114.02895,"cafe","+852 6440-9188","98 San Hing St, New Territories","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["永利茶餐廳",22.20873,114.02912,"food","+852 2981-1833","新興後街188號","chinese","冰室 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治 中式 中餐 中華料理"],
 ["花園雅座",22.20873,114.03008,"bar","","Marine Licensing Office, 86 Tung Wan Rd, New Territories","","啤酒花園 啤酒"],
@@ -136,6 +141,7 @@
 ["在水一坊",22.21054,114.02855,"food","+852 2991-4599","號地下, 12 San Hing St","japanese","日式 日本料理 日式料理"],
 ["橘貓子",22.21066,114.0283,"food","+852 5711-4986","2 San Hing Praya St, New Territories","",""],
 ["17 Thai",22.21069,114.02806,"food","+852 5118-2382","17 Pak She Praya Rd, New Territories","thai","泰式 泰式料理 泰國菜"],
+["Tung Wan Beach",22.21071,114.02973,"sight","","New Territories","","海灘 沙灘 Cheung Chau Beach Islamd 長州島"],
 ["Cheung Chau Bing Sutt",22.21072,114.02819,"food","+852 2981-2982","G/F, 19C Pak She Praya Road, Cheung Chau","dessert","剉冰 刨冰 甜點 糖水 甜品"],
 ["All About Love Cafe",22.21072,114.02865,"cafe","+852 9445-7686","4號 San Hing St","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["允升甜品",22.21073,114.02857,"food","+852 2981-5032","70 San Hing St, New Territories","dessert","甜點 糖水 楊枝甘露"],
@@ -167,5 +173,7 @@
 ["長洲 B&b",22.21215,114.02808,"food","+852 2986-9990","14 Tung Wan Rd, New Territories","",""],
 ["瀛·窩居",22.21249,114.02723,"food","+852 2949-1999","13 Pak She San Tsuen, New Territories","",""],
 ["All'bout Love Café",22.21287,114.02885,"food","","4 Fu Hing St, New Territories","","咖啡 咖啡廳 咖啡店"],
-["Scenic Garden Club House",22.21716,114.02722,"hotel","","Cheung Kwai Rd, New Territories","","飯店 旅館 住宿"]
+["North Lookout Pavilion 北眺亭",22.21705,114.03053,"sight","","New Territories","","觀景台 展望台"],
+["Scenic Garden Club House",22.21716,114.02722,"hotel","","Cheung Kwai Rd, New Territories","","飯店 旅館 住宿"],
+["Tung Wan Tsai Beach",22.2183,114.03226,"sight","","Cheung Chau Family Walk, 香港 Hong Kong","","海灘 沙灘 Coral Beach"]
 ]

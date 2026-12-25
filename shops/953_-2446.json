@@ -1,5 +1,5 @@
 [
-["UW Botanic Gardens",47.65801,-122.29025,"sight","+1 206-543-8616","3501 NE 41st St, Seattle","",""],
+["UW Botanic Gardens",47.65801,-122.29025,"sight","+1 206-543-8616","3501 NE 41st St, Seattle","","植物園 花園"],
 ["Enotria",47.6609,-122.28949,"food","+1 206-527-5039","3515 NE 45th St, Seattle","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Union Bay Cafe",47.6609,-122.28949,"food","+1 206-527-8364","3515 NE 45th St, Seattle","","咖啡 咖啡廳 咖啡店"],
 ["Chloé",47.66095,-122.28951,"food","+1 206-257-0286","3515 NE 45th St, Seattle","french","法式 法國菜 法國料理"],
@@ -127,6 +127,7 @@
 ["The Pike Brewing Company",47.66924,-122.26271,"bar","+1 206-525-2288","6024 NE Kelden Pl, Seattle","","啤酒 精釀啤酒 酒吧"],
 ["Cafe Blameless",47.67189,-122.29296,"cafe","","5751 33rd Ave NE, Seattle","","咖啡 咖啡廳 咖啡店"],
 ["Pagliacci Pizza",47.6742,-122.26487,"food","+1 206-726-1717","6224 Sand Point Way NE, Seattle","pizza","披薩 比薩"],
+["Magnuson Park Swimming Beach",47.67542,-122.25627,"sight","+1 206-684-4946","6505 NE 65th St, Seattle","","海灘 沙灘"],
 ["Casa D'Italia",47.67561,-122.29893,"food","+1 206-525-7747","2615 NE 65th St, Seattle","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["The Zouave Restaurant",47.6757,-122.29881,"food","+1 206-525-7747","2615 NE 65th St, Seattle","","地中海料理"],
 ["Ridge Pizza NE",47.67588,-122.29187,"food","+1 206-535-6167","3338 NE 65th St, Seattle","pizza","披薩 比薩"],
@@ -169,6 +170,7 @@
 ["Cafe Javasti",47.69143,-122.29084,"cafe","+1 206-204-0255","8617 35th Ave NE, Seattle","","咖啡 咖啡廳 咖啡店"],
 ["Wedgwood Laundromat",47.69157,-122.29093,"gift","+1 206-319-9696","8621 35th Ave NE, Seattle","","自助洗衣 洗衣店"],
 ["Wedgwood Coin Op Laundry",47.69404,-122.29156,"gift","+1 206-729-8286","3242 NE 90th St, Seattle","","自助洗衣 洗衣店"],
+["Matthews Beach",47.69593,-122.27208,"sight","+1 206-718-7423","Seattle","","海灘 沙灘"],
 ["Fiddler's Inn Pub & Pizza",47.6964,-122.29075,"bar","+1 206-525-0752","9219 35th Ave NE, Seattle","","披薩 比薩 啤酒 酒吧 英式酒吧"],
 ["Wong's Kitchen",47.69699,-122.29022,"food","+1 206-524-9445","9400 35th Ave NE, Seattle","chinese","中式 中餐 中華料理"],
 ["Katuga Lounge",47.69739,-122.27367,"bar","","On The Lake, Seattle","",""],

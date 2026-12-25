@@ -182,6 +182,7 @@
 ["Cosmic Records",21.38214,-157.94046,"bar","","98-130 Pali Momi St, ‘Aiea","","酒吧"],
 ["Ba-Le Sandwiches and Bakery",21.38215,-157.94162,"food","+1 808-847-4600","2422 Kamehameha Hwy, Honolulu","","麵包 法國麵包 三明治 亞洲料理"],
 ["Christmas Lodge",21.38216,-157.94048,"bar","","98-130 Pali Momi St, Aiea","","酒吧"],
+["Alamoana Beach",21.38219,-157.9399,"sight","","Aiea","","海灘 沙灘"],
 ["Pearlridge Farmers Market",21.38221,-157.94223,"market","+1 808-388-9696","98-180 Kamehameha Hwy, Aiea","","市集 市場"],
 ["Dairy Queen/Orange Julius Pearlridge",21.38223,-157.94188,"food","+1 808-487-5292","98-1005 Moanalua Rd, Aiea","ice_cream","冰淇淋"],
 ["Fuji sushi and Teppanyaki Hi",21.38223,-157.94188,"food","+1 808-486-7777","98-1005 Moanalua Rd, Aiea","","壽司 生魚片 日式料理"],
@@ -334,6 +335,7 @@
 ["Pearl Ridge Mall",21.38635,-157.94182,"mall","","98-1005 Moanalua RD, Space 229, Aiea","","購物中心 商場 百貨"],
 ["Kam Drive Inn",21.38667,-157.94441,"food","","Aiea","",""],
 ["Havana Club, Honolulu",21.38703,-157.94896,"bar","+1 866-200-1681","Aiea","","酒吧 檀香山 火奴魯魯"],
+["Waimalu Hiking Trail",21.38809,-157.94176,"sight","","Oniniki Place, Aiea","","步道 健行"],
 ["Subway",21.3891,-157.90991,"food","","New USCINCPAC HQ, Camp Smith AAFES Food Court, Aiea","","潛艇堡 三明治"],
 ["Bath & Body Works",21.3897,-157.93311,"gift","+1 808-484-2211","98-1005 Moanalua Rd, Aiea","","香氛 乳液 伴手禮"],
 ["Victoria's Secret & PINK",21.3897,-157.93311,"gift","+1 808-488-6690","98-1005 Moanalua Rd, Aiea","","維多利亞的秘密 內衣"],
@@ -343,5 +345,6 @@
 ["Pizza Hut",21.39113,-157.94939,"food","+1 808-643-1111","98-820 Moanalua Rd Bay #4 Bay #4, Aiea","pizza","披薩 比薩"],
 ["Aloha Shirt Shop",21.39124,-157.94963,"gift","","98-820 Moanalua Rd, ‘Aiea","","夏威夷衫 衣服 伴手禮"],
 ["Newtown Asian Grindz",21.39231,-157.94881,"food","+1 808-691-9025","98-330 Kaahele St, Aiea","","亞洲料理"],
-["Rainbow Inn Aiea",21.39509,-157.9221,"hotel","+1 808-284-3995","98-1049 Mahola Pl, Aiea","","飯店 旅館 住宿"]
+["Rainbow Inn Aiea",21.39509,-157.9221,"hotel","+1 808-284-3995","98-1049 Mahola Pl, Aiea","","飯店 旅館 住宿"],
+["Aiea Loop Trail",21.39612,-157.90527,"sight","+1 808-483-2511","99-1849 Aiea Heights Dr","","步道 健行"]
 ]

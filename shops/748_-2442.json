@@ -154,12 +154,14 @@
 ["Best Buy",37.42304,-122.09722,"gift","+1 650-903-0591","2460 Charleston Rd, Mountain View","","3C 電器 相機"],
 ["Birkenstock",37.42315,-122.09672,"gift","+1 650-969-1938","2450 Charleston Rd, Mountain View","","鞋店 球鞋 運動鞋 鞋子"],
 ["REI",37.42321,-122.09662,"gift","+1 650-969-1938","2450 Charleston Rd, Mountain View","","戶外用品 登山用品 衣服"],
+["Permanente Creek Trail",37.42353,-122.08624,"sight","","Mountain View","","步道 健行"],
 ["The Foster Museum",37.4236,-122.0998,"sight","+1 650-209-7181","940 Commercial St, Palo Alto","","博物館 美術館"],
 ["Pour Favor",37.42395,-122.07095,"cafe","","2051 Stierlin Ct, Mountain View","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Mermaid Hotel Menlo Park, Llc",37.42423,-122.09898,"hotel","","953 Industrial Ave, Palo Alto","","飯店 旅館 住宿"],
 ["BPR Hotels",37.42424,-122.09895,"hotel","+1 650-424-1400","953 Industrial Ave Ste 100, Palo Alto","","飯店 旅館 住宿"],
 ["Evolution Cafe Googleplex",37.4244,-122.09448,"cafe","","1500 Salado Dr, Mountain View","","咖啡 咖啡廳 咖啡店"],
 ["Cafe Beta Google",37.42442,-122.09485,"cafe","","2350 Bayshore Pkwy, Mountain View","","咖啡 咖啡廳 咖啡店"],
+["Crittenden Crossing Stevens Creek Trail",37.42478,-122.06884,"sight","","Stevens Creek Trail, Mountain View","","步道 健行"],
 ["Guy's Burger Joint",37.4259,-122.08134,"food","+1 650-967-3000","1 Amphitheatre Pkwy, Mountain View","burger","漢堡"],
 ["Caché Café",37.42612,-122.09731,"food","","2598 Bayshore Pkwy, Mountain View","","咖啡 咖啡廳 三明治 咖啡店"],
 ["Rockstar VIP Lounge",37.42671,-122.08117,"bar","","Shoreline Amphitheatre, Mountain View","",""],
@@ -173,5 +175,6 @@
 ["Michaels At Shoreline Restaurant",37.43032,-122.08604,"food","+1 650-861-3403","2960 N Shoreline Blvd, Mountain View","american","美式 美式餐廳"],
 ["Intuit Cafe",37.43114,-122.09775,"food","+1 408-944-5600","2675 Coast Ave, Mountain View","american","咖啡 咖啡廳 美式 咖啡店 美式餐廳"],
 ["Starbucks",37.43116,-122.09796,"cafe","","2675 Coast Ave, Mountain View","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["Shoreline Lake American Bistro",37.43272,-122.08823,"food","+1 650-965-1745","3160 N Shoreline Blvd, Mountain View","american","美式 美式餐廳"]
+["Shoreline Lake American Bistro",37.43272,-122.08823,"food","+1 650-965-1745","3160 N Shoreline Blvd, Mountain View","american","美式 美式餐廳"],
+["Adobe Creek Loop Trail",37.43593,-122.09945,"sight","+1 650-617-3156","Palo Alto Baylands Nature Preserve Trailhead, 2690 Terminal Blvd, Moun","","步道 健行 Shoreline Baylands Trail"]
 ]

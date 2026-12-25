@@ -1,6 +1,10 @@
 [
+["Makao Beach",21.60725,-157.90668,"sight","","Hauula","","海灘 沙灘"],
 ["Kix BBQ",21.60776,-157.90862,"food","+1 808-200-7803","54-060 Kamehameha Hwy, Hau‘ula","barbecue","燒烤 烤肉 燒肉"],
 ["Ho'opono Healing Massage",21.60865,-157.91339,"gift","+1 808-382-3875","54-224B Hauula Homestead Rd Appt Only","","按摩 SPA"],
+["Hauula Loop Trail",21.60961,-157.91536,"sight","","54-055 Maakua Rd, Hauula","","步道 健行"],
+["Kapalaoa Beach",21.61037,-157.90924,"sight","","Hauula","","海灘 沙灘"],
+["‘Aukai Beach Park",21.61212,-157.91132,"sight","","Hauula","","海灘 沙灘"],
 ["Vita's",21.61244,-157.91182,"food","","54-138 Kamehameha Hwy, Hau‘ula","",""],
 ["Fumis Kahuku Shrimp",21.61849,-157.91457,"food","+1 808-232-8881","56777 Kam Hwy, Hauula","","海鮮 蝦蟹"],
 ["Gords Smoke",21.6187,-157.9156,"food","+1 808-762-0059","54-115 Kawaipuna St, Hau‘ula","barbecue","燒肉 烤肉"],
@@ -14,8 +18,11 @@
 ["Rainbowzz",21.61967,-157.91618,"food","+1 808-840-0471","54-316 Kamehameha Hwy, Hauula","ice_cream","冰淇淋"],
 ["Papa Ole's Kitchen",21.61973,-157.91635,"food","+1 808-293-2292","54-316 Kamehameha Hwy # 9, Hauula","",""],
 ["Domino's Pizza",21.6201,-157.91647,"food","+1 808-293-2300","54-316 Kamehameha Hwy #8, Hauula","pizza","披薩 比薩"],
+["Kaipapau Beach",21.62446,-157.918,"sight","","Hauula","","海灘 沙灘"],
+["Kalela Beach",21.6264,-157.92084,"sight","","Hauula","","海灘 沙灘"],
 ["Mama Tina’s",21.62903,-157.92244,"food","","147 Kamehameha Hwy, Lā‘ie","",""],
 ["Foodland",21.63085,-157.94145,"gift","","55-510 Kamehameha Hwy., Laie","","超市 伴手禮"],
+["La'ielohelohe Beach Park",21.63192,-157.92104,"sight","","Laie","","海灘 沙灘 Pounder's Beach"],
 ["Shaka Shake Bowl - Hawaii, Korean BBQ",21.63763,-157.92064,"food","+1 808-772-7934","55-370 Kamehameha Hwy Bldg 5, Laie","korean","夏威夷菜 韓式 燒烤 烤肉 韓式烤肉 韓國料理 韓式料理 韓國菜 夏威夷料理"],
 ["Tutu's Sweet Shop",21.63768,-157.92085,"food","+1 808-754-8002","55-370 Kamehameha Hwy Bldg 5, Laie","","糖果 伴手禮"],
 ["Seki Slush",21.63771,-157.92065,"food","","55-370 Kamehameha Hwy, Laie","dessert","甜點"],
@@ -46,6 +53,7 @@
 ["The Bistro",21.64145,-157.91928,"food","+1 808-293-4900","55-400 Kamehameha Hwy, Laie","",""],
 ["Birkenstock",21.64188,-157.92676,"gift","+1 808-675-3575","55-220 Kulanui St, Lā‘ie","","鞋店 球鞋 運動鞋 鞋子"],
 ["McDonald's",21.64279,-157.92027,"food","+1 808-425-4667","55-442 Kamehameha Hwy, Laie","","麥當勞 速食"],
+["Laniloa Beach",21.64342,-157.91898,"sight","","Laie","","海灘 沙灘 Clissold's Beach"],
 ["BYU-Hawaii Farmers Market",21.64551,-157.92468,"market","+1 808-675-3570","55-220 Kulanui St, Laie","","市集 市場"],
 ["BYU-Hawaii Seasider Snack Bar",21.64556,-157.92456,"food","+1 808-450-0982","55-220 Kulanui St, Lā‘ie","","夏威夷菜 熟食 火腿起司 夏威夷料理"],
 ["Domino's Pizza",21.64661,-157.9218,"food","+1 808-293-2300","55-510 Kamehameha Hwy, Lā‘ie","pizza","披薩 比薩"],
@@ -59,5 +67,7 @@
 ["L & L Drive-Inn",21.64693,-157.92195,"food","+1 808-293-8887","55-487 Kamehameha Hwy, Laie","barbecue","燒肉 烤肉"],
 ["Angel's Ice Cream",21.64702,-157.92209,"food","+1 808-688-8384","55-510 Kamehameha Hwy # 2, Honolulu","dessert","冰淇淋 甜點"],
 ["Subway",21.64706,-157.92229,"food","+1 808-293-0444","55-510 Kamehameha Hwy, Laie","","潛艇堡 三明治"],
-["Foodland Laie",21.6471,-157.92252,"gift","+1 808-293-4443","55-510 Kamehameha Hwy, Laie","","超市 伴手禮"]
+["Foodland Laie",21.6471,-157.92252,"gift","+1 808-293-4443","55-510 Kamehameha Hwy, Laie","","超市 伴手禮"],
+["Lā‘ie Beach",21.6482,-157.9128,"sight","+1 808-768-3003","Laie","","海灘 沙灘"],
+["Temple Beach Park",21.64928,-157.92279,"sight","","HI-83, Laie","","海灘 沙灘"]
 ]

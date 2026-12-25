@@ -1,6 +1,7 @@
 [
 ["Lido on Genting Dream",1.26631,103.85963,"food","","Singapore","","吃到飽 自助餐"],
 ["Mariners' Cove",1.27065,103.86314,"food","","#02-02, Marina South Pier, Singapore","","速食"],
+["Marina South Pier",1.27119,103.86342,"sight","+65 6375-1600","31 Marina Coastal Dr, Singapore","","碼頭"],
 ["Yu Tang Clan",1.27541,103.85427,"food","+65 6538-2798","8 Marina View, #02-16, Asia Square Tower 1","","美食街 美食廣場"],
 ["Waa Cow",1.27664,103.85249,"food","+65 9851-1552","5 Straits View, #01-09 Marina One West Tower, Singapore","sushi","壽司 生魚片 日式料理"],
 ["Osteria by d.o.c",1.27668,103.85406,"food","+65 9431-0999","5 Straits View, #01-22/23 The Heart, Marina One, Singapore","italian","義大利麵 義式 義大利料理"],
@@ -751,6 +752,7 @@
 ["Lower East Side 45",1.28507,103.85223,"food","+65 6221-9555","50 Raffles Place, L45 Singapore Land Tower","mexican","墨西哥菜 墨西哥料理"],
 ["Bayside, Marina Bay",1.28507,103.85366,"bar","+65 8121-3995","The Fullerton Waterboat House, The Fullerton Waterboat House, 3 Fuller","","酒吧"],
 ["Brewerkz",1.28518,103.85396,"food","+65 9643-1571","Fullerton Building, 1 Fullerton Rd, Singapore","american","美式 美式餐廳"],
+["SkyPark Observation Deck",1.28519,103.86095,"sight","+65 6688-8826","10 Bayfront Avenue, Hotel, Tower 3 Level 56, Marina Bay Sands, Singapo","","觀景台 展望台"],
 ["Si Chuan Dou Hua Restaurant",1.2852,103.85034,"food","+65 6535-6006","80 Raffles Place #60-01, #1 UOB Plaza, Singapore","chinese","川菜 麻辣 中式 中餐 中華料理"],
 ["The Berry Spot",1.28523,103.85241,"food","","30 Raffles Place #01-14, Singapore","","巴西菜"],
 ["Avenue Lounge",1.28523,103.86049,"bar","+65 6688-8680","10 Bayfront Avenue, Marina Bay Sands The Shoppes, B1-67 Level B3, main","",""],
@@ -2372,6 +2374,7 @@
 ["Beutea",1.29894,103.85492,"cafe","","80 Middle Road, #M01-K1, Bugis Junction, Singapore 188966","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Buta Kizoku",1.29894,103.85556,"food","","#02-48 Bugis Junction, Singapore","japanese","日式 日本料理 日式料理"],
 ["Ingenuity Of Sichuan Flavors 味耕蜀味",1.29894,103.85574,"food","","#03-30B, Singapore","chinese","川菜 麻辣 中式 中餐 中華料理"],
+["Tanjong Rhu Lookout Tower",1.29894,103.87289,"sight","","50 Tanjong Rhu Pl, Singapore","","觀景台 展望台"],
 ["Truly Vegetarian",1.29896,103.85555,"food","+65 8492-2096","200 Victoria St, Singapore","vegetarian","素食 蔬食"],
 ["Smile Dessert",1.29896,103.85621,"food","+65 6232-7801","#01-01, 534 North Bridge Rd, Singapore","dessert","甜點 糖水"],
 ["The Body Shop",1.29898,103.85522,"gift","+65 6338-0096","200 Victoria St, #01 - 28 Bugis Junction, Singapore","","保養品 伴手禮"],

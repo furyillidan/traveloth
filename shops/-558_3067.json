@@ -20,6 +20,7 @@
 ["Burger Lane Co",-27.88675,153.39427,"food","+61 467-303-099","2 Grice Ave #2, Paradise Point","burger","漢堡"],
 ["Buoy Oh Buoy",-27.88659,153.39381,"cafe","+61 7-5577-5958","8/27 Falkinder Ave, Gold Coast","","咖啡廳 咖啡 咖啡店"],
 ["Charcoal Hub Paradise Point",-27.88657,153.39372,"food","+61 7-5529-6296","Gold Coast","","速食"],
+["Paradise point beach",-27.88656,153.39503,"sight","+61 7-5577-4277","Gold Coast","","海灘 沙灘"],
 ["Royal Indian Hut",-27.88649,153.39442,"food","+61 7-5577-5505","11/1 Grice Ave, Gold Coast","indian","印度 咖哩 印度料理 印度菜"],
 ["La Casetta",-27.88648,153.39365,"food","","2 Grice Ave Shop 9, Paradise Point","pizza","披薩 比薩 Pizza"],
 ["Plant Based Eatz",-27.88646,153.39407,"food","+61 7-5529-5247","2 Grice Ave, Paradise Point","vegan","素食 純素 蔬食"],
@@ -149,5 +150,6 @@
 ["Thai House",-27.85212,153.36256,"food","+61 7-5514-8842","42 Quay St, Gold Coast","thai","泰式 泰式料理 泰國菜"],
 ["InterContinental Sanctuary Cove Resort",-27.85211,153.35985,"hotel","+61 7-5530-1234","Sanctuary Cove, Manor Cir, Gold Coast","","渡假村 飯店 住宿 度假村 旅館"],
 ["The Verandah Restaurant & Bar",-27.85202,153.36005,"food","+61 7-5530-1234","Manor Circle, Hope Island","",""],
-["Cove Cafe",-27.85159,153.35999,"food","+61 7-5530-1234","InterContinental Sanctuary Cove Resort, Helensvale","","咖啡 咖啡廳 吃到飽 自助餐 咖啡店"]
+["Cove Cafe",-27.85159,153.35999,"food","+61 7-5530-1234","InterContinental Sanctuary Cove Resort, Helensvale","","咖啡 咖啡廳 吃到飽 自助餐 咖啡店"],
+["Palm Beach Gold Coast",-27.85153,153.36009,"sight","","Gold Coast","","海灘 沙灘 黃金海岸"]
 ]

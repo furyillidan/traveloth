@@ -141,6 +141,7 @@
 ["Kenko Ya",21.42094,-157.80232,"food","+1 808-236-2030","46-047 Kamehameha Hwy, Kaneohe","japanese","日式 日本料理 日式料理"],
 ["Tasty Korean BBQ 3",21.42096,-157.80247,"food","+1 808-247-2388","46-047 Kamehameha Hwy, Kaneohe","korean","韓式 燒烤 烤肉 韓式烤肉 韓國料理 韓式料理 韓國菜"],
 ["Cold Stone Creamery",21.42104,-157.80222,"food","+1 808-247-9393","46-047 Kamehameha Hwy, Kāne‘ohe","ice_cream","冰淇淋"],
+["Pounders Beach",21.42119,-157.81516,"sight","","Kaneohe","","海灘 沙灘"],
 ["Brick Oven Pizza",21.42127,-157.80235,"bar","+1 808-235-8561","46-047 Kamehameha Hwy, Unit 6C, Kaneohe","","披薩 比薩 酒吧"],
 ["East Side Bar & Grill",21.42133,-157.80244,"bar","","46-047 Kamehameha Hwy Unit 7, Kāne‘ohe","","燒烤 烤肉 酒吧"],
 ["ZENSHI Handcrafted Sushi",21.42159,-157.80254,"food","+1 808-233-5800","46-065 Kamehameha Hwy, Kaneohe","sushi","壽司 生魚片 日式料理"],
@@ -168,8 +169,10 @@
 ["Times Coffee Shop",21.43691,-157.82692,"cafe","+1 808-239-2027","47-388 Hui Iwa St, Kaneohe","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Subway",21.43693,-157.82713,"food","+1 808-239-8711","47-388 Hui Iwa St, Suite 4, Kaneohe","","潛艇堡 速食"],
 ["Temple Valley | Chinese Restaurant",21.43699,-157.8269,"food","+1 808-239-6467","47-388 Hui Iwa St, Kaneohe","chinese","中式 中國菜 中餐 中華料理"],
+["Punaluʻu Beach Park",21.43823,-157.83325,"sight","","Kaneohe","","海灘 沙灘"],
 ["He'eia Kea Pier Page",21.44395,-157.81012,"food","+1 808-469-5383","46-499 Kamehameha Hwy, Kaneohe","",""],
 ["Captain Bob's Picnic Sail",21.4442,-157.80988,"gift","+1 808-942-5077","46-499 Kamehameha Hwy, Kaneohe","","遊船"],
 ["He'eia Pier - General Store and Deli",21.44426,-157.80986,"food","+1 808-236-2380","46-499 Kamehameha Hwy, Kaneohe","","三明治 熟食 火腿起司"],
+["Pu'u Ma'eli'eli Trail",21.44538,-157.82262,"sight","","Kaneohe","","步道 健行"],
 ["The Mochi Man Gourmet Island Delights",21.44722,-157.8315,"food","+1 808-258-2922","47-204 Okana Rd, Kāne‘ohe","dessert","麻糬 甜點"]
 ]
