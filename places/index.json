@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-25T1348",
+ "version": "2026-12-25T1351",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -236,7 +236,7 @@
     21.14,
     105.94
    ],
-   "version": "2026-12-23T0129",
+   "version": "2026-12-25T1351",
    "count": 3535,
    "file": "hanoi.json",
    "bytes": 315702
@@ -250,10 +250,10 @@
     10.9,
     106.8
    ],
-   "version": "2026-12-23T0129",
-   "count": 4420,
+   "version": "2026-12-25T1351",
+   "count": 4422,
    "file": "ho-chi-minh.json",
-   "bytes": 360144
+   "bytes": 360322
   },
   {
    "id": "manila",
@@ -1174,10 +1174,10 @@
     16.25,
     108.4
    ],
-   "version": "2026-12-23T0129",
-   "count": 3296,
+   "version": "2026-12-25T1351",
+   "count": 3362,
    "file": "da-nang.json",
-   "bytes": 226228
+   "bytes": 229949
   },
   {
    "id": "nha-trang",
@@ -1188,7 +1188,7 @@
     12.32,
     109.28
    ],
-   "version": "2026-12-23T0129",
+   "version": "2026-12-25T1351",
    "count": 819,
    "file": "nha-trang.json",
    "bytes": 57237
@@ -1202,10 +1202,10 @@
     10.45,
     104.1
    ],
-   "version": "2026-12-23T0129",
-   "count": 641,
+   "version": "2026-12-25T1351",
+   "count": 642,
    "file": "phu-quoc.json",
-   "bytes": 41358
+   "bytes": 41464
   },
   {
    "id": "da-lat",
@@ -1216,7 +1216,7 @@
     12.0,
     108.5
    ],
-   "version": "2026-12-23T0129",
+   "version": "2026-12-25T1351",
    "count": 927,
    "file": "da-lat.json",
    "bytes": 63886
