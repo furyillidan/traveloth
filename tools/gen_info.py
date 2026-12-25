@@ -147,7 +147,10 @@ NOT_PLACES = re.compile(r"[區市縣郡省州]$|[^\u4e00-\u9fff]町$|大學|學�
 NOT_PLACES_TEXT = re.compile(r"屋苑|屋邨|住宅區|住宅項目|高速公路|寫字樓|獎項")
 NOT_PLACES_AREA = re.compile(r"行政區|行政村|下轄|的(?:一個)?(?:城市|市鎮|町|村)$|政權|戰爭|王國")   # 看不出是哪一類景點的才比
 # 規則會擋掉、語言數又不夠，但一定要列的。
-LISTED = {"Canal City Hakata", "Oasis 21", "海雲關", "心齋橋", "弘大", "原宿貓街", "裏原宿", "金魚街", "唐寧街10號", "蘇豪區", "紐約蘇豪區", "瑪萊區", "拉丁區", "曼哈頓金融區", "澳門歷史城區", "王城區", "摩羅街", "阿拉伯街", "利源東街",
+LISTED = {"Canal City Hakata",
+          # 歐美澳（2026-12-25）
+          "King's Cross", "維也納音樂協會大樓", "One Hudson Yards", "The Broad", "梅爾羅斯大道", "Third Street Promenade", "Japantown, San Francisco", "Balmy Alley", "Clarion Alley", "百樂宮酒店", "盧克索酒店", "紐約-紐約酒店", "The Forum Shops at Caesars", "Fremont Street Experience", "Aloha Tower", "Chihuly Garden and Glass", "Seattle Underground", "紐鎮", "Queensland Art Gallery", "Plague Column, Vienna", "城堡廣場", "薩赫酒店",
+          "Oasis 21", "海雲關", "心齋橋", "弘大", "原宿貓街", "裏原宿", "金魚街", "唐寧街10號", "蘇豪區", "紐約蘇豪區", "瑪萊區", "拉丁區", "曼哈頓金融區", "澳門歷史城區", "王城區", "摩羅街", "阿拉伯街", "利源東街",
           "格林尼治村", "河回村", "良洞村", "聯合國總部大樓", "大中央總站", "查令十字站",
           # 台灣（2026-12-25）
           "彩虹眷村", "臺北孔子廟", "二二八和平紀念公園", "國立自然科學博物館九二一地震教育園區", "打狗英國領事館及官邸", "臺北府城北門", "臺北府城南門", "臺北府城小南門", "臺北府城東門",

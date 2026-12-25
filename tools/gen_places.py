@@ -146,7 +146,7 @@ REGIONS = [
     ("菲利普島", (-38.55, 145.10, -38.40, 145.40), {"id": "phillip-island", "zh": True, "latin": True}),
     ("布里斯本", (-27.60, 152.90, -27.35, 153.15), {"id": "brisbane", "zh": True, "latin": True}),
     ("黃金海岸", (-28.20, 153.25, -27.85, 153.55), {"id": "gold-coast", "zh": True, "latin": True}),
-    ("凱恩斯", (-17.00, 145.65, -16.80, 145.80), {"id": "cairns", "zh": True, "latin": True}),
+    ("凱恩斯", (-17.00, 145.55, -16.65, 146.05), {"id": "cairns", "zh": True, "latin": True}),
     ("紐約", (40.55, -74.05, 40.90, -73.75), {"id": "new-york", "zh": True, "latin": True}),
     ("洛杉磯", (33.90, -118.55, 34.20, -118.05), {"id": "los-angeles", "zh": True, "latin": True}),
     ("安納罕（加州迪士尼）", (33.75, -118.00, 33.90, -117.85), {"id": "anaheim", "zh": True, "latin": True}),

@@ -85,6 +85,7 @@ for _k in WORDS:
 STORES = {k: [(re.compile(a, re.I if k in WEST_AND_ASIA else 0), b) for a, b in v] for k, v in {**more.STORES, **europe.STORES}.items()}
 for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
     FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"]]]
+    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in called.PLACES.get(_k, [])]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
 SHARED_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.SHARED_PATHS.items()}
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
