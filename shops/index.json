@@ -1,8 +1,8 @@
 {
  "format": 1,
- "version": "2026-12-16.0-20",
+ "version": "2026-12-16.0-21",
  "updated": "2026-12-25",
- "count": 1759540,
+ "count": 1759541,
  "countries": {
   "TW": 308488,
   "JP": 497782,
@@ -26,7 +26,7 @@
   "CZ": 11548,
   "AT": 12245,
   "AU": 62062,
-  "US": 177216
+  "US": 177217
  },
  "source": "Overture Maps Foundation, overturemaps.org",
  "license": "https://cdla.dev/permissive-2-0/ (Foursquare: Apache-2.0, AllThePlaces: CC0-1.0)",
@@ -5219,7 +5219,7 @@
   "951_-2448": 336,
   "951_-2449": 56,
   "952_-2446": 131,
-  "952_-2447": 3285,
+  "952_-2447": 3286,
   "952_-2448": 543,
   "952_-2449": 9,
   "953_-2446": 176,
