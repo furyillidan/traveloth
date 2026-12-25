@@ -110,3 +110,46 @@ NOT_STORES = (r"株式会社|本社|求人|物流|倉庫|センター事務|駐�
               r"warehouse|parking|18\+|adult|nuru|soapy|erotic|escort|sensual|tantra|happy ending|full body to body|อาบอบนวด|b2b|gay|lingam|outcall|home service|delivery|ghế|học|đào tạo|tại nhà|điện máy")
 # 按摩、寄物這種來源很亂，可信度要高一點；其他照一般的。
 SURE = {"按摩": 0.85, "洗頭": 0.85, "換錢": 0.8, "眼鏡": 0.8, "飾品": 0.85, "古著": 0.8, "韓服": 0.8, "和服": 0.8}
+
+# ---- 國外每一國共用（2026-12-25，拿約 250 個常搜的詞在歐美澳 18 個、亞洲 11 個城市試搜後補的；shops_abroad.py 併進每一國） ----
+# 同一種東西的別的叫法：有「韓式」搜「韓式料理」找不到這種。
+SAME["ALL"].update({
+    "壽司": "生魚片 日式料理", "日本料理": "日式料理", "韓式": "韓式料理 韓國菜", "泰式": "泰式料理 泰國菜", "越式": "越南料理 越南菜", "印度": "印度料理 印度菜", "中式": "中餐 中華料理", "台灣菜": "台灣料理",
+    "法式": "法國料理", "義大利菜": "義大利料理", "義大利麵": "義大利料理", "西班牙菜": "西班牙料理", "墨西哥菜": "墨西哥料理", "塔可": "塔可餅 捲餅", "希臘菜": "希臘料理", "土耳其菜": "土耳其料理", "中東菜": "中東料理",
+    "美式": "美式餐廳", "夏威夷菜": "夏威夷料理", "夏威夷生魚飯": "波奇飯 波奇碗", "巴西莓果碗": "阿薩伊碗", "珍珠奶茶": "手搖飲 飲料店", "調酒": "雞尾酒", "葡萄酒": "紅酒", "高空酒吧": "屋頂酒吧", "豬肋排": "肋排", "餃子": "水餃",
+    "蒜蓉蝦": "大蒜蝦", "蛋料理": "班尼迪克蛋", "維也納炸肉排": "維也納炸豬排", "果汁": "冰沙", "小吃": "街頭小吃", "美食街": "美食廣場", "素食": "蔬食", "沙拉": "健康餐", "燻鮭魚貝果": "煙燻鮭魚", "烤豬腳": "豬腳",
+    "寄放行李": "行李寄放", "球鞋": "運動鞋 鞋子", "鞋店": "鞋子", "租腳踏車": "腳踏車 單車出租", "精品": "名牌", "化妝品": "彩妝 美妝", "二手": "二手店", "珠寶": "首飾",
+    "義式": "義大利料理", "台灣": "台灣料理", "馬來菜": "馬來西亞料理", "印尼菜": "印尼料理", "手搖": "手搖飲", "餃子の王將": "水餃", "藥局": "藥房",
+})
+SHARED_FOOD = [
+    (r"korean.{0,12}(bbq|barbe|grill)|\bk-? ?bbq|\bgogi|galbi|kalbi|bulgogi", "韓式烤肉 烤肉"), (r"korean fried|bonchon|pelicana|kyochon|bb\.?q chicken", "韓式炸雞 炸雞"), (r"kimchi", "泡菜 韓式料理"), (r"bibimbap", "石鍋拌飯 韓式料理"), (r"donburi|gyudon|katsudon|yoshinoya|sukiya\b", "丼飯 牛丼"), (r"^(?!.*(sushi|gyu|kushi)).*katsu\b|tonkatsu", "日式炸豬排 炸豬排"), (r"gyu ?katsu", "炸牛排"), (r"kushi ?katsu", "炸串"),
+    (r"coco ?ichi", "日式咖哩 咖哩飯"), (r"sashimi", "生魚片"), (r"omakase", "無菜單料理 壽司"), (r"matcha", "抹茶"), (r"\bmochi\b|warabimochi", "麻糬"), (r"beef noodle|牛肉[麵面]|lan ?zhou|兰州|蘭州|hand.?pull|la ?mian\b|biang", "牛肉麵 手工麵 蘭州拉麵"), (r"fried rice|炒[飯饭]", "炒飯"),
+    (r"soup dumpling|xiao ?long ?(bao|dump)|\bxlb\b|小[籠笼]包", "小籠包"), (r"xiao ?long ?kan|小[龙龍]坎", "川式火鍋 麻辣鍋 火鍋"), (r"(peking|beijing|roast) duck|烤[鴨鸭]", "北京烤鴨 烤鴨"), (r"ma ?la ?tang|麻辣[燙烫]|yang ?guo ?fu|zhang ?liang", "麻辣燙"), (r"skewer|烧烤|燒烤", "串燒 中式燒烤"), (r"risott", "燉飯"), (r"canel[ée]", "可麗露 甜點"), (r"tiramis", "提拉米蘇"), (r"churr[oe]", "吉拿棒"),
+    (r"mussel|\bmoules\b|^léon$|^l[ée]on de bruxelles|belgo", "淡菜"), (r"caviar", "魚子醬"), (r"truff(e|le)|tartuf", "松露"), (r"olive oil|olio d.oliva", "橄欖油"), (r"\bjazz\b", "爵士酒吧 爵士樂 現場音樂"), (r"night ?club|discoth", "夜店 夜總會"), (r"gluten.?free|sans gluten|senza glutine|sin gluten|glutenfrei", "無麩質"),
+    (r"food ?(court|hall)", "美食廣場 美食街"), (r"\bwhiske?y", "威士忌"), (r"apple pie", "蘋果派"), (r"smoothie", "冰沙"), (r"burrito|\bwraps?\b", "捲餅"), (r"\bfries\b|\bfrites\b|frit(erie|uur)", "薯條"), (r"mac.{0,5}cheese", "起司通心粉"), (r"hot chocolate|chocolat chaud", "熱巧克力"), (r"milk ?shakes?|\bshakes\b", "奶昔"),
+    (r"sourdough", "酸種麵包 麵包"), (r"cinnamon|cinnabon", "肉桂捲"), (r"cr[eè]me br[uû]l", "烤布蕾"), (r"wagyu", "和牛"), (r"rib ?eye|prime rib", "肋眼牛排 牛排"), (r"\bfries?d chicken", "炸雞"), (r"beer ?(garden|hall)|biergarten", "啤酒花園 啤酒"),
+]
+SHARED_STORES = [
+    (r"(vat|tax.?free).{0,4}refund|tax refund (lounge|cent)|^global blue|^planet (tax|payment)", "退稅"), (r"^(?!american vintage|.*donation).*\bvintage\b(?!.*(donation|wine|cellar|car|poster|furnitur|print|frame|jewel))|thrift|^goodwill(?!.*donation)|^humana( |$)|^episode$|kilo ?shop|^beyond retro|^buffalo exchange|^crossroads trading|^oxfam", "古著 二手衣 二手店"), (r"^(rimowa|samsonite|tumi)( |$)", "行李箱"),
+    (r"^(sunglass hut|ray.?ban|gentle monster|warby parker|oakley)", "太陽眼鏡 眼鏡"), (r"^omega( (boutique|watch|store).*)?$|^(rolex|swatch|tag heuer|breitling|tissot|longines|bucherer|tourneau|watches of switzerland)( |$)", "手錶 名錶"), (r"^lululemon", "瑜珈褲 運動服 lululemon"), (r"^(jo malone|le labo( |$)|byredo|diptyque|penhaligon)", "香水 香氛 伴手禮"), (r"^(kiehl|aesop|l.occitane|the body shop(?!.*(repair|collision|auto))|the ordinary|rituals)", "保養品 伴手禮"),
+    (r"^(the north face|patagonia|arc.?teryx|mammut|fj[aä]llr[aä]ven)( |$)|^rei( co-?op)?$", "戶外用品 登山用品 衣服"),
+]
+# 來源的分類準、店名看不出來的：分類 → （店名要有的字、不能有的字、可信度、中文詞）。
+_CAR = r"レンタカー|렌터카|렌트카|เช่ารถ|cho thuê xe|租車|\b(hertz|avis|budget|sixt|europcar|enterprise|alamo|national car|thrifty|dollar|goldcar|centauro|zipcar|green motion|east coast car|jucy|rent-?a-?car|car (rental|hire))\b"
+SHARED_PATHS = {
+    "laundromat": (r"コインランドリー|コインウォッシュ|빨래방|코인 ?(워시|런드리)|ร้านสะดวกซัก|ซักผ้า|giặt|自助洗衣|洗衣|dobi|laund|lav(erie|ander)|wasch|wasserett|wash|bugader|pr[áa]deln|speed queen", r"cleaners|dry ?clean|car wash|supply|equipment|service$", 0.8, "自助洗衣 洗衣店"),
+    "car_rental_service": (_CAR, r"truck|limo|sales|chauffeur|corporate|office|exotic|luxury", 0.85, "租車"),
+    "dance_club": (r"クラブ|클럽|ナイト|club|disco|\bnight|fabric|ministry of|razzmatazz|pacha|opium|sutton|sala apolo|heaven|xoyo|marquee|omnia|xs\b|hakkasan|zouk|\bivy\b|webster hall|la mama|escape|paradiso|melkweg|karlovy|duplex|flex$|prater ?dome|grelle|volksgarten|rex club|queen|home the venue", r"luxury|exclusive|\bktv|karaoke|hostess|キャバ|ホスト|スナック|girls|massage|strip|gentlem|golf|country club|social club|dance (school|studio|academy)|ballroom|youth|\bdj\b|swing", 0.85, "夜店 夜總會"),
+    "bookstore": (r"book|libr(airie|eria|er[ií]a)|llibre|buch|knih|boek|shakespeare|livr", r"christian|bible|publish|comic|college|university|facebook|bookkeep|booking|\binc\b|\bltd\b|\bllc\b|law\b|adult", 0.9, "書局 書店"),
+    "music_and_dvd_store": (r"レコード|ディスク|레코드|음반|唱片|vinyl|record|vinyl|disc|disqu|rough trade|amoeba|\bhmv\b|plat(en|ten)", r"former|studio|school|lesson|corp|\binc\b|\bllc\b|management|production|instrument", 0.85, "唱片行 黑膠唱片"),
+    "camera_and_photography_store": (r"カメラ|카메라|相機|攝影器材|กล้อง|camera|leica|\bcanon\b|\bnikon\b|\bsony\b|lomography", r"studio|wedding|booth|walgreens|cvs|passport|production|repair|rental", 0.85, "相機 攝影器材"),
+    "movie_theater": (r"シネマ|映画|ピカデリー|시네마|영화관|cgv|메가박스|戲院|影城|影院|โรงภาพยนตร์|เมเจอร์|rạp|\bsf\b|major|golden village|gsc|tgv|cine|cinema|kino|theat|movie|\bamc\b|regal|odeon|vue\b|curzon|everyman|hoyts|event|imax|path[ée]|gaumont|\bugc\b|mk2|yelmo|uci\b|alamo", r"studio|production|festival|media|office|magazine|hospitality|\bltd\b|\binc\b|\bllc\b|association|former|closed", 0.85, "電影院"),
+    "stadium_arena": (r"スタジアム|アリーナ|ドーム|球場|競技場|국기관|国技館|경기장|야구장|체육관|월드컵|運動場|體育館|สนาม(กีฬา|ศุภ)|ราชมังคลา|sân vận động|\bdome\b|stadium|stadion|stade\b|stadio|arena|camp nou|estadi|\bfield$|garden$|ballpark|\bpark$|oval$|cricket ground|coliseum", r"school|high|college|parking|gate|section|suite|ticket|box office|hotel|entrance|lot\b|\binc\b", 0.9, "球場 體育館 看球賽"),
+    "bike_rental": (r"サイクル|自転車|자전거|單車|单车|จักรยาน|xe đạp|bike|cycl|v[ée]lo|fiets|bici|fahrrad|rad\b|\bkolo", r"citi ?bike|シェア|ポート|コミュニティ|santander|lime\b|station|dock|motor|repair|\bbcycle|bikeshare|bike share|v[ée]lib", 0.85, "租腳踏車 腳踏車 單車出租"),
+    "boat_tour": (r"遊覧船|クルーズ|水上バス|유람선|크루즈|요트|遊船|天星小輪|เรือ|ล่องเรือ|du thuyền|thuyền|cruise|boat|sail|ferry|canal|river|harbou?r|bateau|barco|yacht|catamaran|schooner|schiff|rederij|lod[ěe]", r"office|party bus|charter|licen|school|sales|repair|storage|\binc\b|\bllc\b", 0.8, "遊船"),
+    "casino": (r"casino", r"night|party|rental|event|bet\w*mgm|online|supply|parking|\binc\b|\bllc\b", 0.9, "賭場"),
+    "comedy_club": (r"comedy|laugh|improv|second city", r"\binc\b|\bllc\b|school|class", 0.85, "脫口秀 喜劇 表演"),
+    "escape_room": (r"脱出|방탈출|이스케이프|密室|逃脫|escape|room|puzzle|exit", r"\bbar\b|corporate", 0.85, "密室逃脫"),
+    "toy_store": (r"toy|jouet|juguet|giocatt|spielzeug|speelgoed|hra[čc]k|hamleys|lego|disney|joguin|build-?a-?bear|jellycat", r"adult|sex|\bdog|repair|\binc\b|\bllc\b|wholesale", 0.8, "玩具 玩具店"),
+    "electronics_store": (r"^apple\b(?!.*(repair|service|bank|fix|auth|electr|rental|tech))", r"repair|iphone", 0.85, "蘋果專賣店 蘋果 3C"),
+}

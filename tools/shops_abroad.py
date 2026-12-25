@@ -82,7 +82,12 @@ for _k in WORDS:
     FOOD_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.FOOD.get(_k, []), *more.FOOD.get(_all, [])]]
     PLACE_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.PLACES.get(_k, []), *more.PLACES.get(_all, [])]]
 STORES = {k: [(re.compile(a, re.I if k in WEST_AND_ASIA else 0), b) for a, b in v] for k, v in {**more.STORES, **europe.STORES}.items()}
+for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_FOOD]
+    STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
+SHARED_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.SHARED_PATHS.items()}
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
+COMPANY = re.compile("株式会社|有限会社|本社|営業所|求人|工場|주식회사|㈜|본사|บริษัท|công ty|有限公司|sdn\\.? ?bhd|pte\\.? ?ltd", re.I)
 # 店名看不出來就用來源的類別。
 CATEGORY_WORDS = {
     "ramen_restaurant": "拉麵", "sushi_restaurant": "壽司", "barbecue_restaurant": "燒肉 烤肉", "japanese_restaurant": "日式 日本料理", "korean_restaurant": "韓式 韓國料理",
@@ -331,6 +336,8 @@ def keywords(name, path, names, country, is_food):
         if category in table:
             found += table[category].split()
             break
+    if country not in europe.COUNTRIES and path and path[-1] not in CATEGORY_WORDS:   # 墨西哥菜、西班牙菜這種亞洲的表沒有的
+        found += europe.CATEGORIES.get(path[-1], "").split()
     traditional = name.translate(KANJI) if country == "JP" else name.translate(asia.TRADITIONAL) if country in WEST_AND_ASIA else ""
     if traditional and traditional != name:
         found.append(traditional)
@@ -349,6 +356,10 @@ LESSONS = re.compile(r"(?<=surf) (school|camp|academy|lessons?|training)|(?<=div
 
 def store_words(path, name, confidence, country):
     """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
+    if path and path[-1] in SHARED_PATHS and len(name) <= 45 and not COMPANY.search(name):
+        good, bad, least, words = SHARED_PATHS[path[-1]]
+        if confidence >= least and good.search(name) and not bad.search(name):
+            return words + [w for pattern, b in STORES[country] if pattern.search(name) for w in b.split() if w not in words]
     if path[:1] in (["food_and_drink"], ["lodging"], ["education"]) or len(name) > 45 or NOT_STORES.search(LESSONS.sub("", name)):
         return []
     found = [b.split() for pattern, b in STORES[country] if pattern.search(name)]
