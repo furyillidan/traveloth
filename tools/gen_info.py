@@ -13,7 +13,8 @@
     reach    從地點往外找幾公尺內的介紹。
     cells    有資料的格子 → 內容代號；代號沒變手機就不重新下載。
 - <緯度×20>_<經度×20>.json（0.05 度一塊，跟 shops/ 一樣）：一行一個地方
-    n  名字；第一個是顯示用的，後面是比對用的別名（已經正規化）
+    n  名字；第一個是顯示用的，後面是比對用的別名（已經正規化）；「｜」開頭的是種類（「｜海灘｜沙灘」），
+       只給搜尋用（App 比對「名字裡有這個字」），整串不會跟真的地名一樣，所以不會配錯介紹
     p  [緯度, 經度]
     r  幾公尺內名字對得上才算同一個地方
     t  介紹，語言代號 → 文字（zh-Hant、en）；App 用介面的語言，沒有那個語言就不顯示
@@ -51,6 +52,92 @@ STRIP = {
     "suffix": ["國家風景區", "風景特定區", "風景區", "遊憩區", "遊客中心", "觀光園區", "園區", "景觀區"],
 }
 WIDE = re.compile(r"國家公園|風景區|遊樂區|遊憩區|步道|車道|古道|濕地|海灘|沙灘|老街|[山湖潭溪島]$")
+
+
+# 名字看不出種類的地方，照名字結尾和介紹第一句「是…的〇〇」「is a … in」補種類，搜「海灘」「觀景台」才找得到。
+# （中文結尾, 英文結尾, 搜尋用的詞）
+KINDS = [(re.compile(f"(?:{a})(?:之一|遺[址跡])?$"), re.compile(rf"\b(?:{b})$", re.I), c.split()) for a, b, c in [
+    ("海灘|沙灘|泳灘|海水浴場|海濱", "beach(es)?", "海灘 沙灘"),
+    ("瀑布", "waterfalls?|falls", "瀑布"),
+    ("溫泉|溫泉[區鄉街]", "hot springs?|onsen", "溫泉"),
+    ("湖泊|[工水火山塞]湖|潭", "lake|lagoon|reservoir", "湖 湖泊"),
+    ("溪谷|峽谷", "gorge|canyon", "峽谷"),
+    ("鐘乳[石]?洞|鍾乳洞|溶洞", "(limestone|karst|show) caves?", "鐘乳石洞 洞穴"),
+    ("洞穴|岩洞", "caves?|cavern", "洞穴"),
+    ("步道|古道", "hiking trail|walking trail|trail|footpath", "步道 健行"),
+    ("海角|海岬", "cape|headland", "海角 海岬"),
+    ("公園|綠地", "(public |national |urban |city )?park", "公園"),
+    ("花園|庭園|園林", "gardens?", "花園 庭園"),
+    ("植物園", "botanical gardens?|arboretum", "植物園 花園"),
+    ("動物園|野生動物園|鳥園", "zoo|wildlife park|aviary|zoological park", "動物園 親子"),
+    ("水族館|海洋館|海洋公園", "(public )?aquarium|oceanarium", "水族館 親子"),
+    ("主題樂園|主題公園|遊樂園|水上樂園|[^眾是]樂園", "(amusement|theme|water) park", "遊樂園 主題樂園 樂園 親子"),
+    ("摩天輪", "(ferris|observation) wheel", "摩天輪"),
+    ("纜車|空中纜車|架空索道|式索道", "cable car|gondola lift|aerial tramway|ropeway|funicular", "纜車"),
+    ("瞭望[塔臺台]|觀景[臺台]|展望[臺台]|電波塔|觀光塔|電視塔", "observation (deck|tower)|lookout|(tv|television|communications) tower", "觀景台 展望台 夜景"),
+    ("摩天[大樓]+|摩天大廈", "skyscraper", "摩天大樓"),
+    ("博物館|文物館|展覽館|紀念館|資料館|文學館|陳列館|蠟像館", "museum", "博物館"),
+    ("科學館|科學博物館|科技館|天文館", "science (museum|cent(er|re))|planetarium", "科學館 博物館 親子"),
+    ("美術館|藝廊|畫廊", "art (museum|gallery)|gallery", "美術館 藝術"),
+    ("圖書館", "library", "圖書館"),
+    ("歌劇院|歌劇廳", "opera house|opera company", "歌劇院 劇院"),
+    ("劇院|劇場|戲院", "(broadway |west end |performing arts )?theat(er|re)", "劇院 劇場"),
+    ("音樂廳", "concert hall", "音樂廳"),
+    ("教堂|座堂|聖堂|聖殿|禮拜堂|大教堂", "church|cathedral|basilica|chapel", "教堂"),
+    ("修道院", "abbey|priory|convent", "修道院"),
+    ("清真寺", "mosque", "清真寺"),
+    ("佛寺|寺院|寺廟|佛塔|[^真]寺", "(buddhist )?temple|wat|pagoda", "寺廟 佛寺"),
+    ("廟宇|[^寺孔]廟", "(taoist|hindu|chinese|mazu) temple", "寺廟 廟宇"),
+    ("孔廟", "confucian temple|temple of confucius", "孔廟"),
+    ("神社|神宮", "shinto shrine", "神社"),
+    ("猶太會堂", "synagogue", "猶太會堂"),
+    ("宮殿|王宮|皇宮|行宮", "palace", "皇宮 宮殿"),
+    ("城堡|[平山]城|日本城", "castle", "城堡"),
+    ("要塞|堡壘|炮[臺台]|砲[臺台]", "fort|fortress|citadel|battery", "要塞 堡壘 古蹟"),
+    ("城門|凱旋門", "(city |triumphal )?(gate|arch)", "城門 古蹟"),
+    ("墓園|公墓|墳場", "cemetery|graveyard", "墓園"),
+    ("古墳|圓墳|後圓墳|後方墳|古墳群|陵墓|陵寢", "kofun|tomb|mausoleum", "陵墓 古墳"),
+    ("古城|古遺址|遺跡|遺址", "archaeological site|ruins|ancient city", "遺跡 遺址 古蹟"),
+    ("古蹟|歷史建築|文物保護單位", "historic (house|building)|landmark", "古蹟"),
+    ("紀念碑", "monument|memorial", "紀念碑"),
+    ("雕[像塑]|銅像|石像", "statue|sculpture", "雕像"),
+    ("廣場", "(public |town |city )?(square|plaza)", "廣場"),
+    ("噴泉|噴水池", "fountain", "噴泉"),
+    ("燈塔", "lighthouse", "燈塔"),
+    ("橋|橋[梁樑]|[吊拱大]橋", "(\\w+ )?bridge|footbridge", "橋"),
+    ("市政廳|市政大樓", "(city|town) hall", "市政廳"),
+    ("議會大廈|國會大廈", "parliament building|capitol", "國會大廈"),
+    ("體育場|體育館|球場|競技場", "stadium|arena|ballpark|velodrome", "體育場 球場"),
+    ("夜市", "night market", "夜市 市場"),
+    ("市場|市集", "(\\w+ )?market", "市場 市集"),
+    ("老街|歷史街區|歷史[城區]+|老城區?", "old town|historic (district|cent(er|re))", "老街 老城區"),
+    ("唐人街|中國城|中華街", "chinatown", "唐人街 中國城"),
+    ("商店街|購物街", "shopping (street|district|arcade)", "商店街 逛街"),
+    ("碼頭|漁人碼頭", "pier|wharf", "碼頭"),
+    ("島嶼|小島|島", "island|islet", "島"),
+    ("[^城本]山|山峰|火山|山丘", "mountain|volcano|hill|mount", "山"),
+    ("酒莊|酒廠|啤酒廠|葡萄酒莊", "winery|vineyard|distillery|brewery", "酒莊 酒廠"),
+]]
+IS_ZH = re.compile(r"[是為係]([^，。；]{2,60}?)(?=[，。；]|$)")
+IS_EN = re.compile(r"\b(?:is|are) (?:an?|the|one of the)\b ([^.,;]{3,120}?)(?= (?:in|on|at|of|near|located|situated|along|between|within|from|that|which|and|dedicated|built|for|to|with|by|off|adjacent|operated|owned|designed)\b|[.,;]|$)")
+KIND_MARK = "｜"
+
+
+def kind_words(item):
+    """這個地方是哪一類（最多三類的詞）；名字裡已經有的詞不重複。"""
+    ends = [re.sub(r"[（(].*?[)）]", "", item["n"][0]).strip()]
+    ends[0] = re.sub(r"\d+$", "", ends[0])
+    if item["s"] == "wiki":   # 觀光署的介紹是宣傳文字，第一句看不出種類，只看名字
+        chinese = re.sub(r"[（(].*?[)）]", "", item["t"].get("zh-Hant", "")).split("。")[0]
+        kind = next(iter(IS_ZH.findall(chinese)), "").strip(" 「」『』")
+        if "的" in kind or not re.match(r"(?:一[^，]?)?[座位坐]落?[於在]", kind):   # 「是位於中之島，」說的是地點，不是種類
+            ends.append(kind)
+    english = IS_EN.search(re.sub(r"\([^()]*\)", "", item["t"].get("en", ""))) if item["s"] == "wiki" else None
+    words = []
+    for zh, en, found in KINDS:
+        if any(zh.search(e) for e in ends) or (english and en.search(english[1])):
+            words += [w for w in found if w not in words]
+    return [w for w in words if w not in plain(item["n"][0])][:8]
 
 
 def plain(name):
@@ -154,6 +241,9 @@ def finish(items):
             if name != own and len(name) >= 2 and not taken and name not in CITIES:
                 extra.append(name)
         entry = {"n": item["n"] + [own] * (own != item["n"][0]) + extra}
+        kinds = kind_words(item) if item["k"] else []
+        if kinds:
+            entry["n"].append(KIND_MARK + KIND_MARK.join(kinds))
         entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a") if item[k])
         if "id" in item:
             entry["w"] = item["id"]
@@ -164,6 +254,8 @@ def finish(items):
 def stored(folder):
     """info/ 裡現有的維基百科項目（別名都在 n 裡）。"""
     rows = [i for path in sorted(pathlib.Path(folder).glob("*_*.json")) for i in json.loads(path.read_text()) if i["s"] == "wiki"]
+    for row in rows:
+        row["n"] = [n for n in row["n"] if not n.startswith(KIND_MARK)]
     return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in [*i["n"], *gen_wiki.MORE_NAMES.get(i["w"], [])]], "id": i["w"]} for i in rows]
 
 
