@@ -213,7 +213,7 @@
 ["Imua Ukulele Inc",21.29655,-157.85567,"gift","+1 808-691-9469","350 Ward Ave Ste 06-69, Honolulu","","烏克麗麗 伴手禮"],
 ["Korean BBQ Express",21.29657,-157.85544,"food","+1 808-596-8023","1050 Ala Moana Blvd, Honolulu","korean","韓式 燒烤 烤肉 韓式烤肉 韓國料理 韓式料理 韓國菜"],
 ["Dixie Grill",21.29661,-157.85497,"bar","","404 Ward Ave, Honolulu","","燒烤 烤肉 英式酒吧 酒吧 啤酒"],
-["Ross Dress for Less",21.29661,-157.85493,"gift","+1 808-589-2275","333 Ward Ave., Honolulu","","折扣服飾 便宜名牌 衣服"],
+["Ross Dress for Less",21.29661,-157.85493,"gift","+1 808-589-2275","333 Ward Ave., Honolulu","","折扣服飾 便宜名牌 衣服 折扣"],
 ["Sugr + Salt Popup",21.29661,-157.85197,"bakery","","1001 Waimanu St, Honolulu","bakery","麵包"],
 ["Seafood Connection",21.29667,-157.85803,"food","+1 808-591-8550","841 Pohukaina St Ste I, Honolulu","seafood","海鮮"],
 ["Aloha Matcha Hawaii",21.29668,-157.85658,"cafe","","307 Kamani St, Honolulu","","夏威夷菜 抹茶 咖啡廳 咖啡 咖啡店 夏威夷料理"],
@@ -267,7 +267,7 @@
 ["Starbucks",21.29792,-157.86177,"cafe","+1 808-521-2112","680 Ala Moana Blvd. 680 Ala Moana, Honolulu","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["Paris.Hawaii",21.29792,-157.86121,"food","+1 808-752-2312","324 Coral St, Honolulu","french","夏威夷菜 法式 法國菜 法國料理 夏威夷料理"],
 ["Hank's Haute Dogs",21.29794,-157.86107,"food","+1 808-532-4265","324 Coral St, Honolulu","","熱狗 香腸"],
-["The Boiling Crab",21.29795,-157.86096,"food","+1 808-518-2935","330 Coral St, Honolulu","american","海鮮 蝦蟹 紐奧良菜"],
+["The Boiling Crab",21.29795,-157.86096,"food","+1 808-518-2935","330 Coral St, Honolulu","american","海鮮 蝦蟹 螃蟹 紐奧良菜"],
 ["Arvo Cafe",21.29796,-157.8611,"cafe","+1 808-312-3979","324 Coral St Ste 1a-104b, Honolulu","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Hank’s Burger Truck",21.29796,-157.8611,"food","","324 Coral St, Honolulu","","漢堡"],
 ["Lonohana Chocolate Tasting Bar",21.29796,-157.8611,"food","+1 808-260-1151","324 Coral St Ste 104a, Honolulu","","巧克力 伴手禮"],
@@ -277,7 +277,7 @@
 ["Kauhale Mini Mart",21.29803,-157.85603,"food","+1 808-597-1994","860 Halekauwila St, Honolulu","","糖果 伴手禮"],
 ["Subway",21.29803,-157.85448,"food","+1 808-591-8992","916 Queen St, Honolulu","","潛艇堡 三明治"],
 ["ABC Stores",21.29807,-157.85822,"gift","+1 808-591-2550","766 Pohukaina St, Honolulu","","ABC商店 伴手禮 便利商店"],
-["Redfish Poke Bar",21.29812,-157.8611,"food","+1 808-532-6420","685 Auahi St, Honolulu","","夏威夷生魚飯 波奇飯 波奇碗"],
+["Redfish Poke Bar",21.29812,-157.8611,"food","+1 808-532-6420","685 Auahi St, Honolulu","","夏威夷生魚飯 夏威夷蓋飯 生魚蓋飯 波奇飯 波奇碗"],
 ["909 Massage and Bodywork",21.29812,-157.85226,"gift","+1 808-554-7269","909 Kapiolani Blvd, Honolulu","","按摩 SPA"],
 ["Morning Brew",21.29815,-157.86078,"cafe","+1 808-369-3444","685 Auahi St #113, Honolulu","","啤酒 酒吧 咖啡廳 咖啡 咖啡店"],
 ["Pitch Sports Bar",21.29816,-157.86113,"bar","+1 808-818-7642","685 Auahi St, Honolulu","","運動酒吧 酒吧"],
@@ -369,5 +369,5 @@
 ["Can's Bar and Grill",21.29996,-157.85742,"food","+1 808-596-7500","614 Cooke St, Honolulu","","燒烤 烤肉"],
 ["Mai Musubi",21.29997,-157.85725,"food","","614 Cooke St #103, Honolulu","japanese","午餐肉飯糰 日式 日本料理 日式料理"],
 ["Black Sheep Cream Co.",21.29998,-157.86046,"food","","458 Keawe St, Honolulu","ice_cream","冰淇淋"],
-["Giovanni’s Shrimp",21.29998,-157.86044,"food","+1 808-201-3980","458 Keawe St Fl 2, Honolulu","","蒜蓉蝦 蝦餐車 海鮮 蝦蟹 夏威夷菜 夏威夷料理 大蒜蝦"]
+["Giovanni’s Shrimp",21.29998,-157.86044,"food","+1 808-201-3980","458 Keawe St Fl 2, Honolulu","","蒜蓉蝦 蝦餐車 海鮮 蝦蟹 蒜味蝦 蝦飯 夏威夷菜 夏威夷料理 大蒜蝦"]
 ]
