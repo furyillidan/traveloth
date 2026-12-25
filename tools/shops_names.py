@@ -125,6 +125,7 @@ SIGHTS.update({
     "US": [
         ("Staten Island Ferry( - Whitehall Terminal| Whitehall Terminal)?", "sight", "史泰登島渡輪 史坦頓島渡輪 免費渡輪 自由女神", 40.7010, -74.0130), ("Nintendo (NY|New York|NYC)( Store)?", "gift", "Nintendo 任天堂 任天堂專賣店", 40.7580, -73.9794), ("(The )?Friends Experience.*", "sight", "朋友公寓 六人行", 40.7394, -73.9850),
         ("Paul Smith( Los Angeles| LA)?|(The )?Pink Wall", "sight", "粉紅牆 拍照", 34.0839, -118.3688), ("Welcome to (Fabulous )?Las Vegas( Sign)?", "sight", "歡迎標誌 拉斯維加斯歡迎標誌", 36.0821, -115.1728), ("Hoover Dam", "sight", "胡佛水壩", 36.0157, -114.7381), ("Tantalus Lookout|Pu.?u .?Ualaka.?a.*", "sight", "坦特拉斯山 坦塔勒斯山 觀景台 夜景", 21.3134, -157.8229),
+        ("Original Starbucks|First Starbucks|Starbucks Pike Place.*", "cafe", "星巴克創始店 第一家星巴克 星巴克一號店 星巴克 咖啡", 47.6100, -122.3426),
         ("Pioneer Square( Pergola)?", "sight", "先鋒廣場 拓荒者廣場 老城區", 47.6019, -122.3339),
     ],
     "AU": [

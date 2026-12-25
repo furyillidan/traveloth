@@ -515,7 +515,9 @@ def shops(rows, country, cuisines, box):
         (stores if only_store else found).append((score, shop, store[0]) if only_store else (score, shop))
     for pattern, (_, (kind, words, lat, lon)) in zip(SOURCES[country], FAMOUS[country]):
         if words not in nearest and box[0] <= lat < box[2] and box[1] <= lon < box[3]:
-            nearest[words] = (0, [local_name(pattern, words.split()[0], country), lat, lon, kind, "", "", "", words])
+            name = local_name(pattern, words.split()[0], country)
+            others = [w for p, more_words in called.PLACES.get(country, []) if re.search(p, name, re.I) for w in more_words.split()]   # 別的叫法（shops_names.py 的 PLACES）照表補的也要有
+            nearest[words] = (0, [name, lat, lon, kind, "", "", "", " ".join(dict.fromkeys([*words.split(), *others]))])
     for _, _, words, lat, lon in FAMOUS_ROWS[country]:
         if words in PINNED and words in nearest:
             nearest[words][1][1:3] = [lat, lon]
