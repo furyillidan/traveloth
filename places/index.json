@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-25T1346",
+ "version": "2026-12-25T1348",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -208,10 +208,10 @@
     1.49,
     104.04
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1348",
    "count": 9002,
    "file": "singapore.json",
-   "bytes": 662684
+   "bytes": 662615
   },
   {
    "id": "kuala-lumpur",
@@ -222,10 +222,10 @@
     3.23,
     101.78
    ],
-   "version": "2026-12-23T0128",
-   "count": 6361,
+   "version": "2026-12-25T1348",
+   "count": 6363,
    "file": "kuala-lumpur.json",
-   "bytes": 427770
+   "bytes": 427878
   },
   {
    "id": "hanoi",
@@ -1012,6 +1012,34 @@
    "bytes": 8828
   },
   {
+   "id": "putrajaya",
+   "name": "布城",
+   "bbox": [
+    2.9,
+    101.65,
+    3.0,
+    101.75
+   ],
+   "version": "2026-12-25T1348",
+   "count": 233,
+   "file": "putrajaya.json",
+   "bytes": 15827
+  },
+  {
+   "id": "genting",
+   "name": "雲頂",
+   "bbox": [
+    3.35,
+    101.75,
+    3.45,
+    101.85
+   ],
+   "version": "2026-12-25T1348",
+   "count": 143,
+   "file": "genting.json",
+   "bytes": 10802
+  },
+  {
    "id": "phuket",
    "name": "普吉島",
    "bbox": [
@@ -1090,7 +1118,7 @@
     5.48,
     100.36
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1348",
    "count": 1931,
    "file": "penang.json",
    "bytes": 138018
@@ -1104,7 +1132,7 @@
     2.24,
     102.3
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1348",
    "count": 955,
    "file": "malacca.json",
    "bytes": 62815
@@ -1118,7 +1146,7 @@
     6.06,
     116.16
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1348",
    "count": 682,
    "file": "kota-kinabalu.json",
    "bytes": 48837
@@ -1132,7 +1160,7 @@
     6.48,
     99.93
    ],
-   "version": "2026-12-23T0128",
+   "version": "2026-12-25T1348",
    "count": 577,
    "file": "langkawi.json",
    "bytes": 35374
