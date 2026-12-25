@@ -153,3 +153,29 @@ SHARED_PATHS = {
     "toy_store": (r"toy|jouet|juguet|giocatt|spielzeug|speelgoed|hra[čc]k|hamleys|lego|disney|joguin|build-?a-?bear|jellycat", r"adult|sex|\bdog|repair|\binc\b|\bllc\b|wholesale", 0.8, "玩具 玩具店"),
     "electronics_store": (r"^apple\b(?!.*(repair|service|bank|fix|auth|electr|rental|tech))", r"repair|iphone", 0.85, "蘋果專賣店 蘋果 3C"),
 }
+
+# ---- 海灘、瀑布、步道、碼頭、纜車（2026-12-25，國外每一國共用） ----
+# 來源有這些分類，但混了很多個人打卡（「Beach!!」「在沙灘發呆」）和飯店，所以分類、名字都要像才收；沒地址是正常的。
+# （來源分類（None＝不看分類，只排除吃的、買的）, 名字要有的字, 可信度, 中文詞）
+_BEACH = (r"\bbeach( park)?\b|ビーチ|海水浴場|[のヶ]?浜$|海岸$|海灘|沙灘|泳灘|해수욕장|해변|หาด|\bbãi (biển|tắm|sau|trước)|biển |\bpantai\b|\bplatja\b|\bplaya\b|\bplage\b|\bspiaggia\b")
+NATURE = [
+    ({"beach"}, _BEACH, 0.7, "海灘 沙灘"),
+    ({"waterfall"}, r"\b(water)?falls?\b|cascade|滝$|瀑布|폭포|น้ำตก|\bthác\b|air terjun|tegenungan", 0.7, "瀑布"),
+    ({"hiking_trail"}, r"\btrail(head)?\b|\bwalk$|\btrack\b|遊歩道|登山道|ハイキングコース|步道|山徑|郊遊徑|둘레길|올레길?|탐방로|\bpath$", 0.75, "步道 健行"),
+    ({"cave"}, r"\bcaves?\b|\bcavern|鍾乳洞|洞窟|[^山]洞$|동굴|ถ้ำ|\b(hang|động)\b|\bg[ou]a\b", 0.7, "洞穴"),
+    ({"pier", "quay"}, r"\bpier\b|\bwharf\b|\bjetty\b|桟橋|碼頭|码头|선착장|ท่าเ(ที|รื)|\bbến (tàu|cảng)", 0.8, "碼頭"),
+    ({"botanical_garden"}, r"botanic|arboretum|植物園|식물원|수목원|สวนพฤกษ|japanese garden|日本庭園", 0.8, "植物園 花園"),
+    (None, r"\b(scenic )?(lookout|viewpoint|observation deck|skydeck)\b|展望[台臺所]$|전망대|จุดชมวิว|觀景[台臺]|瞭望[台臺]", 0.8, "觀景台 展望台"),
+    (None, r"(?<!classic )cable ?car( (station|terminal|museum|turnaround))?$|\bcableway\b|aerial tram(way)?|\bropeway\b|ロープウ[ェエ][イー]|ケーブルカー|케이블카|กระเช้าลอย|纜車|\bfuni(cular|colare|kul[áa]r)|t[ée]l[ée]ph[ée]rique|\bteleferic|^cáp treo", 0.75, "纜車"),
+]
+NOT_NATURE = (r"hotel|hostel|resort|villa|bungalow|\binn\b|suites?\b|apartment|condo|residen|homestay|guest ?house|airbnb|ホテル|旅館|民宿|호텔|펜션|โรงแรม|khách sạn|酒店"
+              r"|\bclub\b|\bbars?\b|\bcaf[eé]\b|coffee|restaurant|grill|kitchen|pizza|\btours?\b|travel|ticket|\bvé\b|giá|đại lý|rental|parking|駐車場|停車場|주차장|\bshop\b|store|market|surf|school|\bspa\b|massage"
+              r"|volley|tennis|soccer|football|bowling|basketball|court|playground|toilet|restroom|shower|bathroom|life ?(guard|saving)|patrol|church|clinic|dental|office|real estate|realty|\binc\b|\bllc\b|\bltd\b|株式会社|公司"
+              r"|\broad\b|\brd\.?$|street|\bst\.?$|avenue|blvd|boulevard|highway|bus stop|駅$|\bstation \d|zone ?\d|\btower \d|soi |dog|wedding|festival|party|sunset$|sunrise$|cruise|tailor|liquor|chorus|souvenir|救援|\bnear\b|\bmy\b|\bour\b|\bhome\b|\blife\b|\bwith\b|[!?~。，,：:#@❤️…]"
+              r"|group|association|foundation|corner|estate|village|center|centre|plaza|mall|house$|cottage|lounge|deli\b|mart\b|gym|fitness|yoga|dive|diving|mortgage|studio|\brun$|\bon melrose|chabad|friends of|hiker|camping|jogging|jumbo|botanica |oaxaca|adelaide|燒烤|貨櫃|car park|customs|海關|珍寶")
+# 打卡名字寫的是別的國家的（香港出現「釧路濕原展望台」「沖繩豐崎海灘」）。
+NATURE_ELSEWHERE = {"JP": "沖繩|沖縄|okinawa|釧路|北海道|hokkaido", "KR": "濟州|제주|jeju|釜山|busan", "TH": "phuket|普吉|krabi|samui", "ID": r"\bbali\b|峇里", "US": "hawaii|夏威夷|california", "AU": "sydney|雪梨", "VN": "da ?nang|峴港"}
+# 打卡打錯地方的有名海灘：（名字, 緯度, 經度），離太遠的不收。
+FAR_BEACHES = [("waikiki", 21.276, -157.827), ("santa monica", 34.01, -118.50), ("venice beach", 33.985, -118.473), ("malibu", 34.03, -118.72), ("bondi", -33.891, 151.277), ("manly", -33.797, 151.289),
+               ("patong", 7.896, 98.296), ("kuta", -8.718, 115.169), ("haeundae", 35.159, 129.160), ("해운대", 35.159, 129.160), ("광안리", 35.153, 129.119), ("miami", 25.79, -80.13), ("copacabana", -22.97, -43.18),
+               ("boracay", 11.96, 121.92), ("my khe", 16.06, 108.247), ("palawan", 1.249, 103.822), ("maui", 20.8, -156.4), ("lake tahoe", 39.1, -120.0), ("railay", 8.012, 98.838), ("nusa dua", -8.80, 115.23)]

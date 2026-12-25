@@ -354,6 +354,30 @@ def same_things(words, name, country):
 LESSONS = re.compile(r"(?<=surf) (school|camp|academy|lessons?|training)|(?<=dive) (school|academy|training)", re.I)   # 衝浪學校是給遊客去的
 
 
+NATURE = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.NATURE]
+NOT_NATURE = re.compile(more.NOT_NATURE, re.I)
+# 比「是不是同一個地方」時拿掉的字：「Patong Beach, Phuket」＝「Patong Beach」。
+NATURE_CORE = re.compile(r"[（(].*?[)）]|[,，–-].*$|\b(the|beach|park|trail(head)?|walk|track|falls?|waterfalls?|public|pier|wharf|jetty|cable ?car|ropeway|station|terminal|lookout|viewpoint|pantai|hawaii|oahu|phuket|bali|sydney)\b|海水浴場|ビーチ|海灘|沙灘|泳灘|해수욕장|해변|ロープウ[ェエ][イー]|케이블카|纜車站?|หาด|\W", re.I)
+
+
+ELSEWHERE = {k: re.compile(v, re.I) for k, v in more.NATURE_ELSEWHERE.items()}
+
+
+def nature_words(path, name, confidence, row, country):
+    """海灘、瀑布、步道、纜車的中文關鍵字；不是就空的。"""
+    if len(name) > 40 or NOT_NATURE.search(name) or path[:1] in (["food_and_drink"], ["lodging"], ["shopping"], ["education"], ["health_care"]):
+        return []
+    if any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
+        return []
+    lat, lon = row["bbox"]["ymin"], row["bbox"]["xmin"]
+    if any(n in name.lower() and meters((0, lat, lon), (0, y, x)) > 12000 for n, y, x in more.FAR_BEACHES):
+        return []
+    for wanted, pattern, least, words in NATURE:
+        if confidence >= least and (wanted is None or (path and path[-1] in wanted)) and pattern.search(name) and len(re.sub(r"\W", "", pattern.sub("", name))) >= 2:
+            return words
+    return []
+
+
 def store_words(path, name, confidence, country):
     """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
     if path and path[-1] in SHARED_PATHS and len(name) <= 45 and not COMPANY.search(name):
@@ -421,8 +445,10 @@ def shops(rows, country, cuisines, box):
         known = name and famous(name, path, country)
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
-        only_store = bool(store) and not kind
-        kind = kind or (store and "gift")
+        nature = nature_words(path, name, confidence, row, country) if name and not known and not store and kind not in FOOD and kind != "hotel" else []
+        store = store or nature
+        only_store = bool(store) and (bool(nature) or not kind)
+        kind = "sight" if nature else kind or (store and "gift")
         if not kind or (confidence < MIN_CONFIDENCE and not known):
             continue
         if not known and spot(row) in piled:
@@ -430,7 +456,7 @@ def shops(rows, country, cuisines, box):
         if not known and kind == "sight" and country in europe.COUNTRIES and europe.fake_sight(name, country):
             continue
         common = dict(names.get("common") or [])
-        if not known and kind in ("sight", "temple") and (is_minor(name, path, common, confidence) or re.search("丁目|児童|어린이|근린|소공원", name)):
+        if not known and not nature and kind in ("sight", "temple") and (is_minor(name, path, common, confidence) or re.search("丁目|児童|어린이|근린|소공원", name)):
             continue
         if known:
             away = meters((0, row["bbox"]["ymin"], row["bbox"]["xmin"]), (0, known[2], known[3]))
@@ -438,7 +464,7 @@ def shops(rows, country, cuisines, box):
             if away > (500 if kind == "sight" and country in europe.COUNTRIES else 1500):
                 continue
         # 假打卡多半沒地址或可信度低。
-        if not known and kind in ("sight", "temple", "market") and (confidence <= 0.8 or not address.get("freeform")):
+        if not known and not nature and kind in ("sight", "temple", "market") and (confidence <= 0.8 or not address.get("freeform")):
             continue
         words, first = keywords(name, path, common, country, kind in FOOD)
         if store:
@@ -468,6 +494,16 @@ def shops(rows, country, cuisines, box):
         key = re.sub(r"\W", "", names.get("primary") or "").lower()
         if any(meters(shop, other) < (300 if kind == "hotel" and country in WEST_AND_ASIA else 80 if kind in FOOD or kind in ("gift", "hotel") else 600) for other in seen[key]):
             continue
+        if nature:   # 同一片海灘的不同寫法只留可信度最高的
+            core = nature[0] + (NATURE_CORE.sub("", name.lower()) or name.lower())
+            if any(meters(shop, other) < 1500 for other in seen[core]):
+                continue
+            same = next((o for o in seen["種類" + nature[0]] if meters(shop, o) < 200), None)
+            if same:   # 「淺水灣海灘」和「Repulse Bay Beach」：留一個，另一個名字也搜得到
+                same[7] = " ".join(dict.fromkeys([*same[7].split(), *name.split()]))
+                continue
+            seen[core].append(shop)
+            seen["種類" + nature[0]].append(shop)
         seen[key].append(shop)
         if known:
             nearest[known[1]] = min(nearest.get(known[1], (away, shop)), (away, shop), key=lambda n: n[0])
