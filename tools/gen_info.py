@@ -124,7 +124,7 @@ IS_EN = re.compile(r"\b(?:is|are) (?:an?|the|one of the)\b ([^.,;]{3,120}?)(?= (
 KIND_MARK = "｜"
 
 
-def kind_words(item):
+def kind_words(item, every=False):
     """這個地方是哪一類（最多三類的詞）；名字裡已經有的詞不重複。"""
     ends = [re.sub(r"[（(].*?[)）]", "", item["n"][0]).strip()]
     ends[0] = re.sub(r"\d+$", "", ends[0])
@@ -138,7 +138,34 @@ def kind_words(item):
     for zh, en, found in KINDS:
         if any(zh.search(e) for e in ends) or (english and en.search(english[1])):
             words += [w for w in found if w not in words]
-    return [w for w in words if w not in plain(item["n"][0])][:8]
+    return words if every else [w for w in words if w not in plain(item["n"][0])][:8]
+
+
+# 只有介紹、沒列進搜尋的，夠有名就列進去（第五大道、倫敦塔橋、聖莫尼卡海灘）；門檻是維基百科幾種語言有介紹。
+NOT_PLACES = re.compile(r"[區市縣郡省州]$|[^\u4e00-\u9fff]町$|大學|學院|學校|[中小]學$|醫院|車站|[^驛]站$|公路|快速道路|高速|(?<!百貨)公司|集團|村$|車道$|[^林]海$|國$|獎$|自治|時期$|聯邦$|王朝|^攻占|^新尼德蘭$|(?<!古)監獄|銀行|協會|學會|研究所|使館|領事館|機場|空港|警察局|法院|辦公|總部"
+                        r"|市政大[廈樓]|政府|議會$|山脈|諸島|群島|列島|海峽$|水庫|水塘|配水|酒店|飯店|旅館|旅店|賓館|客棧|公寓|社區|住宅|花園大廈|屋[邨苑]|電視台|電台|國際都市|會議中心|部大[廈樓]|事件|戰役|學區|選區|礁$|[^\u4e00-\u9fff]*號$")
+NOT_PLACES_TEXT = re.compile(r"屋苑|屋邨|住宅區|住宅項目|高速公路|寫字樓|獎項")
+NOT_PLACES_AREA = re.compile(r"行政區|行政村|下轄|的(?:一個)?(?:城市|市鎮|町|村)$|政權|戰爭|王國")   # 看不出是哪一類景點的才比
+# 規則會擋掉、語言數又不夠，但一定要列的。
+LISTED = {"心齋橋", "弘大", "原宿貓街", "裏原宿", "金魚街", "唐寧街10號", "蘇豪區", "紐約蘇豪區", "瑪萊區", "拉丁區", "曼哈頓金融區", "澳門歷史城區", "王城區", "摩羅街", "阿拉伯街", "利源東街",
+          "格林尼治村", "河回村", "良洞村", "聯合國總部大樓", "大中央總站", "查令十字站"}
+PLAIN_SIGHTS = {"橋", "島", "山", "廣場", "劇院", "體育場", "圖書館", "摩天大樓", "音樂廳", "碼頭", "雕像"}
+
+
+def well_known(item):
+    name, count = item["n"][0], item.get("c", 0)
+    if name in LISTED:
+        return True
+    if "zh-Hant" not in item["t"] or NOT_PLACES_TEXT.search(re.sub(r"[（(].*?[)）]", "", item["t"]["zh-Hant"]).split("。")[0]) or not re.search(r"[\u4e00-\u9fff]", name) or NOT_PLACES.search(re.sub(r"[（(].*?[)）]", "", name)):
+        return False
+    if re.search(r"[川河溪江]$", name):
+        return count >= 40
+    if re.search(r"[灣町里街路道]$|半島$", name):
+        return count >= (12 if re.search(r"[街路道]$", name) else 20)
+    kinds = kind_words({**item, "n": ["？"], "t": {"zh-Hant": item["t"]["zh-Hant"]}}) + kind_words({**item, "t": {}, "s": "", "n": [name]}, True)
+    if not kinds:
+        return count >= 15 and not NOT_PLACES_AREA.search(re.sub(r"[（(].*?[)）]", "", item["t"]["zh-Hant"]).split("。")[0])
+    return count >= (8 if kinds[0] in PLAIN_SIGHTS else 4)
 
 
 def plain(name):
@@ -335,6 +362,10 @@ def main(folder, *options):
         print("補知名度", len(known), "/", len(unknown), flush=True)
         for item in unknown:
             item["c"] = known.get(item["id"], 0)
+    listed = [i for i in found if not i["k"] and well_known(i)]
+    for item in listed:
+        item["k"] = "sight"
+    print("夠有名、列進搜尋的", len(listed), flush=True)
     wiki = wikipedia(official, found)
     if len(wiki) < 10_000:
         sys.exit(f"維基百科只有 {len(wiki)} 筆，不換")

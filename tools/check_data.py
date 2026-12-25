@@ -104,9 +104,27 @@ def before(path):
     return json.loads(result.stdout) if result.returncode == 0 else None
 
 
+# 有介紹還不夠，也要標了種類（k）、搜尋列得出來的：2026-12-25 發現大英博物館、凱旋門都只有介紹。
+LISTED = [
+    ("大英博物館", 51.51944, -0.12694),
+    ("倫敦塔橋", 51.50556, -0.07528),
+    ("巴黎凱旋門", 48.87378, 2.29504),
+    ("帝國大廈", 40.74833, -73.98556),
+    ("大都會藝術博物館", 40.77944, -73.96333),
+    ("金門大橋", 37.81972, -122.47861),
+    ("邦代海灘", -33.89111, 151.27417),
+    ("秋葉原", 35.69833, 139.77306),
+    ("彩虹大橋", 35.63639, 139.76361),
+    ("道頓堀", 34.66861, 135.50139),
+    ("布魯克林大橋", 40.70567, -73.99633),
+]
+
+
 def check_info():
     bad = [f"沒有「{l[0]}」的介紹" for l in LANDMARKS if "i" in l[3] and not in_info(*l[:3])]
     bad += [f"沒有「{name}」的英文介紹" for name, lat, lon in ENGLISH if not in_info(name, lat, lon, "en")]
+    bad += [f"搜尋列不出「{name}」" for name, lat, lon in LISTED
+            if not any(name == i["n"][0] and i.get("k") for i in read_cells("info", lat, lon))]
     new, old = json.loads(pathlib.Path("info/index.json").read_text()), before("info/index.json")
     bad += [f"來源 {s} 沒有出處文字" for s in ("tad", "wiki") if not new["sources"].get(s)]
     if old and len(new["cells"]) < len(old["cells"]) * 0.9:
