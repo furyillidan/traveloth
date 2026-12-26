@@ -174,8 +174,49 @@ NOT_NATURE = (r"corporation|research|บริษัท|ร้าน|hotel|hoste
               r"|\broad\b|\brd\.?$|street|\bst\.?$|avenue|blvd|boulevard|highway|bus stop|駅$|\bstation \d|zone ?\d|\btower \d|soi |dog|wedding|festival|party|sunset$|sunrise$|cruise|tailor|liquor|chorus|souvenir|救援|\bnear\b|\bmy\b|\bour\b|\bhome\b|\blife\b|\bwith\b|[!?~。，,：:#@❤️…]"
               r"|group|association|foundation|corner|estate|village|center|centre|plaza|mall|house$|cottage|lounge|deli\b|mart\b|gym|fitness|yoga|dive|diving|mortgage|studio|\brun$|\bon melrose|chabad|friends of|hiker|camping|jogging|jumbo|botanica |oaxaca|adelaide|燒烤|貨櫃|car park|customs|海關|珍寶")
 # 打卡名字寫的是別的國家的（香港出現「釧路濕原展望台」「沖繩豐崎海灘」）。
-NATURE_ELSEWHERE = {"JP": "沖繩|沖縄|okinawa|釧路|北海道|hokkaido", "KR": "濟州|제주|jeju|釜山|busan", "TH": "phuket|普吉|krabi|samui", "ID": r"\bbali\b|峇里", "US": "hawaii|夏威夷|california", "AU": "sydney|雪梨", "VN": "da ?nang|峴港"}
+NATURE_ELSEWHERE = {"JP": "沖繩|冲繩|沖縄|okinawa|釧路|北海道|hokkaido", "KR": "濟州|제주|jeju|釜山|busan", "TH": "phuket|普吉|krabi|samui", "ID": r"\bbali\b|峇里", "US": "hawaii|夏威夷|california", "AU": "sydney|雪梨", "VN": "da ?nang|峴港"}
 # 打卡打錯地方的有名海灘：（名字, 緯度, 經度），離太遠的不收。
 FAR_BEACHES = [("waikiki", 21.276, -157.827), ("santa monica", 34.01, -118.50), ("venice beach", 33.985, -118.473), ("malibu", 34.03, -118.72), ("bondi", -33.891, 151.277), ("manly", -33.797, 151.289),
                ("patong", 7.896, 98.296), ("kuta", -8.718, 115.169), ("haeundae", 35.159, 129.160), ("해운대", 35.159, 129.160), ("광안리", 35.153, 129.119), ("miami", 25.79, -80.13), ("copacabana", -22.97, -43.18),
                ("boracay", 11.96, 121.92), ("my khe", 16.06, 108.247), ("palawan", 1.249, 103.822), ("maui", 20.8, -156.4), ("lake tahoe", 39.1, -120.0), ("railay", 8.012, 98.838), ("nusa dua", -8.80, 115.23)]
+
+# ---- 亞洲再補一輪（2026-12-26，拿約 100 個常搜的詞在 65 個小一點的地方試搜後補的；歐洲、澳洲、美國不用） ----
+SAME["ALL"].update({"青旅": "青年旅館 背包客棧", "冬陰功": "冬蔭功", "冬蔭功": "冬陰功", "海南雞飯": "雞飯", "租機車": "租摩托車"})
+ASIA_FOOD = [
+    (r"우동|\budon\b|อูด้ง", "烏龍麵"), (r"메밀|막국수|\bsoba\b", "蕎麥麵"), (r"텐동|튀김|덴푸라|tempura|\btendon\b", "天婦羅 炸物"), (r"덮밥|돈부리|텐동|규동|사케동|ข้าวหน้า", "丼飯 蓋飯"), (r"카이센동|회덮밥", "海鮮丼 生魚片蓋飯"),
+    (r"볶음밥|\bnasi goreng|cơm (chiên|rang)|ข้าวผัด", "炒飯"), (r"랍스터|바닷가재|\blobster|tôm hùm|กุ้งมังกร|ロブスター", "龍蝦"), (r"월남쌈|spring rolls?\b|gỏi cuốn|chả giò|nem (nướng|rán|lụi|cua)|\bram cuốn|\bpopiah|\blumpia|ปอเปี๊ยะ", "春捲"),
+    (r"반미|\bb[aá]nh m[iì]\b|バインミー", "越南麵包 法國麵包"), (r"\bsatay\b|\bsate\b|สะเต๊ะ", "沙嗲"), (r"bak ?kut ?teh|肉骨茶", "肉骨茶"), (r"tom ?yum|ต้มยำ|똠얌|トムヤム", "冬陰功 酸辣湯"), (r"กะเพรา|กระเพรา|ka ?-?phrao|kra ?-?pao\b", "打拋豬 打拋飯"),
+    (r"mango sticky|ข้าวเหนียวมะม่วง", "芒果糯米飯"), (r"cơm gà(?! rán)|nasi ayam|chicken rice|ข้าวมันไก่", "海南雞飯 雞飯"), (r"cơm tấm", "碎米飯 排骨飯"), (r"(?<!taiwan )\bcua\b(?! hàng)|\bghẹ\b|\bcrabs?\b", "螃蟹"),
+]
+ASIA_PLACES = [(r"リゾート|리조트", "度假村"), (r"hostel|ホステル|호스텔|backpacker", "青旅 青年旅館 背包客棧")]
+# 跟 SHARED_PATHS 一樣：分類 →（店名要有的字、不能有的字、可信度、中文詞）。
+_RENT = r"(motor ?-?(bike|cycle)s?|scooters?|\bbikes?|moped).{0,12}(rent|hire)|(rent|hire).{0,14}(motor|scooter|bike|moped)|thuê xe máy|เช่า(รถ)?(มอเตอร์ไซ|จักรยานยนต์)|오토바이|スクーター|レンタルバイク|バイクレンタル|(?<!サイクル)レンタルスクーター"
+_DRUG = r"약국|nhà thuốc|ร้านขายยา|ร้านยา|เภสัช|ฟาสซิโน|fascino|pharmac(y|ie)|farmasi|apotek|apotik|\bboots\b|藥房|藥局|药房"
+ASIA_PATHS = {
+    "scuba_diving_center": (r"ダイビング|ダイブ|ダイバー|다이빙|다이브|다이버|스쿠버|ดำน้ำ|\blặn\b|\bdiv(e|ers?|ing)\b|scuba|snorkel|padi", r"equipment|wholesale|เครื่องมือ|\bbar\b|sky ?div", 0.75, "潛水 浮潛 水肺潛水"),
+    "motorcycle_rental_service": (_RENT + r"|rent|thuê|เช่า", r"repair|sale|sửa|\bcar only", 0.75, "租機車"),
+    "motorcycle_dealer": (_RENT, r"repair|sửa|買取|販売", 0.8, "租機車"),
+    "karaoke_venue": (r"カラオケ|ジャンカラ|まねきねこ|ビッグエコー|big ?echo|歌広場|コート・?ダジュール|노래방|노래연습장|코인노래|코노", r"スナック|喫茶|パブ|教室|居酒屋|ラウンジ|クラブ|同好会|設備|bar|バー|呑み|도우미|유흥|룸|가요|주점|클럽|타운", 0.8, "KTV 卡拉OK 唱歌"),
+    "arcade": (r"ゲーム|ゲーセン|アミューズメント|アドアーズ|クレーン|오락실|게임|arcade|game|timezone|fun ?(station|world)|molly fantasy", r"パチンコ|パチスロ|スロット|マルハン|麻雀|성인|\bpc\b|피시|internet|shopping|hotel|center arcade|gam(e|ing) (shop|store)|cửa hàng|casino", 0.8, "遊戲場 電玩 夾娃娃"),
+    "pharmacy": (_DRUG, r"調剤|animal|\bvet|thú y|สัตว์|동물|hospital|college|consult", 0.8, "藥局 藥房"),
+    "drugstore": (_DRUG + r"|ドラッグ|サツドラ|ツルハ|コスモス|マツモトキヨシ|ゲンキー|サンキ", r"調剤|동물", 0.8, "藥妝 藥妝店 藥局"),
+    "luggage_storage": (r"luggage|storage|荷物|手荷物|짐|locker|ฝากกระเป๋า|gửi hành lý|寄存", r"self.?storage|warehouse|moving", 0.75, "寄放行李 行李寄放"),
+    "currency_exchange": (r"exchange|両替|환전|แลก|đổi tiền|兌換|找換|money", r"stock|crypto|bitcoin|forex|loan|\bfx\b", 0.8, "換錢 換匯 匯兌"),
+    "ferry_boat_company": (r"フェリー|汽船|高速船|ferry|ferries|speed ?boat|express|여객|페리|유람선|เรือ|tàu|hydrofoil|jet", r"office only|cargo|logistic|shipping", 0.75, "渡輪 船票"),
+    "indoor_playcenter": (r"키즈 ?카페|キッズ|アンパンマン|あそび|ボーネルンド|kid|play|toddler|jump|trampoline|khu vui chơi", r"school|academy|학교|유치원|保育|kids?.{0,2} club|hotel", 0.75, "親子 遊樂場 室內遊樂場"),
+    "tour_operator": (r"(island|speed ?-?boat|snorkel|\bphi ?phi|similan|\bđảo\b|\blặn\b|เกาะ).{0,25}(tour|trip|hopping|excursion|cruise)|(tour|trip|cruise).{0,12}(island|đảo|snorkel)|ทัวร์.{0,8}(เกาะ|ดำน้ำ)|스노클", r"visa|office|\bbar\b", 0.75, "跳島 一日遊 浮潛"),
+}
+# 跟 NATURE 一樣，放成景點（種類 sight）；原本就收得到的不動。
+ASIA_SIGHTS = [
+    ({"museum", "history_museum", "science_museum", "childrens_museum", "art_museum", "design_museum", "military_museum"}, r"美術館|미술관|art museum|museum of (modern |contemporary |fine )?art|หอศิลป์|bảo tàng mỹ thuật", 0.8, "美術館"),
+    ({"museum", "history_museum", "science_museum", "childrens_museum", "art_museum", "design_museum", "military_museum"}, r"博物館|資料館|記念館|歴史館|文学館|民俗館|科学館|ミュージアム|박물관|기념관|전시관|역사관|문학관|museum|muzium|พิพิธภัณฑ์|bảo tàng", 0.8, "博物館 展覽館"),
+    ({"zoo", "safari_park", "petting_zoo", "wildlife_sanctuary"}, r"動物園|サファリ|동물원|สวนสัตว์|\bzoo\b|safari|sở thú|elephant (sanctuary|park|camp|jungle)", 0.8, "動物園 親子"),
+    ({"aquarium"}, r"水族館|アクアリウム|아쿠아리움|수족관|aquarium$|aquaria\b|สถานแสดงพันธุ์สัตว์น้ำ|thủy cung", 0.85, "水族館 親子"),
+    ({"water_park"}, r"ウォーターパーク|ウォーターランド|プール$|워터파크|물놀이|water ?(park|world)|สวนน้ำ|công viên nước|splash|slide", 0.8, "水上樂園 樂園 親子"),
+    ({"amusement_park", "theme_park"}, r"遊園地|ランド$|パーク$|놀이공원|랜드$|월드$|theme park|amusement|\bpark$|\bland\b|\bworld\b|สวนสนุก|công viên", 0.85, "樂園 遊樂園 親子"),
+    ({"farm", "fruit_farm", "orchard"}, r"vườn dâu|dâu tây|strawberr|いちご|딸기|สตรอเบอ", 0.7, "草莓園 採草莓"),
+    ({"farm", "ranch", "attraction_farm", "dairy_farm"}, r"牧場|목장|\branch\b|sheep|alpaca|ฟาร์มแกะ|cừu", 0.75, "牧場 親子"),
+    ({"farm", "orchard", "fruit_farm"}, r"りんご園|ぶどう園|果樹園|観光農園|果物狩り|みかん園|さくらんぼ|체험농장|과수원|fruit farm|orchard|สวนผลไม้", 0.75, "採果 果園"),
+]
+# 博物館類不套用海灘那張排除表（「Center」「House」是正常名字），只擋這些。
+NOT_ASIA_SIGHTS = r"erotic|llao|great world|shopping|hotel|resort|villa|homestay|ホテル|호텔|펜션|โรงแรม|khách sạn|\bcaf[eé]|coffee|커피|카페|restaurant|\bshops?\b|ショップ|売店|店$|store|ticket|parking|駐車場|주차장|入口|出口|前$|office|事務所|株式会社|有限会社|company|công ty|corporation|\bco\.|school|office|toilet|トイレ|\bgate\b|アパート|マンション|condo|apartment|\bzone\b|支店|大学|ペット|\bpets?\b|\bfish\b|熱帯魚|supply|駅$|estate|industrial|market|ตลาด|golf|driving|\bday \d|party|[!?~❤️#@]"

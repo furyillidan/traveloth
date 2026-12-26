@@ -87,7 +87,13 @@ for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
     FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"]]]
     PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in called.PLACES.get(_k, [])]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
+    if _k not in europe.COUNTRIES:
+        FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_FOOD]
+        PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_PLACES]
 SHARED_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.SHARED_PATHS.items()}
+ASIA_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.ASIA_PATHS.items()}
+ASIA_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.ASIA_SIGHTS]
+NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
 COMPANY = re.compile("株式会社|有限会社|本社|営業所|求人|工場|주식회사|㈜|본사|บริษัท|công ty|有限公司|sdn\\.? ?bhd|pte\\.? ?ltd", re.I)
 # 店名看不出來就用來源的類別。
@@ -383,8 +389,9 @@ def nature_words(path, name, confidence, row, country):
 
 def store_words(path, name, confidence, country):
     """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
-    if path and path[-1] in SHARED_PATHS and len(name) <= 45 and not COMPANY.search(name):
-        good, bad, least, words = SHARED_PATHS[path[-1]]
+    table = SHARED_PATHS if country in europe.COUNTRIES else {**SHARED_PATHS, **ASIA_PATHS}
+    if path and path[-1] in table and len(name) <= 45 and not COMPANY.search(name):
+        good, bad, least, words = table[path[-1]]
         if confidence >= least and good.search(name) and not bad.search(name):
             return words + [w for pattern, b in STORES[country] if pattern.search(name) for w in b.split() if w not in words]
     if path[:1] in (["food_and_drink"], ["lodging"], ["education"]) or len(name) > 45 or NOT_STORES.search(LESSONS.sub("", name)):
@@ -393,6 +400,18 @@ def store_words(path, name, confidence, country):
     if not found or confidence < more.SURE.get(found[0][0], 0.75):
         return []
     return list(dict.fromkeys(w for words in found for w in words))
+
+
+def asia_sight_words(path, name, confidence, row, country):
+    """亞洲原本沒收到的博物館、動物園、樂園、草莓園；不是就空的。"""
+    if country in europe.COUNTRIES or not path or len(name) > 40 or NOT_ASIA_SIGHTS.search(name) or not ((row["addresses"] or [{}])[0] or {}).get("freeform"):
+        return []
+    if any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
+        return []
+    for wanted, pattern, least, words in ASIA_SIGHTS:
+        if path[-1] in wanted and confidence >= least and pattern.search(name) and len(re.sub(r"\W", "", pattern.sub("", name))) >= 2:
+            return words
+    return []
 
 
 def kind_of(path, name, confidence, country):
@@ -449,6 +468,8 @@ def shops(rows, country, cuisines, box):
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
         nature = nature_words(path, name, confidence, row, country) if name and not known and not store and kind not in FOOD and kind != "hotel" else []
+        if name and not known and not store and not nature and not kind:
+            nature = asia_sight_words(path, name, confidence, row, country)
         store = store or nature
         only_store = bool(store) and (bool(nature) or not kind)
         kind = "sight" if nature else kind or (store and "gift")
@@ -501,7 +522,7 @@ def shops(rows, country, cuisines, box):
             core = nature[0] + (NATURE_CORE.sub("", name.lower()) or name.lower())
             if any(meters(shop, other) < 1500 for other in seen[core]):
                 continue
-            same = next((o for o in seen["種類" + nature[0]] if meters(shop, o) < 200), None)
+            same = next((o for o in seen["種類" + nature[0]] if meters(shop, o) < 200), None) if nature[0] not in ("博物館", "美術館") else None
             if same:   # 「淺水灣海灘」和「Repulse Bay Beach」：留一個，另一個名字也搜得到
                 same[7] = " ".join(dict.fromkeys([*same[7].split(), *name.split()]))
                 continue
