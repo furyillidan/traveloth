@@ -7,7 +7,8 @@
 ["Lotus Laundry",-8.54696,115.40485,"gift","+62 812-3957-2611","Jl. Nandini, Klungkung","","自助洗衣 洗衣店"],
 ["Ayam Goreng Renyah",-8.54678,115.40849,"food","+62 831-1723-1140","Jl. Nirarta, Klungkung","","炸雞 雞肉"],
 ["Overdosis Jelantik",-8.54666,115.40284,"food","+62 819-9903-0528","Jl. Puputan No.118, Klungkung","",""],
-["Nasi Ayam Klungkung",-8.54612,115.42306,"food","+62 818-0364-4686","Jl. Raya Gunaksa, Klungkung","","飯 雞肉"],
+["Nasi Ayam Klungkung",-8.54612,115.42306,"food","+62 818-0364-4686","Jl. Raya Gunaksa, Klungkung","","飯 雞肉 海南雞飯 雞飯"],
+["Apotek Galiran",-8.54594,115.40276,"gift","","Jl. Puputan No.108, Semarapura","","藥局 藥房"],
 ["Mr. Doweh Mie Pangsit & Ayam Gepuk",-8.5458,115.40276,"food","+62 856-388-5141","Jl. Puputan No.112C, Klungkung","","麵 雞肉"],
 ["Warung Kertana",-8.5446,115.44946,"food","+62 819-3432-0428","Jl. Raya Punduk Dauh, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Arya Resort Nusa Penida",-8.5445,115.41741,"hotel","+62 813-3937-7153","Jalan Raya Gamat Bay, Klungkung","","度假村 住宿 飯店 旅館 佩尼達島 珀尼達島"],
@@ -37,6 +38,7 @@
 ["Klotok Beach",-8.53892,115.40451,"sight","","Klungkung","","海灘 沙灘"],
 ["Warung jumpung",-8.53881,115.41054,"food","+62 878-6013-6862","Jalan Rama 104, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Alang-Alang Bambu",-8.53861,115.40578,"hotel","","Banjar Besar, Desa Nagari, Klungkung","","飯店 旅館 住宿"],
+["Apotek Tirta Farma",-8.538,115.41492,"gift","+62 838-4692-1361","Jl. Bima, Klungkung","","藥局 藥房"],
 ["Warung Serombotan Bu Awi",-8.53793,115.41658,"food","","Br. Pakel, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Paon Mekudus",-8.53786,115.41489,"food","+62 821-4651-0462","Jl. Bima, Klungkung","",""],
 ["Warung Barokah",-8.53766,115.40384,"food","","Jl. Arjuna, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
@@ -52,7 +54,9 @@
 ["Lapangan Puputan Klungkung",-8.53576,115.40168,"bar","","Jl. Untung Suropati No.25, Semarapura","","酒吧"],
 ["Godamn kitchen & bar",-8.53576,115.40407,"food","","Jalan Gajah Mada 64, Semarapura","",""],
 ["Warung Lalapan Kaliunda",-8.53569,115.40996,"food","+62 887-364-1127","Jalan Diponegoro 157, Klungkung","","印尼菜 小吃 印尼料理 當地小吃 炸雞 街頭小吃"],
+["Semarajaya Museum",-8.53558,115.40266,"sight","","Jl. Untung Suropati, Semarapura","","博物館 展覽館"],
 ["Nasi Bakar Pedas",-8.53553,115.40467,"food","+62 877-6264-7019","Jl. Diponegoro No.32a, Semarapura","","飯 燒烤 烤肉"],
+["Jaya Makmur Apotik",-8.53551,115.40479,"gift","","Jl. Diponegoro No.38, Semarapura","","藥局 藥房"],
 ["Holland Bakery Klungkung",-8.5355,115.40532,"bakery","+62 881-03730-3525","Jl. Diponegoro No.53, Semarapura","bakery","麵包"],
 ["Istana Klungkung",-8.53532,115.40256,"sight","","Klungkung","","克隆孔皇宮 正義廳"],
 ["Gayatri Bakery",-8.53515,115.40378,"bakery","+62 858-5835-2085","Jl. Gajah Mada, Semarapura","bakery","麵包"],
@@ -86,8 +90,9 @@
 ["Rumah Kita Spa",-8.52508,115.40088,"gift","+62 819-3540-8791","Jl. Ahmad Yani No.7, Klungkung","","按摩 腳底按摩 SPA"],
 ["Wr sukerti akah",-8.51528,115.40252,"food","+62 878-0545-5011","Jln akah batu asri No.Desa, Klungkung","",""],
 ["Jero Sukahet",-8.51125,115.42164,"cafe","+62 311-563-5445","Jl Raya Sidemen 225\\n, Karangasem","","咖啡 咖啡廳 咖啡店"],
+["Klinik dan Apotek Grya Candra",-8.50956,115.40203,"gift","+62 821-4519-5589","Jl. Raya Besakih No.125, Klungkung","","藥局 藥房"],
 ["Jero Sukahet",-8.5069,115.42587,"cafe","+62 311-563-5445","Jl Raya Sidemen 225\\n, Karangasem","","咖啡 咖啡廳 咖啡店"],
 ["Bukit Cilli Rafting Bali",-8.50435,115.41524,"gift","","TELAGA WAJA RIVER, KARANGASEM BALI","","泛舟 峇里島 巴里島"],
 ["Bmw Rafting Finish Point 2",-8.50292,115.41423,"gift","","Desa Apet, Klungkung","","泛舟"],
-["Cegeng lestari guest house\".",-8.50156,115.43021,"hotel","+62 859-3615-1761","desa cegeng kerta buana sidemen","","民宿 住宿 青旅 飯店 旅館"]
+["Cegeng lestari guest house\".",-8.50156,115.43021,"hotel","+62 859-3615-1761","desa cegeng kerta buana sidemen","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"]
 ]

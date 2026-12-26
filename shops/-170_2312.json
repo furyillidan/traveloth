@@ -27,7 +27,7 @@
 ["Kubu Lahar Nekel",-8.47514,115.61604,"bar","+62 813-3811-1216","Kubu Lahar Nekel, Karangasem","","酒吧"],
 ["Hidden Heaven",-8.475,115.62469,"hotel","+62 877-4575-3155","Jl. Pura Mastima, Karangasem","","飯店 旅館 住宿"],
 ["Kiddo Spa",-8.47483,115.61713,"gift","+62 812-376-3886","Jalan kuncara giri bebandem depan alika bebandem di bidan puspayani, K","","按摩 腳底按摩 SPA"],
-["Umah Dau Homestay",-8.4743,115.61568,"hotel","+62 817-56-4618","Jasri Kelod, Jl. Wisma Nirmala Sari No.9, Karangasem","","民宿 住宿 青旅 飯店 旅館"],
+["Umah Dau Homestay",-8.4743,115.61568,"hotel","+62 817-56-4618","Jasri Kelod, Jl. Wisma Nirmala Sari No.9, Karangasem","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Warung Biker",-8.4738,115.6172,"food","+62 821-4552-4888","jl raya jasri pertigaan patung salak lantai 2 jesson motor building.ja","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Kedai Barunadi Kopi Asli",-8.47341,115.6175,"cafe","+62 813-5364-8060","Jln ahmad yani,jasri, Karangasem","coffee_shop","咖啡 印尼菜 小吃 咖啡廳 咖啡店 街頭小吃 印尼料理"],
 ["Surf Point Café - Jasri Beach",-8.47236,115.60821,"food","+62 813-3772-3732","Jalan Jasri, Karangasem","","咖啡 咖啡廳 咖啡店"],
@@ -37,11 +37,12 @@
 ["Xiloba Jasri Karangasem",-8.4704,115.61487,"cafe","+62 877-6261-9666","Jl. Achmad Yani, Karangasem","","咖啡 咖啡廳 咖啡店"],
 ["Bemo Villas and Pool",-8.47034,115.6198,"hotel","+62 812-397-3313","Jl.Jasri-Taman Ujung, Subagan, Karangasem","","別墅 住宿 飯店 旅館"],
 ["Warung Batas Kota Karangasem",-8.46921,115.61403,"food","+62 877-1502-1995","Jl. Achmad Yani, Karangasem","barbecue","印尼菜 小吃 印尼料理 當地小吃 燒肉 烤肉 街頭小吃"],
-["Narafa's Guest House",-8.46862,115.61764,"hotel","+62 877-1502-1995","Jalan Kihajar Dewantara, Karangasem","","民宿 住宿 青旅 飯店 旅館"],
+["Narafa's Guest House",-8.46862,115.61764,"hotel","+62 877-1502-1995","Jalan Kihajar Dewantara, Karangasem","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Lalapan Sambel Spesial",-8.46609,115.63046,"food","+62 819-1445-4524","Jalan Karangasem - Seraya 1110, Amlapura","",""],
 ["Villa limun en Limun Guesthouse and restaurant",-8.46548,115.62128,"food","+62 813-3798-5773","Jalan Kihajar Dewantara Jasri, Amlapura","",""],
 ["Two Smiling Buddhas",-8.46531,115.62025,"hotel","+62 877-6256-3666","Seraya 2 Jalan Raya Ujung Jasri, Amlapura, Karangasem","","飯店 旅館 住宿"],
 ["Warung Lesehan Mina Carik",-8.4653,115.61044,"food","","Jl. Achmad Yani, Karangasem","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
+["Apotek Amerta Medika",-8.46418,115.60985,"gift","+62 821-4434-5878","Jalan Ahmad Yani 3, Amlapura","","藥局 藥房"],
 ["Pantai Ujung",-8.46401,115.63309,"sight","","Sea, Karangasem","","海灘 沙灘"],
 ["Taman Ujung",-8.46316,115.63067,"sight","+62 363-430-1870","Ujung Water Palace, Karangasem","","烏戎水宮 水皇宮"],
 ["Pantai Ujung Karangasem BALI",-8.46285,115.62944,"sight","","Karangasem","","海灘 沙灘 峇里島 巴里島"],
@@ -80,5 +81,6 @@
 ["Dupadupaku",-8.45136,115.60429,"cafe","+62 817-55-7572","Jln.Jenderal Sudirman Amlapura, Karangasem","","咖啡 咖啡廳 咖啡店"],
 ["Kfc Karangasem",-8.45125,115.60477,"food","","Jalan Sudirman 80, Karangasem","","肯德基 炸雞"],
 ["Sambal Djangar",-8.45107,115.60516,"food","","Jl. Sudirman, Karangasem","","美式 美式餐廳"],
-["Villa Hidden Jewel, Karangasem",-8.45105,115.62617,"hotel","","Tumbu","","別墅 住宿 飯店 旅館"]
+["Villa Hidden Jewel, Karangasem",-8.45105,115.62617,"hotel","","Tumbu","","別墅 住宿 飯店 旅館"],
+["Apotik Mitra Rahayu Medika",-8.45043,115.60565,"gift","","Jl. Jenderal Sudirman No.46B, Karangasem","","藥局 藥房"]
 ]

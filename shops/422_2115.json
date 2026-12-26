@@ -52,11 +52,11 @@
 ["Nhà Hàng Xóm Lẩu",21.12506,105.77583,"food","+84 98-837-9599","Nhà D8 Kim Chung Đông Anh Hà Nội, Huyện Đông Anh","","火鍋 越式 餐廳 越南料理 越南菜"],
 ["Buffet Lẩu nướng Thuần Việt",21.12526,105.77602,"food","+84 98-566-6386","Huyện Đông Anh","","火鍋 烤肉 燒烤 吃到飽 自助餐"],
 ["Nhà Hàng Đức Đạt",21.12534,105.77486,"food","+84 39-669-8830","Tầng 1 tòa nhà D6 Chung cu 5 tầng, Huyện Đông Anh","","越式 餐廳 越南料理 越南菜"],
-["Quán Ngói - Lẩu thái tomyum",21.12565,105.7677,"food","+84 56-635-8386","66 Đường Bờ Kênh, Huyện Đông Anh","","火鍋 越式 餐廳 泰式 泰式料理 泰國菜 越南料理 越南菜"],
+["Quán Ngói - Lẩu thái tomyum",21.12565,105.7677,"food","+84 56-635-8386","66 Đường Bờ Kênh, Huyện Đông Anh","","火鍋 越式 餐廳 泰式 冬陰功 酸辣湯 泰式料理 泰國菜 越南料理 越南菜 冬蔭功"],
 ["Cháo Sao Mai Cơ Sở Hậu Dưỡng",21.12567,105.77112,"food","+84 98-626-9258","15 Đường Hậu Dưỡng, Huyện Đông Anh","","粥 速食"],
 ["Lynx Aplus Hanoi",21.12572,105.79536,"bar","+84 98-186-3002","78 Đường Yên Phụ, Quận Ba Đình","","酒吧 河內"],
 ["Hoàng Vân Spa",21.12577,105.77294,"gift","+84 98-403-6636","Số 28A Đường Mới Hậu Dưỡng, 26 Đ. Mới, Huyện Đông Anh","","按摩 腳底按摩 SPA"],
-["Bánh mì bà mến",21.1258,105.77662,"bakery","+84 97-525-4305","Cổng Si, Huyện Đông Anh","bakery","越式法國麵包 法棍 麵包 麵 法國麵包 越南法國麵包"],
+["Bánh mì bà mến",21.1258,105.77662,"bakery","+84 97-525-4305","Cổng Si, Huyện Đông Anh","bakery","越式法國麵包 法棍 麵包 麵 法國麵包 越南法國麵包 越南麵包"],
 ["Trà Sữa Yinghua Cha",21.12597,105.77643,"food","+84 84-990-3333","6a khoang sau, sơn đông, sơn tây, Huyện Đông Anh","","珍珠奶茶 手搖 茶飲 手搖飲 飲料店"],
 ["Trà Sữa Bubble Tear",21.12598,105.77243,"cafe","+84 86-826-7788","Cổng Làng Hậu Dưỡng - Kim Chung- Đông Anh, Huyện Đông Anh","tea","珍珠奶茶 手搖 茶飲 手搖飲 飲料店"],
 ["Lẩu Thu2",21.12598,105.77473,"food","","Kim Chung, Huyện Đông Anh","vietnamese","火鍋 越式 越南料理 越南菜"],
@@ -117,9 +117,10 @@
 ["Đức Hải Media",21.13671,105.78459,"food","","TTTM Mê Linh Plaza, Hanoi","mexican","墨西哥菜 墨西哥料理"],
 ["Thuỷ Bakery",21.13695,105.7597,"cafe","+84 97-660-0191","Khu đô thị Hà Phong, Mê Linh, Hà Nội, Hanoi","coffee_shop","麵包 咖啡 咖啡廳 咖啡店"],
 ["Super 7 Coffee",21.14082,105.78041,"cafe","+84 97-535-8666","Kênh Giữa/94 Liên Xã, Huyện Đông Anh","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Tony Villa Homestay",21.14097,105.78564,"hotel","+84 97-332-2309","Ngo 6 14, Huyện Đông Anh","","民宿 住宿 青旅 飯店 旅館"],
+["Tony Villa Homestay",21.14097,105.78564,"hotel","+84 97-332-2309","Ngo 6 14, Huyện Đông Anh","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Hưng Doan Quán.",21.1423,105.78178,"food","","Huyện Đông Anh","","越式 餐廳 美式 越南料理 越南菜 美式餐廳"],
 ["Trại gà Tân Châu Hà Nội",21.14315,105.79321,"food","+84 39-557-7169","Xã Thiên Lộc, Thành phố Hà Nội, Huyện Đông Anh","","雞肉 炸雞 河內"],
 ["Cây cảnh bonsai - Mê Linh",21.14693,105.75896,"food","+84 98-436-1983","Huyện Mê Linh","","炸雞"],
-["Đầu Óc Trên Mây Cà Phê",21.14902,105.75753,"cafe","+84 87-616-1911","Xóm Hồ Thôn, Huyện Mê Linh","","咖啡 咖啡廳 咖啡店"]
+["Đầu Óc Trên Mây Cà Phê",21.14902,105.75753,"cafe","+84 87-616-1911","Xóm Hồ Thôn, Huyện Mê Linh","","咖啡 咖啡廳 咖啡店"],
+["Nhà thuốc Đức Yến",21.14964,105.75822,"gift","+84 97-267-9890","Khu 15 xóm Hồ, Huyện Mê Linh","","藥局 藥房"]
 ]

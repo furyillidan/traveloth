@@ -16,6 +16,7 @@
 ["JFC Bebandem",-8.44057,115.56139,"food","+62 819-3635-5000","Jalan Kuncara Giri No 131 Bebandem, Karangasem","","炸雞"],
 ["Boshi Bakery",-8.44051,115.59722,"bakery","+62 813-3842-2324","Jl. Untung Surapati, Karangasem","bakery","麵包"],
 ["Topaz Kitchen Bali",-8.44027,115.59681,"bar","+62 877-9065-5100","Jalan Untung Surapati Amlapura 162, Karangasem","","峇里島菜 酒吧 峇里島 巴里島"],
+["Apotek Sinduraja Farma",-8.44007,115.59262,"gift","+62 363-278-7888","Jl. Veteran Jalur Sebelas No No.KM 1, Karangasem","","藥局 藥房"],
 ["MieBujuh Karangasem",-8.43967,115.59285,"food","+62 857-3724-4721","Jl. Veteran, Karangasem","",""],
 ["Mie Nyinyir Cabe Pedas",-8.43967,115.59623,"food","+62 877-4472-2558","Jl. Untung Surapati No.168, Karangasem","ramen","麵 拉麵"],
 ["Warung Primadewi Veteran",-8.4396,115.59286,"food","","jl. veteran, Kecamatan Karangasem","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
@@ -31,7 +32,7 @@
 ["Pondok Mina",-8.43247,115.59085,"food","+62 812-397-6834","Jl. Untung Surapati, Karangasem","seafood","海鮮"],
 ["Bakso Bali Tulen",-8.43058,115.59161,"food","+62 813-5366-4491","Jl. Raya Tirta Gangga, Karangasem","","肉丸湯 貢丸湯 峇里島菜 峇里島 巴里島"],
 ["Uma Shanti Cottages",-8.43002,115.57322,"hotel","+62 812-3997-4065","Jl. Triwangsa, Karangasem","","飯店 旅館 住宿"],
-["Uma Shanty Homestay",-8.42996,115.57327,"hotel","+62 812-3789-4411","Karangasem","","民宿 住宿 青旅 飯店 旅館"],
+["Uma Shanty Homestay",-8.42996,115.57327,"hotel","+62 812-3789-4411","Karangasem","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Bali Butterfly Villas",-8.42989,115.56397,"hotel","","Jalan Tohpati, Desa Liligundi, Karangasem","","別墅 住宿 飯店 旅館 峇里島 巴里島"],
 ["Arunia silver",-8.42816,115.57293,"gift","","Jl. Triwangsa, Karangasem","","銀飾 銀飾體驗"],
 ["Pondok Wirasa",-8.42745,115.59235,"food","","Jalan Untung Surapati, Karangasem","","美式 美式餐廳"],
@@ -54,13 +55,13 @@
 ["Good Karma Warung and Homestay",-8.41145,115.58752,"food","","Tirta Gangga, Karangasem","","印尼菜 小吃 印尼料理 當地小吃 亞洲料理 街頭小吃"],
 ["Warung Babi Guling Men Lego",-8.41142,115.58801,"food","+62 821-4648-7062","Jalan Raya Abang Desa Adat Jalan Raya Tirta Gangga, Amlapura","","烤乳豬 烤豬飯 豬肉 印尼菜 小吃 峇里島菜 印尼料理 當地小吃 街頭小吃"],
 ["Genta Bali",-8.41099,115.58793,"food","+62 856-386-8352","Jalan Abang - Amlapura, Karangasem","","峇里島菜 印尼菜 峇里島 巴里島 印尼料理"],
-["Pondok Lembah Dukuh Homestay",-8.41053,115.5856,"hotel","+62 821-4689-5254","Jl. Tirta Gangga Banjar Tanah Lenggis, Karangasem","","民宿 住宿 青旅 飯店 旅館"],
+["Pondok Lembah Dukuh Homestay",-8.41053,115.5856,"hotel","+62 821-4689-5254","Jl. Tirta Gangga Banjar Tanah Lenggis, Karangasem","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Kusumajaya On The Hill",-8.41011,115.58878,"hotel","","Jl. Raya Tirta Gangga, Karangasem","","飯店 旅館 住宿"],
-["Pondok Batur Indah Homestay",-8.40979,115.58482,"hotel","+62 812-398-9060","Br. Tanah Lengis, Karangasem","","民宿 住宿 青旅 飯店 旅館"],
+["Pondok Batur Indah Homestay",-8.40979,115.58482,"hotel","+62 812-398-9060","Br. Tanah Lengis, Karangasem","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["The Kayon Gangga Resort",-8.40922,115.59058,"hotel","+62 823-4078-3401","Br. Bias, Desa Ababi, Karangasem","","度假村 住宿 飯店 旅館"],
 ["Warung Sadia",-8.4087,115.59051,"food","+62 859-5418-8724","Jalan Raya Ababi, Amlapura","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["Villa di Bias",-8.40774,115.59766,"hotel","+62 812-3706-2602","Jl. Raya Ababi, Karangasem","","別墅 住宿 飯店 旅館"],
 ["Dee Carik",-8.40493,115.58971,"food","","Jl. Raya Ababi, Ababi, Kec. Abang, Kabupaten Karangasem","",""],
 ["Tunas Bali Luwak Coffee",-8.40155,115.59072,"cafe","+62 852-3702-6652","Jl. Raya Ababi, Karangasem","coffee_shop","麝香貓咖啡 咖啡 峇里島菜 咖啡廳 貓屎咖啡 峇里島 巴里島 咖啡店"],
-["Sudanita Homestay",-8.40142,115.58121,"hotel","+62 812-366-8938","Ababi","","民宿 住宿 青旅 飯店 旅館"]
+["Sudanita Homestay",-8.40142,115.58121,"hotel","+62 812-366-8938","Ababi","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"]
 ]

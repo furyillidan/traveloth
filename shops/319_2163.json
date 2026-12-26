@@ -1,6 +1,7 @@
 [
 ["NY Coffee",15.95958,108.17997,"cafe","+84 93-155-5995","Lệ Trạch, Xã Hoà Tiến, Huyện Hòa Vang","","咖啡 咖啡廳 咖啡店"],
 ["Trà sữa chip chip",15.96005,108.17976,"cafe","","Đường 605-dương Sơn-hoà tiến, Huyện Hòa Vang","tea","珍珠奶茶 手搖 茶飲 手搖飲 飲料店"],
+["Nhà Thuốc Kiều",15.96051,108.17979,"gift","+84 90-584-8830","DT 605 Thôn Dương Sơn, Xã Hòa Tiến, Huyện Hòa Vang","","藥局 藥房"],
 ["Cháo dinh dưỡng PAPA DASHI Chợ Lệ Trạch",15.96053,108.1795,"food","+84 12-0296-3815","Chợ lệ trạch, Huyện Hòa Vang","","粥"],
 ["Vườn của Sam",15.9612,108.17703,"cafe","+84 90-588-8366","Huyện Hòa Vang","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Du Nhien Farm and Villa",15.96122,108.15188,"hotel","+84 96-165-0001","Xã Hòa Tiến","","飯店 旅館 住宿"],
@@ -19,7 +20,7 @@
 ["Truyện Ngắn Coffee",15.96632,108.18199,"cafe","+84 32-801-4145","ĐT605, Huyện Hòa Vang","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Henry Coffee",15.96668,108.18111,"cafe","+84 93-199-3100","ĐT605, Huyện Hòa Vang","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Cafe Anh Thu",15.97071,108.18234,"cafe","","Huyện Hòa Vang","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Cơm Gà Lộc Ký",15.97299,108.18252,"food","+84 91-442-7859","Cơm Gà Lộc Ký lô 119 kpc tuý loan - hoà phong - hoà vang - thành phô đ","","雞飯 飯 便當 雞肉 美式 美式餐廳"],
+["Cơm Gà Lộc Ký",15.97299,108.18252,"food","+84 91-442-7859","Cơm Gà Lộc Ký lô 119 kpc tuý loan - hoà phong - hoà vang - thành phô đ","","雞飯 飯 便當 雞肉 海南雞飯 美式 美式餐廳"],
 ["Tiệm Ăn Quảng Đông",15.97433,108.18307,"food","+84 90-563-7191","ĐT605, Huyện Hòa Vang","",""],
 ["Ăn vặt Bé Nấm",15.97454,108.18304,"food","+84 90-359-9905","Huyện Hòa Vang","",""],
 ["Thiên Phương Quán",15.97525,108.18324,"bar","+84 93-470-3457","ĐT605, Huyện Hòa Vang","","越式 餐廳 酒吧 越南料理 越南菜"],
