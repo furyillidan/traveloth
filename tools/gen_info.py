@@ -148,6 +148,19 @@ NOT_PLACES_TEXT = re.compile(r"屋苑|屋邨|住宅區|住宅項目|高速公路
 NOT_PLACES_AREA = re.compile(r"行政區|行政村|下轄|的(?:一個)?(?:城市|市鎮|町|村)$|政權|戰爭|王國")   # 看不出是哪一類景點的才比
 # 規則會擋掉、語言數又不夠，但一定要列的。
 LISTED = {"Canal City Hakata",
+          # 日韓、東南亞其他城市（2026-12-26）
+          "Yokohama Anpanman Children's Museum & Mall", "Enoshima Aquarium", "箱根西麓·三島大吊橋", "Kawaguchiko Mt. Fuji Panoramic Ropeway", "Ryūzu Falls", "日光金谷酒店", "萬平酒店", "碓冰峠",
+          "舊開智學校", "Kobe Anpanman Children's Museum & Mall", "Adventure World", "Otaru Aquarium", "Chitose Aquarium", "金森紅磚倉庫", "Yunokawa Onsen", "Our Lady of the Angels Trappistine Abbey",
+          "Noboribetsu Marine Park Nixe", "The Windsor Hotel Toya Resort & Spa", "Sendai Umino-Mori Aquarium", "Okonomi-mura", "鷲羽山", "Kyushu Natural Animal Park African Safari", "九重「夢」大吊橋", "Museum of the Meiji Restoration",
+          "伊良部大橋", "Ueno German Culture Village", "Gyeongju World", "Palgongsan", "Apsan Park", "烏竹軒", "Sokcho Beach", "Daepo Jusangjeolli Cliff",
+          "Cheonjeyeon Waterfalls", "Jungmun Saekdal Beach", "Oedolgae", "山房山", "Hallim Park", "Aqua Planet Jeju", "Jeju Stone Park", "Seogwipo Maeil Olle Market",
+          "松岳山", "Hat Kata", "Phuket FantaSea", "Kamala Beach", "Pattaya Floating Market", "Jomtien Beach", "Columbia Pictures Aquaverse", "Buddha Mountain",
+          "Ko Poda", "Wat Kaew Korawaram", "Wat Phra Yai", "Wat Plai Laem", "Nathon", "Wat Khunaram", "Secret Buddha Garden", "Wat Lokayasutharam",
+          "Wat Ratchaburana, Ayutthaya", "Chao Sam Phraya National Museum", "Ayothaya Floating Market", "Wat Yai Chai Mongkhon", "Long Sơn Temple", "Trúc Lâm Monastery of Da Lat", "保大夏宮", "Lam Vien Square",
+          "Da Lat Market", "張弼士故居", "Taming Sari Tower", "Portuguese Settlement, Malacca", "Dataran Pahlawan Melaka Megamall", "Gaya Island", "Manukan Island", "加雅街",
+          "Sutera Harbour", "Atkinson Clock Tower", "Mari Mari Cultural Village", "Pu Tuo Si Temple", "Cebu Taoist Temple", "Temple of Leah", "Carbon Market", "Cebu Ocean Park",
+          "Alona Beach", "Dauis Church", "Hinagdanan Cave", "Pura Taman Ayun", "Micronesia Mall", "Aquarium of Guam",
+          "Fort Nuestra Señora de la Soledad", "Etpison Museum", "Terrace of the Leper King", "Kampong Phluk", "Preah Ko", "Angkor Village Apsara Theatre",
           # 歐美澳（2026-12-25）
           "King's Cross", "維也納音樂協會大樓", "One Hudson Yards", "The Broad", "梅爾羅斯大道", "Third Street Promenade", "Japantown, San Francisco", "Balmy Alley", "Clarion Alley", "百樂宮酒店", "盧克索酒店", "紐約-紐約酒店", "The Forum Shops at Caesars", "Fremont Street Experience", "Aloha Tower", "Chihuly Garden and Glass", "Seattle Underground", "紐鎮", "Queensland Art Gallery", "Plague Column, Vienna", "城堡廣場", "薩赫酒店",
           "Oasis 21", "海雲關", "心齋橋", "弘大", "原宿貓街", "裏原宿", "金魚街", "唐寧街10號", "蘇豪區", "紐約蘇豪區", "瑪萊區", "拉丁區", "曼哈頓金融區", "澳門歷史城區", "王城區", "摩羅街", "阿拉伯街", "利源東街",
