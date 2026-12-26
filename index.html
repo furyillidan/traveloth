@@ -131,7 +131,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band" id="privacy">
   <div class="wrap">
     <h2>隱私權政策</h2>
-    <p class="meta">生效日期：2026 年 12 月 23 日（1.3 版起）・ 適用 App：懶得趕路（Traveloth）iOS 版</p>
+    <p class="meta">生效日期：2026 年 12 月 26 日・ 適用 App：懶得趕路（Traveloth）iOS 版</p>
     <div class="facts">
       <div class="fact"><b>不需要註冊帳號</b><span>打開就能用，不收集姓名、電話或 Email。</span></div>
       <div class="fact"><b>行程只存在你的手機和你的 iCloud</b><span>只有你自己按下分享行程連結時，那趟行程才會加密後上傳，讓拿到連結的人打開。</span></div>
@@ -153,7 +153,9 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
           <tr><td>景點名稱與位置（只有你按下「從 Google 地圖自動帶入」時）</td><td>查詢該景點的營業時間。查到的結果存在你的行程裡，同一站不會重複查詢。</td><td>由 Google（Places API）依其政策處理</td></tr>
           <tr><td>行程內容（景點、停留時間、天氣摘要）</td><td>產生 AI 行程建議與行前清單建議。使用 iPhone 內建的 Apple Intelligence 在裝置上處理，不會傳送到網路。</td><td>只在你的裝置上處理</td></tr>
           <tr><td>你分享的行程（只有你按下「分享旅程 → 行程連結」時）</td><td>產生一個短連結，讓旅伴打開看行程或匯入。上傳的是那趟旅程的名稱、景點、日期、住宿與備註；不含行前清單和口袋名單，我們也不會加上你的姓名或 Email。CloudKit 會附上一組匿名的建立者代號。行程在你的手機上先加密再上傳，解開的鑰匙只放在連結裡，所以拿到完整連結的人都看得到，開發者和 Apple 都讀不到內容。再分享同一趟旅程會沿用同一個連結，內容換成最新的。沒有網路或沒登入 iCloud 時，行程會直接放在連結裡，不會上傳。</td><td>Apple iCloud（CloudKit 公開資料庫）</td></tr>
-          <tr><td>你分享到本 App 的貼文連結（「我記得…」）</td><td>你在 Instagram、Threads 或 Safari 按「分享 → 懶得趕路」時，本 App 會讀取該連結的公開預覽文字（和傳訊息 App 顯示連結預覽用的是同一份資料），從中找出店名或地點。不會登入你的帳號，也不使用 Instagram／Meta 的 API。</td><td>只存在你的裝置</td></tr>
+          <tr><td>你分享到本 App 的貼文連結（「我記得…」）</td><td>你在 Instagram、Threads 或 Safari 按「分享 → 懶得趕路」時，本 App 會讀取該連結的公開預覽文字（和傳訊息 App 顯示連結預覽用的是同一份資料），從中找出店名或地點；文字裡找不到時，1.4 版起會在你的裝置上讀出預覽封面圖上的字，圖片不會儲存或上傳。不會登入你的帳號，也不使用 Instagram／Meta 的 API。</td><td>只存在你的裝置</td></tr>
+          <tr><td>你說的話（1.4 版起，只有你按下麥克風時）</td><td>用講的排行程、口述行程：把你說的話轉成文字。需要你允許麥克風和語音辨識。你的裝置支援時會全部在裝置上辨識；不支援時，聲音會送到 Apple 的伺服器辨識。聲音不會錄成檔案，開發者聽不到。</td><td>聲音不儲存；轉成的行程存在你的裝置</td></tr>
+          <tr><td>旅費帳本（1.4 版起）</td><td>記錄你輸入的花費、金額和一起分帳的人的名字，算出誰該給誰多少。分享旅程時不會包含帳本；只有你按「傳結算給旅伴」才會把結算文字交給你選的 App。</td><td>你的裝置；開啟 iCloud 同步時，也存在你自己的 iCloud</td></tr>
           <tr><td>查過的路程時間與路線</td><td>沒有網路時也能顯示行程的路程時間。30 天沒用到的紀錄會自動清除。</td><td>只存在你的裝置</td></tr>
           <tr><td>出發提醒</td><td>在你該離開某一站前提醒你。只有你允許通知時才會使用。</td><td>本機通知，不經過任何伺服器</td></tr>
           <tr><td>加入行事曆（只有你按下「加入行事曆」時）</td><td>把有日期的行程每一站寫進 iPhone 行事曆。本 App 只要求「僅新增」權限，看不到你行事曆裡的其他行程。</td><td>你的 iPhone 行事曆</td></tr>
@@ -167,6 +169,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     <h3 id="third">二、第三方服務</h3>
     <p>為了顯示地圖與搜尋地點，本 App 使用以下服務。當你使用相關功能時，你的搜尋文字、地圖範圍或位置可能會傳送給這些服務，並受其隱私權政策規範：</p>
     <ul>
+      <li><b>Apple 語音辨識（Speech）</b>（1.4 版起）：只有你按下麥克風、而且裝置不支援離線辨識時，聲音才會送到 Apple 轉成文字。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Apple 地圖（MapKit）</b>：地點搜尋、自動完成建議、路程時間估算與 Apple 地圖底圖。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
       <li><b>Google 地圖（Maps SDK for iOS）</b>：只有在你選擇「Google 地圖」底圖時使用。<a href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a></li>
       <li><b>Apple iCloud（CloudKit）</b>：開啟 iCloud 同步時，把你的旅程存進你自己 iCloud 帳號的私人資料庫。只有你的 Apple 帳號能讀取，開發者看不到。你按下分享行程連結時，那趟行程會加密後存進本 App 的 CloudKit 公開資料庫。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
@@ -243,13 +246,15 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band en" id="english" lang="en">
   <div class="wrap">
     <h2>Privacy Policy &amp; Support (English)</h2>
-    <p class="meta">Effective date: December 23, 2026 (from version 1.3) · App: Traveloth (懶得趕路) for iOS</p>
+    <p class="meta">Effective date: December 26, 2026 · App: Traveloth (懶得趕路) for iOS</p>
     <p>Traveloth is a trip-planning app. It needs no account, has no ads or analytics, and does not track you. Apart from trips you choose to share as a link (stored in Apple’s CloudKit), the developer does not collect or store your data and runs no server that receives it. Your data is never sold or used for tracking or advertising.</p>
     <h3>Data the app uses</h3>
     <ul>
       <li><b>Approximate location (while using the app)</b> — to center the map and search near you. Only used if you allow it; never stored or sent to us. You can turn it off any time in Settings → Privacy &amp; Security → Location Services.</li>
       <li><b>Your trips, places, dates, notes and settings</b> — stored on your device. With iCloud sync on, trips are also stored in your own private iCloud database so they appear on your other devices; the developer cannot see them.</li>
-      <li><b>Links you share to Saved Spots (“我記得…”)</b> — when you tap Share → Traveloth on an Instagram, Threads or web post, the app reads the link’s public preview text (the same data messaging apps use for link previews) to find the place name. It does not sign in or use any Instagram/Meta API. Results stay on your device.</li>
+      <li><b>Links you share to Saved Spots (“我記得…”)</b> — when you tap Share → Traveloth on an Instagram, Threads or web post, the app reads the link’s public preview text (the same data messaging apps use for link previews) to find the place name. If the text does not name the place, version 1.4 and later reads the words on the preview cover image on your device; the image is not stored or uploaded. It does not sign in or use any Instagram/Meta API. Results stay on your device.</li>
+      <li><b>Your voice</b> (version 1.4 and later) — only while you tap the microphone to plan or record a trip by speaking, and only if you allow Microphone and Speech Recognition. Speech is recognized on your device when it is supported; otherwise the audio is sent to Apple’s servers for recognition. Audio is never saved, and the developer cannot hear it.</li>
+      <li><b>Trip expenses</b> (version 1.4 and later) — the amounts and names you enter to split costs are stored with your trip on your device and, with iCloud sync on, in your private iCloud. They are never included when you share a trip; a summary leaves the app only if you tap Share Summary.</li>
       <li><b>Travel times and routes you have looked up</b> — cached on your device so your itinerary works offline; entries unused for 30 days are removed.</li>
       <li><b>Departure reminders</b> — local notifications, only if you allow notifications. Nothing is sent to a server.</li>
       <li><b>Search text and map area</b> — sent to the map services below to find places, estimate travel times and show the map.</li>
@@ -264,6 +269,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
     </ul>
     <h3>Third-party services</h3>
     <ul>
+      <li><b>Apple Speech Recognition</b> (version 1.4 and later) — only when you tap the microphone on a device that cannot recognize speech offline. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
       <li><b>Apple Maps (MapKit)</b> — search, suggestions, travel times and the Apple map. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
       <li><b>Google Maps (Maps SDK for iOS)</b> — only when you choose the Google map. <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
       <li><b>Apple iCloud (CloudKit)</b> — syncs your trips through your own private iCloud database when iCloud sync is on. Trips you share as a link are stored in the app’s public CloudKit database. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
