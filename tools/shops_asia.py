@@ -102,7 +102,7 @@ NOT_HOTEL = re.compile(r"lounge|\bspa\b|spa$|餐廳|滑雪|restaurant|poolside|\
 # 名字看不出種類（「Hyatt Regency」）也要搜得到。
 KIND_WORDS = {"hotel": "飯店 旅館 住宿", "mall": "購物中心 商場 百貨", "market": "市場", "temple": "寺廟"}
 CONFIDENCE = {"temple": 0.93, "mall": 0.85, "market": 0.8}
-NOT_PLACES = (r"apartment|condo|car ?park|parking|\batm\b|serviced office|villas? for sale|real estate|property|construction|furniture|laundry|wedding|driving|tuition|kindergarten|tailor|academy|supply|"
+NOT_PLACES = (r"\b(cat|dog|pet|paw)s? (hotel|resort)\b|(bangkok|sales|head) office$|apartment|condo|car ?park|parking|\batm\b|serviced office|villas? for sale|real estate|property|construction|furniture|laundry|wedding|driving|tuition|kindergarten|tailor|academy|supply|"
               r"คอนโด|อพาร์ท|หมู่บ้าน|บริษัท|ห้องเช่า|หอพัก|หอ\s|แมนชั่น|công ty|căn hộ|chung cư|phòng trọ|停車|宿舍|公寓|有限公司|屋苑|closed|permanently")
 NOT_FOOD = r"\batm\b|internet cafe|net cafe|supply|supplier|equipment|catering|events? place|academy|company|co\., ?ltd|sdn\.? bhd|pte\.? ltd|บริษัท|จำกัด|แฟรนไชส์|công ty|有限公司|批發|工場|closed|停業|nội thất|pet |playground|laundry"
 

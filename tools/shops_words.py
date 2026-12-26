@@ -74,7 +74,7 @@ _SEA = [(r"\bdiv(e|ers?|ing)\b|scuba|snorkel|freediv", "潛水 浮潛 水肺潛�
 STORES = {
     "ID": [*_WORLD, _MASSAGE, _CHANGE, *_SEA, (r"^(bintang supermarket|pepito|popular( |$)|grand ?lucky|coco (supermarket|mart|express)|frestive|hypermart|carrefour|transmart|tiara dewata|lotte grosir|papaya fresh|delta dewata)", "超市 大賣場 伴手禮"), (r"^(guardian|watsons|century (health|pharm|apotek).*)( |$)", "藥妝 藥局"), (r"rafting", "泛舟"), (r"\bswing\b", "鞦韆 叢林鞦韆 拍照"), (r"cooking class", "料理教室"), (r"kecak|(barong|legong|balinese|bali) .{0,12}(danc|show|theat)|tari barong", "克差舞 火舞 巴龍舞 表演"), (r"\batv\b|quad bike", "越野車 ATV"), (r"\byoga\b", "瑜珈"), (r"batik", "蠟染 伴手禮"), (r"\bsilver\b(?!.*(hotel|villa))", "銀飾 銀飾體驗")],
     "GU": [*_WORLD, _MASSAGE, _CHANGE, *_SEA, (r"^(pay-?less(?! ?shoe)|cost-?u-?less|california mart|san-?ho|oka pay|happy mart)", "超市 大賣場 伴手禮"), (r"^abc stores?\b", "ABC Store 便利商店 伴手禮"), (r"^ross( |$)", "Ross 衣服 折扣"), (r"^macy'?s", "百貨 梅西百貨"), (r"shooting|gun (club|range)|firearms", "射擊 實彈射擊 靶場"), (r"dolphin", "賞海豚"), (r"sky ?div", "跳傘"), (r"dinner show|sandcastle|k[aå]rera", "晚餐秀 表演")],
-    "KH": [*_WORLD, _MASSAGE, _CHANGE, (r"^(lucky (supermarket|express)|angkor market|thai hout super|asia market|aeon( mall| max.*)?$|makro|new angkor market|triangle market|damnak super|ផ្សារទំនើប)", "超市 伴手禮"), (r"^(u-?care|guardian|pharmacie? )", "藥妝 藥局"), (r"cooking class", "料理教室"), (r"balloon", "熱氣球 日出"), (r"zipline", "叢林滑索 飛索"), (r"quad|\batv\b", "沙灘車 越野車 ATV"),
+    "KH": [*_WORLD, _MASSAGE, _CHANGE, (r"^(lucky (supermarket|express)|angkor market|thai hout super|asia market|aeon( mall| max.*)?$|makro|new angkor market|triangle market|damnak super|ផ្សារទំនើប)", "超市 伴手禮"), (r"^(u-?care|guardian|pharmacie? )", "藥妝 藥局"), (r"cooking class", "料理教室 廚藝課"), (r"helistar|helicopter", "直升機"), (r"\bgolf\b", "高爾夫"), (r"\byoga\b", "瑜珈"), (r"(scooter|motor ?bike).{0,8}rent", "租機車"), (r"cycling|e-?bike|bicycle", "租腳踏車 單車行程"), (r"\bgallery\b", "藝廊"), (r"ឱសថស្ថាន|\bpharmac(y|ie)\b", "藥局"), (r"បោកអ៊ុត|\blaundry\b", "洗衣"), (r"balloon", "熱氣球 日出"), (r"zipline", "叢林滑索 飛索"), (r"quad|\batv\b", "沙灘車 越野車 ATV"),
            (r"horse", "騎馬"), (r"(boat|floating village).{0,20}(tour|trip)|express boat", "洞里薩湖 遊船"), (r"tuk ?-?tuk(?!.*(pub|cocktail))", "嘟嘟車 包車"), (r"sunrise tour|angkor.{0,20}tour|temple tour", "一日遊 吳哥窟行程 包車"), (r"\bcircus|apsara (show|theat|dance)", "表演 馬戲團 仙女舞"), (r"pottery", "陶藝 手作")],
     "PW": [*_WORLD, _MASSAGE, *_SEA, (r"^(neco marine|sam'?s (dive )?tours?|fish ?n ?fins|impac|cruise control|palau east|belau tour)", "潛水 浮潛 一日遊 出海"), (r"dolphins? pacific", "海豚 海豚灣"), (r"tours?\b", "一日遊 行程")],
     "JP": [
@@ -161,12 +161,17 @@ _BEACH = (r"\bbeach( park)?\b|ビーチ|海水浴場|[のヶ]?浜$|海岸$|海�
 NATURE = [
     ({"beach"}, _BEACH, 0.7, "海灘 沙灘"),
     ({"waterfall"}, r"\b(water)?falls?\b|cascade|滝$|瀑布|폭포|น้ำตก|\bthác\b|air terjun|tegenungan", 0.7, "瀑布"),
-    ({"hiking_trail"}, r"\btrail(head)?\b|\bwalk$|\btrack\b|遊歩道|登山道|ハイキングコース|步道|山徑|郊遊徑|둘레길|올레길?|탐방로|\bpath$", 0.75, "步道 健行"),
+    ({"hiking_trail"}, r"\btrail(head)?\b|\bwalk$|\btrack\b|遊歩道|登山道|ハイキングコース|步道|山徑|郊遊徑|둘레길|올레길?|탐방로|산책로|숲길|등산로|\bpath$", 0.75, "步道 健行"),
     ({"cave"}, r"\bcaves?\b|\bcavern|鍾乳洞|洞窟|[^山]洞$|동굴|ถ้ำ|\b(hang|động)\b|\bg[ou]a\b", 0.7, "洞穴"),
     ({"pier", "quay"}, r"\bpier\b|\bwharf\b|\bjetty\b|桟橋|碼頭|码头|선착장|ท่าเ(ที|รื)|\bbến (tàu|cảng)", 0.8, "碼頭"),
     ({"botanical_garden"}, r"botanic|arboretum|植物園|식물원|수목원|สวนพฤกษ|japanese garden|日本庭園", 0.8, "植物園 花園"),
     (None, r"\b(scenic )?(lookout|viewpoint|observation deck|skydeck)\b|展望[台臺所]$|전망대|จุดชมวิว|觀景[台臺]|瞭望[台臺]", 0.8, "觀景台 展望台"),
     (None, r"(?<!classic )cable ?car( (station|terminal|museum|turnaround))?$|\bcableway\b|aerial tram(way)?|\bropeway\b|ロープウ[ェエ][イー]|ケーブルカー|케이블카|กระเช้าลอย|纜車|\bfuni(cular|colare|kul[áa]r)|t[ée]l[ée]ph[ée]rique|\bteleferic|^cáp treo", 0.75, "纜車"),
+    (None, r"[가-힣] ?(출렁다리|구름다리)$", 0.7, "吊橋"),
+    (None, r"[가-힣] ?스카이워크$", 0.7, "天空步道 觀景台"),
+    (None, r"[가-힣] ?레일바이크$", 0.7, "鐵路自行車 鐵道自行車"),
+    (None, r"[가-힣] ?모노레일$", 0.7, "單軌電車"),
+    (None, r"[가-힣] ?등대$", 0.75, "燈塔"),
 ]
 NOT_NATURE = (r"corporation|research|บริษัท|ร้าน|hotel|hostel|resort|villa|bungalow|\binn\b|suites?\b|apartment|condo|residen|homestay|guest ?house|airbnb|ホテル|旅館|民宿|호텔|펜션|โรงแรม|khách sạn|酒店"
               r"|\bclub\b|\bbars?\b|\bcaf[eé]\b|coffee|restaurant|grill|kitchen|pizza|\btours?\b|travel|ticket|\bvé\b|giá|đại lý|rental|parking|駐車場|停車場|주차장|\bshop\b|store|market|surf|school|\bspa\b|massage"
@@ -188,7 +193,7 @@ ASIA_FOOD = [
     (r"반미|\bb[aá]nh m[iì]\b|バインミー", "越南麵包 法國麵包"), (r"\bsatay\b|\bsate\b|สะเต๊ะ", "沙嗲"), (r"bak ?kut ?teh|肉骨茶", "肉骨茶"), (r"tom ?yum|ต้มยำ|똠얌|トムヤム", "冬陰功 酸辣湯"), (r"กะเพรา|กระเพรา|ka ?-?phrao|kra ?-?pao\b", "打拋豬 打拋飯"),
     (r"mango sticky|ข้าวเหนียวมะม่วง", "芒果糯米飯"), (r"cơm gà(?! rán)|nasi ayam|chicken rice|ข้าวมันไก่", "海南雞飯 雞飯"), (r"cơm tấm", "碎米飯 排骨飯"), (r"(?<!taiwan )\bcua\b(?! hàng)|\bghẹ\b|\bcrabs?\b", "螃蟹"),
 ]
-ASIA_PLACES = [(r"リゾート|리조트", "度假村"), (r"hostel|ホステル|호스텔|backpacker", "青旅 青年旅館 背包客棧")]
+ASIA_PLACES = [(r"灯台|ประภาคาร|hải đăng|\blighthouse|mercusuar", "燈塔"), (r"リゾート|리조트", "度假村"), (r"hostel|ホステル|호스텔|backpacker", "青旅 青年旅館 背包客棧")]
 # 跟 SHARED_PATHS 一樣：分類 →（店名要有的字、不能有的字、可信度、中文詞）。
 _RENT = r"(motor ?-?(bike|cycle)s?|scooters?|\bbikes?|moped).{0,12}(rent|hire)|(rent|hire).{0,14}(motor|scooter|bike|moped)|thuê xe máy|เช่า(รถ)?(มอเตอร์ไซ|จักรยานยนต์)|오토바이|スクーター|レンタルバイク|バイクレンタル|(?<!サイクル)レンタルスクーター"
 _DRUG = r"약국|nhà thuốc|ร้านขายยา|ร้านยา|เภสัช|ฟาสซิโน|fascino|pharmac(y|ie)|farmasi|apotek|apotik|\bboots\b|藥房|藥局|药房"

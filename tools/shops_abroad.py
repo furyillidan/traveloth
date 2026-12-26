@@ -15,6 +15,8 @@ import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
 import shops_words as more
 
 MIN_CONFIDENCE = 0.7
+# 店很少的地方，來源給的可信度普遍偏低（帛琉的 Jasmine Thai 是 0.51），門檻放寬這麼多。
+LENIENT = {"PW": 0.2, "KH": 0.1}
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
 MAX_FOOD, MAX_OTHER = 9000, 1500
 MAX_STORES = 80   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家
@@ -414,6 +416,10 @@ def asia_sight_words(path, name, confidence, row, country):
     return []
 
 
+# 飯店名字後面接的「& Spa」「and Restaurant」：是飯店附的，不是 SPA 或餐廳。
+HOTEL_EXTRAS = re.compile(r"\b(hotels?|resorts?|residences?|villas?|hostel|boutique|inn|suites?|lodge|guest ?house|palace)\b([^&+|@,]{0,25}?) ?(&|\+|,|\band\b) ?(day |wellness |pool |rooftop )*(spa|bar|restaurant|lounge|caf[eé])s?\b.*$", re.I)
+
+
 def kind_of(path, name, confidence, country):
     if path[:1] == ["food_and_drink"]:
         if NOT_FOOD.search(name) or (country in WEST_AND_ASIA and LOCAL_NOT_FOOD[country].search(name)) or SKIP_FOOD_PATHS & set(path):
@@ -425,6 +431,8 @@ def kind_of(path, name, confidence, country):
         if "alcoholic_beverage_venue" in path or "bar" in path or "gastropub" in path or "pub" in path:
             return "bar"
         return "cafe" if {"coffee_shop", "cafe", "tea_room", "bubble_tea_shop", "smoothie_juice_bar", "non_alcoholic_beverage_venue"} & set(path) else "food"
+    if path[:1] == ["lodging"] and country in asia.COUNTRIES:
+        name = HOTEL_EXTRAS.sub(r"\1\2", name)
     if country in WEST_AND_ASIA:
         if LOCAL_NOT_PLACES[country].search(name) or len(name) > 45:
             return None
@@ -461,6 +469,7 @@ def shops(rows, country, cuisines, box):
         address = (row["addresses"] or [{}])[0] or {}
         if confidence < 0.5 or "closed" in (row["operating_status"] or "") or address.get("country") not in (None, country, "VA" if country == "IT" else country):
             continue
+        confidence = min(1, confidence + LENIENT.get(country, 0))
         path = (row["taxonomy"] or {}).get("hierarchy") or []
         names = row["names"] or {}
         name = clean_name(names.get("primary"))
