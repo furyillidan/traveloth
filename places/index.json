@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-26T0332",
+ "version": "2026-12-26T0337",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -264,10 +264,10 @@
     14.74,
     121.1
    ],
-   "version": "2026-12-23T0131",
-   "count": 7920,
+   "version": "2026-12-26T0337",
+   "count": 7922,
    "file": "manila.json",
-   "bytes": 557870
+   "bytes": 558057
   },
   {
    "id": "cebu",
@@ -278,10 +278,10 @@
     10.42,
     124.05
    ],
-   "version": "2026-12-23T0131",
-   "count": 1892,
+   "version": "2026-12-26T0337",
+   "count": 2040,
    "file": "cebu.json",
-   "bytes": 121583
+   "bytes": 132428
   },
   {
    "id": "fukuoka",
@@ -1230,10 +1230,10 @@
     12.0,
     121.96
    ],
-   "version": "2026-12-23T0131",
-   "count": 469,
+   "version": "2026-12-26T0337",
+   "count": 483,
    "file": "boracay.json",
-   "bytes": 28918
+   "bytes": 29714
   },
   {
    "id": "bohol",
@@ -1244,10 +1244,10 @@
     9.85,
     124.2
    ],
-   "version": "2026-12-23T0131",
-   "count": 644,
+   "version": "2026-12-26T0337",
+   "count": 812,
    "file": "bohol.json",
-   "bytes": 41454
+   "bytes": 51497
   },
   {
    "id": "bali",
