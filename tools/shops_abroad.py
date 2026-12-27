@@ -11,6 +11,7 @@ import re
 import shops_asia as asia
 import shops_europe as europe
 import shops_names as called
+import shops_seasons as seasons
 import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
 import shops_west  # noqa: F401  瑞士、德國、土耳其、紐西蘭、加拿大，和義大利多加的城市
 import shops_words as more
@@ -574,5 +575,7 @@ def shops(rows, country, cuisines, box):
         each[cell] += 1
         if each[cell] <= MAX_STORES:
             kept.append(shop)
-    return kept + [shop for (_, _, food), group in cells.items()
+    kept += [shop for (_, _, food), group in cells.items()
             for _, shop in sorted(group, key=lambda g: -g[0])[:MAX_FOOD if food else MAX_OTHER]]
+
+    return kept + seasons.add(kept, country, box, meters)
