@@ -100,6 +100,7 @@ ASIA_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.ASI
 NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
 WEST_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.WEST_SIGHTS]
 NOT_WEST_SIGHTS = re.compile(more.NOT_WEST_SIGHTS, re.I)
+FACILITIES = [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in more.FACILITIES]
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
 COMPANY = re.compile("株式会社|有限会社|本社|営業所|求人|工場|주식회사|㈜|본사|บริษัท|công ty|有限公司|sdn\\.? ?bhd|pte\\.? ?ltd", re.I)
 # 店名看不出來就用來源的類別。
@@ -412,6 +413,10 @@ def store_words(path, name, confidence, country):
 def asia_sight_words(path, name, confidence, row, country):
     """原本沒收到的設施（亞洲：博物館、動物園、樂園、草莓園；歐美：劇院、溜冰場、遊船）；不是就空的。"""
     west = country in europe.COUNTRIES
+    if path and len(name) <= 40 and not any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
+        for wanted, good, bad, least, words in FACILITIES:
+            if path[-1] in wanted and confidence >= least and good.search(name) and not bad.search(name) and len(re.sub(r"\W", "", good.sub("", name))) >= 2:
+                return words
     if not path or len(name) > 40 or (NOT_WEST_SIGHTS if west else NOT_ASIA_SIGHTS).search(name) or not ((row["addresses"] or [{}])[0] or {}).get("freeform"):
         return []
     if any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
