@@ -108,6 +108,12 @@ STORES = [
     ({"shopping"}, r"^(uniqlo|優衣庫|gu( |$)|無印良品|muji|zara|h&m|net( |$)|lativ|大創|daiso|宜得利|nitori|ikea|宜家|特力屋|hola|小北百貨|金興發|光南大批發|寶家)", r"有限|物流", 0.65, "逛街 生活用品 衣服"),
     (None, r"(?<![中雙永])和服(?!務)|韓服(?!飾)|漢服|旗袍(租|體驗)|古裝", r"訂製|教|協會|婚|服務", 0.65, "和服體驗 換裝 拍照"),
     (None, r"人生四格|自助拍貼|拍貼機|photomatic|life4cuts|photoism|自拍館", r"加盟|出租", 0.65, "拍貼 人生四格"),
+    ({"pharmacy"}, r"藥局|藥房|pharmacy", r"中藥|獸|動物|寵物|批發|醫院|診所|衛生所|門診|器材|資訊|管理|有限", 0.75, "藥局 買藥 藥妝"),
+    ({"theatre_venue", "performing_arts_venue", "music_venue", "arts_and_entertainment", "cultural_center", "opera_house"}, r"劇[場院]|戲[院臺台]$|theat(er|re)\b|playhouse", r"影城|影音|家庭劇院|投影|音響|電影|舞蹈|舞團|劇團|讚美|股份|傳播|排練|國小|國中|高中|製作|密室|教", 0.7, "劇院 劇場 看戲 表演"),
+    ({"theatre_venue", "performing_arts_venue", "music_venue", "arts_and_entertainment", "cultural_center", "government_office", "community_and_government"}, r"音樂廳|演藝廳|演藝中心|(流行|海洋)音樂中心|concert hall", r"床|會館|圖書|國小|國中|高中|小學|股份|傳播|教|前$|停車", 0.7, "音樂廳 演藝廳 音樂會 表演"),
+    ({"ice_skating_rink", "roller_skating_rink", "skating_rink", "sports_and_recreation", "sport_or_fitness_facility"}, r"溜冰場|滑冰|冰宮|冰上樂園|直排輪場|\bice (arena|rink|skat)|skating rink", r"教學|專賣|用品|協會|社區|國小|國中|高中|大學|隊$|委員", 0.7, "溜冰場 溜冰 滑冰"),
+    ({"ferry_boat_company", "ferry_service", "ferry_terminal", "boat_tour", "pier", "marina", "historic_site", "river", "travel_and_transportation", "transportation"}, r"輪渡站|渡輪站|渡船(碼)?頭$|渡船頭河岸|交通船|客運碼頭", r"租車|萊爾富|便利|機車|股份|店$", 0.6, "渡輪 坐船 搭船 碼頭"),
+    ({"museum", "attraction_and_activity", "tourist_attraction", "arts_and_entertainment", "tour_operator", "shopping", "factory_tour", "cultural_center"}, r"觀光工廠|(梅子|機器人)夢工廠", r"有限|股份|醫美|床墊|婚紗|婚禮|車|髮|攝影|影像|音樂", 0.65, "觀光工廠 親子 DIY"),
 ]
 SKIP_PATHS = {"food_and_drink", "lodging", "education", "real_estate_service", "animal_or_pet_service", "manufacturer"}
 

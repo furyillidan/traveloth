@@ -219,12 +219,17 @@ ASIA_SIGHTS = [
     ({"aquarium"}, r"水族館|アクアリウム|아쿠아리움|수족관|aquarium$|aquaria\b|สถานแสดงพันธุ์สัตว์น้ำ|thủy cung", 0.85, "水族館 親子"),
     ({"water_park"}, r"ウォーターパーク|ウォーターランド|プール$|워터파크|물놀이|water ?(park|world)|สวนน้ำ|công viên nước|splash|slide", 0.8, "水上樂園 樂園 親子"),
     ({"amusement_park", "theme_park"}, r"遊園地|ランド$|パーク$|놀이공원|랜드$|월드$|theme park|amusement|\bpark$|\bland\b|\bworld\b|สวนสนุก|công viên", 0.85, "樂園 遊樂園 親子"),
+    ({"theatre_venue", "performing_arts_venue", "opera_house"}, r"劇場$|劇場[ (（]|歌舞伎座|能楽堂|文楽|演舞場|극장$|국악당|劇院|戲院$|大會堂|\btheat(re|er)s?\b|playhouse|opera house|puppet|โรงละคร|เธียเตอร์|nhà hát|múa rối|teatr", 0.8, "劇院 劇場 看戲 表演"),
+    ({"theatre_venue", "performing_arts_venue", "music_venue"}, r"コンサートホール|音楽堂|シンフォニーホール|콘서트홀|아트홀|예술의전당|예술회관|音樂廳|演藝廳|concert ?hall|philharmonic hall|symphony hall|recital hall|nhạc viện", 0.8, "音樂廳 音樂會 表演"),
+    ({"ice_skating_rink", "skating_rink"}, r"スケート(場|リンク|センター)|アイス(アリーナ|リンク|スケート)|スケ(ート)?場|아이스(링크|아레나)|빙상장|스케이트장|溜冰|滑冰|冰上|\bice\b|\brink\b|ลานสเก็ต|ไอซ์สเก็ต|trượt băng", 0.75, "溜冰場 溜冰 滑冰"),
+    ({"boat_tour", "ferry_boat_company", "ferry_service", "ferry_terminal"}, r"遊覧船|観光船|屋形船|水上バス|クルーズ|フェリー|汽船|渡船|유람선|크루즈|여객터미널|페리|\bcruises?\b|\bferr(y|ies)\b|boat (trip|tour)s?|fast ?boat|\bjunk\b|bum ?boat|渡輪|遊船|小輪|碼頭|du thuyền|tàu cao tốc|ท่าเรือ|ล่องเรือ", 0.75, "遊船 坐船 渡輪"),
+    ({"hot_springs", "public_bath_house"}, r"温泉|溫泉|온천|hot ?springs?|onsen|น้ำพุร้อน|air panas|suối (nước )?(khoáng )?nóng", 0.75, "溫泉 泡湯"),
     ({"farm", "fruit_farm", "orchard"}, r"vườn dâu|dâu tây|strawberr|いちご|딸기|สตรอเบอ", 0.7, "草莓園 採草莓"),
     ({"farm", "ranch", "attraction_farm", "dairy_farm"}, r"牧場|목장|\branch\b|sheep|alpaca|ฟาร์มแกะ|cừu", 0.75, "牧場 親子"),
     ({"farm", "orchard", "fruit_farm"}, r"りんご園|ぶどう園|果樹園|観光農園|果物狩り|みかん園|さくらんぼ|체험농장|과수원|fruit farm|orchard|สวนผลไม้", 0.75, "採果 果園"),
 ]
 # 博物館類不套用海灘那張排除表（「Center」「House」是正常名字），只擋這些。
-NOT_ASIA_SIGHTS = r"erotic|llao|great world|shopping|hotel|resort|villa|homestay|ホテル|호텔|펜션|โรงแรม|khách sạn|\bcaf[eé]|coffee|커피|카페|restaurant|\bshops?\b|ショップ|売店|店$|store|ticket|parking|駐車場|주차장|入口|出口|前$|office|事務所|株式会社|有限会社|company|công ty|corporation|\bco\.|school|office|toilet|トイレ|\bgate\b|アパート|マンション|condo|apartment|\bzone\b|支店|大学|ペット|\bpets?\b|\bfish\b|熱帯魚|supply|駅$|estate|industrial|market|ตลาด|golf|driving|\bday \d|party|[!?~❤️#@]"
+NOT_ASIA_SIGHTS = r"erotic|\bktv\b|night ?club|operati(ng|on) (theat|complex)|lecture theat|dressing room|guest ?house|市民劇場|子ども劇場|劇団|協会|協同組合|予約センター|営業所|llao|great world|shopping|hotel|resort|villa|homestay|ホテル|호텔|펜션|โรงแรม|khách sạn|\bcaf[eé]|coffee|커피|카페|restaurant|\bshops?\b|ショップ|売店|店$|store|ticket|parking|駐車場|주차장|入口|出口|前$|office|事務所|株式会社|有限会社|company|công ty|corporation|\bco\.|school|office|toilet|トイレ|\bgate\b|アパート|マンション|condo|apartment|\bzone\b|支店|大学|ペット|\bpets?\b|\bfish\b|熱帯魚|supply|駅$|estate|industrial|market|ตลาด|golf|driving|\bday \d|party|[!?~❤️#@]"
 
 # ---- 歐洲、澳洲、紐西蘭、美國、加拿大的景點設施（2026-12-27）：來源分類很雜，分類和名字兩個都要像才收 ----
 WEST_SIGHTS = [
