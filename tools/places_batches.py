@@ -15,9 +15,11 @@ MIRROR_NAMES = {"china/hong-kong": "china/hong_kong", "indonesia/nusa-tenggara":
                 "../europe/italy/centro": "../europe/italy/lazio",
                 "../europe/spain/cataluna": "../europe/spain/catalunya", "../europe/netherlands/noord-holland": "../europe/netherlands/noord_holland",
                 "../north-america/us/new-york": "../north-america/us-northeast/new-york",
-                "../north-america/us/california/socal": "../north-america/us-west/california", "../north-america/us/california/norcal": "../north-america/us-west/california"}
+                "../north-america/us/california/socal": "../north-america/us-west/california", "../north-america/us/california/norcal": "../north-america/us-west/california",
+                "../north-america/canada/british-columbia": "../north-america/canada/british_columbia"}
 NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore-brunei",
-             "../north-america/us/nevada", "../north-america/us/arizona", "../north-america/us/hawaii", "../north-america/us/washington"}
+             "../north-america/us/nevada", "../north-america/us/arizona", "../north-america/us/hawaii", "../north-america/us/washington",
+             "../europe/germany/bayern/oberbayern", "../europe/germany/bayern/schwaben", "../australia-oceania/new-zealand"}
 # 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
     "tw-north-central": ("taiwan", ["taipei", "taichung"]),
@@ -35,7 +37,8 @@ BATCHES = {
     "japan-shikoku": ("japan/shikoku", ["takamatsu", "matsuyama"]),
     "hong-kong": ("china/hong-kong", ["hong-kong"]),
     "macau": ("china/macau", ["macau"]),
-    "korea": ("south-korea", ["seoul", "busan", "jeju", "gyeongju", "daegu", "incheon", "yeosu", "suncheon", "pohang", "andong"]),
+    "korea": ("south-korea", ["seoul", "busan", "jeju", "gyeongju", "daegu", "incheon", "yeosu", "suncheon", "pohang", "andong",
+                               "chuncheon-gapyeong", "tongyeong-geoje"]),
     "thailand": ("thailand", ["bangkok", "chiang-mai", "phuket", "pattaya", "krabi", "samui", "ayutthaya", "chiang-rai", "maeklong"]),
     "malaysia-singapore": ("malaysia-singapore-brunei", ["kuala-lumpur", "singapore", "penang", "malacca",
                                                          "kota-kinabalu", "langkawi", "putrajaya", "genting"]),
@@ -64,6 +67,20 @@ BATCHES = {
     "grand-canyon": ("../north-america/us/arizona", ["grand-canyon"]),
     "hawaii": ("../north-america/us/hawaii", ["oahu"]),
     "seattle": ("../north-america/us/washington", ["seattle"]),
+    # 2026-12-27 加的。鏡像有切得比較小的就用鏡像的（義大利各大區、土耳其各區、多倫多一帶）。
+    "venice": (MIRROR + "../europe/italy/veneto", ["venice"]),
+    "florence": (MIRROR + "../europe/italy/toscana", ["florence", "pisa"]),
+    "milan": (MIRROR + "../europe/italy/lombardia", ["milan"]),
+    "cinque-terre": (MIRROR + "../europe/italy/liguria", ["cinque-terre"]),
+    "switzerland": ("../europe/switzerland", ["zurich", "rhine-falls", "lucerne", "titlis", "interlaken-jungfrau", "zermatt"]),
+    "munich": ("../europe/germany/bayern/oberbayern", ["munich"]),
+    "neuschwanstein": ("../europe/germany/bayern/schwaben", ["neuschwanstein"]),
+    "istanbul": (MIRROR + "../europe/turkey/marmara", ["istanbul"]),
+    "cappadocia": (MIRROR + "../europe/turkey/central_anatolia", ["cappadocia"]),
+    "new-zealand": ("../australia-oceania/new-zealand", ["auckland", "hobbiton", "rotorua", "queenstown", "christchurch"]),
+    "vancouver": ("../north-america/canada/british-columbia", ["vancouver"]),
+    "toronto": (MIRROR + "../north-america/canada/ontario/golden_horseshoe", ["toronto", "niagara"]),
+    "banff": ("../north-america/canada/alberta", ["banff", "lake-louise"]),
 }
 
 

@@ -57,6 +57,19 @@ on:
           - grand-canyon
           - hawaii
           - seattle
+          - venice
+          - florence
+          - milan
+          - cinque-terre
+          - switzerland
+          - munich
+          - neuschwanstein
+          - istanbul
+          - cappadocia
+          - new-zealand
+          - vancouver
+          - toronto
+          - banff
 
 permissions:
   contents: write

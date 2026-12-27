@@ -12,6 +12,7 @@ import shops_asia as asia
 import shops_europe as europe
 import shops_names as called
 import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
+import shops_west  # noqa: F401  瑞士、德國、土耳其、紐西蘭、加拿大，和義大利多加的城市
 import shops_words as more
 
 MIN_CONFIDENCE = 0.7
@@ -401,7 +402,8 @@ def store_words(path, name, confidence, country):
     found = [b.split() for pattern, b in STORES[country] if pattern.search(name)]
     if not found or confidence < more.SURE.get(found[0][0], 0.75):
         return []
-    return list(dict.fromkeys(w for words in found for w in words))
+    found = list(dict.fromkeys(w for words in found for w in words))
+    return found if country not in europe.STORE_OK or europe.STORE_OK[country](path, name, found) else []
 
 
 def asia_sight_words(path, name, confidence, row, country):
@@ -522,6 +524,8 @@ def shops(rows, country, cuisines, box):
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"
         words = same_things(words, name, country)
+        if country in europe.TIDY:
+            words = europe.TIDY[country](words, kind, name)
         cuisine = next((cuisines[p] for p in reversed(path) if p in cuisines), "") if path[:1] == ["food_and_drink"] else ""
         shop = [name, round(row["bbox"]["ymin"], 5), round(row["bbox"]["xmin"], 5), kind, phone, clean_address(address, country), cuisine, " ".join(words)]
         key = re.sub(r"\W", "", names.get("primary") or "").lower()
