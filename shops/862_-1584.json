@@ -1,6 +1,7 @@
 [
 ["Taco Bell",43.10022,-79.19424,"food","+1 905-684-4806","379 Ontario St, St Catharines","","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Boston Pizza",43.10029,-79.16021,"food","","4950 Clifton Hill","american","披薩 比薩 美式 美式餐廳"],
+["Beechwood Golf and Social House",43.10486,-79.1741,"sight","+1 905-680-4653","4680 Thorold Townline Rd, Niagara Falls","","高爾夫球場 高爾夫 打球"],
 ["Johnny Rocco's Pizza Wagon",43.11349,-79.17587,"food","","3393 Thorold Townline Rd, Niagara Falls","pizza","披薩 比薩"],
 ["Tim Hortons",43.11407,-79.17679,"cafe","+1 905-227-9009","1040 Thorold Stone Road","coffee_shop","提姆霍頓 國民咖啡 甜甜圈 咖啡 TimHortons 咖啡廳 咖啡店"],
 ["Pizza Pizza",43.11439,-79.17697,"food","+1 416-303-4821","1040 Thorold Stone Rd Petro Canada Gas Station","","披薩 比薩 速食"],
@@ -19,5 +20,6 @@
 ["Yummy and Crumby",43.13084,-79.19904,"bakery","+1 519-635-7137","68 Ormond St N, Thorold","bakery","麵包"],
 ["Early Bird Restaurant",43.1333,-79.19936,"food","+1 905-680-8464","2 Merritt St, St Catharines","breakfast","早午餐 早餐"],
 ["Jackson Trigg Winery",43.1453,-79.17208,"bar","","Niagara-on-the-Lake","","冰酒 酒莊 葡萄酒 紅酒"],
-["Lorenzo’s Breakfast Diner & Good Food Co",43.14587,-79.18861,"food","+1 905-358-2433","48 Glendale ave, St. Catharines","breakfast","早午餐 早餐"]
+["Lorenzo’s Breakfast Diner & Good Food Co",43.14587,-79.18861,"food","+1 905-358-2433","48 Glendale ave, St. Catharines","breakfast","早午餐 早餐"],
+["Royal Niagara Golf Club",43.14881,-79.16999,"sight","+1 866-769-2518","1 Niagara-on-the-Green Blvd, Niagara-on-the-Lake","","高爾夫球場 高爾夫 打球 尼加拉瀑布"]
 ]

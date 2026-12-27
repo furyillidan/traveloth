@@ -1,11 +1,13 @@
 [
 ["Vancouver Aquarium",49.30063,-123.13076,"sight","+1 778-655-9554","845 Avison Way, Vancouver","","溫哥華水族館 水族館 親子 溫哥華"],
+["Brockton Point Lighthouse",49.30079,-123.11708,"sight","+1 604-873-7000","Vancouver","","燈塔"],
 ["Upstream Café",49.30087,-123.13079,"cafe","","Vancouver Aquarium","","咖啡 咖啡廳 咖啡店"],
 ["Stanley Park",49.302,-123.1376,"sight","","","","史丹利公園 公園 腳踏車"],
 ["Lumberman's Arch Cafe",49.3028,-123.13126,"food","+1 604-683-1956","Stanley Park Dr, Vancouver","","咖啡 咖啡廳 速食 咖啡店"],
 ["Point View Cafe Stanley Park",49.31029,-123.14913,"cafe","","Stanley Park Dr, Vancouver","","咖啡 咖啡廳 咖啡店"],
 ["Prospect Point Café",49.31259,-123.14287,"cafe","+1 604-669-2737","5601 Stanley Park Dr, Vancouver","","咖啡 咖啡廳 咖啡店"],
 ["Prospect Point Lookout",49.31362,-123.14228,"sight","+1 604-985-7474","5601 Stanley Park Dr, Vancouver","","觀景台 展望台"],
+["Prospect Point Lighthouse",49.31402,-123.14142,"sight","","1151 Stanley Park Dr, Vancouver","","燈塔"],
 ["Thomas Haas Fine Chocolates and Patisserie",49.31476,-123.10052,"food","+1 604-924-1847","998 Harbourside Dr, North Vancouver","","甜點 蛋糕 巧克力 伴手禮"],
 ["Morning Star Bubble Tea",49.31478,-123.10122,"cafe","+1 604-988-2512","998 Harbourside Dr, North Vancouver","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Lions Gate Bridge",49.3149,-123.13908,"sight","","Lions Gate Bridge Rd, Vancouver","","獅門大橋"],

@@ -34,6 +34,7 @@
 ["Greenview Estate",-28.04184,153.35738,"hotel","+61 438-422-160","20 Longmorn Cres, Gold Coast","","飯店 旅館 住宿"],
 ["Therefore Coffee",-28.04178,153.35487,"cafe","+61 449-505-518","9/9 Lacy Court, Gold Coast","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Cafe Junie",-28.04054,153.35497,"cafe","+61 449-251-563","45 City Link Dr, Gold Coast","","咖啡 咖啡廳 咖啡店"],
+["Lakelands Golf Club",-28.03997,153.38182,"sight","+61 7-5579-8700","100 Lakelands Dr, Gold Coast","","高爾夫球場 高爾夫 打球"],
 ["Signature Waterfront Apartments",-28.03901,153.38263,"hotel","+61 7-5510-6666","Signature Waterfront Apartments, 135 Lakelands Dr, Gold Coast","","公寓式酒店 住宿 飯店 旅館"],
 ["Le Vintage Cafe",-28.03559,153.35179,"cafe","+61 7-5518-4511","1 Kurilpa St, Gold Coast","","咖啡 咖啡廳 咖啡店"],
 ["Fish 'n Fresh",-28.03556,153.35463,"food","+61 7-5530-3474","19 Keller Cres, Gold Coast","",""],
@@ -69,6 +70,7 @@
 ["Carrara Sushi",-28.02885,153.38681,"food","+61 7-5579-9110","54 Manchester Rd Shop 3, Carrara","","壽司 生魚片 日式料理"],
 ["Local Joe Cafe",-28.02885,153.38699,"cafe","+61 491-682-034","Shop 2/54 Manchester Rd, Gold Coast","","咖啡 咖啡廳 咖啡店"],
 ["Nest Coffee Lounge",-28.02859,153.3867,"cafe","+61 7-5594-1115","54 Manchester Rd, Gold Coast","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Palm Meadows Golf Course",-28.02761,153.37794,"sight","+61 7-5594-2450","Palm Meadows Dr, Gold Coast","","高爾夫球場 高爾夫 打球"],
 ["The Back Page",-28.02726,153.38876,"bar","","8 Riverbend Ave., Carrara","","啤酒花園 啤酒"],
 ["Stentons Cakes",-28.02658,153.39754,"bakery","+61 417-781-454","67 River Cres, Gold Coast","bakery","甜點 蛋糕 麵包"],
 ["North Burleigh Surf life Saving Club",-28.02548,153.38675,"bar","","10 Craig Ave, Gold Coast","","海邊俱樂部 平價餐廳 酒吧 伯利角"],
@@ -95,7 +97,9 @@
 ["Randhawa's Indian Cuisine",-28.0156,153.37404,"food","+61 7-5594-5050","6/3027 The Blvd, Gold Coast","indian","印度 咖哩 印度料理 印度菜"],
 ["BWS",-28.01495,153.37402,"gift","","15/458 Olsen Ave, Molendinar","","酒專賣 葡萄酒 紅酒"],
 ["Salt & Malt",-28.01382,153.35339,"food","+61 432-871-445","5 Rosella Ct, Gold Coast","",""],
+["River Gardens Caravan Park",-28.01336,153.38017,"sight","+61 7-5594-4211","672-718 Nerang Broadbeach Rd, Gold Coast","","露營 露營區 營地 露營車營地 住宿"],
 ["Cafe Botticelli",-28.01142,153.35306,"cafe","+61 7-5596-3225","53 Pappas Way, Ashmore","","咖啡 咖啡廳 咖啡店"],
+["Emerald Lakes Golf Club",-28.01068,153.36722,"sight","+61 7-5594-4400","3 Alabaster Dr, Gold Coast","","高爾夫球場 高爾夫 打球"],
 ["Kmart",-28.01058,153.39261,"gift","+61 7-3215-8303","Cnr of Ashmore Rd and Glynn St, Benowa","","平價百貨 生活用品"],
 ["Gold Coast Regional Botanic Garden",-28.01041,153.3797,"sight","","Cabana Blvd, Gold Coast","","植物園 花園 黃金海岸"],
 ["Zambrero AU",-28.00994,153.39204,"food","","203 Ashmore Rd, BENOWA","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
@@ -138,6 +142,7 @@
 ["Grill'd Benowa Gardens",-28.00576,153.39014,"food","+61 7-5539-1999","Benowa Gardens Shopping Centre, Benowa Road","burger","漢堡 燒烤 烤肉"],
 ["Carrara Indoor Sports Stadium",-28.00566,153.36523,"gift","+61 7-5581-7082","296 Nerang Broadbeach Rd, Gold Coast","","球場 體育館 看球賽"],
 ["HOT WOk RESTAURANT",-28.00533,153.35057,"food","+61 7-5579-8933","124 Pappas Way #1, Carrara","",""],
+["Carrara Gardens Golf Course",-28.00525,153.35902,"sight","+61 7-5596-0404","Gold Coast","","高爾夫球場 高爾夫 打球"],
 ["BWS",-28.00523,153.35074,"gift","+61 7-5530-7221","10 Merridowns Shopping Centre Jura St, Carrara","","酒專賣 葡萄酒 紅酒"],
 ["Pappas Way Seafood",-28.0052,153.35062,"food","+61 7-5579-9646","124 Pappas Way, Carrara","seafood","海鮮 生蠔"],
 ["Papa Rollys",-28.00511,153.35049,"food","+61 412-520-719","124 Pappas Way, Gold Coast","",""],
@@ -164,5 +169,6 @@
 ["Red Rooster Carrara",-28.00101,153.35919,"food","+61 7-2105-1527","7 Eleven Service Station, 2/1 Chisholm Rd &, Nerang Broadbeach Rd, Gol","","烤雞 炸雞"],
 ["Currymehurry",-28.00087,153.35904,"food","+61 434-715-911","1 Chisholm Rd, Gold Coast","indian","印度 咖哩 印度料理 印度菜"],
 ["BWS",-28.00083,153.35959,"gift","+61 7-5502-0732","Shop 4, Cnr Chisholm &, Nerang Broadbeach Rd, Gold Coast","","酒專賣 葡萄酒 紅酒"],
-["The Cafe Rio",-28.00058,153.36038,"cafe","+61 7-5502-1499","Corners of Nerang Broadbeach and Chisholm roads Carrara on the Gold Co","","咖啡 咖啡廳 咖啡店"]
+["The Cafe Rio",-28.00058,153.36038,"cafe","+61 7-5502-1499","Corners of Nerang Broadbeach and Chisholm roads Carrara on the Gold Co","","咖啡 咖啡廳 咖啡店"],
+["Royal Pines Resort Golf Club",-28.00019,153.38115,"sight","+61 7-5597-8700","Ross St., Benowa","","高爾夫球場 高爾夫 打球 渡假村 飯店 住宿 度假村"]
 ]

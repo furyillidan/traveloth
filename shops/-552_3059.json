@@ -88,6 +88,7 @@
 ["The Curry Castle",-27.57517,152.9832,"food","+61 7-3172-6653","7/146 Blunder Rd, Brisbane","indian","印度 咖哩 印度料理 印度菜"],
 ["Mukkomi sushi",-27.57509,152.98306,"food","+61 494-143-516","Shop 11/146 Blunder Rd, Brisbane","sushi","壽司 生魚片 日式料理"],
 ["Laundromat Oxley",-27.57491,152.98286,"gift","+61 405-716-637","Shop 13/146 Blunder Rd, Brisbane","","自助洗衣 洗衣店"],
+["Oxley pines caravan park",-27.57441,152.96722,"sight","+61 7-3375-4465","82 Kimberley St, Brisbane","","露營 露營區 營地 露營車營地 住宿"],
 ["TacToys - Gel Blasters",-27.57419,152.96521,"gift","","6 Fienta Place, Darra","","玩具 玩具店"],
 ["Darra Motel & Conference Centre",-27.57407,152.9552,"hotel","+61 7-3375-5047","2704 Ipswich Rd, Brisbane","","汽車旅館 住宿 飯店 旅館"],
 ["Diamonds Hotel",-27.57402,152.97313,"bar","+61 7-3051-7648","corner Of Rudd Street & Freeman Road, Inala","","澳洲酒館 酒吧 啤酒 英式酒吧"],
@@ -98,6 +99,7 @@
 ["Maxim Restaurant",-27.57301,152.95363,"food","+61 7-3713-7049","19 Darra Station Road","","亞洲料理"],
 ["Thanh Van Vietnamese & Chinese Restaurant",-27.57297,152.95352,"food","+61 7-3713-7049","11 Darra Station Rd, Brisbane","vietnamese","中式 中國菜 越式 越南料理 越南菜 中餐 中華料理"],
 ["Banjo's Darra",-27.57268,152.96005,"bakery","+61 7-3102-2639","2596 Ipswich Rd, Brisbane","bakery","麵包"],
+["Oxley Golf Club",-27.57164,152.97717,"sight","+61 7-3379-6322","290 Boundary Rd, Brisbane","","高爾夫球場 高爾夫 打球"],
 ["Kokonut Hospitality at Oxley Golf Club",-27.57101,152.97734,"cafe","+61 460-921-339","290 Boundary Rd, Brisbane","","咖啡廳 咖啡 咖啡店"],
 ["Yalumba Wines",-27.57076,152.98502,"bar","+61 7-3373-5777","120 Factory Rd, Brisbane","","葡萄酒 紅酒"],
 ["Barambah Organics",-27.57033,152.98361,"food","+61 7-3278-1544","83 Boundary Rd, Brisbane","",""],
@@ -160,6 +162,7 @@
 ["Ripple Oxley Massage Day Spa And Beauty",-27.55856,152.97035,"gift","+61 438-567-906","Englefield Rd, Oxley","","按摩 SPA"],
 ["Woodfellas Pizzeria",-27.55791,152.99799,"food","+61 7-3200-6183","31 Suscatand St, Brisbane","pizza","披薩 比薩 Pizza"],
 ["First Choice Liquor",-27.55788,152.97827,"gift","+61 7-3361-5600","1225-1235 Oxley Road","","酒專賣 葡萄酒 紅酒"],
+["Oxley Golf Course",-27.55508,152.97932,"sight","","972 Oxley Rd, Brisbane","","高爾夫球場 高爾夫 打球"],
 ["New punjab Indian Restaurant",-27.55506,152.95767,"food","+61 7-3288-4050","31 Harris Place, Seventeen Mile Rocks","","印度 咖哩 印度料理 印度菜"],
 ["Liquorland Oxley",-27.55418,152.97484,"gift","+61 7-3379-2165","113 Oxley Station Road","","酒專賣 葡萄酒 紅酒"],
 ["Pellegrini",-27.55407,152.97517,"food","+61 7-3379-3366","113 Oxley Station Rd, Brisbane","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -180,5 +183,6 @@
 ["Black Milk Coffee",-27.55331,152.97418,"cafe","+61 423-222-063","167 Oxley Station Rd, Brisbane","","咖啡 咖啡廳 咖啡店"],
 ["Oxley Cafe",-27.55289,152.9743,"cafe","+61 7-3379-2666","94 Cook St, Brisbane","","咖啡 咖啡廳 咖啡店"],
 ["Thai Malila Oxley",-27.55279,152.97459,"food","+61 7-3278-4222","87 Cook St, Brisbane","thai","泰式 泰式料理 泰國菜"],
-["Oxley Guest House & Flats",-27.55103,152.97661,"hotel","+61 7-3379-1729","55 Ellen St, Brisbane","","公寓式酒店 住宿 民宿 青旅 飯店 旅館 青年旅館 背包客棧"]
+["Oxley Guest House & Flats",-27.55103,152.97661,"hotel","+61 7-3379-1729","55 Ellen St, Brisbane","","公寓式酒店 住宿 民宿 青旅 飯店 旅館 青年旅館 背包客棧"],
+["Corinda Golf Course",-27.55043,152.98753,"sight","+61 7-3379-7836","375 Cliveden Ave, Brisbane","","高爾夫球場 高爾夫 打球"]
 ]

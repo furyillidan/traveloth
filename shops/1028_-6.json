@@ -148,6 +148,7 @@
 ["The Albion",51.40918,-0.29795,"bar","+44 20-8439-7787","45 Fairfield Rd, Kingston upon Thames","","英式酒吧 酒吧 啤酒"],
 ["Europcar",51.40924,-0.28798,"gift","+44 3713-841554","64 Cambridge Rd, Kingston upon Thames","","租車"],
 ["Pco Car Hire London",51.40941,-0.28861,"gift","+44 7780-111132","2 CAMBRIDGE ROAD, KINGSTON UPON THAMES","","租車 倫敦"],
+["Malden Golf Club",51.40976,-0.25822,"sight","+44 20-8942-0654","11 Malden Golf Club, Traps Ln, New Malden","","高爾夫球場 高爾夫 打球"],
 ["River Cafe",51.40982,-0.28897,"cafe","+44 20-3643-3898","35 Cambridge Rd, Kingston upon Thames","","咖啡 咖啡廳 咖啡店"],
 ["Royal Haweli",51.40987,-0.2893,"food","+44 20-8541-4380","27 Cambridge Road, Kingston upon Thames","","速食"],
 ["Best Kebabs and Pizza",51.40989,-0.28919,"food","+44 20-8546-1200","29 Cambridge Rd, Kingston upon Thames","","沙威瑪 土耳其烤肉 披薩 比薩 速食"],
@@ -263,6 +264,8 @@
 ["Kingfisher Fish Bar",51.41859,-0.29707,"food","+44 20-8547-1386","153 Kings Road, Kingston upon Thames","seafood","炸魚薯條"],
 ["Boho Cafe",51.4186,-0.29678,"cafe","+44 20-8549-6235","159A Kings Rd, Kingston upon Thames","","咖啡 咖啡廳 咖啡店"],
 ["The Alexandra",51.41861,-0.28867,"bar","+44 20-8546-8698","50 Park Road, Kingston Upon Thames","","啤酒花園 啤酒"],
+["Coombe Hill Golf Club",51.41869,-0.26218,"sight","+44 20-8336-7600","Golf Club Dr, Kingston upon Thames","","高爾夫球場 高爾夫 打球"],
+["Coombe Wood Golf Club",51.41881,-0.27578,"sight","+44 20-8942-0388","George Rd, Kingston upon Thames","","高爾夫球場 高爾夫 打球"],
 ["Kingston Lodge Hotel",51.41894,-0.27892,"hotel","+44 20-8541-4481","94 Kingston Hill, Kingston upon Thames","","飯店 旅館 住宿"],
 ["The Lalouette Inn",51.41904,-0.29664,"food","","3, Staunton Road, Kingston upon Thames","",""],
 ["Co-op Food",51.41923,-0.2935,"gift","+44 20-8549-0767","178 Kings Road, Kingston upon Thames","","超市"],
@@ -283,6 +286,7 @@
 ["Omega",51.43518,-0.25742,"gift","+44 20-8549-1256","4 VALE PARADE, LONDON","","手錶 名錶"],
 ["Vanilla Patisserie",51.43532,-0.2576,"bakery","","1 Vale Parade, London","bakery","甜點 蛋糕 麵包"],
 ["Pen Ponds Café",51.43958,-0.26861,"cafe","+44 20-7581-1188","Richmond Park, London","","咖啡 咖啡廳 咖啡店"],
+["The Richmond Golf Club",51.43987,-0.29712,"sight","+44 20-8940-4351","Sudbrook Park, Richmond","","高爾夫球場 高爾夫 打球"],
 ["The Fox & Duck",51.44,-0.3,"bar","+44 20-8940-4944","194 Petersham Rd, Richmond","","鴨肉 烤鴨 英式酒吧 酒吧 啤酒"],
 ["Pembroke Lodge",51.44246,-0.29451,"cafe","+44 20-8940-8207","Richmond Park","tea","下午茶 茶館"]
 ]

@@ -1,6 +1,7 @@
 [
 ["TCBY",37.4003,-121.87952,"food","+1 408-942-0331","447 Great Mall Dr, Milpitas","ice_cream","冰淇淋"],
 ["Cherry's Cakery",37.4021,-121.89655,"bakery","","2290 Ringwood Ave, San Jose","bakery","麵包"],
+["America-fiji Golf Club",37.40211,-121.88998,"sight","+1 408-955-9505","2310 Lundy Ave, San Jose","","高爾夫球場 高爾夫 打球"],
 ["MLS Hotel",37.40268,-121.89122,"hotel","+1 877-956-4657","2150 Trade Zone Blvd Ste 107, San Jose","","飯店 旅館 住宿"],
 ["Krispy Krunchy Chicken",37.40338,-121.88092,"food","","2644 Cropley Ave, San Jose","","速食"],
 ["Kadhai Kitchen",37.40361,-121.88013,"food","+1 408-444-5845","2678 Cropley Ave, San Jose","indian","印度 咖哩 印度料理 印度菜"],
@@ -325,6 +326,7 @@
 ["Swagat Indian Cuisine",37.44149,-121.89456,"food","+1 408-262-2536","547 Santa Rita Dr, Milpitas","indian","印度 咖哩 印度料理 印度菜"],
 ["California Skin Lightening, Inc. Dba Infuze Md",37.44627,-121.89367,"food","","940 Jacklin Rd, Milpitas","",""],
 ["Juice City",37.44675,-121.88473,"cafe","+1 408-956-8606","357 Jacklin Rd, Milpitas","","果汁 冰沙"],
+["Spring Valley Golf Course",37.44772,-121.85217,"sight","+1 408-262-1722","3441 Calaveras Rd, Milpitas","","高爾夫球場 高爾夫 打球"],
 ["Gangnam House醉江南",37.44786,-121.88804,"food","+1 408-263-9888","1245 Jacklin Rd, Milpitas","chinese","中式 中餐 中華料理"],
 ["Alice s Cafe",37.44789,-121.89271,"cafe","","Milpitas","","咖啡 咖啡廳 咖啡店"],
 ["Hometown Kitchen",37.44808,-121.88826,"food","+1 408-263-9888","1245 Jacklin Rd, Milpitas","chinese","中式 中餐 中華料理"],

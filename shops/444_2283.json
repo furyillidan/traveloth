@@ -1,5 +1,6 @@
 [
 ["South Bay Beach",22.22492,114.19753,"sight","+852 2555-0103","S Bay Rd, Hong Kong","","海灘 沙灘"],
+["玉桂山燈塔",22.22909,114.16161,"sight","","Hong Kong","",""],
 ["Ruby Court",22.22928,114.19913,"food","","55 S Bay Rd, Hong Kong","",""],
 ["Middle Bay Beach",22.22973,114.19809,"sight","+852 2812-2546","S Bay Rd, Hong Kong","","海灘 沙灘"],
 ["Ocean Park 海洋冰室",22.2321,114.17187,"food","","Hong Kong","","茶餐廳 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治"],
@@ -161,6 +162,7 @@
 ["茵亭",22.24616,114.18736,"food","+852 2812-7070","香島道19號香港高爾夫球會","chinese","中式 中餐 中華料理"],
 ["輝記小菜館",22.24634,114.18561,"food","+852 2366-8233","深水埗基隆街176號","",""],
 ["Neptune's Restaurant",22.24635,114.17477,"food","+852 3923-2161","Hong Kong","",""],
+["The Hong Kong Golf Club",22.24636,114.18644,"sight","+852 2812-7070","19 Island Rd, Hong Kong","","高爾夫球場 高爾夫 打球 Deep Water Bay Golf Club"],
 ["Fairway Bistro and Grill",22.24639,114.1865,"food","+852 2812-4620","香島道19號香港高爾夫球會","","燒烤 烤肉"],
 ["katachi_tko",22.24652,114.17013,"food","+852 9123-0821","18 Ocean Park Rd, Hong Kong","",""],
 ["爐炭燒",22.24656,114.17507,"food","","海洋公園海濱樂園夢幻水都","",""],
@@ -170,7 +172,7 @@
 ["Lakeside Chill Bar",22.24672,114.17492,"bar","+852 3923-2323","180號 Wong Chuk Hang Rd","","酒吧"],
 ["Terrace in seaside",22.24676,114.1675,"food","+852 2818-8113","2 Heung Yip Rd, Hong Kong","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["雅聚亭",22.24687,114.16376,"food","","4號 Welfare Rd","chinese","中式 中餐 中華料理"],
-["深水埗六本木居酒屋",22.24689,114.18393,"food","","66 Deep Water Bay Rd, Hong Kong","japanese","日式 日本料理 日式料理"],
+["深水埗六本木居酒屋",22.24689,114.18393,"food","","66 Deep Water Bay Rd, Hong Kong","japanese","日式 日本料理 日式料理 宵夜"],
 ["生隆餅家",22.24689,114.18393,"food","+852 2360-1359","66 Deep Water Bay Rd, Hong Kong","","麵包"],
 ["noc",22.24697,114.167,"cafe","+852 3615-0969","Heung Yip Rd, 467號THE SOUTHSIDEShop LG02, LG Floor","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Sandong Sikdang",22.24699,114.16685,"food","+852 2818-2263","Shop 202-203, 2/F, THE SOUTHSIDE, 11 Heung Yip Rd, Hong Kong","korean","韓式 韓國料理 韓式料理 韓國菜"],

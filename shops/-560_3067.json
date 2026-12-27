@@ -13,7 +13,7 @@
 ["Stellarossa",-27.99941,153.37654,"cafe","+61 7-5597-7696","Benowa","","咖啡廳 咖啡 咖啡店"],
 ["Royal Woods Resort",-27.9988,153.38383,"hotel","+61 7-5597-0650","Royal Woods, 16 Mulyan Pl, Gold Coast","","渡假村 飯店 住宿 度假村 旅館"],
 ["Pie Face",-27.99816,153.35495,"cafe","","171 Nerang-Broadbeach Rd","coffee_shop","肉派 澳洲派 派 咖啡 咖啡廳 咖啡店"],
-["炭火串焼 晴レ乃ヒカリ",-27.99797,153.37906,"food","+61 3-5875-9489","4-12 門前仲町2丁目","","居酒屋"],
+["炭火串焼 晴レ乃ヒカリ",-27.99797,153.37906,"food","+61 3-5875-9489","4-12 門前仲町2丁目","","居酒屋 宵夜"],
 ["Caffe Republic",-27.99578,153.39946,"cafe","+61 7-5539-3060","Shop 1/138-162 Slatyer Ave, Gold Coast","","咖啡 咖啡廳 咖啡店"],
 ["IGA Southport",-27.99542,153.39928,"gift","+61 7-5597-2033","FLOOD MITIGATION BASIN, 168 Slatyer Ave, Gold Coast","","超市 伴手禮 Tim Tam"],
 ["Little Kampung Malaya Restaurant",-27.99524,153.39941,"food","+61 7-5539-2899","Shop 6&7/138-162 Slatyer Ave, Gold Coast","","馬來西亞菜"],
@@ -227,7 +227,7 @@
 ["Three Kings Pizza Parkwood",-27.95707,153.38025,"food","+61 7-5574-5388","310 Olsen Ave, Gold Coast","pizza","披薩 比薩"],
 ["Subway",-27.95704,153.38055,"food","+61 7-5574-6494","310 Olsen Avenue Shop H, Gold Coast","","潛艇堡 三明治"],
 ["Pie Face",-27.95695,153.38052,"cafe","","310 Olsen Avenue","coffee_shop","肉派 澳洲派 派 咖啡 咖啡廳 咖啡店"],
-["Rongcheng Hotpot & Izakaya",-27.95613,153.38158,"food","+61 424-811-666","7 Tonga Pl, Parkwood","chinese","居酒屋 火鍋 中式 中餐 中華料理"],
+["Rongcheng Hotpot & Izakaya",-27.95613,153.38158,"food","+61 424-811-666","7 Tonga Pl, Parkwood","chinese","居酒屋 火鍋 中式 中餐 中華料理 宵夜"],
 ["Cabana BAR And Lounge",-27.95606,153.38486,"bar","+61 7-5603-3200","Melia Ct, Southport","","調酒 酒吧 雞尾酒"],
 ["Aviary Rooftop Bar",-27.95605,153.3846,"bar","+61 7-5603-3200","5 Melia Ct, Gold Coast","","高空酒吧 夜景 景觀 調酒 酒吧 雞尾酒 屋頂酒吧"],
 ["Mackenzie's Sports Bar",-27.95593,153.38396,"food","+61 7-5532-1155","4215 Musgrave Ave, Gold Coast","",""],
@@ -252,5 +252,7 @@
 ["Little India Gold Coast",-27.95208,153.39607,"food","+61 415-418-353","45 Bellevue Parade, Gold Coast","indian","印度 咖哩 黃金海岸 印度料理 印度菜"],
 ["ALs Convenience Aussie and Indian Takeaway",-27.952,153.39615,"food","+61 7-5571-2678","45 Bellevue Pde, Labrador","","印度 咖哩 印度料理 印度菜"],
 ["Gold Coast Burger House",-27.95194,153.39609,"food","+61 415-418-353","45 Bellevue Parade, Gold Coast","burger","漢堡 黃金海岸"],
-["The Club at Parkwood Village",-27.95095,153.37636,"food","+61 7-5563-3342","122 Napper Rd, Parkwood","",""]
+["The Club at Parkwood Village",-27.95095,153.37636,"food","+61 7-5563-3342","122 Napper Rd, Parkwood","",""],
+["Parkwood International Golf Course",-27.95091,153.37654,"sight","+61 7-5563-3342","76/104 Napper Rd, Gold Coast","","高爾夫球場 高爾夫 打球"],
+["Helensvale Golf Club",-27.95058,153.39024,"sight","","26 Chip In Pl, Gold Coast","","高爾夫球場 高爾夫 打球"]
 ]

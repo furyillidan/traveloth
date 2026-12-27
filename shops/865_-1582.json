@@ -43,6 +43,7 @@
 ["The Tea Cosy B&B",43.25373,-79.08754,"hotel","+1 289-242-8042","470 Dorchester St, Niagara-on-the-Lake","","民宿 住宿 飯店 旅館"],
 ["Masaki Sushi",43.25373,-79.06919,"food","+1 905-468-1999","60 Picton St, Niagara-on-the-Lake","sushi","壽司 生魚片 日式料理"],
 ["Zoom Leisure Bikes",43.25375,-79.08347,"gift","+1 905-468-2366","431 Mississagua St, Niagara-on-the-Lake","","租腳踏車 腳踏車 單車出租"],
+["Niagara River Range Rear Lighthouse",43.25384,-79.06061,"sight","","69 Collingwood St, Niagara on the Lake","","燈塔 尼加拉瀑布"],
 ["Queen's Landing",43.25391,-79.06486,"hotel","+1 905-468-2195","155 Byron St, Niagara-on-the-Lake","","飯店 旅館 住宿"],
 ["The Irish Harp Pub",43.25395,-79.07219,"bar","+1 905-468-4443","245 King St, Niagara-on-the-Lake","","酒吧 啤酒 愛爾蘭酒吧"],
 ["Prince of Wales Hotel",43.25396,-79.066,"hotel","+1 905-468-2195","155 Byron St, Niagara-on-the-Lake","","飯店 旅館 住宿"],
@@ -167,7 +168,9 @@
 ["Restaurant Oban Inn",43.25927,-79.07394,"food","+1 905-468-2165","160 Front St N, Niagara-on-the-Lake","seafood","海鮮"],
 ["The Waterfront Patio",43.25927,-79.07291,"food","","143 Front St, Niagara on the Lake","",""],
 ["Cedar Shores",43.25938,-79.09474,"hotel","+1 416-312-3702","59 Shakespeare Ave, Niagara-on-the-Lake","","飯店 旅館 住宿"],
+["Niagara-on-the-Lake Golf Club",43.25945,-79.07342,"sight","+1 905-468-3424","143 Front St, Niagara-on-the-Lake","","高爾夫球場 高爾夫 打球 濱湖尼加拉 尼加拉瀑布"],
 ["Greenview Manor Luxury Bed and Breakfast",43.25959,-79.07511,"hotel","+1 416-988-4921","116 Simcoe St, Niagara-on-the-Lake","","民宿 住宿 飯店 旅館"],
 ["Brock Hollow Bed and Breakfast",43.26096,-79.09074,"hotel","+1 905-468-0088","344 Niagara Boulevard, Niagara-on-the-Lake","","民宿 住宿 飯店 旅館"],
+["Fort Niagara Lighthouse",43.26162,-79.06398,"sight","","Fort Niagara State Park, Youngstown","","燈塔 尼加拉瀑布"],
 ["Mississauga Beach",43.26682,-79.08287,"sight","","Niagara-on-the-Lake","","海灘 沙灘"]
 ]

@@ -141,7 +141,7 @@
 ["Gouter",43.70479,-79.40814,"bakery","+1 416-519-9967","300 Eglinton Ave W, Toronto","bakery","麵包"],
 ["Sasaya Japanese Restaurant",43.7048,-79.40686,"food","+1 416-487-3508","257 Eglinton Ave. West, Toronto","sushi","日式 日本料理 壽司 生魚片 日式料理"],
 ["Sophies Dine-in and Takeout",43.70483,-79.40817,"food","+1 647-350-6788","302 Eglinton Ave W, Toronto","",""],
-["Sake Bar Kushi",43.70484,-79.40697,"food","+1 647-401-1004","257 Eglinton Ave W, Toronto","","居酒屋"],
+["Sake Bar Kushi",43.70484,-79.40697,"food","+1 647-401-1004","257 Eglinton Ave W, Toronto","","居酒屋 宵夜"],
 ["Auld Triangle",43.70485,-79.40761,"bar","","280–286 Eglinton Ave W, Toronto","","愛爾蘭酒吧 酒吧"],
 ["Winston's Dog House",43.7049,-79.40795,"bar","+1 416-886-6242","288 Eglinton Ave. W., Toronto","","調酒 酒吧 雞尾酒"],
 ["Rossini Pizza Pasta E Vino",43.70491,-79.40776,"food","+1 416-483-4004","288 Eglinton Ave W, Toronto","pizza","披薩 比薩 義大利麵 葡萄酒 義大利料理 紅酒"],
@@ -672,5 +672,6 @@
 ["DeliMark Café",43.74784,-79.40717,"cafe","+1 647-748-8566","4211 Yonge St, Toronto","","咖啡 咖啡廳 咖啡店"],
 ["Swiss Chalet",43.74787,-79.40718,"food","+1 416-223-1170","4211 Yonge St, Toronto","","烤雞 加拿大菜"],
 ["Tang's Cafe",43.74795,-79.40682,"cafe","+1 416-250-8450","4211 Yonge Street, North York","","咖啡 咖啡廳 咖啡店"],
-["Indigo",43.74806,-79.40694,"gift","+1 416-506-1000","4211 Yonge St, North York","","書店"]
+["Indigo",43.74806,-79.40694,"gift","+1 416-506-1000","4211 Yonge St, North York","","書店"],
+["Don Valley Golf Course",43.74879,-79.40818,"sight","+1 416-392-2465","4200 Yonge St, Toronto","","高爾夫球場 高爾夫 打球"]
 ]

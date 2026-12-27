@@ -183,6 +183,7 @@
 ["Whale's Eatery",-43.51404,172.65181,"food","+64 3-385-0385","92 Hills Rd, Christchurch","",""],
 ["Gayhurst Fish Supply",-43.51389,172.67429,"food","+64 3-386-2202","146 Gayhurst Road, Dallington","","速食"],
 ["Pak'nSave",-43.51268,172.69313,"gift","+64 3-373-9005","174 Wainoni Rd, Christchurch","","超市 伴手禮"],
+["Avondale Golf Club",-43.51048,172.69414,"sight","+64 3-388-8203","141 Breezes Rd, Christchurch","","高爾夫球場 高爾夫 打球"],
 ["Pizza Hut Shirley",-43.50875,172.65155,"food","+64 800-83-8383","205 Hills Rd, Christchurch","pizza","披薩 比薩"],
 ["Subway",-43.50875,172.65181,"food","+64 3-385-0800","202 Hills Rd Shop 1, Christchurch","","潛艇堡 三明治"],
 ["Domino's Pizza",-43.50869,172.65202,"food","+64 3-420-0161","204 Hills Rd, Christchurch","pizza","披薩 比薩"],
@@ -222,5 +223,6 @@
 ["Windsor Court Motel",-43.50579,172.67677,"hotel","+64 3-385-8032","136 New Brighton Rd, Christchurch","","汽車旅館 住宿 飯店 旅館"],
 ["Woolworths The Palms",-43.50565,172.66422,"gift","","1 Marshlands Road, Christchurch","","超市 伴手禮"],
 ["Gong Cha",-43.50565,172.66423,"cafe","","The Palms Shopping Centre, Corner Marshland & New Brighton Road, Shirl","tea","珍珠奶茶 手搖 貢茶 手搖飲 飲料店"],
-["Countdown",-43.50551,172.66432,"gift","+64 3-375-7003","32 Marshland Rd, Christchurch","","超市 伴手禮"]
+["Countdown",-43.50551,172.66432,"gift","+64 3-375-7003","32 Marshland Rd, Christchurch","","超市 伴手禮"],
+["Christchurch Golf Club",-43.50388,172.66705,"sight","+64 3-385-9506","45 Horseshoe Lake Rd, Christchurch","","高爾夫球場 高爾夫 打球 基督城"]
 ]

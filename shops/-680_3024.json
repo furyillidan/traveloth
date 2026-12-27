@@ -1,5 +1,7 @@
 [
+["Henry Head Lighthouse",-33.99828,151.2382,"sight","","Sydney","","燈塔"],
 ["Little Congwong Beach",-33.99156,151.23834,"sight","","1532R Anzac Parade, Sydney","","海灘 沙灘 Currawong Beach"],
+["New South Wales Golf Club",-33.99116,151.24028,"sight","+61 2-9661-4455","Kamay Botany Bay National Park, 101 Henry Head Lane, Sydney","","高爾夫球場 高爾夫 打球"],
 ["La Perouse Walk",-33.98941,151.23105,"sight","+61 2-9668-2000","Sydney","","步道 健行"],
 ["Congwong Beach",-33.98906,151.23506,"sight","+61 2-9337-5511","1532R Anzac Parade, La Perouse","","海灘 沙灘 La Perouse Beach Currawong"],
 ["La Perouse Museum",-33.98851,151.23164,"sight","+61 2-9093-6190","1542 Anzac Parade, Sydney","","博物館 美術館"],
@@ -13,6 +15,7 @@
 ["Paris Seafood Cafe",-33.9874,151.23228,"food","+61 2-9311-0000","51 Endeavour Ave, La Perouse","seafood","海鮮 生蠔 咖啡 咖啡廳 炸魚薯條 咖啡店"],
 ["The Boatshed To-Go",-33.98735,151.23238,"food","+61 423-659-484","51-53 Endeavour Ave, La Perouse","seafood","炸魚薯條"],
 ["Frenchman's Beach",-33.98537,151.23148,"sight","","Sydney","","海灘 沙灘"],
+["St. Michael's Golf Club",-33.9847,151.24654,"sight","+61 2-9326-8000","Jennifer St, Sydney","","高爾夫球場 高爾夫 打球"],
 ["Lapa Mish",-33.98373,151.23299,"food","","Sydney","",""],
 ["Daily Dose Cafe and Restaurant",-33.98196,151.23477,"cafe","+61 452-089-157","29a Canara Ave, Sydney","","咖啡 咖啡廳 咖啡店"],
 ["La Perouse Youth Haven",-33.98187,151.23129,"hotel","+61 2-9311-4282","1 Elaroo Ave, Sydney","","飯店 旅館 住宿"],
@@ -69,6 +72,7 @@
 ["ChilliLime",-33.95919,151.2316,"food","+61 2-9661-6665","513 Bunnerong Rd, Sydney","","三明治"],
 ["Livadi",-33.95908,151.20792,"food","","1436 Botany Rd, Banksmeadow","",""],
 ["Oba Cafe",-33.95907,151.23116,"cafe","+61 401-813-169","522 Bunnerong Rd, Matraville","","咖啡 咖啡廳 咖啡店"],
+["Botany Golf Course",-33.95905,151.20793,"sight","+61 2-9316-4930","1434 Botany Rd, Sydney","","高爾夫球場 高爾夫 打球"],
 ["Matraville RSL Sub-Branch Club",-33.95903,151.23206,"gift","+61 2-9311-1993","Norfolk Pde, Sydney","","夜店 夜總會"],
 ["The Bakery Cafe",-33.959,151.23122,"cafe","+61 451-264-459","520A Bunnerong Rd, Sydney","","麵包 法國麵包 咖啡 咖啡廳 咖啡店"],
 ["Domino's Pizza Matraville",-33.95852,151.23103,"food","+61 2-9694-7720","508 Bunnerong Rd, Sydney","pizza","披薩 比薩"],

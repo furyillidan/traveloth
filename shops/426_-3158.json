@@ -212,7 +212,7 @@
 ["Aloha Bakehouse & Cafe",21.30776,-157.86349,"bakery","+1 808-888-3132","700 Bishop St Lobby #109, Honolulu","bakery","咖啡 咖啡廳 麵包 咖啡店"],
 ["I-Yo",21.30777,-157.86131,"food","","999 Bishop St, Honolulu","",""],
 ["Aloha Bento",21.30777,-157.86035,"food","+1 808-200-5353","220 S King St, Honolulu","sushi","壽司 生魚片 日式料理"],
-["Joy of Sake More Joy",21.30779,-157.85994,"food","+1 808-222-0195","1040 Richards St, Honolulu","","居酒屋"],
+["Joy of Sake More Joy",21.30779,-157.85994,"food","+1 808-222-0195","1040 Richards St, Honolulu","","居酒屋 宵夜"],
 ["Laniakea Dining Room",21.30779,-157.85994,"cafe","+1 808-695-2639","1040 Richards St, Honolulu","","咖啡廳 咖啡 咖啡店"],
 ["Jamba Juice",21.30787,-157.86047,"food","+1 808-599-8781","1025 Alakea St Ste 11, Honolulu","","果汁 冰沙"],
 ["The Bankers Club",21.30804,-157.8616,"food","+1 808-525-6170","999 Bishop St, Honolulu","",""],
@@ -384,7 +384,7 @@
 ["C-Mui Center",21.31059,-157.86134,"food","+1 808-536-4712","Hawaii Building, 1111 Bethel St, Honolulu","","糖果 伴手禮"],
 ["Brasserie Du Vin",21.31059,-157.86128,"food","+1 808-545-1115","1115 Bethel St, Honolulu","french","葡萄酒 法式 法國菜 法國料理 紅酒"],
 ["Scarlet Honolulu",21.31059,-157.8606,"bar","+1 808-744-0210","80 S Pauahi St, Honolulu","","酒吧 檀香山 火奴魯魯"],
-["Sooper Secret Izakaya",21.3106,-157.86134,"food","","1115 Bethel St, Honolulu","","居酒屋"],
+["Sooper Secret Izakaya",21.3106,-157.86134,"food","","1115 Bethel St, Honolulu","","居酒屋 宵夜"],
 ["Champion's Steak & Seafood",21.3106,-157.86021,"food","+1 808-543-0159","1146 Fort Street Mall, Honolulu","american","牛排 海鮮 美式 美式餐廳"],
 ["1st Thaihi Massage & Facial",21.31061,-157.85921,"gift","+1 808-343-5939","1188 Bishop St Ste 2401, Honolulu","","按摩 SPA"],
 ["Haiqi Massage Center Llc",21.31061,-157.85921,"gift","+1 808-219-3169","1188 Bishop St Ste 1005, Honolulu","","按摩 SPA"],
@@ -1177,6 +1177,7 @@
 ["Moanalua Botanical Gardens",21.34738,-157.89297,"sight","+1 808-464-0840","Mahiole Street, Honolulu","","植物園 花園"],
 ["Sumo Ramen",21.34739,-157.89618,"food","+1 808-833-3139","1151 Mapunapuna St, Honolulu","japanese","拉麵 日式 日本料理 日式料理"],
 ["IHG Army Hotels Building 719",21.34804,-157.88426,"hotel","+1 808-839-2336","719 Morton Dr, Fort Shafter","","飯店 旅館 住宿"],
+["Walter J Nagorski Golf Course",21.34813,-157.88469,"sight","+1 808-787-4016","711 Morton Dr BLDG 711, Honolulu","","高爾夫球場 高爾夫 打球"],
 ["Hale Ikena",21.34856,-157.8856,"food","+1 808-438-1974","711 Morton Dr, Honolulu","american","美式 美式餐廳"],
 ["Mulligan's Bar and Grill",21.34866,-157.88525,"bar","+1 808-438-6712","711 Morton Dr, Honolulu","","燒烤 烤肉 酒吧"]
 ]
