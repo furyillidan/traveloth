@@ -1,5 +1,8 @@
 [
 ["Rhus Ridge Trailhead",37.35194,-122.13782,"sight","+1 650-691-1200","Rhus Ridge Trail, Los Altos Hills","","步道 健行"],
+["Lohman Theatre",37.35995,-122.12756,"sight","+1 650-949-7777","12345 S El Monte Rd, Los Altos Hills","","劇院 戲院 表演 看戲"],
+["Smithwick Theatre",37.36078,-122.12696,"sight","+1 650-949-7360","12345 El Monte Rd, Los Altos Hills","","劇院 戲院 表演 看戲"],
+["Foothill Theatre Arts",37.36105,-122.12723,"sight","+1 650-949-7360","12345 S El Monte Rd, Los Altos Hills","","劇院 戲院 表演 看戲"],
 ["KJ's Cafe",37.36142,-122.12816,"cafe","+1 650-949-7568","12345 S El Monte Rd, Los Altos Hills","","咖啡 咖啡廳 咖啡店"],
 ["KJ's Cafe",37.36159,-122.13158,"cafe","+1 650-949-7785","4401 Perimeter Rd, Los Altos Hills","","咖啡 咖啡廳 咖啡店"],
 ["Foothill Culinary Club",37.36211,-122.12782,"food","+1 650-949-7777","12345 S El Monte Rd, Los Altos","",""],
@@ -85,6 +88,7 @@
 ["Charley Noodle & Grill",37.37962,-122.11698,"food","+1 650-948-5700","244 State St, Los Altos","","麵 燒烤 烤肉 亞洲料理"],
 ["La Gondola Ristorante",37.37967,-122.11697,"food","+1 650-941-7702","242 State St, Los Altos","italian","義大利菜 義大利麵 義式 義大利料理"],
 ["Roja Los Altos",37.37967,-122.11689,"food","+1 650-935-2372","242 State St, Los Altos","american","美式 美式餐廳 Asa Restaurant - Los Altos"],
+["Peninsula Symphony",37.37968,-122.11518,"sight","+1 650-941-5291","146 Main St, Los Altos","","音樂廳 音樂會 表演"],
 ["The Pho Cabin",37.37969,-122.11649,"food","+1 650-917-1328","200 State St, Los Altos","vietnamese","越南河粉 河粉 越式 越南料理 越南菜"],
 ["The American Italian Deli",37.37969,-122.11475,"food","+1 650-948-6745","139 Main St, Los Altos","","三明治 熟食 火腿起司"],
 ["Tour Eiffel",37.37975,-122.11669,"food","+1 650-917-1328","200 State St, Los Altos","vietnamese","越式 越南料理 越南菜"],

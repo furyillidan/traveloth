@@ -17,6 +17,7 @@
 ["Bar Aline",43.80069,11.23819,"bar","+39 055-433791","Via dello Steccuto, 44/R, Firenze","","咖啡 義式咖啡 酒吧"],
 ["Bar Caffedolce",43.80098,11.23953,"bar","+39 338-2446608","Via dello Steccuto, 31b, Firenze","","咖啡 咖啡廳 義式咖啡 酒吧 咖啡店"],
 ["Happy Kebab",43.80102,11.23858,"food","+39 328-9305460","Via Dello Steccuto 13, Firenze","","沙威瑪 土耳其烤肉 炸豆泥球 口袋餅"],
+["Teatro Nuovo Sentiero",43.80135,11.2408,"sight","+39 338-3663526","VIA DELLE PANCHE 36, FIRENZE","","劇院 戲院 表演 看戲"],
 ["Bar Mario Snc",43.80141,11.23226,"bar","+39 055-434376","Via Leone Pancaldo, 5, Firenze","","咖啡 義式咖啡 酒吧"],
 ["Farmacia Mellini Sas",43.80142,11.23197,"gift","+39 055-432591","Via dei Panciatichi, 54, Firenze","","藥局 藥妝 藥房"],
 ["COOP Firenze Giuliani",43.80164,11.23682,"gift","","Via Reginaldo Giuliani, 111/1, Firenze","","超市 伴手禮 佛羅倫斯"],
@@ -80,6 +81,7 @@
 ["Trattoria Pinco Pallino",43.80629,11.24174,"food","+39 338-5216571","VIA FEDERIGO GRIFEO 8, FIRENZE","italian","義大利菜 義大利麵 義式 義大利料理"],
 ["Amici per la pelle by Alessio",43.80648,11.23451,"gift","+39 338-4201755","Via Vittorio Locchi, 18, Firenze","","皮件 皮革 包包"],
 ["Trattoria I'Camaleonte",43.80664,11.2408,"food","+39 055-0128960","Via Federigo Grifeo, 8/R, Firenze","","義大利菜 義大利麵 義大利料理"],
+["Brillante - Nuovo Teatro Lippi",43.80667,11.2297,"sight","","VIA PIETRO FANFANI 16, FIRENZE","","劇院 戲院 表演 看戲"],
 ["I Dolci Di Marco",43.80671,11.23977,"food","+39 055-660439","VIA DELLE PANCHE 131, FIRENZE","dessert","甜點 蛋糕"],
 ["Gelateria Ilbiscurillo",43.80679,11.23819,"food","+39 349-8593338","Via Luigi Morandi, 84, Firenze","ice_cream","冰淇淋"],
 ["Il Chiosco 23",43.80706,11.24999,"bar","+39 353-4585210","R (c/o ingresso Villa Monna Tessa, Viale Gaetano Pieraccini, 18, Firen","","酒吧"],
@@ -159,6 +161,7 @@
 ["Rosticceria Cinese Ciao",43.83143,11.20094,"food","+39 055-4487692","VIA POTENTE 1, SESTO FIORENTINO","chinese","熟食 自助餐 中式 中國菜 中餐 中華料理"],
 ["Gelateria Igloo",43.83145,11.20008,"food","+39 055-4489283","PIAZZA DEL MERCATO 8, SESTO FIORENTINO","ice_cream","冰淇淋"],
 ["Semina - Cibo & Amore",43.83156,11.20033,"food","+39 055-0905591","P.za del Mercato, 11/e, Sesto Fiorentino","",""],
+["Theatre of limonaia",43.83157,11.2044,"sight","+39 055-440852","Via A. Gramsci, 426, Sesto Fiorentino","","劇院 戲院 表演 看戲"],
 ["Corydon arredi vintage",43.83175,11.20131,"gift","+39 348-5643149","Via Potente, 23, Sesto Fiorentino","","古著 二手衣 二手店"],
 ["Caffe Picchiani",43.83217,11.20013,"bar","+39 055-4493023","Via Giuseppe Verdi, 106, Sesto Fiorentino","","咖啡 咖啡廳 酒吧 咖啡店"],
 ["Angolo Del Caffè Bar Punto Pranzo",43.83226,11.2046,"cafe","","VIALE REPUBBLICA 14, SESTO FIORENTINO","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -218,6 +221,7 @@
 ["Casa La Valle",43.84023,11.20587,"food","+39 366-3906698","Viuzzo Orti 2, Sesto Fiorentino","",""],
 ["Querceto",43.84273,11.20236,"hotel","+39 370-3714420","VIA LINO BIANCALANI 20, SESTO FIORENTINO","","飯店 旅館 住宿"],
 ["Caravanserraglio Monte Morello",43.84294,11.24641,"food","+39 347-6431645","Piazzale Leonardo da Vinci, 1, Sesto Fiorentino","italian","義式 義大利麵 義大利菜 義大利料理"],
+["Nuovo Teatro Paradiso",43.8457,11.20369,"sight","","VIA PADRE ELIGIO BORTOLOTTI 33, SESTO FIORENTINO","","劇院 戲院 表演 看戲"],
 ["B&B Casa Valiversi",43.84606,11.20971,"hotel","+39 335-7015710","Via Di Valiversi 61, Sesto Fiorentino","","民宿 住宿 飯店 旅館"],
 ["Le Cave",43.84676,11.21464,"food","+39 338-4781430","Via di Isola, 2B, Sesto Fiorentino","","葡萄酒 紅酒"]
 ]
