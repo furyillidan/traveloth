@@ -95,6 +95,7 @@
 ["Chocolat De Mariage",48.90551,2.24732,"food","+33 1-42-42-39-97","65 rue de l'Aigle, La Garenne-Colombes","","巧克力 伴手禮"],
 ["Les Jardins de Voltaire",48.90554,2.24874,"food","+33 1-42-42-01-13","28 Rue Voltaire, La Garenne-Colombes","french","法式 法國菜 法國料理"],
 ["Columbus Café & Co",48.90563,2.22977,"cafe","+33 1-47-92-13-21","4 boulevard Gallieni, Villeneuve la Garenne","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Theatre Of La Garenne",48.90568,2.2343,"sight","+33 1-72-42-45-85","22 avenue de Verdun 1916, La Garenne-Colombes","","劇院 戲院 表演 看戲 車站旁"],
 ["Olympie",48.90571,2.24766,"food","+33 1-47-84-73-61","59 rue de l'Aigle, La Garenne Colombes","","希臘菜 希臘料理"],
 ["Palais",48.90572,2.24759,"food","+33 1-40-85-89-78","59 rue de l'Aigle, La Garenne-Colombes","indian","印度 咖哩 印度料理 印度菜"],
 ["La Défense Côté Jardin",48.90577,2.24555,"hotel","+33 6-21-01-14-24","66 Rue Jean Bonal, La Garenne-Colombes","","飯店 旅館 住宿 拉德芳斯"],
@@ -379,6 +380,7 @@
 ["O Feu De Bois",48.92482,2.24738,"food","+33 6-31-90-49-06","23 boulevard Edgar Quinet, Colombes","pizza","披薩 比薩 Pizza"],
 ["Woodiz Bezons",48.92488,2.20974,"food","+33 1-85-11-09-90","136 Rue Edouard Vaillant, Bezons","pizza","披薩 比薩 Pizza"],
 ["Pizza Manhattan",48.92494,2.21018,"food","+33 1-39-47-09-09","131 Bis boulevard Edouard Vaillant, Bezons","pizza","披薩 比薩"],
+["Auditorium du Conservatoire de Colombes",48.92496,2.24958,"sight","+33 1-47-85-65-59","25 Rue de la Reine Henriette, Colombes","","音樂廳 音樂會 表演"],
 ["Impérial bezons",48.92498,2.20986,"food","","132 rue Édouard Vaillant, Bezons","","亞洲料理"],
 ["Sarl Ht et Associes",48.92507,2.21001,"food","","130 Rue Edouard Vaillant, Bezons","","速食"],
 ["Restaurant SEN",48.9251,2.21003,"food","+33 1-30-76-38-57","130 Rue Edouard Vaillant, Bezons","","亞洲料理"],
@@ -400,6 +402,7 @@
 ["Fnac",48.92589,2.22186,"gift","+33 1-48-02-32-32","63 rue Jean Jaurès, Bezons","","書店 3C"],
 ["Quota Paris",48.92592,2.24207,"food","+33 1-85-61-62-63","36B Avenue de l'Europe, Colombes","","巴黎"],
 ["Pharmacie Roberval",48.92596,2.24286,"gift","+33 1-42-42-96-60","33 avenue de l'Europe, Colombes","","藥局 藥妝 藥房"],
+["Patinoire Philippe Candeloro",48.92604,2.24616,"sight","","Île marrante, Colombes","","溜冰場 溜冰 滑冰"],
 ["L'europe",48.9261,2.24354,"cafe","+33 1-47-60-91-46","27 avenue de l'Europe, Colombes","","咖啡廳 咖啡 咖啡店"],
 ["Poulain Bruno",48.92614,2.21298,"food","+33 1-30-76-02-15","84 rue Edouard Vaillant, Bezons","",""],
 ["L'Embuscade",48.92627,2.2129,"bar","+33 1-30-76-02-15","84 Rue Edouard Vaillant, Bezons","","酒吧"],
@@ -413,6 +416,7 @@
 ["Coqrizko",48.92647,2.24737,"food","+33 6-22-69-93-91","14 Rue Paul Bert, Colombes","",""],
 ["Franprix",48.92656,2.21357,"gift","+33 8-00-35-00-00","76 rue Edouard Vaillant, Bezons","","超市"],
 ["Le Monark",48.92669,2.21648,"food","+33 7-49-16-00-49","86 rue de Pontoise, Bezons","french","法式 法國菜 法國料理"],
+["Patinoire de Colombes",48.92684,2.23396,"sight","+33 1-47-60-82-95","Parc départemental Lagravère, Lieu-dit Île Marante, Colombes","","溜冰場 溜冰 滑冰"],
 ["Resto Helin",48.92687,2.21445,"food","+33 1-30-76-71-04","68 Rue Edouard Vaillant, Bezons","","速食"],
 ["Aprium Pharmacie Centrale Vaillant",48.92689,2.2145,"gift","+33 1-39-47-69-47","66 Rue Edouard Vaillant, Bezons","","藥局 藥妝 藥房"],
 ["GOMU Bezons",48.92691,2.21643,"food","+33 1-39-80-37-68","84 Rue de Pontoise, Bezons","burger","漢堡"],
@@ -449,6 +453,7 @@
 ["Osiano S",48.93065,2.22844,"food","","225 rue Henri Barbusse, Argenteuil","",""],
 ["Vincenti Sabine",48.93078,2.21165,"food","+33 6-21-05-39-23","19 allée des Tournesols, Bezons","","巧克力 伴手禮"],
 ["Majesticake Design",48.93086,2.21165,"food","+33 9-83-89-44-21","12 All. des Tournesols, Bezons","dessert","甜點"],
+["Théâtre Paul Eluard",48.93108,2.20736,"sight","+33 1-34-10-20-20","162 rue Maurice Berteaux, Bezons","","劇院 戲院 表演 看戲"],
 ["Shisharw",48.9311,2.20356,"bar","+33 6-35-45-45-96","8 rue Ambroise Paré, Bezons","","酒吧"],
 ["Intermarché SUPER Bezons",48.93123,2.21134,"gift","+33 1-30-76-12-42","75 Av. Gabriel Péri, Bezons","","超市"],
 ["Bouchareg Amanallah",48.93125,2.23218,"bar","+33 1-39-61-35-10","134 rue Michel Carré, Argenteuil","","酒吧"],
@@ -639,5 +644,6 @@
 ["Luci restaurant",48.9494,2.20642,"food","+33 1-39-61-00-27","152 Rte de Pontoise, Argenteuil","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Tablapizza",48.94942,2.20638,"food","+33 1-30-25-30-00","152 route de Pontoise, Argenteuil","pizza","披薩 比薩 Pizza"],
 ["Tout Beurre",48.94951,2.21687,"bakery","+33 1-34-11-43-00","3 rue Ambroise Croizat, Argenteuil","bakery","麵包"],
-["Gourmand Wok Sartrouville",48.94968,2.20352,"food","+33 1-30-08-08-88","76 Rue Jean-Pierre Timbaud, Sartrouville","","亞洲料理"]
+["Gourmand Wok Sartrouville",48.94968,2.20352,"food","+33 1-30-08-08-88","76 Rue Jean-Pierre Timbaud, Sartrouville","","亞洲料理"],
+["La patinoire d'Argenteuil",48.94976,2.23317,"sight","+33 1-34-23-69-69","Allée de la Griffe d'Argent, Argenteuil","","溜冰場 溜冰 滑冰"]
 ]
