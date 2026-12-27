@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-26T0337",
+ "version": "2026-12-27T0425",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -970,6 +970,34 @@
    "bytes": 7226
   },
   {
+   "id": "chuncheon-gapyeong",
+   "name": "春川加平",
+   "bbox": [
+    37.7,
+    127.35,
+    38.0,
+    127.9
+   ],
+   "version": "2026-12-27T0337",
+   "count": 226,
+   "file": "chuncheon-gapyeong.json",
+   "bytes": 13827
+  },
+  {
+   "id": "tongyeong-geoje",
+   "name": "統營巨濟",
+   "bbox": [
+    34.7,
+    128.35,
+    35.0,
+    128.75
+   ],
+   "version": "2026-12-27T0337",
+   "count": 602,
+   "file": "tongyeong-geoje.json",
+   "bytes": 43832
+  },
+  {
    "id": "chiang-mai",
    "name": "清邁",
    "bbox": [
@@ -1376,6 +1404,76 @@
    "bytes": 596087
   },
   {
+   "id": "venice",
+   "name": "威尼斯",
+   "bbox": [
+    45.4,
+    12.2,
+    45.55,
+    12.45
+   ],
+   "version": "2026-12-27T0328",
+   "count": 2262,
+   "file": "venice.json",
+   "bytes": 170247
+  },
+  {
+   "id": "florence",
+   "name": "佛羅倫斯",
+   "bbox": [
+    43.7,
+    11.15,
+    43.85,
+    11.35
+   ],
+   "version": "2026-12-27T0329",
+   "count": 3055,
+   "file": "florence.json",
+   "bytes": 228844
+  },
+  {
+   "id": "milan",
+   "name": "米蘭",
+   "bbox": [
+    45.4,
+    9.05,
+    45.55,
+    9.3
+   ],
+   "version": "2026-12-27T0331",
+   "count": 7790,
+   "file": "milan.json",
+   "bytes": 631470
+  },
+  {
+   "id": "pisa",
+   "name": "比薩",
+   "bbox": [
+    43.65,
+    10.35,
+    43.75,
+    10.45
+   ],
+   "version": "2026-12-27T0329",
+   "count": 843,
+   "file": "pisa.json",
+   "bytes": 69422
+  },
+  {
+   "id": "cinque-terre",
+   "name": "五漁村",
+   "bbox": [
+    44.05,
+    9.6,
+    44.2,
+    9.85
+   ],
+   "version": "2026-12-27T0332",
+   "count": 832,
+   "file": "cinque-terre.json",
+   "bytes": 58173
+  },
+  {
    "id": "barcelona",
    "name": "巴塞隆納",
    "bbox": [
@@ -1458,6 +1556,146 @@
    "count": 7341,
    "file": "vienna.json",
    "bytes": 697555
+  },
+  {
+   "id": "zurich",
+   "name": "蘇黎世",
+   "bbox": [
+    47.3,
+    8.4,
+    47.5,
+    8.65
+   ],
+   "version": "2026-12-27T0350",
+   "count": 3420,
+   "file": "zurich.json",
+   "bytes": 353937
+  },
+  {
+   "id": "rhine-falls",
+   "name": "萊茵瀑布",
+   "bbox": [
+    47.65,
+    8.55,
+    47.7,
+    8.7
+   ],
+   "version": "2026-12-27T0350",
+   "count": 262,
+   "file": "rhine-falls.json",
+   "bytes": 23105
+  },
+  {
+   "id": "lucerne",
+   "name": "琉森",
+   "bbox": [
+    46.95,
+    8.15,
+    47.1,
+    8.5
+   ],
+   "version": "2026-12-27T0350",
+   "count": 1153,
+   "file": "lucerne.json",
+   "bytes": 94178
+  },
+  {
+   "id": "titlis",
+   "name": "英格堡（鐵力士山）",
+   "bbox": [
+    46.75,
+    8.35,
+    46.85,
+    8.45
+   ],
+   "version": "2026-12-27T0350",
+   "count": 81,
+   "file": "titlis.json",
+   "bytes": 5948
+  },
+  {
+   "id": "interlaken-jungfrau",
+   "name": "因特拉肯（少女峰）",
+   "bbox": [
+    46.45,
+    7.65,
+    46.8,
+    8.1
+   ],
+   "version": "2026-12-27T0350",
+   "count": 887,
+   "file": "interlaken-jungfrau.json",
+   "bytes": 61342
+  },
+  {
+   "id": "zermatt",
+   "name": "策馬特",
+   "bbox": [
+    45.9,
+    7.65,
+    46.05,
+    7.8
+   ],
+   "version": "2026-12-27T0350",
+   "count": 418,
+   "file": "zermatt.json",
+   "bytes": 26211
+  },
+  {
+   "id": "munich",
+   "name": "慕尼黑",
+   "bbox": [
+    48.05,
+    11.4,
+    48.3,
+    11.75
+   ],
+   "version": "2026-12-27T0345",
+   "count": 6672,
+   "file": "munich.json",
+   "bytes": 715159
+  },
+  {
+   "id": "neuschwanstein",
+   "name": "新天鵝堡（福森）",
+   "bbox": [
+    47.5,
+    10.65,
+    47.65,
+    10.85
+   ],
+   "version": "2026-12-27T0349",
+   "count": 387,
+   "file": "neuschwanstein.json",
+   "bytes": 33535
+  },
+  {
+   "id": "istanbul",
+   "name": "伊斯坦堡",
+   "bbox": [
+    40.85,
+    28.8,
+    41.15,
+    29.15
+   ],
+   "version": "2026-12-27T0350",
+   "count": 11913,
+   "file": "istanbul.json",
+   "bytes": 856625
+  },
+  {
+   "id": "cappadocia",
+   "name": "卡帕多奇亞",
+   "bbox": [
+    38.35,
+    34.7,
+    38.75,
+    34.95
+   ],
+   "version": "2026-12-27T0351",
+   "count": 932,
+   "file": "cappadocia.json",
+   "bytes": 55415
   },
   {
    "id": "sydney",
@@ -1570,6 +1808,76 @@
    "count": 432,
    "file": "cairns.json",
    "bytes": 30267
+  },
+  {
+   "id": "auckland",
+   "name": "奧克蘭",
+   "bbox": [
+    -37.05,
+    174.6,
+    -36.75,
+    175.15
+   ],
+   "version": "2026-12-27T0402",
+   "count": 4723,
+   "file": "auckland.json",
+   "bytes": 373203
+  },
+  {
+   "id": "hobbiton",
+   "name": "瑪塔瑪塔（哈比屯）",
+   "bbox": [
+    -37.9,
+    175.6,
+    -37.8,
+    175.8
+   ],
+   "version": "2026-12-27T0402",
+   "count": 29,
+   "file": "hobbiton.json",
+   "bytes": 1890
+  },
+  {
+   "id": "rotorua",
+   "name": "羅托魯瓦",
+   "bbox": [
+    -38.4,
+    176.1,
+    -38.05,
+    176.45
+   ],
+   "version": "2026-12-27T0402",
+   "count": 486,
+   "file": "rotorua.json",
+   "bytes": 32143
+  },
+  {
+   "id": "queenstown",
+   "name": "皇后鎮",
+   "bbox": [
+    -45.15,
+    168.5,
+    -44.9,
+    168.9
+   ],
+   "version": "2026-12-27T0402",
+   "count": 323,
+   "file": "queenstown.json",
+   "bytes": 22574
+  },
+  {
+   "id": "christchurch",
+   "name": "基督城",
+   "bbox": [
+    -43.65,
+    172.45,
+    -43.4,
+    172.8
+   ],
+   "version": "2026-12-27T0402",
+   "count": 1290,
+   "file": "christchurch.json",
+   "bytes": 115650
   },
   {
    "id": "new-york",
@@ -1696,6 +2004,76 @@
    "count": 2670,
    "file": "seattle.json",
    "bytes": 320175
+  },
+  {
+   "id": "vancouver",
+   "name": "溫哥華",
+   "bbox": [
+    49.1,
+    -123.3,
+    49.4,
+    -122.9
+   ],
+   "version": "2026-12-27T0425",
+   "count": 4303,
+   "file": "vancouver.json",
+   "bytes": 456928
+  },
+  {
+   "id": "toronto",
+   "name": "多倫多",
+   "bbox": [
+    43.55,
+    -79.65,
+    43.85,
+    -79.15
+   ],
+   "version": "2026-12-27T0403",
+   "count": 7657,
+   "file": "toronto.json",
+   "bytes": 626526
+  },
+  {
+   "id": "niagara",
+   "name": "尼加拉瀑布",
+   "bbox": [
+    43.0,
+    -79.2,
+    43.3,
+    -79.0
+   ],
+   "version": "2026-12-27T0403",
+   "count": 503,
+   "file": "niagara.json",
+   "bytes": 37995
+  },
+  {
+   "id": "banff",
+   "name": "班夫",
+   "bbox": [
+    51.1,
+    -115.7,
+    51.25,
+    -115.45
+   ],
+   "version": "2026-12-27T0413",
+   "count": 193,
+   "file": "banff.json",
+   "bytes": 16471
+  },
+  {
+   "id": "lake-louise",
+   "name": "露易絲湖",
+   "bbox": [
+    51.3,
+    -116.3,
+    51.45,
+    -116.1
+   ],
+   "version": "2026-12-27T0413",
+   "count": 43,
+   "file": "lake-louise.json",
+   "bytes": 2860
   },
   {
    "id": "taiwan-food",
