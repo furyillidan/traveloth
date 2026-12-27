@@ -225,3 +225,21 @@ ASIA_SIGHTS = [
 ]
 # 博物館類不套用海灘那張排除表（「Center」「House」是正常名字），只擋這些。
 NOT_ASIA_SIGHTS = r"erotic|llao|great world|shopping|hotel|resort|villa|homestay|ホテル|호텔|펜션|โรงแรม|khách sạn|\bcaf[eé]|coffee|커피|카페|restaurant|\bshops?\b|ショップ|売店|店$|store|ticket|parking|駐車場|주차장|入口|出口|前$|office|事務所|株式会社|有限会社|company|công ty|corporation|\bco\.|school|office|toilet|トイレ|\bgate\b|アパート|マンション|condo|apartment|\bzone\b|支店|大学|ペット|\bpets?\b|\bfish\b|熱帯魚|supply|駅$|estate|industrial|market|ตลาด|golf|driving|\bday \d|party|[!?~❤️#@]"
+
+# ---- 歐洲、澳洲、紐西蘭、美國、加拿大的景點設施（2026-12-27）：來源分類很雜，分類和名字兩個都要像才收 ----
+WEST_SIGHTS = [
+    ({"theatre_venue", "performing_arts_venue"}, r"\btheat(re|er)s?\b|\bth[ée][âa]tre|\bteatro\b|\bteatre\b|theater\b|\bdivadlo\b|\btiyatro|\bopera\b|\bop[ée]ra\b|\boper\b|opernhaus|playhouse|schauspielhaus|sahnesi$", 0.85, "劇院 戲院 表演 看戲"),
+    ({"music_venue", "performing_arts_venue", "theatre_venue", "band_orchestra_symphony"}, r"concert ?hall|symphony|philharmon|konzerthaus|konzertsaal|music hall|auditori(um|o)?\b|sala? de concerts?|konser salonu|concertgebouw|tonhalle|recital hall", 0.85, "音樂廳 音樂會 表演"),
+    ({"ice_skating_rink", "skating_rink"}, r"\bice\b|\brinks?\b|eis(bahn|halle|lauf|sport|zauber|zentrum)|skat|patin|pattinaggio|ghiaccio|\bhielo\b|schaats|ijsbaan|brusl|\bbuz\b", 0.8, "溜冰場 溜冰 滑冰"),
+    ({"ski_resort", "ski_resort_area"}, r"\bski\b|skigebiet|skiarena|ski ?paradise|snow|\bslopes?\b|\bpiste|ski ?(field|area)|\bmt\.? |\bmount\b|kayak merkezi", 0.8, "滑雪場 滑雪 雪場"),
+    ({"boat_tour", "ferry_boat_company", "ferry_service", "ferry_terminal"}, r"\bboats?\b|cruises?\b|\bferr(y|ies)\b|schiff ?fahrt|bootsfahrt|\bbateaux?\b|battello|traghett|\bgolondrinas|rondvaart|rederij|\bvapur|\btekne|jet ?boat|sail(ing)?\b|\bplavby\b|\blod[eě]\b", 0.8, "遊船 坐船 渡輪"),
+    ({"hot_springs", "water_park", "spa", "public_bath_house"}, r"hot (springs?|pools?)|thermal ?(bad|baths?|spa|pools?|springs?)|\btherme[ns]?\b|\bterme\b|\bthermes\b|kapl[ıi]ca", 0.8, "溫泉 泡湯"),
+    ({"zoo", "safari_park", "wildlife_sanctuary", "petting_zoo"}, r"\bzoo\b|tierpark|tiergarten|wild(life|tier) ?(park|sanctuary|reserve)|bioparco|zoologi|safari park|hayvanat|city farm|\banimal park", 0.8, "動物園 親子"),
+    ({"aquarium"}, r"aquarium$|\bsea ?life\b|acquario|aqu[aà]ri(o|um)?\b|akvaryum(u)?$", 0.85, "水族館 親子"),
+    ({"water_park"}, r"water ?(park|world|slides?)|aqua ?(park|land)|\bwaterpark|wasserpark|su park[ıi]", 0.8, "水上樂園 親子"),
+    ({"amusement_park", "theme_park"}, r"theme park|amusement|\blunapark|luna park|fun ?(park|fair)|freizeitpark|parc d.attractions|parque de atracciones|parco divertimenti|wonderland|trampolin|pretpark|adventure park", 0.85, "遊樂園 樂園 親子"),
+]
+# 學校、公司、社團、劇院裡的店。
+NOT_WEST_SIGHTS = (r"amusements$|algerie|\bkyoto|orchestr|orkest|\bunion\b|\be\. ?v\.|\btrust$|escola|col·legi|institut|asociaci|associaci|associazione|sociedad|compa[ñn][ií]|companyia|compagnia|\bamics|freundeskreis|kulturverein|stichting|werkstatt|mobiles|\bgroup$|festival|academ|school|schule|scuola|escuela|[ée]cole|college|\bclass(es)?\b|course|lesson|kurs|\bclub\b|\bverein|society|association|foundation|stiftung|\binc\b|\bllc\b|\bltd\b|\bgmbh\b|\bag\b|company|\bco\b|management|production|agency|supply|supplies|equipment"
+                   r"|repair|sales|dealer|marina|storage|construction|builder|design|consult|service|\boffice\b|\bschiffstation|hotel|hostel|apartment|suites?\b|restaurant|\bbars?\b|caf[eé]|bistro|grill|parking|parkhaus|car ?park|otopark|\bshop\b|store|pet ?shop|pharmac|dental|clinic|medical|hospital|surg|operating"
+                   r"|cinema|\bkino\b|movie|\bimax\b|sinema|cine\b|home theat|church|workshop|rehears|studio|children.?s theatre group|\bskate ?(shop|board|park)|figure skating|hockey|costume|ticket|freight|cargo|yacht (sales|broker)|charter|cruise ?(planners|holidays|travel|center|centre|ship)|expedia cruises|fishing|insurance|massage|flat\b|dinghy")

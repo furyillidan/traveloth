@@ -98,6 +98,8 @@ SHARED_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for 
 ASIA_PATHS = {k: (re.compile(a, re.I), re.compile(b, re.I), c, d.split()) for k, (a, b, c, d) in more.ASIA_PATHS.items()}
 ASIA_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.ASIA_SIGHTS]
 NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
+WEST_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.WEST_SIGHTS]
+NOT_WEST_SIGHTS = re.compile(more.NOT_WEST_SIGHTS, re.I)
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
 COMPANY = re.compile("株式会社|有限会社|本社|営業所|求人|工場|주식회사|㈜|본사|บริษัท|công ty|有限公司|sdn\\.? ?bhd|pte\\.? ?ltd", re.I)
 # 店名看不出來就用來源的類別。
@@ -408,12 +410,13 @@ def store_words(path, name, confidence, country):
 
 
 def asia_sight_words(path, name, confidence, row, country):
-    """亞洲原本沒收到的博物館、動物園、樂園、草莓園；不是就空的。"""
-    if country in europe.COUNTRIES or not path or len(name) > 40 or NOT_ASIA_SIGHTS.search(name) or not ((row["addresses"] or [{}])[0] or {}).get("freeform"):
+    """原本沒收到的設施（亞洲：博物館、動物園、樂園、草莓園；歐美：劇院、溜冰場、遊船）；不是就空的。"""
+    west = country in europe.COUNTRIES
+    if not path or len(name) > 40 or (NOT_WEST_SIGHTS if west else NOT_ASIA_SIGHTS).search(name) or not ((row["addresses"] or [{}])[0] or {}).get("freeform"):
         return []
     if any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
         return []
-    for wanted, pattern, least, words in ASIA_SIGHTS:
+    for wanted, pattern, least, words in WEST_SIGHTS if west else ASIA_SIGHTS:
         if path[-1] in wanted and confidence >= least and pattern.search(name) and len(re.sub(r"\W", "", pattern.sub("", name))) >= 2:
             return words
     return []
@@ -536,7 +539,7 @@ def shops(rows, country, cuisines, box):
             core = nature[0] + (NATURE_CORE.sub("", name.lower()) or name.lower())
             if any(meters(shop, other) < 1500 for other in seen[core]):
                 continue
-            same = next((o for o in seen["種類" + nature[0]] if meters(shop, o) < 200), None) if nature[0] not in ("博物館", "美術館") else None
+            same = next((o for o in seen["種類" + nature[0]] if meters(shop, o) < 200), None) if nature[0] not in ("博物館", "美術館", "劇院", "音樂廳") else None
             if same:   # 「淺水灣海灘」和「Repulse Bay Beach」：留一個，另一個名字也搜得到
                 same[7] = " ".join(dict.fromkeys([*same[7].split(), *name.split()]))
                 continue
