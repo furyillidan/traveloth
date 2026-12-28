@@ -199,5 +199,6 @@
 ["Pizzeria ok",45.49324,9.07388,"food","+39 024-3129846","Via Fratelli Zanzottera, 8, Milano","pizza","披薩 比薩 Pizza"],
 ["Mabe's Caffe",45.49345,9.07707,"cafe","+39 333-3258393","VIA LUCIO CORNELIO SILLA 141, MILANO","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Avis Autonoleggio - Pero",45.49944,9.08611,"gift","+39 028-9765834","12 Via Leonardo Da Vinci, Pero","","租車"],
-["OltreBar",45.49945,9.08392,"bar","+39 023-390474","Via I. Newton, 12/ 14, Pero","","酒吧"]
+["OltreBar",45.49945,9.08392,"bar","+39 023-390474","Via I. Newton, 12/ 14, Pero","","酒吧"],
+["Avis Car Rental",45.49972,9.08557,"gift","","Via Leonardo Da Vinci 12, Pero","","租車"]
 ]

@@ -1,6 +1,7 @@
 [
 ["C & P Rent-A-Car",1.30032,103.74679,"gift","+65 6736-6666","41 Pandan Rd, Singapore","","租車"],
 ["ZhongHe Town Restaurant 中河小镇网红餐厅",1.30547,103.73132,"food","","42A Penjuru Rd, #02-00, Singapore","chinese","中式 ZhongHe Town Restaurant 中河小镇网红餐廳 中餐 中華料理"],
+["Enterprise",1.30681,103.73405,"gift","","27a Tanjong Penjuru, Level 1, Singapore","","租車"],
 ["Taiwan Beer",1.30829,103.73119,"bar","+65 6425-0363","27 Penjuru Ln, Singapore","","啤酒 酒吧"],
 ["Gyoren SG",1.30875,103.72311,"food","+65 8168-2948","Jurong Fishery Port, 35A Fishery Port Rd, Singapore","seafood","海鮮"],
 ["Shokudo",1.30875,103.72311,"food","+65 8726-1576","Jurong Fishery Port, 35A Fishery Port Rd, Singapore","japanese","日式 日本料理 日式料理"],
@@ -170,6 +171,7 @@
 ["Re.juve Cold-Pressed Juices",1.33302,103.74309,"cafe","+65 9776-5883","50 Jurong Gateway Rd, #B1-K18, Singapore","","果汁 冰沙"],
 ["Soi Thai Soi Nice",1.33303,103.74346,"food","+65 6339-1391","50 Jurong Gateway Rd, #03 - 21 Jem, Singapore","thai","泰式 泰式料理 泰國菜"],
 ["Guardian Health and Beauty",1.33303,103.74355,"gift","+65 6694-6042","Jem, 50 Jurong Gateway Rd, Singapore","","藥妝 藥妝店 萬寧"],
+["Toys\"R\"Us",1.33304,103.7434,"gift","","#04-23, jem, Singapore","","玩具 玩具店"],
 ["Han Kook Kitchen",1.33306,103.74337,"food","+65 6336-0848","50 Jurong Gateway Rd, #05 - 01, Singapore","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["Penang Culture (Street Food Paradise)",1.33307,103.74329,"food","+65 6734-8006","#04-27 Jem","","馬來菜 檳城 馬來西亞料理"],
 ["At Tea 署茗職茶",1.33309,103.7436,"cafe","","#B1-15, JEM, Singapore","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
@@ -292,6 +294,7 @@
 ["Bakery Cuisine",1.33369,103.74519,"bakery","+65 6708-6760","1 Jurong East Street 21, #02-05, Singapore","bakery","麵包"],
 ["4Fingers Crispy Chicken",1.3337,103.74377,"food","+65 6481-2357","50 Jurong Gateway Rd, #01-15 & 15A JEM Shopping Mall, Singapore","","速食"],
 ["Go-Ang Pratunam Chicken Rice",1.3337,103.74387,"food","+65 6050-6629","50 Jurong Gateway Rd, #B1 - 08 Jem, Singapore","thai","海南雞飯 雞飯 泰式 水門 泰式料理 泰國菜"],
+["Shaw Theatres",1.33371,103.74361,"gift","","#05-04 Jem, Jurong East","","電影院"],
 ["D'Penyetz",1.33372,103.74385,"food","+65 8452-4060","50 Jurong Gateway Road (Jem) #05-02, Singapore","",""],
 ["Saizeriya",1.33373,103.74557,"food","","Ng Teng Fong General Hospital, 1 Jurong East Street 21, Singapore 6096","italian","義式 義大利麵 薩莉亞 義大利料理"],
 ["i.tea",1.33374,103.73954,"cafe","","135 Jurong Gateway Rd, #01-327, Singapore","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
@@ -741,6 +744,7 @@
 ["DON DON DONKI @ Jurong Point",1.3397,103.70711,"gift","+65 6258-6311","1 Jurong West Central 2, #B1-09, Singapore","","唐吉訶德 驚安殿堂 藥妝 伴手禮"],
 ["Gokoku Japanese Bakery",1.33971,103.70626,"bakery","+65 6795-6714","1 Jurong West Central 2, #B1-79/82, Singapore","bakery","麵包 日式 日本料理 日式料理"],
 ["九如燒臘",1.33973,103.7059,"cafe","","Jurong Point, 1 Jurong West Central 2, Singapore","","燒鵝 茶餐廳 冰室"],
+["San Bookshop",1.33974,103.70582,"gift","+65 6795-9767","#03-82 Jurong Point (JP2), Singapore","","書局 書店"],
 ["Pizza Hut",1.33974,103.7067,"food","+65 6790-7146","1 Jurong West Central 2, #01-33 Jurong Point Shopping Centre, Singapor","pizza","披薩 比薩"],
 ["Uniqlo Singapore",1.33975,103.70654,"gift","","Jurong Point, 1 Jurong West Central 2, Singapore","","優衣庫 UNIQLO 衣服 服飾"],
 ["Tong Heng",1.33976,103.70677,"bakery","+65 6794-6292","1 Jurong West Central 2, Singapore","bakery","麵包"],
@@ -1161,5 +1165,6 @@
 ["Pepper Lunch Express",1.34998,103.74932,"food","+65 6898-2926","1 Bukit Batok Central Link, Singapore","japanese","日式 日本料理 日式料理"],
 ["Swensen's",1.34998,103.7494,"food","+65 6898-9281","1 Bukit Batok Central Link 02-05 West Mall, Singapore","",""],
 ["Food Hub",1.34999,103.72372,"cafe","","496 Jurong West Avenue 1, Singapore","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["496 海南鸡饭 J.W. 496 Roasted Meat & Chicken Rice",1.34999,103.72373,"food","","Coffee United, Singapore","barbecue","海南雞飯 雞飯 燒肉 烤肉 496 海南雞飯 J.W. 496 Roasted Meat & Chicken Rice"]
+["496 海南鸡饭 J.W. 496 Roasted Meat & Chicken Rice",1.34999,103.72373,"food","","Coffee United, Singapore","barbecue","海南雞飯 雞飯 燒肉 烤肉 496 海南雞飯 J.W. 496 Roasted Meat & Chicken Rice"],
+["Eng Wah WE Cinemas",1.34999,103.74916,"gift","+65 6309-1166","West Mall, 1 Bukit Batok Central Link, Singapore","","電影院"]
 ]

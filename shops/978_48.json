@@ -191,6 +191,7 @@
 ["Chez Rio",48.91799,2.44768,"bar","+33 1-48-31-92-20","80 Av. Henri Barbusse, Drancy","","英式酒吧 酒吧 啤酒"],
 ["Pharmacie Ohayon",48.918,2.44779,"gift","+33 1-48-32-11-21","82 avenue Henri Barbusse, Drancy","","藥局 藥妝 藥房"],
 ["Le Stadium",48.91807,2.40623,"bar","+33 6-59-04-91-51","134 Bd Edouard Vaillant, Aubervilliers","","酒吧"],
+["Enterprise Rent-A-Car",48.91812,2.40806,"gift","+33 1-30-66-78-98","4 Avenue Paul Vaillant Couturier, Trappes","","租車"],
 ["Restaurant Océan",48.91816,2.41512,"food","+33 1-48-37-45-14","245 Rue de Stalingrad, Bobigny","","亞洲料理"],
 ["Ratdical",48.91816,2.43377,"food","+33 7-59-01-37-13","2 Rue René Laennec, Drancy","pizza","披薩 比薩 Pizza"],
 ["Le Grillon",48.91823,2.44822,"bakery","+33 1-48-32-04-53","88 Av. Henri Barbusse, Drancy","bakery","燒烤 烤肉 麵包"],
@@ -435,6 +436,7 @@
 ["Buchoux Philippe",48.94122,2.42038,"bar","+33 1-48-37-55-00","16 rue Amelin, Dugny","","酒吧"],
 ["Cafe Restaurant by La Rotisserie du Coin",48.94123,2.44334,"food","+33 1-71-85-79-89","192 Av. Charles Floquet, Le Blanc-Mesnil","french","烤雞 法式 咖啡 咖啡廳 法國菜 咖啡店 法國料理"],
 ["Le Moov CafÉ",48.94125,2.4204,"food","+33 7-65-74-18-09","16 Rue Ernest Amelin, Dugny","","咖啡 咖啡廳 咖啡店"],
+["Hertz",48.94132,2.4321,"gift","","22-24 rue Marcel Paul, Le Bourget","","租車"],
 ["Centre Commercial Plein Air",48.9414,2.44326,"mall","+33 1-49-39-57-30","192 Av. Charles Floquet, Le Blanc-Mesnil","","購物中心 商場 百貨"],
 ["Stretto Caffe",48.94159,2.43,"cafe","+33 1-49-39-57-30","Centre E.Leclerc, Blanc Mesnil","","咖啡 咖啡廳 咖啡店"],
 ["Le Coin Gourmand",48.94159,2.44378,"food","+33 1-48-61-23-29","192 avenue Charles Floquet, Le Blanc Mesnil","","巧克力 伴手禮"],
@@ -490,5 +492,6 @@
 ["Mirido",48.94869,2.43857,"food","+33 1-48-65-30-16","154 Avenue du 8 Mai 1945, Le Blanc-Mesnil","",""],
 ["Appart'City Confort Le Bourget",48.94912,2.43903,"hotel","+33 1-49-38-25-00","158 Av. du 8 Mai 1945, Le Blanc-Mesnil","","公寓式酒店 住宿 飯店 旅館"],
 ["Bistro City le Bourget à le Blanc-Mesnil",48.94912,2.43918,"food","+33 1-86-99-57-15","158 avenue du Huit Mai 1945, Le Blanc Mesnil","","小酒館 法式 法國料理"],
+["Sixt",48.9492,2.43792,"gift","","1 rue Désiré Lucca, Le Bourget","","租車"],
 ["La Traversee de l'Atlantique",48.94998,2.43985,"food","+33 1-48-67-25-97","178 avenue du Huit Mai 1945, Le Blanc Mesnil","french","餐酒館 法式 法國料理"]
 ]
