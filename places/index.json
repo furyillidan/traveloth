@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0159",
+ "version": "2026-12-28T0202",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -754,10 +754,10 @@
     34.56,
     134.36
    ],
-   "version": "2026-12-23T0125",
+   "version": "2026-12-28T0202",
    "count": 754,
    "file": "takamatsu.json",
-   "bytes": 50870
+   "bytes": 50869
   },
   {
    "id": "matsuyama",
@@ -768,10 +768,24 @@
     33.88,
     132.82
    ],
-   "version": "2026-12-23T0125",
+   "version": "2026-12-28T0202",
    "count": 373,
    "file": "matsuyama.json",
-   "bytes": 25156
+   "bytes": 25106
+  },
+  {
+   "id": "shimonada",
+   "name": "下灘",
+   "bbox": [
+    33.6,
+    132.5,
+    33.7,
+    132.65
+   ],
+   "version": "2026-12-28T0202",
+   "count": 4,
+   "file": "shimonada.json",
+   "bytes": 365
   },
   {
    "id": "macau",
