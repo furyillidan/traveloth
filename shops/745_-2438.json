@@ -3,6 +3,7 @@
 ["Pick Up Stix",37.25003,-121.85723,"food","+1 408-225-5142","846 Blossom Hill Rd, San Jose","chinese","中式 中餐 中華料理"],
 ["Olive Garden",37.25004,-121.86461,"food","+1 408-225-1420","940 Blossom Hill Rd, San Jose","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Chick-fil-A",37.25005,-121.87777,"food","+1 408-978-7705","1162 Blossom Hill Rd, San Jose","","炸雞 速食"],
+["Alamo",37.25014,-121.87241,"gift","+1 408-979-8282","1080 Blossom Hill Rd Ste D, San Jose","","租車"],
 ["Burgerim",37.2502,-121.85577,"food","+1 408-912-5549","840 Blossom Hill Rd, San Jose","burger","漢堡"],
 ["Antojitos Panzas Verdes",37.2504,-121.87575,"food","","5607 Almaden Expy, San Jose","",""],
 ["House of Bagels",37.25043,-121.8793,"food","+1 408-264-1188","5353 Almaden Expy #63, San Jose","","貝果"],
@@ -139,6 +140,7 @@
 ["Shake Tea",37.2523,-121.86312,"cafe","","925 Blossom Hill Rd Ste 1378, San Jose","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Slater's 50/50 - San Jose",37.2523,-121.86312,"food","+1 408-622-8704","925 Blossom Hill Rd Ste 1705, San Jose","burger","漢堡 聖荷西"],
 ["Tp Tea – San Jose Oakridge",37.2523,-121.86312,"cafe","+1 408-622-8658","925 Blossom Hill Rd Ste 1224, San Jose","tea","珍珠奶茶 手搖 聖荷西 手搖飲 飲料店"],
+["EC Toys",37.25231,-121.86349,"gift","","925 Blossom Hill Rd, San Jose","","玩具 玩具店"],
 ["Mr. Kebab",37.25231,-121.86123,"food","+1 650-504-5760","925 Blossom Hill Rd, San Jose","","沙威瑪 土耳其烤肉 地中海料理"],
 ["Auntie Anne's",37.25235,-121.86301,"bakery","+1 408-578-5188","925 Blossom Hill Rd Ste 2005, San Jose","bakery","麵包"],
 ["Cinnabon",37.25238,-121.86189,"bakery","+1 408-728-7378","925 Blossom Hill Road # 1115, San Jose","bakery","肉桂捲 麵包"],
@@ -397,5 +399,6 @@
 ["Al's #1 Italian Beef",37.29782,-121.86161,"food","+1 408-380-4876","71 Curtner Ave Ste 80, San Jose","",""],
 ["Kendon Candies",37.29839,-121.8723,"food","+1 408-297-6133","460 Perrymont Ave, San Jose","","糖果 伴手禮"],
 ["Enterprise Rent-A-Car",37.29879,-121.86899,"gift","+1 408-280-2111","395 Curtner Ave, San Jose","","租車"],
+["Alamo",37.2989,-121.86914,"gift","+1 408-280-2111","395 Curtner Ave, San Jose","","租車"],
 ["S27 Alehouse & Brewery",37.29897,-121.87218,"bar","","461 Perrymont Ave, San Jose","","啤酒 精釀啤酒 酒吧"]
 ]

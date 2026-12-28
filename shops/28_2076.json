@@ -269,6 +269,7 @@
 ["Seng Heng Family Restaurant",1.42797,103.83725,"food","+65 6482-1759","Yishun Central 1, #01-235, Singapore","chinese","中式 中餐 中華料理"],
 ["Friends Tasty Korea",1.42802,103.82651,"food","+65 6635-3430","431 Sembawang Road, Singapore","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["NTWU Canteen",1.42802,103.83665,"cafe","","920 Yishun Ave 2, #01-14 Yishun Bus Interchange, Singapore","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Express Money Exchange",1.42803,103.83616,"gift","","Northpoint City #B2-150, Singapore","","換錢 換匯 匯兌"],
 ["Kanshoku Ramen Northpoint City",1.42807,103.83587,"food","+65 6251-1278","Northpoint City, 1 Northpoint Dr, Singapore","japanese","拉麵 日式 日本料理 日式料理"],
 ["Pezzo",1.42807,103.83652,"food","+65 6844-4222","Northpoint City, 930 Yishun Ave 2, Singapore","pizza","披薩 比薩 Pizza"],
 ["Yappari Steak (Northpoint City)",1.4281,103.83638,"food","","930 Yishun Avenue 2, South Wing, B1-182/183 Northpoint City, Singapore","steak_house","牛排"],
@@ -382,6 +383,7 @@
 ["Ban Heng Teochew Porridge",1.42918,103.83577,"food","+65 9772-7784","930 Yishun Ave 2, Northpoint City North Wing, #B2-06/10, Singapore","","粥 潮州菜 潮州粥 新加坡菜 小吃 街頭小吃"],
 ["Boost Juice @ Northpoint City",1.42919,103.83571,"cafe","+65 9772-7784","930 Yishun Ave 2 North Wing, #01-02 Northpoint City, Singapore","","果汁 冰沙"],
 ["Châteraisé",1.42919,103.83635,"bakery","","B1, Northpoint City, Yishun","bakery","麵包"],
+["Shafeek Exchange Money Changer",1.42921,103.83572,"gift","","#01-01, Singapore","","換錢 換匯 匯兌"],
 ["Ygf Malatang 楊國福",1.42921,103.83619,"food","","920 Yishun Ave 2, Singapore","chinese","麻辣燙 中式 中餐 中華料理"],
 ["Greendot Northpoint",1.42921,103.83622,"food","+65 6754-1778","930 Yishun Avenue 2, #B2-09/11, Northpoint City North Wing, 930 Yishun","vegetarian","素食 蔬食"],
 ["PUTIEN Northpoint City",1.42921,103.83623,"food","+65 6257-1482","930 Yishun Avenue 2, #02-42/43/44, Northpoint City North Wing, 930 Yis","chinese","中式 中餐 中華料理"],
@@ -947,6 +949,7 @@
 ["Bukit Canberra Hawker Centre",1.44903,103.82281,"food","+65 9741-1368","21 Canberra Link, Singapore","","小販中心 熟食中心 美食街 新加坡菜 小吃 街頭小吃 美食廣場"],
 ["Community Brew",1.44906,103.82276,"cafe","","Parc Canberra, 21 Canberra Walk, Singapore","","咖啡 咖啡廳 咖啡店"],
 ["bege.rack",1.44908,103.82256,"food","","21 Canberra Link, Singapore","burger","漢堡"],
+["DIY Laundry",1.4491,103.83207,"gift","","105 Canberra Streer, #01-12., Singapore","","自助洗衣 洗衣店"],
 ["Muffin Homme",1.44914,103.82285,"bakery","","21 Canberra Link, #01-48 Bukit Canberra Hawker Centre, Singapore","bakery","麵包"],
 ["Beutea",1.44939,103.82054,"cafe","","11 Canberra Rd, Singapore","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["NTUC Fairprice",1.44967,103.81866,"gift","+65 6484-3176","355 Sembawang Way, Singapore","","超市 大賣場 伴手禮"]

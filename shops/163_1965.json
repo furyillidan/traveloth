@@ -1,5 +1,6 @@
 [
 ["AM Café Coffee & Bakehouse",8.15462,98.2995,"cafe","+66 93-653-0929","AM CAFÉ COFFEE & BAKEHOUSE 22/56 หมู่6 ตำบลไม้ขาว, ถลาง","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Hertz",8.15462,98.2995,"gift","","211/2 Maikhaw, Phuket","","租車"],
 ["JW Steakhouse Phuket",8.15462,98.2995,"food","+66 7633-8000","JW Marriott Phuket Resort & Spa, 231, Mai Khao, Thalang District, 8311","","牛排 美式 燒烤 普吉 美式餐廳"],
 ["Los Patios Hostel Phuket",8.15462,98.2995,"hotel","+66 98-447-2502","138/27,Moo4,Mai Khao,Thailand,Phuket, ถลาง","","青旅 民宿 住宿 青年旅館 背包客棧 飯店 旅館 普吉"],
 ["Radisson Blu Resort Phuket Mai Khao Beach",8.15462,98.2995,"hotel","+66 7630-2888","126/10 Moo 4, Tambon Mai Khao, Thalang District, ถลาง","","度假村 住宿 飯店 旅館 普吉"],
@@ -47,6 +48,7 @@
 ["Claws & Co Phuket",8.16886,98.29619,"food","+66 7633-6100","887 Moo 3, Tumbon Mai Khao, Amphur Thalang, ถลาง","seafood","海鮮 普吉"],
 ["Maikhao Plaza Pharmacy",8.16893,98.29828,"gift","+66 81-751-8283","Maikhao Plaza T.Maikhao, ถลาง","","藥局 藥房"],
 ["Maikhao Wheel bar Seafood",8.16894,98.29337,"food","+66 62-079-6210","ถลาง","thai","海鮮 泰式 泰式料理 泰國菜"],
+["Bangkok BP Pharmacy",8.16901,98.29649,"gift","","Turtle Village, Thalang","","藥局 藥房 曼谷"],
 ["Tiffin By La Sala",8.16904,98.2953,"food","","Tiffin by La Sala, Anantara Villas, Thalang","indian","印度 咖哩 印度料理 印度菜"],
 ["เบอร์เกอร์ คิง เทอร์เทิล วิลเลจ ภูเก็ต（漢堡）",8.16904,98.29681,"food","","เลขที่ 889 ตำบลไม้ขาว อำเภอถลาง จังหวัด ภูเก็ต 83110","","漢堡 速食 Burger King Turtle Village Phuket 普吉"],
 ["Maikhao Garden",8.16904,98.29803,"food","","Maikhao Plaza, Thalang","seafood","海鮮"],

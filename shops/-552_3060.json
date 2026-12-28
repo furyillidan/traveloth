@@ -51,11 +51,13 @@
 ["Achievement Food Bar",-27.58217,153.00951,"food","+61 7-3875-1808","3 Achievement Cres #5, Acacia Ridge","",""],
 ["Priestley's Gourmet Delights",-27.58212,153.00465,"bakery","+61 7-3906-2411","Beside/9 Research St, Brisbane","bakery","麵包"],
 ["Café De Ryhill",-27.58205,153.04111,"food","","106 Ryhill Rd., Sunnybank Hills","breakfast","咖啡 咖啡廳 早午餐 早餐 咖啡店"],
+["Start A Laundromat",-27.58201,153.00877,"gift","","4/19 Success Street, Acacia Ridge","","自助洗衣 洗衣店"],
 ["Oxley Takeaway",-27.58187,153.01837,"food","+61 7-3277-2473","3/67 Oxley St, Brisbane","","速食"],
 ["Coopers Colonial Motel",-27.58112,153.02682,"hotel","+61 7-3875-1874","1260 Beaudesert Rd, Brisbane","","汽車旅館 住宿 飯店 旅館"],
 ["Hefty's Snacks",-27.58108,153.03802,"food","+61 7-3345-6135","10 Bellrick St, Acacia Ridge","burger","漢堡"],
 ["Joes Snack Bar",-27.581,153.04741,"food","+61 7-3345-1548","351 Beenleigh Rd, Brisbane","seafood","炸魚薯條"],
 ["Rhys' Restaurant",-27.58095,153.02611,"food","+61 7-3875-1874","1260 Beaudesert Rd, Brisbane","","澳洲菜"],
+["Coin Laundry",-27.58035,153.02545,"gift","+61 7-3299-1459","1233 Beaudesert Road, Acacia Ridge","","自助洗衣 洗衣店"],
 ["Pepper & Panda",-27.58031,153.03304,"food","+61 7-3706-5037","5/1150 Beaudesert Rd, Acacia Ridge","","速食"],
 ["Kuching Corner 古晉美食",-27.58025,153.0256,"food","","Acacia Ridge Bakery, 365 Mortimer Rd, Brisbane","chinese","中式 中餐 中華料理"],
 ["Acacia Ridge 24 Hour Laundromat",-27.58024,153.02554,"gift","+61 7-3847-3734","1227 Beaudesert Rd, Brisbane","","自助洗衣 洗衣店"],
@@ -123,6 +125,7 @@
 ["Beaudesert Motel",-27.5669,153.03,"hotel","+61 7-5541-1244","Brisbane @ Tubber Sts","","汽車旅館 住宿 飯店 旅館"],
 ["Yimi476",-27.56685,153.01537,"food","+61 7-3277-7318","476 Boundary Rd, Brisbane","","亞洲料理"],
 ["St Davids Neighbourhood Thrift Shop",-27.56659,153.03818,"gift","+61 7-3274-3240","68 Orange Grove Rd, Brisbane","","古著 二手衣 二手店"],
+["East Coast Car Rentals",-27.56657,153.03873,"gift","","129 Evandale Road, Western Junction","","租車"],
 ["City Oysters",-27.56641,153.02618,"food","+61 7-3277-0270","49 Meadow Ave, Brisbane","","海鮮 生蠔 牡蠣"],
 ["Humble Scott Coffee Roasters",-27.56633,153.02693,"cafe","+61 7-3277-9926","Unit 2/65 Meadow Ave, Brisbane","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Prestige Organic Coffee",-27.56584,153.0271,"cafe","+61 7-3274-4811","64 Meadow Ave Unit 1, Coopers Plains","","咖啡 咖啡廳 咖啡店"],
@@ -193,6 +196,7 @@
 ["Thrifty Car Rental Rocklea",-27.55391,153.01308,"gift","","143 Marshall Road, Rocklea","","租車 古著 二手衣 二手店"],
 ["Lalu's Bakes &Snacks",-27.55391,153.03175,"bakery","+61 421-791-452","183 Blackwood Rd, Brisbane","bakery","麵包"],
 ["Hedge Espresso",-27.55352,153.02533,"cafe","+61 7-3274-3018","94 Lillian Ave, Brisbane","","咖啡 咖啡廳 咖啡店"],
+["Skedaddle Car Hire",-27.55199,153.02283,"gift","+61 435-367-896","6 Blackwood Rd, Salisbury","","租車"],
 ["Salisbury Bakery",-27.55123,153.0367,"bakery","+61 433-060-572","34 Ainsworth St, Brisbane","bakery","麵包 法國麵包"],
 ["Knights Sports Bar",-27.5512,153.00388,"bar","+61 428-718-556","210 Dunn Rd, Brisbane","","酒吧"],
 ["Salisbury Seafood",-27.5512,153.03677,"food","+61 7-3272-9999","34a Ainsworth St, Salisbury","seafood","海鮮 生蠔"],
@@ -200,5 +204,6 @@
 ["Mint Laundromat Salisbury",-27.55118,153.03676,"gift","+61 404-238-696","Unit 8/36 Ainsworth St, Brisbane","","自助洗衣 洗衣店"],
 ["Hungry Club Cafe Restaurant",-27.55107,153.03682,"food","+61 7-3277-6882","36 Ainsworth St #2, Salisbury","chinese","咖啡 咖啡廳 中式 咖啡店 中餐 中華料理"],
 ["Billy'z Kebabs",-27.55105,153.03682,"food","+61 7-3118-5884","30A Ainsworth St, Brisbane","","沙威瑪 土耳其烤肉"],
-["Apples on Ainsworth",-27.55097,153.03676,"cafe","+61 423-746-122","28a/36 Ainsworth St, Brisbane","","咖啡廳 咖啡 咖啡店"]
+["Apples on Ainsworth",-27.55097,153.03676,"cafe","+61 423-746-122","28a/36 Ainsworth St, Brisbane","","咖啡廳 咖啡 咖啡店"],
+["Hertz",-27.55065,153.00925,"gift","","143 Marshall Rd, Brisbane","","租車"]
 ]

@@ -168,6 +168,7 @@
 ["Sweet Somethings",49.24781,-123.18542,"bakery","+1 604-842-0261","4321 DUNBAR St, Vancouver","bakery","麵包"],
 ["Pharmaprix",49.24784,-123.18486,"gift","+1 604-732-8855","4326 Dunbar St, Vancouver","","藥妝 藥局 藥房"],
 ["Domino's Pizza",49.24818,-123.18507,"food","+1 604-733-0188","4298 Dunbar St, Vancouver","pizza","披薩 比薩"],
+["Carson Books",49.24824,-123.18539,"gift","+1 604-222-8787","4275 Dunbar St, Vancouver","","書局 書店"],
 ["Kirala Sushi",49.24831,-123.1851,"food","+1 604-568-9668","4288 Dunbar St, Vancouver","sushi","壽司 生魚片 日式料理 Wild Sushi"],
 ["Starbucks",49.24856,-123.15369,"cafe","+1 604-731-5331","2101 Lahb Ave, Vancouver","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["BC Liquor Store",49.2486,-123.15493,"gift","+1 604-660-1704","158 - 4255 Arbutus St, Vancouver","","冰酒 葡萄酒 酒專賣 紅酒"],
@@ -181,5 +182,6 @@
 ["Pharmasave",49.24916,-123.18507,"gift","+1 604-732-3010","Dunbar St, Vancouver","","藥妝 藥局 藥房"],
 ["Massage Therapy On Dunbar",49.24923,-123.18513,"gift","+1 604-733-3376","4192 Dunbar St, Vancouver","","按摩 SPA"],
 ["Tachia Bakery and Deli",49.24965,-123.16795,"bakery","+1 604-731-7766","4111 Macdonald St, Vancouver","bakery","麵包 法國麵包"],
-["Ridge Gardens Restaurant",49.24972,-123.15312,"food","+1 604-736-7006","3113 Arbutus St, Vancouver","chinese","中式 中餐 中華料理"]
+["Ridge Gardens Restaurant",49.24972,-123.15312,"food","+1 604-736-7006","3113 Arbutus St, Vancouver","chinese","中式 中餐 中華料理"],
+["Vine and fig books",49.24989,-123.16811,"gift","+1 604-734-2109","4109 Macdonald, Vancouver","","書局 書店"]
 ]

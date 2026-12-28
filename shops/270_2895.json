@@ -1,7 +1,9 @@
 [
+["Taico Rent-A-Car",13.50111,144.79082,"gift","+1 671-646-0543","482 Pale San Vitores Rd, Tamuning","","租車"],
 ["Winchell's",13.50116,144.7989,"food","+1 671-649-7175","Marine Corps Dr 393, Tamuning","dessert","甜甜圈"],
 ["Proa Restaurant",13.50134,144.7894,"food","+1 671-646-7762","429 Pale San Vitores Rd, Tamuning","barbecue","燒肉 烤肉"],
 ["Coffee Beanery Guam",13.50146,144.78859,"cafe","+1 671-647-0104","Pale San Vitores Rd 401, Tamuning","coffee_shop","咖啡 咖啡廳 關島 咖啡店"],
+["Europcar",13.5015,144.7876,"gift","","119 CHALAN PASAHERU, TAMUNING","","租車"],
 ["Tower of London",13.50159,144.78732,"bar","+1 671-646-4414","Unit 207 San Vitores Road 14B, Tamuning","","酒吧"],
 ["Solid Grounds Coffee Shop",13.50162,144.78073,"cafe","","Chalan San Antonio 643, Tamuning","coffee_shop","咖啡店 傳統咖啡 咖啡 咖啡廳"],
 ["Cafe Gudcha",13.50162,144.79227,"cafe","+1 671-688-2526","518 Pale San Vitores Rd Ste. 104, Tamuning","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -26,6 +28,7 @@
 ["Hokkaido Ramen House",13.50281,144.79366,"food","+1 671-646-9171","Tamuning","japanese","拉麵 日式 日本料理 日式料理"],
 ["Hanagi",13.50284,144.79318,"food","+1 671-646-4997","Pale San Vitores Rd, Tamuning","japanese","日式 日本料理 日式料理"],
 ["Ypao Beach",13.50285,144.79056,"sight","+1 671-475-6288","429 Pale San Vitores Rd, Tamuning","","伊帕歐海灘 浮潛 伊帕奧海灘 伊帕奧"],
+["PIC Coin Laundry",13.50307,144.79196,"gift","","PIC Guam, Tumon","","自助洗衣 洗衣店"],
 ["Tao Tao Tasi Beach Dinner Show",13.50309,144.795,"gift","","Tamuning","","晚餐秀 表演"],
 ["P.I.C. - Skylight",13.50312,144.79347,"food","+1 671-646-9171","Tamuning","",""],
 ["Pic Resort in Guam",13.50331,144.79314,"hotel","+1 671-646-9171","Tamuning","","度假村 住宿 飯店 旅館 關島"],
