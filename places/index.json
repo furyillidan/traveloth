@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-27T0425",
+ "version": "2026-12-28T0112",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1734,10 +1734,10 @@
     -37.7,
     145.1
    ],
-   "version": "2026-12-24T1504",
-   "count": 5907,
+   "version": "2026-12-28T0112",
+   "count": 5910,
    "file": "melbourne.json",
-   "bytes": 485074
+   "bytes": 485283
   },
   {
    "id": "twelve-apostles",
@@ -1748,7 +1748,7 @@
     -38.6,
     143.15
    ],
-   "version": "2026-12-24T1504",
+   "version": "2026-12-28T0112",
    "count": 14,
    "file": "twelve-apostles.json",
    "bytes": 950
@@ -1762,10 +1762,52 @@
     -38.4,
     145.4
    ],
-   "version": "2026-12-24T1504",
+   "version": "2026-12-28T0112",
    "count": 129,
    "file": "phillip-island.json",
    "bytes": 10405
+  },
+  {
+   "id": "dandenong",
+   "name": "丹德農山脈（普芬比利蒸汽火車）",
+   "bbox": [
+    -38.0,
+    145.3,
+    -37.8,
+    145.5
+   ],
+   "version": "2026-12-28T0112",
+   "count": 220,
+   "file": "dandenong.json",
+   "bytes": 19146
+  },
+  {
+   "id": "great-ocean-road",
+   "name": "大洋路",
+   "bbox": [
+    -38.9,
+    143.45,
+    -38.3,
+    144.4
+   ],
+   "version": "2026-12-28T0112",
+   "count": 298,
+   "file": "great-ocean-road.json",
+   "bytes": 20495
+  },
+  {
+   "id": "mornington",
+   "name": "摩寧頓半島",
+   "bbox": [
+    -38.5,
+    144.65,
+    -38.2,
+    145.1
+   ],
+   "version": "2026-12-28T0112",
+   "count": 336,
+   "file": "mornington.json",
+   "bytes": 22443
   },
   {
    "id": "brisbane",
