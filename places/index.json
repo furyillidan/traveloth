@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0117",
+ "version": "2026-12-28T0126",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -2000,10 +2000,24 @@
     37.85,
     -122.35
    ],
-   "version": "2026-12-24T1519",
-   "count": 4486,
+   "version": "2026-12-28T0126",
+   "count": 4487,
    "file": "san-francisco.json",
-   "bytes": 437224
+   "bytes": 437377
+  },
+  {
+   "id": "marin",
+   "name": "蘇薩利托、穆爾紅木森林",
+   "bbox": [
+    37.85,
+    -122.65,
+    37.95,
+    -122.4
+   ],
+   "version": "2026-12-28T0126",
+   "count": 264,
+   "file": "marin.json",
+   "bytes": 22027
   },
   {
    "id": "silicon-valley",
@@ -2014,10 +2028,10 @@
     37.45,
     -121.85
    ],
-   "version": "2026-12-24T1519",
+   "version": "2026-12-28T0126",
    "count": 2932,
    "file": "silicon-valley.json",
-   "bytes": 295132
+   "bytes": 295152
   },
   {
    "id": "las-vegas",
