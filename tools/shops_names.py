@@ -357,3 +357,17 @@ _more(SHOPS, {
     "GU": [("Jeff.s Pirates Cove", "傑夫海盜灣 傑夫")],
     "ID": [("Bebek (Tepi|Bengil)", "髒鴨飯 髒鴨")],
 })
+
+# 歐美澳另外幾種譯名（2026-12-28，8 個國家試搜）
+_more(PLACES, {
+    "GB": [("^Liberty$", "自由百貨 利伯提百貨")],
+    "ES": [("^Tibidabo$|Atracciones Tibidabo", "提比達博"), ("^Museu Nacional d.Art", "國立加泰隆尼亞藝術博物館 MNAC"), ("barceloneta", "巴塞隆納塔")],
+    "CZ": [("^Lennon Wall", "列儂牆"), ("^Strahov Monastery", "史特拉霍夫修道院")],
+    "US": [("^Rodeo Drive$", "羅德歐大道"), ("Original Farmers Market", "農夫市場"), ("^Grand Central Market$", "大中央市場"), ("^(Mission )?Dolores Park$", "多羅雷斯公園"), ("^Ghirardelli Square$", "吉德利廣場 吉拉德里")],
+    "AU": [("^(The )?Three Sisters$", "三姐妹岩 三姐妹峰"), ("^National Gallery of Victoria$", "國立維多利亞美術館 NGV"), ("^The Block Arcade$", "街區拱廊")],
+})
+_more(SHOPS, {
+    "FR": [("Caf[eé] des (Deux|2) Moulins", "雙風車咖啡館 雙磨坊咖啡館 艾蜜莉的異想世界")],
+    "US": [("^Katz.s Deli", "卡茲熟食店 卡茲三明治")],
+    "AU": [("^bills$", "比爾斯")],
+})
