@@ -182,7 +182,7 @@ NOT_NATURE = (r"corporation|research|บริษัท|ร้าน|hotel|hoste
 NATURE_ELSEWHERE = {"JP": "沖繩|冲繩|沖縄|okinawa|釧路|北海道|hokkaido", "KR": "濟州|제주|jeju|釜山|busan", "TH": "phuket|普吉|krabi|samui", "ID": r"\bbali\b|峇里", "US": "hawaii|夏威夷|california", "AU": "sydney|雪梨", "VN": "da ?nang|峴港"}
 # 打卡打錯地方的有名海灘：（名字, 緯度, 經度），離太遠的不收。
 FAR_BEACHES = [("waikiki", 21.276, -157.827), ("santa monica", 34.01, -118.50), ("venice beach", 33.985, -118.473), ("malibu", 34.03, -118.72), ("bondi", -33.891, 151.277), ("manly", -33.797, 151.289),
-               ("patong", 7.896, 98.296), ("kuta", -8.718, 115.169), ("haeundae", 35.159, 129.160), ("해운대", 35.159, 129.160), ("광안리", 35.153, 129.119), ("miami", 25.79, -80.13), ("copacabana", -22.97, -43.18),
+               ("patong", 7.896, 98.296), ("kuta", -8.718, 115.169), ("haeundae", 35.159, 129.160), ("해운대", 35.159, 129.160), ("광안리", 35.153, 129.119), ("miami", 25.79, -80.13), ("huntington beach", 33.655, -118.0), ("newport beach", 33.61, -117.93), ("marina del rey", 33.98, -118.45), ("manhattan beach", 33.885, -118.41), ("copacabana", -22.97, -43.18),
                ("boracay", 11.96, 121.92), ("my khe", 16.06, 108.247), ("palawan", 1.249, 103.822), ("maui", 20.8, -156.4), ("lake tahoe", 39.1, -120.0), ("railay", 8.012, 98.838), ("nusa dua", -8.80, 115.23)]
 
 # ---- 亞洲再補一輪（2026-12-26，拿約 100 個常搜的詞在 65 個小一點的地方試搜後補的；歐洲、澳洲、美國不用） ----
@@ -281,3 +281,5 @@ EASY = {"藥局", "藥妝", "自助洗衣", "書局", "電影院", "玩具", "�
 NOT_EASY = r"enterprises?,? (inc|llp|llc|ltd)|holdings|試写室|spare parts|rèm|\bcouncil\b|movie club|cinema club"
 # 成人電影院、情趣用品店不收（整個國外都套用；博物館不算）。
 ADULT = r"erotic|erotik|\bporn|成人映画|ピンク映画|ポルノ|성인용품|sex ?shop|gay.?kino|\b(sexy?|adult|gay) (theat|cinema|movie|kino|book|video|toy)|\b(cinema|kino|movie) (sex|erot)"
+# 加州長灘是市名，打卡「Long Beach Ca」不是海灘（富國島的 Long Beach 是）。
+CITY_BEACH = {"US": r"long ?beach(?! (city beach|peninsula|boardwalk)$)|playa larga"}

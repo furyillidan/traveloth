@@ -389,6 +389,8 @@ def nature_words(path, name, confidence, row, country):
         return []
     if any(k != country and v.search(name) for k, v in ELSEWHERE.items()):
         return []
+    if country in more.CITY_BEACH and re.search(more.CITY_BEACH[country], name, re.I):
+        return []
     lat, lon = row["bbox"]["ymin"], row["bbox"]["xmin"]
     if any(n in name.lower() and meters((0, lat, lon), (0, y, x)) > 12000 for n, y, x in more.FAR_BEACHES):
         return []
