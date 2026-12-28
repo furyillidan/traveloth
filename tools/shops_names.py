@@ -440,3 +440,51 @@ _more(SIGHTS, {
     ],
     "NZ": [("Glenorchy( Wharf)?", "sight", "格林諾奇 格林諾奇碼頭 紅色小屋 紅屋", -44.8516, 168.3814), ("Glenorchy Lagoon( Walkway)?", "sight", "格林諾奇潟湖步道 步道 格林諾奇", -44.8424, 168.3930), ("Dart River Adventures", "sight", "達特河噴射快艇 噴射快艇 魔戒", -44.8494, 168.3859), ("Paradise Ziplines", "sight", "天堂滑索 高空滑索", -44.8489, 168.3891)],
 })
+
+# 熱門旅遊地試搜後補的（2026-12-28，57 個地區）
+_more(SIGHTS, {
+    "JP": [
+        ("箱根海賊船ビクトリー|箱根観光船株式会社海賊船桃源台営業所|箱根海賊船.*", "sight", "箱根海賊船 海賊船 蘆之湖遊船 桃源台港 遊船", 35.2374, 138.9947), ("ポーラ美術館", "sight", "波拉美術館 寶拉美術館 POLA美術館 美術館 箱根", 35.2569, 139.0210), ("森からし蓮根.*本店", "gift", "森辛子蓮藕 辛子蓮藕 芥末蓮藕 伴手禮 熊本", 32.7992, 130.6971),
+        ("静岡県富士山世界遺産センター", "sight", "富士山世界遺產中心 靜岡縣富士山世界遺產中心 博物館 倒富士", 35.2236, 138.6088), ("新千歳空港 北海道ラーメン道場|北海道ラーメン道場", "food", "北海道拉麵道場 拉麵道場 拉麵 新千歲機場", 42.7877, 141.6805),
+    ],
+    "KR": [
+        ("상생의 손", "sight", "相生之手 日出 手掌 虎尾串 浦項", 36.0767, 129.5699), ("구룡포 일본인가옥거리", "sight", "九龍浦日本人家屋街 日本房屋街 山茶花開時 老街 浦項", 35.9905, 129.5605), ("환호공원", "sight", "環湖公園 太空步道 浦項", 36.0660, 129.3909), ("별마당도서관 수원|스타필드 수원 별마당도서관", "sight", "水原星空圖書館 別墅圖書館 星空圖書館 Starfield 圖書館", 37.2869, 126.9917), ("수원 통닭거리", "food", "水原炸雞街 炸雞街 炸雞 王的男人", 37.2794, 127.0174),
+    ],
+    "TH": [
+        ("Chiang Rai Night Bazaar|เชียงรายไนท์บาซาร์", "market", "清萊夜市 夜市 小吃", 19.9049, 99.8332), ("ถนนคนเดินเชียงราย", "market", "清萊步行街 步行街 週六夜市 夜市", 19.9089, 99.8325), ("Union of Hill Tribe Villages.*|Long Neck Kareang,?", "sight", "清萊長頸族村 長頸族 高山族", 20.0193, 99.8904),
+    ],
+    "MY": [
+        ("Genting Highlands Premium Outlets?", "mall", "雲頂名牌折扣 雲頂名牌城 名牌折扣 暢貨中心 Outlet", 3.4035, 101.7825), ("Awana Sky ?Way.*|Genting Sky ?Way", "sight", "雲頂纜車 阿娃娜纜車 纜車", 3.4035, 101.7829), ("Eagle Square|Dataran (He)?lang.*", "sight", "老鷹廣場 巨鷹廣場 蘭卡威", 6.3084, 99.8520),
+        ("Perdana Putra", "sight", "首相府 首相署 布城", 2.9383, 101.6923), ("Jambatan Putra|Putra Bridge", "sight", "太子橋 布特拉橋 布城", 2.9337, 101.6905), ("Tuanku Mizan Zainal Abidin Mas?jid|Masjid Tuanku Mizan.*|Masjid Besi.*", "temple", "鋼鐵清真寺 鐵清真寺 清真寺 布城", 2.9192, 101.6812),
+    ],
+    "PH": [
+        ("(The )?Manila Cathedral", "sight", "馬尼拉大教堂 教堂 王城區", 14.5917, 120.9734), ("San Agustin Church", "sight", "聖奧古斯丁教堂 聖奧斯定教堂 教堂 世界遺產 王城區", 14.5889, 120.9753), ("Greenbelt", "mall", "綠地購物中心 綠地 百貨 商場 馬卡蒂", 14.5520, 121.0214), ("Manila Ocean Park", "sight", "馬尼拉海洋公園 海洋公園 水族館 親子", 14.5794, 120.9726),
+        ("National Museum of the Philippines|National Museum of Fine Arts", "sight", "菲律賓國家博物館 國家博物館 國家美術館 博物館", 14.5869, 120.9813), ("SM Mall of Asia", "mall", "亞洲購物中心 MOA 百貨 商場 日落", 14.5353, 120.9822), ("Baclayon Church", "sight", "巴卡容教堂 薄荷教堂 薄荷島教堂 教堂", 9.6227, 123.9123), ("Man-[Mm]ade Forest.*", "sight", "人工林 人造林 桃花心木林 薄荷島", 9.6649, 124.0702),
+    ],
+    "TR": [("Devrent (Valley|Vadisi)|Ürgüp Devrent|Devrent Tepesi", "sight", "幻想谷 想像谷 駱駝石 德夫倫特谷 奇石", 38.6726, 34.8853)],
+    "AU": [
+        ("Phillip Island Chocolate Factory|Panny's Chocolate Factory", "sight", "菲利普島巧克力工廠 巧克力工廠 巧克力 親子", -38.5151, 145.3452), ("Sea World Helicopters", "sight", "黃金海岸直升機 直升機 觀光飛行", -27.9601, 153.4247), ("Hartley's Crocodile Adventures", "sight", "哈特利鱷魚公園 鱷魚 鱷魚農場 無尾熊 親子", -16.6640, 145.5639), ("Kuranda Scenic Railway( Station)?", "sight", "庫蘭達觀光火車 觀光火車 景觀火車 火車", -16.8190, 145.6380),
+    ],
+    "US": [
+        ("HP Garage", "sight", "惠普車庫 車庫 矽谷發源地", 37.4430, -122.1546), ("Grand Canyon Railway( Station)?", "sight", "大峽谷火車 火車 車站", 36.0568, -112.1366), ("Grand Canyon Visitor Center", "sight", "大峽谷遊客中心 遊客中心", 36.0592, -112.1093), ("South Rim Trail,? ?.*|Rim Trail", "sight", "大峽谷南緣步道 南緣步道 南緣 健行", 36.0575, -112.1374),
+        ("University of Washington", "sight", "華盛頓大學 華大 櫻花 哈利波特圖書館", 47.6558, -122.3080),
+    ],
+    "FR": [
+        ("Petit Trianon", "sight", "小特里亞農宮 特里亞農宮 瑪麗安東尼 凡爾賽", 48.8156, 2.1095), ("Grand Trianon", "sight", "大特里亞農宮 特里亞農宮 凡爾賽", 48.8147, 2.1050), ("Domaine de Marie-Antoinette|Hameau de la Reine", "sight", "瑪麗安東尼莊園 王后農莊 瑪麗安東尼 凡爾賽", 48.8188, 2.1130), ("Grand Canal du Chateau de Versailles", "sight", "凡爾賽大運河 大運河 划船", 48.8100, 2.1001), ("Marché Notre-Dame", "market", "凡爾賽聖母院市場 聖母院市場 市場 起司", 48.8067, 2.1324),
+        ("La Vallée Village", "mall", "河谷購物村 歐洲谷 暢貨中心 Outlet 名牌折扣", 48.8530, 2.7840), ("Le Château de la Belle au Bois Dormant|Sleeping Beauty Castle", "sight", "睡美人城堡 巴黎迪士尼 城堡", 48.8731, 2.7761), ("Ratatouille.*", "sight", "料理鼠王 巴黎迪士尼 遊樂設施", 48.8676, 2.7762),
+    ],
+    "NL": [("Zaans Museum.*", "sight", "贊斯博物館 贊丹博物館 風車村博物館 博物館 巧克力", 52.4715, 4.8213)],
+    "ES": [("Creu de Sant Miquel", "sight", "聖米格爾十字架 聖米格爾 觀景台 蒙特塞拉特", 41.5888, 1.8423), ("Cremallera de Montserrat|Cremallera i Funiculars de Montserrat", "sight", "蒙特塞拉特齒軌火車 齒軌火車 火車", 41.6156, 1.8439)],
+})
+_more(PLACES, {
+    "JP": [("^伊豆シャボテン", "仙人掌動物園 伊豆仙人掌動物園")],
+    "KR": [("^인천개항장", "開港場 仁川開港場"), ("^순천만습지", "蘆葦 蘆葦田 順天灣蘆葦"), ("^호미곶", "虎尾岬"), ("하회세계탈박물관", "河回世界面具博物館 面具 假面"), ("학동(몽돌|흑진주)", "學洞")],
+    "TH": [("Chiang Rai Clock Tower", "時鐘塔 清萊時鐘塔")],
+    "TR": [("^Love Valley", "愛之谷"), ("^Paşabağ", "奇石林")],
+    "CH": [("^Sunnegga", "蘇內加")],
+    "DE": [("^Tegelbergbahn", "泰格堡纜車")],
+    "AU": [("^Scenic World", "藍山纜車 卡通巴"), ("^Echo Point", "回音谷 卡通巴"), ("Leura", "勞拉 勞拉小鎮"), ("Twelve Apostles", "十二使徒岩 十二使徒"), ("^Loch Ard Gorge", "阿德湖峽谷"), ("^Churchill Island", "丘吉爾島"), ("^Mount Coot-tha$", "庫塔山"), ("^Wheel of Brisbane", "布里斯本之眼"), ("Burleigh Head", "伯利海德 伯利角")],
+    "NZ": [("Luge", "滑板車 斜坡滑板車"), ("^Agrodome", "愛哥頓"), ("^Hells Gate", "地獄之門"), ("^Te Puia", "波胡圖 波胡圖間歇泉")],
+    "CA": [("^Skylon Tower", "天虹塔"), ("^Clifton Hill", "克里夫頓丘"), ("Niagara-on-the-Lake", "尼加拉湖濱小鎮"), ("^Bow Falls", "弓瀑布")],
+    "US": [("^Knott's Berry", "諾氏百樂坊"), ("^Welcome to Fabulous", "賭城招牌"), ("^Mather Point", "馬瑟角"), ("^Yavapai", "亞瓦派"), ("^Hopi Point", "霍皮角"), ("^Duke Paoa", "杜老爺"), ("^Polynesian Cultural", "波里尼西亞文化中心"), ("^Honolulu Museum of Art$", "檀香山美術館"), ("North Shore", "北岸"), ("^Kerry Park", "凱瑞公園")],
+})
