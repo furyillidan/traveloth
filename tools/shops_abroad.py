@@ -101,6 +101,8 @@ ASIA_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.ASI
 NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
 WEST_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.WEST_SIGHTS]
 NOT_WEST_SIGHTS = re.compile(more.NOT_WEST_SIGHTS, re.I)
+ADULT = re.compile(more.ADULT, re.I)
+NOT_EASY = re.compile(more.NOT_EASY, re.I)
 LOCAL_STORES = {k: [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in v] for k, v in more.LOCAL_STORES.items()}
 FACILITIES = [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in more.FACILITIES]
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
@@ -404,7 +406,7 @@ def local_store(path, name, confidence, country):
         if (wanted is None or path[-1] in wanted) and confidence >= least and good.search(name) and not bad.search(name):
             return words
     good, bad, _, words = SHARED_PATHS.get(path[-1]) or (country not in europe.COUNTRIES and ASIA_PATHS.get(path[-1])) or (None, None, 0, [""])
-    return words if words[0] in more.EASY and confidence >= more.EASY_LEAST and good.search(name) and not bad.search(name) else []
+    return words if words[0] in more.EASY and confidence >= more.EASY_LEAST and good.search(name) and not bad.search(name) and not NOT_EASY.search(name) else []
 
 
 def store_words(path, name, confidence, country):
@@ -505,6 +507,8 @@ def shops(rows, country, cuisines, box):
         if name and not known and not store and not nature and not kind:
             nature = asia_sight_words(path, name, confidence, row, country)
         store = store or nature
+        if store and store[0] not in ("博物館", "美術館") and ADULT.search(name):
+            continue
         only_store = bool(store) and (bool(nature) or not kind)
         kind = "sight" if nature else kind or (store and "gift")
         if not kind or (confidence < MIN_CONFIDENCE and not known):

@@ -275,6 +275,9 @@ LOCAL_STORES = {"KR": [
     ({"spa", "sauna", "health_spa", "public_bath_house"}, r"찜질|불가마", r"설비|제작|호텔|기기", 0.7, "汗蒸幕 三溫暖 桑拿"),
 ]}
 # 共用表的門檻多半 0.8～0.9，但很多真的店剛好 0.77（SF Cinema、玩具反斗城、GSC）；這幾種名字準，放寬到 0.75。
-# 夜店、腳踏車（混進公共單車站）、相機（混進監視器行）、球場不放寬。
+# 夜店、腳踏車（混進公共單車站）、唱片行（混進唱片公司）、相機（混進監視器行）、球場不放寬。
 EASY_LEAST = 0.75
-EASY = {"藥局", "藥妝", "自助洗衣", "書局", "電影院", "玩具", "換錢", "租車", "遊戲場", "唱片行"}
+EASY = {"藥局", "藥妝", "自助洗衣", "書局", "電影院", "玩具", "換錢", "租車", "遊戲場"}
+NOT_EASY = r"enterprises?,? (inc|llp|llc|ltd)|holdings|試写室|spare parts|rèm|\bcouncil\b|movie club|cinema club"
+# 成人電影院、情趣用品店不收（整個國外都套用；博物館不算）。
+ADULT = r"erotic|erotik|\bporn|成人映画|ピンク映画|ポルノ|성인용품|sex ?shop|gay.?kino|\b(sexy?|adult|gay) (theat|cinema|movie|kino|book|video|toy)|\b(cinema|kino|movie) (sex|erot)"
