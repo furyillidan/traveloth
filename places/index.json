@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0126",
+ "version": "2026-12-28T0152",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -194,10 +194,10 @@
     13.94,
     100.75
    ],
-   "version": "2026-12-26T0328",
-   "count": 5096,
+   "version": "2026-12-28T0152",
+   "count": 5101,
    "file": "bangkok.json",
-   "bytes": 421066
+   "bytes": 421900
   },
   {
    "id": "singapore",
@@ -1006,10 +1006,10 @@
     18.86,
     99.06
    ],
-   "version": "2026-12-26T0328",
-   "count": 2698,
+   "version": "2026-12-28T0152",
+   "count": 2699,
    "file": "chiang-mai.json",
-   "bytes": 183203
+   "bytes": 183421
   },
   {
    "id": "chiang-rai",
@@ -1020,7 +1020,7 @@
     20.05,
     99.95
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 552,
    "file": "chiang-rai.json",
    "bytes": 34913
@@ -1034,7 +1034,7 @@
     13.55,
     100.05
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 126,
    "file": "maeklong.json",
    "bytes": 8828
@@ -1076,7 +1076,7 @@
     8.2,
     98.45
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 2296,
    "file": "phuket.json",
    "bytes": 152723
@@ -1090,7 +1090,7 @@
     13.02,
     101.02
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 1755,
    "file": "pattaya.json",
    "bytes": 105771
@@ -1104,7 +1104,7 @@
     8.12,
     99.3
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 575,
    "file": "krabi.json",
    "bytes": 35626
@@ -1118,10 +1118,52 @@
     9.6,
     100.1
    ],
-   "version": "2026-12-26T0328",
+   "version": "2026-12-28T0152",
    "count": 797,
    "file": "samui.json",
    "bytes": 51495
+  },
+  {
+   "id": "hua-hin",
+   "name": "華欣",
+   "bbox": [
+    12.4,
+    99.8,
+    12.9,
+    100.05
+   ],
+   "version": "2026-12-28T0152",
+   "count": 583,
+   "file": "hua-hin.json",
+   "bytes": 36252
+  },
+  {
+   "id": "koh-phangan",
+   "name": "帕岸島",
+   "bbox": [
+    9.65,
+    99.9,
+    9.85,
+    100.1
+   ],
+   "version": "2026-12-28T0152",
+   "count": 669,
+   "file": "koh-phangan.json",
+   "bytes": 40633
+  },
+  {
+   "id": "koh-tao",
+   "name": "濤島、南園島",
+   "bbox": [
+    10.05,
+    99.75,
+    10.15,
+    99.9
+   ],
+   "version": "2026-12-28T0152",
+   "count": 354,
+   "file": "koh-tao.json",
+   "bytes": 22253
   },
   {
    "id": "ayutthaya",
@@ -1132,10 +1174,10 @@
     14.4,
     100.62
    ],
-   "version": "2026-12-26T0328",
-   "count": 469,
+   "version": "2026-12-28T0152",
+   "count": 473,
    "file": "ayutthaya.json",
-   "bytes": 27651
+   "bytes": 27976
   },
   {
    "id": "penang",
