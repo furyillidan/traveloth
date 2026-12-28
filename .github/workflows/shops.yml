@@ -27,11 +27,13 @@ jobs:
         run: python3 tools/gen_shops.py shops
       - name: 抽查（有名的地方不見了、某個城市突然少很多就停，不換）
         run: python3 tools/check_data.py shops
+      - name: 整份名單檢查（手工整理的景點、中文叫法；只列出來，一次少超過 5% 才停）
+        run: python3 tools/check_names.py shops
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shops
+          git add shops tools/names_report.json
           if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
           git commit -m "更新店家資料（Overture Maps）"
           for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push && exit 0; sleep 15; done

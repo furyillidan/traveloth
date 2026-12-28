@@ -104,7 +104,7 @@ KIND_WORDS = {"hotel": "飯店 旅館 住宿", "mall": "購物中心 商場 百�
 CONFIDENCE = {"temple": 0.93, "mall": 0.85, "market": 0.8}
 NOT_PLACES = (r"(?<!hoa )\b(cat|dog|pet|paw)s? (hotel|resort)\b|(bangkok|sales|head) office$|apartment|condo|car ?park|parking|\batm\b|serviced office|villas? for sale|real estate|property|construction|furniture|laundry|wedding|driving|tuition|kindergarten|tailor|academy|supply|"
               r"คอนโด|อพาร์ท|หมู่บ้าน|บริษัท|ห้องเช่า|หอพัก|หอ\s|แมนชั่น|công ty|căn hộ|chung cư|phòng trọ|停車|宿舍|公寓|有限公司|屋苑|closed|permanently")
-NOT_FOOD = r"\batm\b|internet cafe|net cafe|supply|supplier|equipment|catering|events? place|academy|company|co\., ?ltd|sdn\.? bhd|pte\.? ltd|บริษัท|จำกัด|แฟรนไชส์|công ty|有限公司|批發|工場|closed|停業|nội thất|pet |playground|laundry"
+NOT_FOOD = r"\batm\b|\binsurance|\bleasing|drugs company|tuyển dụng|internet cafe|net cafe|supply|supplier|equipment|catering|events? place|academy|(trad(e|ing)|holdings?|imports?|exports?|services?|management|distribut\w+|investments?|propert\w+|manufactur\w+|industr\w+|foodstuffs?|packaging|frozen foods?) company|company( co\.?,?)? \(?(limited|ltd|pte|sdn|office|profile)|co\., ?ltd|sdn\.? bhd|pte\.? ltd|บริษัท|จำกัด|แฟรนไชส์|công ty|有限公司|批發|工場|closed|停業|nội thất|pet |playground|laundry"
 
 # 馬來西亞、新加坡、澳門的簡體店名：打繁體也找得到（只列店名常見的字）。
 TRADITIONAL = str.maketrans(dict(zip(
