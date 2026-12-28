@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0112",
+ "version": "2026-12-28T0117",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1944,10 +1944,10 @@
     34.2,
     -118.05
    ],
-   "version": "2026-12-24T1515",
-   "count": 7184,
+   "version": "2026-12-28T0117",
+   "count": 7182,
    "file": "los-angeles.json",
-   "bytes": 668247
+   "bytes": 668134
   },
   {
    "id": "anaheim",
@@ -1958,10 +1958,38 @@
     33.9,
     -117.85
    ],
-   "version": "2026-12-24T1515",
-   "count": 1023,
+   "version": "2026-12-28T0117",
+   "count": 1024,
    "file": "anaheim.json",
-   "bytes": 84636
+   "bytes": 84750
+  },
+  {
+   "id": "malibu",
+   "name": "馬里布",
+   "bbox": [
+    34.0,
+    -118.95,
+    34.1,
+    -118.55
+   ],
+   "version": "2026-12-28T0117",
+   "count": 72,
+   "file": "malibu.json",
+   "bytes": 6323
+  },
+  {
+   "id": "long-beach",
+   "name": "長灘",
+   "bbox": [
+    33.7,
+    -118.3,
+    33.85,
+    -118.1
+   ],
+   "version": "2026-12-28T0117",
+   "count": 812,
+   "file": "long-beach.json",
+   "bytes": 64415
   },
   {
    "id": "san-francisco",
