@@ -260,3 +260,21 @@ FACILITIES = [
 ]
 SAME["ALL"].update({"居酒屋": "宵夜", "夜市": "宵夜 小吃"})
 SAME.setdefault("KR", {}).update({"布帳馬車": "宵夜"})
+
+# ---- 只給某一國的店（2026-12-28）：（分類（None＝不看）, 名字要有, 不能有, 最低可信度, 關鍵字）----
+# 韓國的藥局、洗衣店、換錢所，來源的可信度多半剛好 0.77，共用的門檻 0.8 會整批擋掉。
+LOCAL_STORES = {"KR": [
+    ({"pharmacy", "drugstore"}, r"약국|pharmacy", r"동물|한약|병원|의원|정류장|협회", 0.7, "藥局 藥房"),
+    ({"currency_exchange"}, r"환전|머니박스|money ?box|money ?planet|exchange|両替", r"은행|\bbank|armani|language|stock|crypto|bitcoin", 0.7, "換錢 換匯 匯兌 換錢所"),
+    ({"laundromat", "laundry_service", "dry_cleaning"}, r"빨래방|빨래터|코인 ?워시|코인 ?런드리|셀프.{0,3}세탁|워시(엔|앤)조이|워시피플|에코런드렛|런드리 ?24|laundry ?24|coin ?(wash|laundry)|버블맨|the laundry|더런드리|런드리파크", r"세탁소|운동화|가죽|카페트|공장", 0.7, "自助洗衣 洗衣店"),
+    ({"car_rental_service", "travel_service", "travel_and_transportation"}, r"렌터카|렌트카|rent ?a ?car", r"리무진|버스|가격비교|협동조합|중고|장기|본사|사고|운전", 0.7, "租車"),
+    ({"motorcycle_dealer", "motorcycle_rental_service", "bike_rental", "travel_service"}, r"스쿠터|바이크 ?(대여|렌)", r"푸조|수리|센터|매매|대리점|따릉이", 0.7, "租機車 租摩托車"),
+    ({"bookstore", "used_bookstore"}, r"서점|책방|문고|북스토어", r"기독교|성서|독서실|고시|교육|학원|주민|만화|어린이|참고서|총판|출판|도매|대학|법문", 0.75, "書店 書局"),
+    (None, r"유람선|요트 ?(투어|탈|데이)|투명 ?카(누|약)", r"주차|학교|아카데미|호텔|횟집|정비|분양|안내소|협회|편의점", 0.7, "遊船 坐船 遊覽船"),
+    (None, r"여객선? ?터미널|크루즈 ?터미널", r"종합|시외|고속|버스|주차|안내소|편의점|^cu\b|gs25|세븐|이마트|은행|공항|정류", 0.7, "渡輪 坐船 船票 碼頭"),
+    ({"spa", "sauna", "health_spa", "public_bath_house"}, r"찜질|불가마", r"설비|제작|호텔|기기", 0.7, "汗蒸幕 三溫暖 桑拿"),
+]}
+# 共用表的門檻多半 0.8～0.9，但很多真的店剛好 0.77（SF Cinema、玩具反斗城、GSC）；這幾種名字準，放寬到 0.75。
+# 夜店、腳踏車（混進公共單車站）、相機（混進監視器行）、球場不放寬。
+EASY_LEAST = 0.75
+EASY = {"藥局", "藥妝", "自助洗衣", "書局", "電影院", "玩具", "換錢", "租車", "遊戲場", "唱片行"}

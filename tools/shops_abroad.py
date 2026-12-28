@@ -101,6 +101,7 @@ ASIA_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.ASI
 NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
 WEST_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.WEST_SIGHTS]
 NOT_WEST_SIGHTS = re.compile(more.NOT_WEST_SIGHTS, re.I)
+LOCAL_STORES = {k: [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in v] for k, v in more.LOCAL_STORES.items()}
 FACILITIES = [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in more.FACILITIES]
 NOT_STORES = re.compile(more.NOT_STORES, re.I)
 COMPANY = re.compile("株式会社|有限会社|本社|営業所|求人|工場|주식회사|㈜|본사|บริษัท|công ty|有限公司|sdn\\.? ?bhd|pte\\.? ?ltd", re.I)
@@ -395,6 +396,17 @@ def nature_words(path, name, confidence, row, country):
     return []
 
 
+def local_store(path, name, confidence, country):
+    """共用規則沒收到的店：只有這一國才套用的，和名字準、門檻可以低一點的；不是就空的。"""
+    if not path or path[0] in ("food_and_drink", "lodging", "education") or len(name) > 45 or COMPANY.search(name):
+        return []
+    for wanted, good, bad, least, words in LOCAL_STORES.get(country, []):
+        if (wanted is None or path[-1] in wanted) and confidence >= least and good.search(name) and not bad.search(name):
+            return words
+    good, bad, _, words = SHARED_PATHS.get(path[-1]) or (country not in europe.COUNTRIES and ASIA_PATHS.get(path[-1])) or (None, None, 0, [""])
+    return words if words[0] in more.EASY and confidence >= more.EASY_LEAST and good.search(name) and not bad.search(name) else []
+
+
 def store_words(path, name, confidence, country):
     """優衣庫、按摩、換錢這種店的中文關鍵字；不是就空的。"""
     table = SHARED_PATHS if country in europe.COUNTRIES else {**SHARED_PATHS, **ASIA_PATHS}
@@ -488,6 +500,7 @@ def shops(rows, country, cuisines, box):
         known = name and famous(name, path, country)
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
+        store = store or (local_store(path, name, confidence, country) if name and not known and not kind else [])
         nature = nature_words(path, name, confidence, row, country) if name and not known and not store and kind not in FOOD and kind != "hotel" else []
         if name and not known and not store and not nature and not kind:
             nature = asia_sight_words(path, name, confidence, row, country)
