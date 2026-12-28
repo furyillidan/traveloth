@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0152",
+ "version": "2026-12-28T0159",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -488,10 +488,10 @@
     35.24,
     137.02
    ],
-   "version": "2026-12-23T0122",
-   "count": 3562,
+   "version": "2026-12-28T0159",
+   "count": 3563,
    "file": "nagoya.json",
-   "bytes": 231050
+   "bytes": 231171
   },
   {
    "id": "takayama-shirakawago",
@@ -502,7 +502,7 @@
     36.3,
     137.32
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 326,
    "file": "takayama-shirakawago.json",
    "bytes": 22059
@@ -516,7 +516,7 @@
     36.62,
     136.72
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 802,
    "file": "kanazawa.json",
    "bytes": 60252
@@ -530,7 +530,7 @@
     35.53,
     138.87
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 490,
    "file": "kawaguchiko.json",
    "bytes": 32014
@@ -544,7 +544,7 @@
     36.4,
     138.68
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 166,
    "file": "karuizawa.json",
    "bytes": 11237
@@ -558,10 +558,24 @@
     36.3,
     138.02
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 334,
    "file": "matsumoto-kamikochi.json",
    "bytes": 22068
+  },
+  {
+   "id": "azumino",
+   "name": "安曇野",
+   "bbox": [
+    36.3,
+    137.8,
+    36.4,
+    137.95
+   ],
+   "version": "2026-12-28T0159",
+   "count": 41,
+   "file": "azumino.json",
+   "bytes": 2757
   },
   {
    "id": "atami-izu",
@@ -572,7 +586,7 @@
     35.14,
     139.14
    ],
-   "version": "2026-12-23T0122",
+   "version": "2026-12-28T0159",
    "count": 797,
    "file": "atami-izu.json",
    "bytes": 48995
@@ -852,10 +866,10 @@
     35.08,
     138.55
    ],
-   "version": "2026-12-24T0037",
+   "version": "2026-12-28T0159",
    "count": 672,
    "file": "shizuoka.json",
-   "bytes": 47500
+   "bytes": 47680
   },
   {
    "id": "fujinomiya",
@@ -866,7 +880,7 @@
     35.35,
     138.72
    ],
-   "version": "2026-12-24T0037",
+   "version": "2026-12-28T0159",
    "count": 133,
    "file": "fujinomiya.json",
    "bytes": 8252
