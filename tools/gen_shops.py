@@ -476,7 +476,8 @@ def abroad(release):
                 jobs[key] = jobs[key] or pool.submit(read, key)
             rows = jobs.pop(waiting.pop(0)).result()
             found = [s for s in foreign(rows, country, CUISINES, box) if cell_of(s) not in taken]
-            taken |= {cell_of(s) for s in found}
+            # 剛好在交界線上的店（四捨五入後 36.30）算到隔壁那一格，不能因為它就把隔壁地區整格占走。
+            taken |= {cell_of(s) for s in found if inside(s, box)}
             print(name, len(found), flush=True)
             result[country] += found
     return result
@@ -484,6 +485,10 @@ def abroad(release):
 
 def cell_of(shop):
     return f"{math.floor(shop[1] * 20 + 1e-6)}_{math.floor(shop[2] * 20 + 1e-6)}"
+
+
+def inside(shop, box):
+    return box[0] <= shop[1] < box[2] and box[1] <= shop[2] < box[3]
 
 
 def main(folder):
