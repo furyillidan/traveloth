@@ -102,6 +102,7 @@ NOT_ASIA_SIGHTS = re.compile(more.NOT_ASIA_SIGHTS, re.I)
 WEST_SIGHTS = [(a, re.compile(b, re.I), c, d.split()) for a, b, c, d in more.WEST_SIGHTS]
 NOT_WEST_SIGHTS = re.compile(more.NOT_WEST_SIGHTS, re.I)
 ADULT = re.compile(more.ADULT, re.I)
+CANNABIS = {k: re.compile(v, re.I) for k, v in more.CANNABIS.items()}
 NOT_EASY = re.compile(more.NOT_EASY, re.I)
 LOCAL_STORES = {k: [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in v] for k, v in more.LOCAL_STORES.items()}
 FACILITIES = [(a, re.compile(b, re.I), re.compile(c, re.I), d, e.split()) for a, b, c, d, e in more.FACILITIES]
@@ -510,6 +511,8 @@ def shops(rows, country, cuisines, box):
         if name and not known and not store and not nature and not kind:
             nature = asia_sight_words(path, name, confidence, row, country)
         store = store or nature
+        if country in CANNABIS and CANNABIS[country].search(name) and not re.search(r"hotel|hostel", name, re.I):
+            continue
         if store and store[0] not in ("博物館", "美術館") and ADULT.search(name):
             continue
         only_store = bool(store) and (bool(nature) or not kind)

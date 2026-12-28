@@ -281,5 +281,7 @@ EASY = {"藥局", "藥妝", "自助洗衣", "書局", "電影院", "玩具", "�
 NOT_EASY = r"enterprises?,? (inc|llp|llc|ltd)|holdings|試写室|spare parts|rèm|\bcouncil\b|movie club|cinema club"
 # 成人電影院、情趣用品店不收（整個國外都套用；博物館不算）。
 ADULT = r"erotic|erotik|\bporn|成人映画|ピンク映画|ポルノ|성인용품|sex ?shop|gay.?kino|\b(sexy?|adult|gay) (theat|cinema|movie|kino|book|video|toy)|\b(cinema|kino|movie) (sex|erot)"
+# 泰國賣大麻的店（常登記成咖啡廳、酒吧）跟荷蘭 coffeeshop 一樣不收；海藻（seaweed、sea-weed）是吃的，要留。
+CANNABIS = {"TH": r"cannabis|ganja|marih?uana|กัญชา|dispensar(y|ies)|(?<!sea[- ])\bweed(ery|land|shop|vibes|69)?|\b420\b"}
 # 加州長灘是市名，打卡「Long Beach Ca」不是海灘（富國島的 Long Beach 是）。
 CITY_BEACH = {"US": r"long ?beach(?! (city beach|peninsula|boardwalk)$)|playa larga"}
