@@ -269,7 +269,8 @@ FAMOUS.update(europe.FAMOUS)
 FAMOUS = {k: [*v, *called.SIGHTS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
-PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項"}
+PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
+          "大王山葵農場 大王芥末農場 山葵 芥末 水車小屋 黑澤明"}
 SOURCES = {k: [v[0] for v in places] for k, places in FAMOUS.items()}
 FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*| ?[-–]? ?[\u1780-\u17ff].*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
 # 店名裡的地名：打「弘大 咖啡」「心齋橋」也找得到（日文漢字由 KANJI 換）。
