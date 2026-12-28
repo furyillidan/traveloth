@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0202",
+ "version": "2026-12-28T0210",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1930,7 +1930,7 @@
     -36.75,
     175.15
    ],
-   "version": "2026-12-27T0402",
+   "version": "2026-12-28T0210",
    "count": 4723,
    "file": "auckland.json",
    "bytes": 373203
@@ -1944,7 +1944,7 @@
     -37.8,
     175.8
    ],
-   "version": "2026-12-27T0402",
+   "version": "2026-12-28T0210",
    "count": 29,
    "file": "hobbiton.json",
    "bytes": 1890
@@ -1958,7 +1958,7 @@
     -38.05,
     176.45
    ],
-   "version": "2026-12-27T0402",
+   "version": "2026-12-28T0210",
    "count": 486,
    "file": "rotorua.json",
    "bytes": 32143
@@ -1972,10 +1972,24 @@
     -44.9,
     168.9
    ],
-   "version": "2026-12-27T0402",
+   "version": "2026-12-28T0210",
    "count": 323,
    "file": "queenstown.json",
    "bytes": 22574
+  },
+  {
+   "id": "glenorchy",
+   "name": "格林諾奇",
+   "bbox": [
+    -44.95,
+    168.3,
+    -44.75,
+    168.5
+   ],
+   "version": "2026-12-28T0210",
+   "count": 21,
+   "file": "glenorchy.json",
+   "bytes": 1562
   },
   {
    "id": "christchurch",
@@ -1986,7 +2000,7 @@
     -43.4,
     172.8
    ],
-   "version": "2026-12-27T0402",
+   "version": "2026-12-28T0210",
    "count": 1290,
    "file": "christchurch.json",
    "bytes": 115650
