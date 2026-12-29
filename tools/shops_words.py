@@ -185,7 +185,7 @@ NOT_NATURE = (r"corporation|research|บริษัท|ร้าน|hotel|hoste
 NATURE_ELSEWHERE = {"JP": "沖繩|冲繩|沖縄|okinawa|釧路|北海道|hokkaido", "KR": "濟州|제주|jeju|釜山|busan", "TH": "phuket|普吉|krabi|samui", "ID": r"\bbali\b|峇里", "US": "hawaii|夏威夷|california", "AU": "sydney|雪梨", "VN": "da ?nang|峴港"}
 # 打卡打錯地方的有名海灘：（名字, 緯度, 經度），離太遠的不收。
 FAR_BEACHES = [("prevelly", -33.98, 114.99), ("ledge beach", -35.02, 118.00), ("goolwa", -35.52, 138.77), ("victor harb", -35.56, 138.62), ("aldinga", -35.27, 138.44), ("greenly", -34.35, 135.36),
-               ("yanchep", -31.55, 115.63), ("rockingham", -32.27, 115.73), ("preston beach", -32.88, 115.65), ("dunvegan", 57.50, -6.64), ("marbella", 36.51, -4.88),
+               ("yanchep", -31.55, 115.63), ("rockingham", -32.27, 115.73), ("preston beach", -32.88, 115.65), ("dunvegan", 57.50, -6.64),
                ("waikiki", 21.276, -157.827), ("santa monica", 34.01, -118.50), ("venice beach", 33.985, -118.473), ("malibu", 34.03, -118.72), ("bondi", -33.891, 151.277), ("manly", -33.797, 151.289),
                ("patong", 7.896, 98.296), ("kuta", -8.718, 115.169), ("haeundae", 35.159, 129.160), ("해운대", 35.159, 129.160), ("광안리", 35.153, 129.119), ("miami", 25.79, -80.13), ("huntington beach", 33.655, -118.0), ("newport beach", 33.61, -117.93), ("marina del rey", 33.98, -118.45), ("copacabana", -22.97, -43.18),
                ("boracay", 11.96, 121.92), ("my khe", 16.06, 108.247), ("palawan", 1.249, 103.822), ("maui", 20.8, -156.4), ("lake tahoe", 39.1, -120.0), ("railay", 8.012, 98.838), ("nusa dua", -8.80, 115.23)]
