@@ -14,6 +14,7 @@
 ["The Sunset Bar",-8.49869,115.24374,"bar","","The Sayan House, Gianyar","","酒吧 調酒 雞尾酒"],
 ["Hakkoku Bali",-8.49868,115.24486,"food","+62 822-4737-0344","Jalan Raya Sayan 70, Sayan, Ubud, Gianyar","","峇里島菜 峇里島 巴里島"],
 ["Hokkoku",-8.49864,115.24384,"food","","70 Jalan Raya Sayan, Gianyar","sushi","壽司 生魚片 日式料理"],
+["The Sayan House",-8.49862,115.24397,"food","+62 361-479-2592","Jalan Raya Sayan No. 70, Ubud","","亞洲料理"],
 ["Bird's Nest Thai Kitchen",-8.49802,115.24493,"food","+62 813-3973-1372","Jl. Raya Sayan No.8, Gianyar","thai","泰式 泰式料理 泰國菜"],
 ["Gaya Gelato Lab Sayan",-8.4979,115.24511,"food","+62 821-4705-4261","Jl. Raya Kengetan, Gianyar","dessert","冰淇淋 甜點 義式冰淇淋"],
 ["villa kulanrama",-8.49787,115.24766,"hotel","+62 813-3799-3150","Jl. Banjar Penestanan Kaja, Gianyar","","Villa 別墅 住宿 飯店 旅館"],
@@ -98,6 +99,7 @@
 ["Hotel Bunga Permai",-8.48195,115.24658,"hotel","+62 623-6197-7551","Jalan Cocoa, Br. Bunutan, Kedewatan, Ubud","","飯店 旅館 住宿"],
 ["Sangeh Monkey Forest",-8.48183,115.20672,"sight","+62 851-0302-8181","Jl. Raya Sangeh Jl. Brahmana, Badung","","桑給猴林 猴子"],
 ["Warung Bebek Rajaulam Kedewatan",-8.48175,115.24678,"food","+62 813-3972-4354","Jalan Raya Kedewatan II No.34, Jl. Raya Kedewatan No.34, Gianyar","","髒鴨餐 鴨肉 印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
+["Rajaulam",-8.48173,115.24692,"food","","Jalan Raya Kedewatan II 34, Gianyar","","小吃 路邊攤 街頭小吃"],
 ["ACK Sangeh",-8.48144,115.20933,"food","+62 878-6043-6165","Jl. Raya Sangeh No.Br, Badung","",""],
 ["Hartland Estate",-8.48143,115.24599,"hotel","+62 812-389-2836","Jl. Raya Kedewatan No.29b, Gianyar","","飯店 旅館 住宿"],
 ["Kadiga Villas by Genuine Host",-8.48124,115.23531,"hotel","+62 821-4733-0045","Nyuh Kuning Rd, MAS, Ubud, Gianyar Regency, Bali","","別墅 住宿 飯店 旅館"],
@@ -135,6 +137,7 @@
 ["Temuku ubud villas",-8.47721,115.24869,"hotel","","Jl Pura uluncarik, lungsiakan, kedewatan, ubud, Gianyar","","Villa 別墅 住宿 飯店 旅館 烏布"],
 ["Warung D'ala Desa",-8.47716,115.20796,"food","+62 812-3908-9998","Jl. Raya Sangeh, Badung","","印尼菜 小吃 印尼料理 當地小吃 街頭小吃"],
 ["DH Prima Kuliner",-8.47696,115.20822,"food","+62 819-9914-8221","Jl. Raya Sangeh, Badung","",""],
+["Arfirst Page",-8.47685,115.20692,"food","+62 812-3702-1393","Badung","","小吃 路邊攤 街頭小吃"],
 ["Kemangi Grill Warung",-8.47667,115.2064,"food","+62 878-6168-2680","Jl. Abimanyu, Badung","","印尼菜 小吃 燒烤 烤肉 印尼料理 當地小吃 街頭小吃"],
 ["Warung Sate Babi Bledor I",-8.47665,115.20651,"food","","Sangeh, Badung","breakfast","豬肉 沙嗲 烤肉串 印尼菜 小吃 峇里島菜 印尼料理 當地小吃 早餐 早午餐 街頭小吃"],
 ["Warung Koleh Jr",-8.47655,115.20837,"food","","Jalan Raya Sangeh, Badung","","印尼菜 小吃 印尼料理 當地小吃 美式 美式餐廳 街頭小吃"],
@@ -212,5 +215,6 @@
 ["Aneka Kue Biyang Rai",-8.4516,115.22106,"food","+62 823-5942-9734","Jl. I.GST. NGR Rai, Badung","","麵包 糕點"],
 ["Glow Restaurant",-8.45153,115.23534,"food","+62 623-6197-8888","COMO Shambhala Estate, Ubud","","印尼菜 印尼料理"],
 ["Kuber Quad Bike",-8.45123,115.24611,"gift","+62 822-3749-8024","Br Bayad, Jl. Bayad, Gianyar","","越野車 ATV"],
+["Begawan Biji Restaurant Ubud",-8.45071,115.24105,"food","+62 877-0059-8666","Gianyar","","烏布"],
 ["Alamelu Bali ATV",-8.45024,115.24511,"gift","","Jalan Bayad, Kecamatan Payangan","","越野車 峇里島 巴里島"]
 ]

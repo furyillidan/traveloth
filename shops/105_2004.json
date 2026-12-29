@@ -38,6 +38,7 @@
 ["Teluk Kumbar Seafood",5.28661,100.23295,"food","+60 4649-1403","84, Mk, 9, Jalan Teluk Kumbar, Bayan Lepas","seafood","海鮮"],
 ["Handcrafted Coffee Penang",5.28674,100.23605,"cafe","+60 18-942-4536","Jalan Teluk Kumbar, Bayan Lepas","coffee_shop","咖啡 咖啡廳 檳城 咖啡店"],
 ["Restoran Anjung Seri",5.28676,100.23472,"food","","Bayan Lepas","","小吃 馬來菜 街頭小吃 馬來西亞料理"],
+["Durian Kak Ha",5.28688,100.2422,"food","","Jalan Teluk Kumbar, Bayan Lepas","","榴槤 小吃 路邊攤 街頭小吃"],
 ["Sky Lite Bar",5.28708,100.23244,"bar","","28 Jalan Teluk Kumbar, Bayan Lepas","","酒吧"],
 ["Hotel Lexis Pulau Pinang",5.28714,100.23254,"hotel","","Bayan Lepas","","飯店 旅館 住宿"],
 ["Lexis Suites Penang",5.28719,100.2328,"hotel","+60 4628-2888","28 Jalan Teluk Kumbar, Bayan Lepas","","飯店 旅館 住宿 檳城"],
@@ -77,6 +78,7 @@
 ["Selera Ella Mee Udang",5.28976,100.23315,"food","+60 11-3687-6451","9 Solok Kampung Paya, Bayan Lepas","","麵"],
 ["Mat Alip Burger",5.2911,100.22783,"food","+60 10-394-2362","2, Lintang Kampung Masjid Satu, Bayan Lepas","burger","漢堡"],
 ["Plam Cafe",5.2911,100.23251,"food","","Bayan Lepas","","咖啡 咖啡廳 美式 咖啡店 美式餐廳"],
+["Pisang Goreng Coklat Cheese by Lynda Kitchen",5.29132,100.22776,"food","","Lintang Kampung Masjid, Bayan Lepas","","小吃 路邊攤 街頭小吃"],
 ["Nasi Ayam Penyet Pramugari",5.29168,100.2223,"cafe","+60 16-497-9085","Kampung Masjid Bayan Lepas","","雞飯 飯 馬來菜 雞肉 海南雞飯 咖啡 咖啡廳 咖啡店 馬來西亞料理"],
 ["Homestay Anajaslina",5.29184,100.22333,"hotel","+60 17-450-6181","917 mk, 9, P235, Bayan Lepas","","青旅 民宿 飯店 旅館 住宿 青年旅館 背包客棧"],
 ["Ileene Burger",5.29191,100.22836,"food","+60 12-488-4840","Tingkat Teluk Kumbar 1, Bayan Lepas","burger","漢堡"],
@@ -102,5 +104,7 @@
 ["Ibrahim Satay by Master Remy",5.29365,100.23127,"cafe","+60 13-522-3277","28 Tingkat Teluk Kumbar 2, Bayan Lepas","","沙嗲 咖啡 咖啡廳 咖啡店"],
 ["Eikmal Burger",5.29371,100.23085,"food","+60 17-421-0343","Pasar Mini Ikhwan, 2 Tingkat Teluk Kumbar 4, Bayan Lepas","burger","漢堡"],
 ["Warung Kamal",5.29386,100.23067,"food","","Bayan Lepas","","小吃 馬來菜 街頭小吃 馬來西亞料理"],
-["Pantai Ombak Damai Telok Kumbar",5.29396,100.22076,"sight","","Bayan Lepas","","海灘 沙灘"]
+["Gerai Cik Ida",5.29388,100.22401,"food","","Jalan Kampung Masjid, Bayan Lepas","","小吃 馬來菜 路邊攤 街頭小吃 馬來西亞料理"],
+["Pantai Ombak Damai Telok Kumbar",5.29396,100.22076,"sight","","Bayan Lepas","","海灘 沙灘"],
+["Takoyaki",5.29412,100.23026,"food","","jalan kampung masjid, Bayan Lepas","","章魚燒 小吃 路邊攤 街頭小吃"]
 ]

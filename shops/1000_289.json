@@ -1,6 +1,7 @@
 [
 ["Chất",50.0014,14.46833,"food","+420 739-368-888","Libušská, Praha","vietnamese","越式 越南料理 越南菜"],
 ["Halo Bánh Mì",50.00141,14.46891,"food","+420 773-868-630","Libušská 319/126, Praha","","越式法國麵包"],
+["Thùy Linh",50.00147,14.46914,"food","+420 792-397-864","Libušská 319, Praha","vietnamese","越式 越南料理 越南菜"],
 ["Chi Hai Street Food",50.00147,14.46993,"food","+420 702-368-888","Libušská 319/126, Praha","vietnamese","越式 越南料理 越南菜"],
 ["ChỢ ViỆT Praha",50.00151,14.46767,"food","+420 777-828-168","Libušská 319/126, Praha","","布拉格"],
 ["Sach - Vaše Asijské Potraviny",50.00152,14.46948,"food","+420 778-586-899","Little Hanoi, Praha","","亞洲料理"],
@@ -112,6 +113,7 @@
 ["SAKA SUSHI",50.01207,14.45847,"food","+420 721-921-921","Libušská 108/209, Praha","sushi","壽司 生魚片 日式料理"],
 ["Hostinec U Vopěnků",50.01232,14.49045,"bar","+420 244-913-324","K Šeberáku 354/29, Prague","","啤酒 捷克菜 酒吧 英式酒吧"],
 ["Bar U Dobráka",50.01246,14.45821,"bar","","Libušská 115/213, Praha","","酒吧"],
+["Bufáč",50.01271,14.48232,"food","","Golčova 1/2, Prague","","餐車 小吃 街頭小吃"],
 ["Mynaříková Lenka - Pekařství ve tvrzi",50.01285,14.48229,"bakery","+420 603-805-641","Golčova 1/4, Praha","bakery","麵包"],
 ["CafÉ CharmÉ",50.01316,14.48266,"cafe","+420 739-350-116","Golčova 1/2, Praha","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Picos Bellos",50.01329,14.48513,"bakery","+420 606-210-789","nám. Prezidenta Masaryka 109/5, Praha 4","bakery","麵包 Picosbellos Pekárna&Burgery"],
@@ -144,6 +146,7 @@
 ["Menza Volha",50.02081,14.49045,"food","+420 220-447-242","K Verneráku 950, Praha","","自助餐"],
 ["HN vietnamsko-thajská restaurace a sushi bar",50.02089,14.4656,"food","","Za Valem 1375/, Praha","thai","越式 壽司 泰式 生魚片 日式料理 泰式料理 泰國菜 越南料理 越南菜"],
 ["Pizzamat Kunratice",50.021,14.49218,"food","","Ekonomická, Prague","pizza","披薩 比薩"],
+["Vejcomat Statek Dvořák",50.02114,14.46267,"food","","Jalodvorská, Praha","","餐車 小吃 街頭小吃"],
 ["Billa",50.02118,14.49224,"gift","","Praha Kunratice","","超市 伴手禮"],
 ["Restaurace U krále Václava IV.",50.02121,14.47221,"bar","+420 607-887-789","Václava IV 406, Praha","","啤酒花園 啤酒"],
 ["Rezidence Emmy",50.02134,14.46352,"hotel","+420 246-020-000","K Zelené louce 1484/2a, Praha","","公寓式酒店 住宿 飯店 旅館"],

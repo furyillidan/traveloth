@@ -1,9 +1,11 @@
 [
 ["英姐士多",22.25426,114.28932,"food","","香港 Hong Kong","",""],
+["東龍島合全士多",22.2547,114.28954,"food","","Hong Kong","","小吃 路邊攤 街頭小吃"],
 ["東龍洲營地",22.2555,114.29559,"sight","","東龍島","","露營 露營區"],
 ["Leaping Dragon Walk",22.25638,114.25183,"sight","","Hong Kong","","步道 健行"],
 ["泰肥仔士多",22.25751,114.29412,"food","+852 5362-4783","南堂頭村5號東龍島","","非洲菜"],
 ["南園士多 South Garden Store",22.25753,114.29461,"cafe","","Shek O Village","","咖啡 咖啡廳 咖啡店"],
+["東龍島 假日士多 Holiday Store",22.25761,114.29456,"food","+852 2798-8877","東龍島","","小吃 路邊攤 街頭小吃"],
 ["東龍島燈塔",22.25827,114.29558,"sight","","東龍洲","",""],
 ["玖拾後 Post90’s",22.26173,114.2524,"food","+852 9028-8928","Fullview Garden, 18 Siu Sai Wan Rd, Hong Kong","",""],
 ["吉野家 Yoshinoya",22.26215,114.25079,"food","","小西灣道23號富怡花園地下C3及C5舖","","丼飯 牛丼 速食"],
@@ -51,6 +53,7 @@
 ["大坑墩觀景台",22.28956,114.29997,"sight","","New Territories","","展望台"],
 ["Tai Wan Tau Village",22.29103,114.29438,"hotel","","New Territories","","飯店 旅館 住宿"],
 ["Clear Water Bay First Beach",22.29114,114.29108,"sight","+852 2791-3100","134-136 Argyle St, New Territories","","海灘 沙灘"],
+["清水灣勝記士多",22.29134,114.29177,"food","","清水灣大坳門路2號, 2 Tai Au Mun Road, Clearwater Bay","","小吃 路邊攤 街頭小吃"],
 ["High Junk Peak Country Trail",22.29172,114.28457,"sight","","New Territories","","步道 健行"],
 ["京都食堂 Kyoto Shokudo",22.29213,114.26867,"food","+852 2818-6001","The Lohas, 1 Kang Cheng Lu, New Territories","",""],
 ["鼎王麻辣鍋",22.29289,114.26991,"food","+852 2669-3396","The Lohas, 1 Kang Cheng Lu, New Territories","taiwanese","川菜 台灣菜 台式 台灣料理"],
@@ -94,6 +97,7 @@
 ["Milksha 迷客夏",22.29584,114.26891,"cafe","+852 9880-8897","Shop 303, 3/F, The LOHAS, 1 Lohas Park Rd","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Arome Bakery 東海堂",22.29596,114.26822,"bakery","+852 2778-7288","Shop 357, 3/F, The LOHAS, 1 Lohas Park Rd, Tseung Kwan O","bakery","麵包"],
 ["Tai Hing",22.296,114.26898,"cafe","+852 2898-0203","Shop 402, 4/F, The Lohas, 1 Lohas Park Rd, Tseung Kwan O","","太興 茶餐廳 冰室"],
+["清水灣勝記士多",22.29625,114.29131,"food","","清水灣大坳門路2號, 2 Tai Au Mun Road, Clearwater Bay","","小吃 路邊攤 街頭小吃"],
 ["Jade Leaf Vietnamese Cuisine",22.29686,114.26991,"food","+852 2386-0678","1 Lohas Rd, New Territories","vietnamese","越式 越南料理 越南菜"],
 ["阿蓮廚房",22.29763,114.27175,"food","","將軍澳","chinese","中式 中餐 中華料理"]
 ]

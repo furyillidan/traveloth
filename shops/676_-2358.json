@@ -1,6 +1,7 @@
 [
 ["Panda Express",33.80005,-117.88348,"food","","2000 E Gene Autry Way, Anaheim","chinese","熊貓快餐 中式 中餐 中華料理"],
 ["Angel Stadium Music Garden",33.80013,-117.88293,"bar","","2000 E Gene Autry Way, Anaheim","","啤酒花園 啤酒"],
+["Clyde Wright's Tennessee Outfield Bar-B-Que",33.80022,-117.88189,"food","","2000 E Gene Autry Way, Anaheim","barbecue","美式烤肉 烤肉 豬肋排 燒肉 肋排"],
 ["Oggi's Pizza",33.80023,-117.8827,"food","","2000 E Gene Autry Way, Anaheim","pizza","披薩 比薩"],
 ["Budweiser Patio at",33.80025,-117.8821,"food","+1 714-940-2070","2000 E Gene Autry Way, Anaheim","",""],
 ["Angel Stadium",33.80027,-117.88282,"sight","+1 714-940-2000","2000 E Gene Autry Way, Anaheim","","天使球場 棒球 大聯盟"],
@@ -185,6 +186,7 @@
 ["Cutie Pie Cheesecakes",33.80943,-117.89568,"food","","1560 S Lewis St, Anaheim","dessert","派 起司蛋糕 蛋糕 起司 乳酪 甜點"],
 ["Hanamichi",33.80943,-117.89568,"food","","1560 S Lewis St, Anaheim","japanese","日式 日本料理 日式料理"],
 ["Hotdog E. Dog",33.80943,-117.89568,"food","","1560 S Lewis St, Anaheim","","熱狗 香腸"],
+["Namaste Biryani",33.80943,-117.89568,"food","+1 714-907-0777","1560 S Lewis St, Anaheim","indian","印度 咖哩 印度料理 印度菜"],
 ["Taqueria El Burrión - Sahuayo",33.80943,-117.89568,"food","+1 949-501-1136","1560 S Lewis St, Anaheim","","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["The Chicken Company",33.80943,-117.89568,"food","","1560 S Lewis St, Anaheim","",""],
 ["SalchiDaddy",33.80943,-117.89567,"food","+1 714-768-7824","1560 S Lewis St, Anaheim","",""],
@@ -249,6 +251,7 @@
 ["Rad Beer Co.",33.81661,-117.89894,"bar","","1301 S Lewis St, Anaheim","","啤酒 酒吧"],
 ["Subway",33.81707,-117.88882,"food","+1 714-490-0123","1210 S State College Blvd Ste M, Anaheim","","潛艇堡 三明治"],
 ["Tummy Stuffer",33.81707,-117.88882,"food","+1 714-776-9200","1210 S State College Blvd Ste J, Anaheim","","三明治"],
+["Boomerang's Sports Bar Dining & Catering",33.81709,-117.8888,"bar","+1 714-520-2001","1210 S State College Blvd, Anaheim","","運動酒吧 酒吧"],
 ["South Shores Seafood",33.8171,-117.89067,"food","+1 714-956-2722","1822 E Ball Rd, Anaheim","seafood","海鮮"],
 ["Cao's Kitchen Express",33.81726,-117.88876,"food","+1 714-833-5580","1210 S State College Blvd Ste L, Anaheim","chinese","中式 中餐 中華料理"],
 ["Happy Kitchen",33.81728,-117.88874,"food","+1 714-829-4214","1210 S State College Blvd, Anaheim","",""],

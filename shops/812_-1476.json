@@ -331,6 +331,7 @@
 ["Jackson Hole",40.64789,-73.77979,"food","+1 212-371-7187","Terminal 5, New York","burger","漢堡"],
 ["Simply Sushi",40.6479,-73.79195,"food","","Terminal 8, Concourse B, Queens","sushi","壽司 生魚片 日式料理"],
 ["Starbucks",40.64792,-73.79198,"cafe","","John F. Kennedy International Airport, Terminal 8, Queens","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
+["JFK",40.64798,-73.77821,"food","","JFK International Airport, Teminal 5, New York","","夏威夷菜 夏威夷料理"],
 ["Bobby Vans Steak House -Terminal 8 JFK Airport",40.64816,-73.7905,"food","","New York","steak_house","牛排館 牛排"],
 ["Flagship First Dining JFK",40.64817,-73.79153,"food","","New York","",""],
 ["Brooklyn Brewery Tasting Room",40.64819,-73.79144,"bar","","JFK Terminal 8, Queens","","啤酒 精釀啤酒 酒吧 布魯克林"],

@@ -1,5 +1,6 @@
 [
 ["Snackbar Tulipán",50.10001,14.42233,"bar","+420 233-381-124","Milady Horákové 384/83, Praha","","酒吧"],
+["Bageta U Tamana",50.10001,14.4456,"food","","Bubenské nábř. 306/13, Prague 7","","餐車 小吃 街頭小吃"],
 ["Cafe Cruz",50.10002,14.42185,"food","+420 734-430-880","Milady Horákové 141/70, Praha","breakfast","咖啡 咖啡廳 早午餐 早餐 咖啡店"],
 ["Restaurace U Skřetů",50.10002,14.42594,"food","+420 223-000-510","Milady Horákové 818/52, Praha","",""],
 ["Muna Bakery",50.10003,14.42201,"bakery","+420 732-374-337","M. Horákové 141/70, Praha","bakery","麵包 法國麵包"],
@@ -68,6 +69,7 @@
 ["Puzzle Room",50.10072,14.42136,"gift","+420 603-841-483","Čechova 225/10, Praha","","密室逃脫 民宿 住宿"],
 ["Pečivo Šmeralka",50.10074,14.42255,"bakery","+420 223-000-730","Šmeralova 146/8, Praha","bakery","麵包"],
 ["S.O.V.A bar Letná",50.10077,14.42236,"cafe","+420 777-692-932","Šmeralova 128/7, Praha","coffee_shop","咖啡 咖啡廳 萊特納 咖啡店"],
+["Pan Buchta",50.10078,14.43599,"food","+420 603-900-281","Řezáčovo nám., Praha","","餐車 小吃 街頭小吃"],
 ["Pikola",50.10081,14.42681,"cafe","","37 Kamenická, Prague 7","","咖啡廳 咖啡 咖啡店"],
 ["Cukrárna Vlasta",50.10081,14.43361,"food","+420 266-712-282","Dukelských Hrdinů 407/26, Praha","","甜點 蛋糕"],
 ["Gemüse Corner Kebab",50.10083,14.42523,"food","","Veletržní 379/46, Praha 7","","沙威瑪 土耳其烤肉"],
