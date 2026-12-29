@@ -151,7 +151,7 @@ ABROAD = {
 }
 COUNTRY = "TW"
 # 分類規則改了就加 1：版本號不一樣，手機才會重新下載同一個月的資料。
-REVISION = 37
+REVISION = 38
 MIN_CONFIDENCE = 0.6  # 再低歇業、亂填的明顯變多；再高會漏掉真的小店（裕民街紅豆湯圓是 0.62）
 BUCKET = "overturemaps-us-west-2"
 
@@ -308,6 +308,15 @@ def clean_name(name):
     return name
 
 
+def short_name(raw):
+    """店名後面塞了一長串介紹、超過長度的，只留最前面的店名（「廖榕小吃店-花蓮北埔美食|午晚餐推薦|…」）。"""
+    raw = re.sub(r"\s+", " ", raw or "").strip()
+    if len(raw) <= 60:
+        return ""
+    first = next((p for p in re.split(r"\s*[|｜/／•–—:：()（）【】\[\]《》「」，,。!！~～✨]+\s*|\s*-\s*", raw) if p.strip()), "").strip()
+    return clean_name(first) if 3 <= len(first) <= 30 else ""
+
+
 def clean_address(raw):
     text = re.sub(r"\s+", " ", raw.get("freeform") or "").strip()
     area = DISTRICTS.get(re.sub(r"\D", "", raw.get("postcode") or "")[:3], "")
@@ -389,7 +398,7 @@ def shops(rows):
             continue
         if ((row["addresses"] or [{}])[0] or {}).get("country") not in (None, COUNTRY):
             continue
-        name = clean_name((row["names"] or {}).get("primary"))
+        name = clean_name((row["names"] or {}).get("primary")) or (short_name((row["names"] or {}).get("primary")) if path[:1] == ["food_and_drink"] else "")
         if not name:
             continue
         name = with_brand(name, row.get("brand"))

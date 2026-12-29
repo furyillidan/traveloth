@@ -21,7 +21,8 @@ MIN_CONFIDENCE = 0.7
 LENIENT = {"PW": 0.2, "KH": 0.1}
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
 # 飯店、景點原本留 1,500，伊斯坦堡、羅馬市中心有七百多家（多半是飯店）被砍掉，改 3,000。
-MAX_FOOD, MAX_OTHER = 9000, 3000
+# 吃的原本 9,000，曼谷、倫敦、紐約市中心會砍到真的店，2026-12-29 改 12,000（最大一格壓縮後約 0.55 MB）。
+MAX_FOOD, MAX_OTHER = 12000, 3000
 MAX_STORES = 80   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家
 
 # 店名的一部分（正規表示式） → 中文關鍵字。第一個關鍵字也拿來當韓文店名的括號說明。None 前面是吃的用，後面是其他地方用。
@@ -157,13 +158,21 @@ NOT_PLACES = re.compile(
     "公衆トイレ|トイレ|豆腐店|米店|カメラ|食品館|鳥肉|精肉|ピーコック|クイーンズ|製麺|新星堂|パソコン|ヤマダアウトレット|スタジオ(?!・?ジャパン)|ダンス|フットサル|テニス|ゴルフ|野球|体育館|グラウンド|児童|送迎|レンタカー|"
     "주식회사|\\(주\\)|㈜|협회|조합|어린이집|유치원|학교|학원|병원|의원|치과|한의원|미용|헤어|네일|아파트|주차|부동산|공인중개|교회|선교|장례|관리사무소|경찰|소방|화장실|헬스|필라테스|요가|축구|야구장|테니스|골프|체육|센터점$|렌트카|"
     "[Cc]ompany|[Cc]orporation|Co\\.|LLC|Inc|[Ss]chool|[Cc]linic|[Ss]alon")
-NOT_FOOD = re.compile("株式会社|有限会社|協会|教室|スクール|キッチンカー製作|厨房|食品工業|卸|주식회사|㈜|학원|협회|본사$|물류|PC방|피씨방|노래방|키즈카페|스터디")
+NOT_FOOD = re.compile("株式会社|有限会社|協会|教室|スクール|キッチンカー製作|厨房(機|設備|用品|器具|工業|サービス|メンテ|販売|リース|道具)|食品工業|卸(売|問屋|商社|団地|センター$)|주식회사|㈜|학원|협회|본사$|물류|PC방|피씨방|노래방|키즈카페|스터디")
 LOCAL_NOT_FOOD = {k: re.compile(rules.NOT_FOOD, re.I) for rules in (asia, europe) for k in rules.COUNTRIES}
 LOCAL_NOT_FOOD.update({k: re.compile(f"{europe.NOT_FOOD}|{v}", re.I) for k, v in europe.NOT_FOOD_HERE.items()})
 LOCAL_NOT_PLACES = {k: re.compile(rules.NOT_PLACES, re.I) for rules in (asia, europe) for k in rules.COUNTRIES}
 CONFIDENCE = {k: rules.CONFIDENCE for rules in (asia, europe) for k in rules.COUNTRIES}
 FOOD = ("food", "cafe", "bakery", "bar")
-SKIP_FOOD_PATHS = {"hookah_bar", "internet_cafe", "food_truck_stand", "cigar_bar"}
+SKIP_FOOD_PATHS = {"hookah_bar", "internet_cafe", "cigar_bar"}
+# food_truck_stand 在亞洲、歐洲大多是固定的攤子（新加坡小販中心、立食蕎麥麵、佛羅倫斯牛肚包），照收；會到處跑的餐車不收。
+TRUCKS = re.compile(r"truck|trailer|トラック|キッチンカー|移動販売|트럭|餐車|餐车|รถเข็น", re.I)
+TRUCK_COUNTRIES = {"US", "CA", "AU", "NZ", "GB"}
+# 「Lucky Seafood Catering」「Restoran Wan Jia Sdn Bhd」：名字看得出是吃的店，後面這些字就不算數（2026-12-29 清查誤擋）。
+FOODISH = re.compile(r"restaurant|restoran|ristorante|\bcaf[eé]|coffee|\bteas?\b|seafood|baker|bakes?\b|cakes?\b|grill|\bbar\b|bistro|kitchen|pizz|noodle|sushi|ramen|\bbbq|curry|burger|patisserie|dessert|nasi |cuisine|"
+                     r"[茶麵麺面飯饭餐粥肉鍋锅]|酒[樓楼]|海[鮮鲜]|點心|点心|豆腐|拉麵|レストラン|カフェ", re.I)
+CONVENIENCE = re.compile(r"เซเว่น|7-?eleven|7-11|family ?mart|circle k\b|セブンイレブン|ファミリーマート|ローソン", re.I)   # 攤子裡混的便利商店
+SOFT = re.compile(r"&? ?\bcatering\b|events? places?|playground|laundry|supply (and|&) demand|\bpet |sdn\.? ?bhd\.?|pte\.? ?ltd\.?|有限公司|工場", re.I)
 
 # 日文新字體 → 台灣用的字：「渋谷」打「澀谷」、「東京国立博物館」打「國立」也找得到。
 KANJI = str.maketrans(dict(zip(
@@ -304,6 +313,19 @@ def clean_name(name):
     name = re.sub(r"\s+", " ", name or "").strip()
     name = re.sub(r"\s*[-|｜/]\s*(公式|公式サイト|공식).*$", "", name)
     return "" if len(name) < 2 or len(name) > 50 or re.fullmatch(r"[\d\W]+", name) else name
+
+
+def food_name(raw):
+    """clean_name 不收、但其實是正常的吃的店：一個漢字的店名（藁、澤）；後面接一長串介紹的，只留前面的店名。"""
+    raw = re.sub(r"\s+", " ", raw or "").strip()
+    if re.fullmatch("[一-龥가-힣]", raw):
+        return raw
+    if len(raw) <= 50:
+        return ""
+    if re.search(r"\b(llc|inc|dba|insurance|consulting|designs|head office)\b|株式会社|有限会社|주식회사|บริษัท|công ty", raw, re.I):
+        return ""
+    first = re.split(r"\s*[|｜/／•–—:：(（【\[]\s*|\s+-\s+|,\s", raw)[0].strip(" -\"'")
+    return first if len(first) >= 3 and clean_name(first) else ""
 
 
 def clean_address(raw, country=""):
@@ -452,7 +474,9 @@ HOTEL_EXTRAS = re.compile(r"\b(hotels?|resorts?|residences?|villas?|hostel|bouti
 
 def kind_of(path, name, confidence, country):
     if path[:1] == ["food_and_drink"]:
-        if NOT_FOOD.search(name) or (country in WEST_AND_ASIA and LOCAL_NOT_FOOD[country].search(name)) or SKIP_FOOD_PATHS & set(path):
+        plain = SOFT.sub(" ", name) if FOODISH.search(SOFT.sub(" ", name)) else name
+        if NOT_FOOD.search(plain) or (country in WEST_AND_ASIA and LOCAL_NOT_FOOD[country].search(plain)) or SKIP_FOOD_PATHS & set(path) \
+                or ("food_truck_stand" in path and (country in TRUCK_COUNTRIES or TRUCKS.search(name) or CONVENIENCE.search(name))):
             return None
         if "bakery" in path:
             return "bakery"
@@ -502,7 +526,7 @@ def shops(rows, country, cuisines, box):
         confidence = min(1, confidence + LENIENT.get(country, 0))
         path = (row["taxonomy"] or {}).get("hierarchy") or []
         names = row["names"] or {}
-        name = clean_name(names.get("primary"))
+        name = clean_name(names.get("primary")) or (food_name(names.get("primary")) if path[:1] == ["food_and_drink"] else "")
         known = name and famous(name, path, country)
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
