@@ -21,7 +21,7 @@ NO_MIRROR = {"taiwan", "south-korea", "thailand", "vietnam", "malaysia-singapore
              "../north-america/us/nevada", "../north-america/us/arizona", "../north-america/us/hawaii", "../north-america/us/washington",
              "../europe/germany/bayern/oberbayern", "../europe/germany/bayern/schwaben", "../australia-oceania/new-zealand",
              # 2026-12-29 加的，鏡像沒有同樣的檔
-             "../europe/united-kingdom/scotland", "../europe/germany/berlin", "../europe/germany/hessen", "../europe/germany/hamburg", "../europe/germany/baden-wuerttemberg/karlsruhe-regbez", "../europe/germany/bayern/mittelfranken", "../north-america/us/massachusetts", "../north-america/us/district-of-columbia", "../north-america/us/illinois", "../north-america/us/pennsylvania", "../north-america/us/florida", "../europe/greece", "../europe/hungary", "../europe/croatia", "../europe/slovenia", "../europe/iceland"}
+             "../europe/united-kingdom/scotland", "../europe/germany/brandenburg", "../europe/germany/hessen", "../europe/germany/hamburg", "../europe/germany/baden-wuerttemberg/karlsruhe-regbez", "../europe/germany/bayern/mittelfranken", "../north-america/us/massachusetts", "../north-america/us/district-of-columbia", "../north-america/us/illinois", "../north-america/us/pennsylvania", "../north-america/us/florida", "../europe/greece", "../europe/hungary", "../europe/croatia", "../europe/slovenia", "../europe/iceland"}
 # 批次：（Geofabrik 的地圖檔，地區 id）。一批下載一個地圖檔，失敗只影響那一批。
 BATCHES = {
     "tw-north-central": ("taiwan", ["taipei", "taichung"]),
@@ -97,7 +97,7 @@ BATCHES = {
     "oxford": (MIRROR + "../europe/united_kingdom/england/south_east", ["oxford"]),
     "cambridge": (MIRROR + "../europe/united_kingdom/england/east", ["cambridge"]),
     "bath": (MIRROR + "../europe/united_kingdom/england/south_west", ["bath"]),
-    "berlin": ("../europe/germany/berlin", ["berlin"]),
+    "berlin": ("../europe/germany/brandenburg", ["berlin", "potsdam"]),
     "frankfurt": ("../europe/germany/hessen", ["frankfurt"]),
     "hamburg": ("../europe/germany/hamburg", ["hamburg"]),
     "cologne": (MIRROR + "../europe/germany/nordrhein_westfalen/koln", ["cologne"]),

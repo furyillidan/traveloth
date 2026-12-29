@@ -566,7 +566,7 @@ def shops(rows, country, cuisines, box):
     for row in sorted(rows, key=lambda r: -(r["confidence"] or 0)):
         confidence = row["confidence"] or 0
         address = (row["addresses"] or [{}])[0] or {}
-        if confidence < 0.5 or "closed" in (row["operating_status"] or "") or address.get("country") not in (None, country, "VA" if country == "IT" else country):
+        if confidence < 0.5 or "closed" in (row["operating_status"] or "") or address.get("country") not in (None, country, {"IT": "VA", "FR": "MC"}.get(country, country)):
             continue
         confidence = min(1, confidence + LENIENT.get(country, 0))
         path = (row["taxonomy"] or {}).get("hierarchy") or []
