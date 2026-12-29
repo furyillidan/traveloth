@@ -496,3 +496,15 @@ _more(SHOPS, {   # 名字有 Company 的店以前被當成公司擋掉（2026-12
     "PH": [("abaca baking", "Abaca麵包店 早午餐")],
     "CZ": [("^golden tiger$", "金虎 金虎酒吧")],
 })
+
+_more(PLACES, {   # 2026-12-29 清查補到的景點
+    "JP": [("^浅草花やしき$", "淺草花屋敷 花屋敷 遊樂園"), ("五稜郭タワー|goryokaku tower", "五稜郭塔 函館"), ("^徳川園$", "德川園 名古屋"), ("^岡山城天守閣", "岡山城"), ("別府ラクテンチ", "別府樂天地"),
+           ("madame tussauds", "杜莎夫人蠟像館"), ("起雲閣", "起雲閣 熱海"), ("^伊勢シーパラダイス", "伊勢海洋樂園"), ("^井の頭自然文化園", "井之頭自然文化園"), ("マクセルアクアパーク品川", "品川水族館")],
+    "SG": [("^flower dome$", "花穹 雲霧林 濱海灣花園"), ("^cloud forest$", "雲霧林 濱海灣花園"), ("madame tussauds", "杜莎夫人蠟像館"), ("^national gallery singapore", "新加坡國家美術館"), ("former ford factory|old ford factory", "舊福特車廠"), ("sun yat sen nanyang", "晚晴園 孫中山南洋紀念館")],
+    "HK": [("madame tussauds", "杜莎夫人蠟像館"), ("westk|西九文化", "西九文化區")],
+    "TH": [("madame tussauds", "杜莎夫人蠟像館")],
+    "MY": [("pinang peranakan mansion", "僑生博物館 娘惹博物館"), ("boon san tong khoo kongsi", "文山堂邱公司"), ("tugu negara", "國家紀念碑"), ("taman negara pulau pinang", "檳城國家公園"), ("petrosains", "國油科學館")],
+    "IT": [("centrale montemartini", "蒙特馬蒂尼博物館")],
+    "AU": [("twelve apostles marine", "十二門徒石 海洋國家公園")],
+    "KR": [("(hyatt|sheraton|holiday inn|hotel|호텔).*(incheon|인천)|(incheon|인천).*(hotel|호텔)", "仁川")],
+})

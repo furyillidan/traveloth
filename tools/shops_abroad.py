@@ -157,7 +157,7 @@ NOT_PLACES = re.compile(
     "株式会社|有限会社|合同会社|㈱|\\(株\\)|（株）|事務所|協会|組合|保育|幼稚園|学校|教室|クリニック|病院|医院|歯科|接骨|整体|整骨|美容|ヘア|サロン|ネイル|マンション|駐車|パーキング|不動産|工務店|葬|霊園|墓地|自治会|管理|交番|警察|消防|"
     "公衆トイレ|トイレ|豆腐店|米店|カメラ|食品館|鳥肉|精肉|ピーコック|クイーンズ|製麺|新星堂|パソコン|ヤマダアウトレット|スタジオ(?!・?ジャパン)|ダンス|フットサル|テニス|ゴルフ|野球|体育館|グラウンド|児童|送迎|レンタカー|"
     "주식회사|\\(주\\)|㈜|협회|조합|어린이집|유치원|학교|학원|병원|의원|치과|한의원|미용|헤어|네일|아파트|주차|부동산|공인중개|교회|선교|장례|관리사무소|경찰|소방|화장실|헬스|필라테스|요가|축구|야구장|테니스|골프|체육|센터점$|렌트카|"
-    "[Cc]ompany|[Cc]orporation|Co\\.|LLC|Inc|[Ss]chool|[Cc]linic|[Ss]alon")
+    "[Cc]ompany|[Cc]orporation|Co\\.|LLC|\\bInc\\b|[Ss]chool|[Cc]linic|[Ss]alon")
 NOT_FOOD = re.compile("株式会社|有限会社|協会|教室|スクール|キッチンカー製作|厨房(機|設備|用品|器具|工業|サービス|メンテ|販売|リース|道具)|食品工業|卸(売|問屋|商社|団地|センター$)|주식회사|㈜|학원|협회|본사$|물류|PC방|피씨방|노래방|키즈카페|스터디")
 LOCAL_NOT_FOOD = {k: re.compile(rules.NOT_FOOD, re.I) for rules in (asia, europe) for k in rules.COUNTRIES}
 LOCAL_NOT_FOOD.update({k: re.compile(f"{europe.NOT_FOOD}|{v}", re.I) for k, v in europe.NOT_FOOD_HERE.items()})
@@ -315,6 +315,21 @@ def clean_name(name):
     return "" if len(name) < 2 or len(name) > 50 or re.fullmatch(r"[\d\W]+", name) else name
 
 
+HOTEL_SURE = re.compile(r"\b(hotel|hostel|resort|inn|motel|guest ?house|backpackers|aparthotel|h[ôo]tel|suites by|hyatt|hilton|marriott|sheraton|westin|ibis|novotel|mercure|citadines|mgallery|tribute portfolio|(luxury|autograph|trademark|unbound|curio|tapestry) collection)\b|호텔|ホテル|โรงแรม|รีสอร์ท|khách sạn", re.I)
+NOT_HOTEL_SURE = re.compile(r"gmbh|betrieb|gastronomie|fisioterap|phase ?\d|subdivi|\bvillage,|arbeiter|clinica|école|ecole|closed|gesellschaft|\b(llc|snc|srl|sas|inc|corp|ltd|dba|e\.? ?v)\b|holdings|universit|student|anziani|\btel\b|street|\b(lot|blk|barangay|brgy)\b|dorm|clinic|clínica|klinik|floor|reception|boardroom|bank|training|school|escola|luggage|storage|restrauant|corporation|computer|bordell|stunden|hodinov|parken|car ?park|rentenberater|management|sale|swimming|standard twin|bedroom|\bapartment in\b|international center|reservi|preisver|presiver|seemann|test hotel|wedding|staff|\bjobs?\b|tuyển|cho thuê|sang nhượng", re.I)
+
+
+def hotel_name(raw):
+    """名字超過 50 字的飯店：先砍掉後面的介紹，砍不了的 66 字以內照收（「Hilton Garden Inn Kuala Lumpur Jalan Tuanku Abdul Rahman North」）。"""
+    raw = re.sub(r"\s+", " ", raw or "").strip()
+    if len(raw) <= 50 or not HOTEL_SURE.search(raw) or NOT_HOTEL_SURE.search(raw):
+        return ""
+    first = re.split(r"\s*[|｜•–—(（【\[]\s*|\s+-\s+|,\s| managed by | near | formerly ", raw)[0].strip(" -")
+    if len(first) < 6 or not (HOTEL_SURE.search(first) or re.search("collection|marriott|hyatt|hilton|tribute", raw, re.I)):
+        first = raw
+    return first if len(first) <= 66 else ""
+
+
 def food_name(raw):
     """clean_name 不收、但其實是正常的吃的店：一個漢字的店名（藁、澤）；後面接一長串介紹的，只留前面的店名。"""
     raw = re.sub(r"\s+", " ", raw or "").strip()
@@ -465,11 +480,37 @@ def asia_sight_words(path, name, confidence, row, country):
     for wanted, pattern, least, words in WEST_SIGHTS if west else ASIA_SIGHTS:
         if path[-1] in wanted and confidence >= least and pattern.search(name) and len(re.sub(r"\W", "", pattern.sub("", name))) >= 2:
             return words
+    if confidence >= SURE:
+        if west:
+            return next((words for wanted, good, words in WEST_SURE if path[-1] in wanted and good.search(name) and not NOT_WEST_SURE.search(name)), "").split()
+        if not NOT_SURE_SIGHTS.search(name):
+            return next((words for wanted, words in SURE_SIGHTS if path[-1] in wanted), "").split()
     return []
 
 
 # 飯店名字後面接的「& Spa」「and Restaurant」：是飯店附的，不是 SPA 或餐廳。
-HOTEL_EXTRAS = re.compile(r"\b(hotels?|resorts?|residences?|villas?|hostel|boutique|inn|suites?|lodge|guest ?house|palace)\b([^&+|@,]{0,25}?) ?(&|\+|,|\band\b) ?(day |wellness |pool |rooftop )*(spa|bar|restaurant|lounge|caf[eé])s?\b.*$", re.I)
+HOTEL_EXTRAS = re.compile(r"\b(hotels?|resorts?|residences?|villas?|hostel|boutique|inn|suites?|lodge|guest ?house|palace)\b([^&+|@,]{0,25}?) ?(&|\+|,|\band\b) ?(day |wellness |pool |rooftop |luxury |serviced? )*(spa|bar|restaurant|lounge|caf[eé]|apart(ment|hotel)?|conference|convention|event)s?\b.*$", re.I)
+# 「Oakwood Serviced Apartments」訂房網訂得到，當飯店。
+SERVICED = re.compile(r"\bservice[d]? (apartment|residence|suite)s?\b", re.I)
+# 來源很確定（0.97 以上）的購物中心、景點設施，名字不必有「Mall」「Museum」（2026-12-29 清查：新加坡花穹、雲霧林、杜莎夫人蠟像館都漏了）。
+SURE = 0.97
+SURE_MALL = re.compile(r"\b(plaza|square|mall|outlets?|market ?place|arcade|shopping|shoppes|complex|kompleks|passage|pasáž|gaisano|robinson'?s|starmall|sunway|parade|promenade)\b|\b(cent(er|re)|walk|point|quay|isle)$|townmall|winkelcentrum|einkaufs|지하상가|쇼핑|아울렛|몰$", re.I)
+NOT_SURE_MALL = re.compile(r"medical|adult|car ?park|personal|flight cent|footasylum|\bcoles\b|拱北|street|market$|event|\bltd\b|recreation|business|fitness|service|parking|salon|store\b|shop\b|office|residen|tower|school|church|hospital|clinic|pharma|건강|웨딩|parco giochi|training|learning|community|computer|sports?\b|playground|wedding|dugun|piazza|station|genel|merkez", re.I)
+SURE_SIGHTS = [
+    ({"museum", "history_museum", "science_museum", "military_museum", "childrens_museum"}, "博物館 展覽館"), ({"art_museum"}, "美術館"),
+    ({"aquarium"}, "水族館 親子"), ({"zoo"}, "動物園 親子"), ({"amusement_park", "theme_park"}, "樂園 遊樂園 親子"),
+    ({"botanical_garden"}, "植物園 花園"), ({"national_park"}, "國家公園 自然"), ({"observatory"}, "觀景台"), ({"palace", "castle"}, "宮殿 城堡"),
+]
+NOT_SURE_SIGHTS = re.compile(r"tailor|図書館|동물병원|病院|児童|マリーナ|駐輪|展示場|ゴルフ|ドライブウ|研究所|薬膳|学院|データバンク|食肉|フラワーチャイルド|フィットネス|カラオケ|ボウリング|ゲームセンター|バッティング|도서관|どうぶつ|防災|promenade|パーキング|発電所|センター$|専用|アトリエ$|事業|スタジオ|サロン|中醫|錦鯉|科技園|luxe|collection$|aquatic|akuatar|aquascape|pets?\b|\bvr\b|playground|play ?centre|kid|키즈|archive|association|surf|bungalow|resto|lounge|\bcentre$|\bcenter$|สำนัก|ที่ทำการ|menara|\bclub\b|\bmall\b|studio|training|house$|toko|vintage|custom|연수|교회|웨딩|(earth|hong kong|astronomical) observatory|galaxy cc|conservation|geria|wisma|exhibition gallery", re.I)
+WEST_SURE = [
+    ({"national_park"}, re.compile(r"national park|rain ?forest|regional park|headland", re.I), "國家公園 自然 步道"),
+    ({"botanical_garden"}, re.compile(r"gardens?$|\bjard[ií]n|jardins|giardin|botan|conservatory|(palm|temperate) house", re.I), "花園 植物園"),
+    ({"museum", "history_museum", "art_museum", "science_museum"}, re.compile(r"\b(house|cottage|homestead|heritage|historic|galler(y|ies)|collection|memorial|observatory|gaol|farmhouse|courtauld|shipyards?)\b|\bmu[sz][eé]|muz[ei]|sammlung|schatzkammer|m[ée]morial|fundaci|fondation|fondazione|centrale montemartini|leonardo3|micropia|ripley|tussaud", re.I), "博物館 展覽館"),
+    ({"observatory"}, re.compile(r"observator|sternwarte|hv[eě]zd[aá]rna|planet", re.I), "天文台"),
+    ({"zoo"}, re.compile(r"\bzoo|reptil|bird kingdom|wildlife", re.I), "動物園 親子"),
+]
+NOT_WEST_SURE = re.compile(r"prodejn|selfie|our house|vibrator|carpet|blue plaque|paris|monet|society|stichting|foundation trust|\bltd|\bshop|winkel|banquet|service|galerie |musuem|louvre|lauvre|versal|chambord|orsay|academ|school|library|knihovn|design|community|student|office|god's|child|catedral|basili|spain|francia|cathedral", re.I)
+
 
 
 def kind_of(path, name, confidence, country):
@@ -485,10 +526,12 @@ def kind_of(path, name, confidence, country):
         if "alcoholic_beverage_venue" in path or "bar" in path or "gastropub" in path or "pub" in path:
             return "bar"
         return "cafe" if {"coffee_shop", "cafe", "tea_room", "bubble_tea_shop", "smoothie_juice_bar", "non_alcoholic_beverage_venue"} & set(path) else "food"
-    if path[:1] == ["lodging"] and country in asia.COUNTRIES:
+    if path[:1] == ["lodging"] and country in WEST_AND_ASIA:
+        if country in asia.COUNTRIES and confidence >= 0.9:
+            name = SERVICED.sub("Suites", name)
         name = HOTEL_EXTRAS.sub(r"\1\2", name)
     if country in WEST_AND_ASIA:
-        if LOCAL_NOT_PLACES[country].search(name) or len(name) > 45:
+        if LOCAL_NOT_PLACES[country].search(name) or len(name) > 45 and not (path[:1] == ["lodging"] and HOTEL_SURE.search(name) and not NOT_HOTEL_SURE.search(name)):
             return None
     elif NOT_PLACES.search(name):
         return None
@@ -498,6 +541,8 @@ def kind_of(path, name, confidence, country):
     if {"hotel", "bed_and_breakfast", "hostel", "resort", "ryokan"} & set(path) and path[0] == "lodging" and confidence >= 0.85 \
             and not (country in WEST_AND_ASIA and asia.NOT_HOTEL.search(name)):
         return "hotel"
+    if path and path[-1] == "shopping_mall" and confidence >= SURE and len(name) <= 40 and SURE_MALL.search(name) and not NOT_SURE_MALL.search(name) and not ADULT.search(name):
+        return "mall"
     return None
 
 
@@ -526,7 +571,7 @@ def shops(rows, country, cuisines, box):
         confidence = min(1, confidence + LENIENT.get(country, 0))
         path = (row["taxonomy"] or {}).get("hierarchy") or []
         names = row["names"] or {}
-        name = clean_name(names.get("primary")) or (food_name(names.get("primary")) if path[:1] == ["food_and_drink"] else "")
+        name = clean_name(names.get("primary")) or (food_name(names.get("primary")) if path[:1] == ["food_and_drink"] else hotel_name(names.get("primary")) if path[:1] == ["lodging"] and confidence >= 0.9 else "")
         known = name and famous(name, path, country)
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
