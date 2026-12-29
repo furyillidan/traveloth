@@ -96,110 +96,110 @@ LANDMARKS = [
     ("澳洲牛奶公司", 22.3046, 114.1706, "s"), ("義順牛奶公司|Yee Shun", 22.3045, 114.1712, "s"),
     ("箱根海賊船", 35.2374, 138.9947, "s"), ("相生之手", 36.0767, 129.5699, "s"), ("清萊夜市", 19.9049, 99.8332, "s"), ("老鷹廣場", 6.3084, 99.8520, "s"), ("鋼鐵清真寺", 2.9192, 101.6812, "s"), ("馬尼拉大教堂", 14.5917, 120.9734, "s"), ("聖奧古斯丁教堂", 14.5889, 120.9753, "s"), ("十二使徒岩", -38.6606, 143.1052, "s"), ("睡美人城堡", 48.8731, 2.7761, "s"), ("大峽谷火車", 36.0568, -112.1366, "s"),
     # 2026-12-29 加的城市
-    ("普拉多美術館|普拉多博物館|Museo del Prado", 40.4138, -3.6921, "s"), ("索菲亞王后美術館|蘇菲亞王后藝術中心|Museo Nacional Centro de Arte Reina Sofía", 40.408, -3.6945, "s"), ("提森美術館|提森博內米薩|Museo Nacional Thyssen-Bornemisza", 40.416, -3.6949, "s"),   # ES madrid
-    ("托雷多大教堂|托萊多大教堂|Catedral Primada", 39.8571, -4.0236, "s"), ("托雷多城堡|阿爾卡薩城堡|Alcázar de Toledo", 39.858, -4.0207, "s"), ("聖胡安皇家修道院|修道院|Monasterio de San Juan de los Reyes", 39.8578, -4.0315, "s"),   # ES toledo
-    ("塞維亞王宮|塞維利亞王宮|Real Alcázar de Sevilla", 37.3831, -5.9902, "s"), ("塞維亞大教堂|塞維利亞大教堂|Catedral de Sevilla", 37.3858, -5.9931, "s"), ("希拉達塔|吉拉達鐘樓|La Giralda", 37.3862, -5.9925, "s"),   # ES seville
-    ("阿爾罕布拉宮|La Alhambra", 37.1761, -3.5881, "s"), ("赫內拉利費宮|軒尼洛里菲宮|Generalife", 37.1768, -3.5843, "s"), ("納薩里宮|阿爾罕布拉宮|Palacios Nazaríes", 37.1772, -3.5898, "s"),   # ES granada
-    ("英國人散步大道|盎格魯街|Promenade des Anglais", 43.6947, 7.2602, "s"), ("城堡山|尼斯城堡山|Colline du Château", 43.6954, 7.2797, "s"), ("薩萊雅市集|尼斯花市|Cours Saleya", 43.6955, 7.2758, "s"),   # FR nice-monaco
+    ("普拉多美術館|普拉多博物館|Museo del Prado", 40.4138, -3.6921, "sp"), ("索菲亞王后美術館|蘇菲亞王后藝術中心|Museo Nacional Centro de Arte Reina Sofía", 40.408, -3.6945, "sp"), ("提森美術館|提森博內米薩|Museo Nacional Thyssen-Bornemisza", 40.416, -3.6949, "s"),   # ES madrid
+    ("托雷多大教堂|托萊多大教堂|Catedral Primada", 39.8571, -4.0236, "sp"), ("托雷多城堡|阿爾卡薩城堡|Alcázar de Toledo", 39.858, -4.0207, "s"), ("聖胡安皇家修道院|修道院|Monasterio de San Juan de los Reyes", 39.8578, -4.0315, "sp"),   # ES toledo
+    ("塞維亞王宮|塞維利亞王宮|Real Alcázar de Sevilla", 37.3831, -5.9902, "sp"), ("塞維亞大教堂|塞維利亞大教堂|Catedral de Sevilla", 37.3858, -5.9931, "s"), ("希拉達塔|吉拉達鐘樓|La Giralda", 37.3862, -5.9925, "sp"),   # ES seville
+    ("阿爾罕布拉宮|La Alhambra", 37.1761, -3.5881, "sp"), ("赫內拉利費宮|軒尼洛里菲宮|Generalife", 37.1768, -3.5843, "sp"), ("納薩里宮|阿爾罕布拉宮|Palacios Nazaríes", 37.1772, -3.5898, "s"),   # ES granada
+    ("英國人散步大道|盎格魯街|Promenade des Anglais", 43.6947, 7.2602, "s"), ("城堡山|尼斯城堡山|Colline du Château", 43.6954, 7.2797, "sp"), ("薩萊雅市集|尼斯花市|Cours Saleya", 43.6955, 7.2758, "s"),   # FR nice-monaco
     ("富維耶聖母院|富維耶聖母大教堂|Basilique Notre-Dame de Fourvière", 45.7623, 4.8226, "s"), ("聖若望大教堂|里昂主教座堂|Cathédrale Saint-Jean-Baptiste", 45.7607, 4.8272, "s"), ("白萊果廣場|貝勒庫爾廣場|Place Bellecour", 45.7577, 4.8322, "s"),   # FR lyon
-    ("史特拉斯堡大教堂|聖母院|Cathédrale Notre-Dame de Strasbourg", 48.5818, 7.7509, "s"), ("小法國|小法蘭西|La Petite France", 48.5808, 7.7412, "s"), ("羅昂宮|博物館|Palais Rohan", 48.5809, 7.7523, "s"),   # FR strasbourg
-    ("小威尼斯|科瑪小威尼斯|La Petite Venise", 48.0742, 7.3594, "s"), ("菲斯特之屋|霍爾的移動城堡|Maison Pfister", 48.0771, 7.3577, "s"), ("恩特林登博物館|菩提樹下博物館|Musée Unterlinden", 48.0797, 7.3557, "s"),   # FR colmar
-    ("聖米歇爾山修道院|聖米歇爾山|Abbaye du Mont-Saint-Michel", 48.636, -1.5115, "s"), ("聖米歇爾山|天空之城|Le Mont-Saint-Michel", 48.6355, -1.5105, "s"), ("聖米歇爾山水壩|拍照點|Barrage du Mont-Saint-Michel", 48.6176, -1.5124, "s"),   # FR mont-saint-michel
-    ("拿坡里考古博物館|那不勒斯考古博物館|Museo Archeologico Nazionale di Napoli", 40.8535, 14.2505, "s"), ("Castel dell'Ovo", 40.828, 14.2476, "s"), ("安茹城堡|Castel Nuovo", 40.8385, 14.2526, "s"),   # IT naples
-    ("阿瑪菲大教堂|聖安德烈大教堂|Duomo di Amalfi", 40.6343, 14.603, "s"), ("魯弗洛別墅|拉維洛|Villa Rufolo", 40.6489, 14.6116, "s"), ("辛布洛內別墅|拉維洛|Villa Cimbrone", 40.644, 14.611, "s"),   # IT amalfi
-    ("愛丁堡城堡|Edinburgh Castle", 55.9486, -3.1999, "s"), ("荷里路德宮|Palace of Holyroodhouse", 55.9527, -3.1723, "s"), ("亞瑟王座|Arthur's Seat", 55.9441, -3.1618, "s"),   # GB edinburgh
-    ("老特拉福德球場|曼聯主場|Old Trafford", 53.4631, -2.2913, "s"), ("曼聯博物館|老特拉福德|Manchester United Museum & Stadium Tour", 53.464, -2.2911, "s"), ("伊蒂哈德球場|曼城主場|Etihad Stadium", 53.4831, -2.2004, "s"),   # GB manchester
-    ("披頭四故事館|披頭四博物館|The Beatles Story", 53.3993, -2.992, "s"), ("洞穴俱樂部|披頭四|Cavern Club", 53.4064, -2.9871, "s"), ("皇家亞伯特碼頭|阿爾伯特碼頭|Royal Albert Dock", 53.4003, -2.993, "s"),   # GB liverpool
-    ("基督堂學院|哈利波特|Christ Church", 51.7501, -1.256, "s"), ("博德利圖書館|哈利波特|Bodleian Library", 51.754, -1.2549, "s"), ("拉德克利夫圖書館|圓形圖書館|Radcliffe Camera", 51.7534, -1.254, "s"),   # GB oxford
-    ("國王學院禮拜堂|劍橋大學|King's College Chapel", 52.2048, 0.1165, "s"), ("國王學院|劍橋大學|King's College", 52.2043, 0.1165, "s"), ("三一學院|牛頓蘋果樹|Trinity College", 52.207, 0.117, "s"),   # GB cambridge
-    ("羅馬浴場|古羅馬浴場|Roman Baths", 51.3811, -2.3595, "s"), ("巴斯修道院|大教堂|Bath Abbey", 51.3815, -2.3587, "s"), ("皇家新月樓|柏捷頓家族|Royal Crescent", 51.3871, -2.3683, "s"),   # GB bath
-    ("布蘭登堡門|布蘭登堡大門|Brandenburger Tor", 52.5163, 13.3777, "s"), ("德國國會大廈|國會大廈|Reichstagsgebäude", 52.5186, 13.3762, "s"), ("東邊畫廊|東區畫廊|East Side Gallery", 52.505, 13.4397, "s"),   # DE berlin
-    ("無憂宮|波茨坦|Schloss Sanssouci", 52.4042, 13.0385, "s"), ("新宮殿|波茨坦|Neues Palais", 52.4014, 13.0159, "s"), ("荷蘭區|波茨坦|Holländisches Viertel", 52.4026, 13.0606, "s"),   # DE potsdam
-    ("羅馬廣場|羅馬貝格廣場|Römerberg", 50.1105, 8.682, "s"), ("美因塔|觀景台|Main Tower", 50.1125, 8.6722, "s"), ("愛情鎖橋|Eiserner Steg", 50.108, 8.6822, "s"),   # DE frankfurt
-    ("微縮景觀世界|小人國|Miniatur Wunderland", 53.5438, 9.9888, "s"), ("易北愛樂廳|音樂廳|Elbphilharmonie", 53.5413, 9.9841, "s"), ("倉庫城|世界遺產|Speicherstadt", 53.5438, 9.993, "s"),   # DE hamburg
-    ("科隆大教堂|大教堂|Kölner Dom", 50.9413, 6.9583, "s"), ("霍亨索倫橋|愛情鎖橋|Hohenzollernbrücke", 50.9414, 6.9656, "s"), ("巧克力博物館|瑞士蓮|Schokoladenmuseum Köln", 50.9321, 6.9643, "s"),   # DE cologne
-    ("海德堡城堡|海德堡古堡|Schloss Heidelberg", 49.4106, 8.7156, "s"), ("卡爾特奧多橋|Karl-Theodor-Brücke", 49.4138, 8.7098, "s"), ("哲學家之路|哲學家小徑|Philosophenweg", 49.4155, 8.703, "s"),   # DE heidelberg
+    ("史特拉斯堡大教堂|聖母院|Cathédrale Notre-Dame de Strasbourg", 48.5818, 7.7509, "s"), ("小法國|小法蘭西|La Petite France", 48.5808, 7.7412, "s"), ("羅昂宮|博物館|Palais Rohan", 48.5809, 7.7523, "sp"),   # FR strasbourg
+    ("小威尼斯|科瑪小威尼斯|La Petite Venise", 48.0742, 7.3594, "sp"), ("菲斯特之屋|霍爾的移動城堡|Maison Pfister", 48.0771, 7.3577, "s"), ("恩特林登博物館|菩提樹下博物館|Musée Unterlinden", 48.0797, 7.3557, "sp"),   # FR colmar
+    ("聖米歇爾山修道院|聖米歇爾山|Abbaye du Mont-Saint-Michel", 48.636, -1.5115, "sp"), ("聖米歇爾山|天空之城|Le Mont-Saint-Michel", 48.6355, -1.5105, "sp"), ("聖米歇爾山水壩|拍照點|Barrage du Mont-Saint-Michel", 48.6175, -1.5112, "s"),   # FR mont-saint-michel
+    ("拿坡里考古博物館|那不勒斯考古博物館|Museo Archeologico Nazionale di Napoli", 40.8535, 14.2505, "s"), ("Castel dell'Ovo", 40.828, 14.2476, "s"), ("安茹城堡|Castel Nuovo", 40.8385, 14.2526, "sp"),   # IT naples
+    ("阿瑪菲大教堂|聖安德烈大教堂|Duomo di Amalfi", 40.6343, 14.603, "sp"), ("魯弗洛別墅|拉維洛|Villa Rufolo", 40.6489, 14.6116, "sp"), ("辛布洛內別墅|拉維洛|Villa Cimbrone", 40.644, 14.611, "sp"),   # IT amalfi
+    ("愛丁堡城堡|Edinburgh Castle", 55.9486, -3.1999, "sp"), ("荷里路德宮|Palace of Holyroodhouse", 55.9527, -3.1723, "sp"), ("亞瑟王座|Arthur's Seat", 55.9441, -3.1618, "sp"),   # GB edinburgh
+    ("老特拉福德球場|曼聯主場|Old Trafford", 53.4631, -2.2913, "sp"), ("曼聯博物館|老特拉福德|Manchester United Museum & Stadium Tour", 53.4635, -2.2898, "s"), ("伊蒂哈德球場|曼城主場|Etihad Stadium", 53.4831, -2.2004, "s"),   # GB manchester
+    ("披頭四故事館|披頭四博物館|The Beatles Story", 53.3993, -2.992, "sp"), ("洞穴俱樂部|披頭四|Cavern Club", 53.4064, -2.9871, "s"), ("皇家亞伯特碼頭|阿爾伯特碼頭|Royal Albert Dock", 53.4003, -2.993, "s"),   # GB liverpool
+    ("基督堂學院|哈利波特|Christ Church", 51.7501, -1.256, "sp"), ("博德利圖書館|哈利波特|Bodleian Library", 51.754, -1.2549, "sp"), ("拉德克利夫圖書館|圓形圖書館|Radcliffe Camera", 51.7534, -1.254, "s"),   # GB oxford
+    ("國王學院禮拜堂|劍橋大學|King's College Chapel", 52.2048, 0.1165, "sp"), ("國王學院|劍橋大學|King's College", 52.2043, 0.1165, "sp"), ("三一學院|牛頓蘋果樹|Trinity College", 52.207, 0.117, "sp"),   # GB cambridge
+    ("羅馬浴場|古羅馬浴場|Roman Baths", 51.3811, -2.3595, "sp"), ("巴斯修道院|大教堂|Bath Abbey", 51.3815, -2.3587, "sp"), ("皇家新月樓|柏捷頓家族|Royal Crescent", 51.3871, -2.3683, "sp"),   # GB bath
+    ("布蘭登堡門|布蘭登堡大門|Brandenburger Tor", 52.5163, 13.3777, "sp"), ("德國國會大廈|國會大廈|Reichstagsgebäude", 52.5186, 13.3762, "sp"), ("東邊畫廊|東區畫廊|East Side Gallery", 52.505, 13.4397, "sp"),   # DE berlin
+    ("無憂宮|波茨坦|Schloss Sanssouci", 52.4042, 13.0385, "sp"), ("新宮殿|波茨坦|Neues Palais", 52.4014, 13.0159, "s"), ("荷蘭區|波茨坦|Holländisches Viertel", 52.4026, 13.0606, "sp"),   # DE potsdam
+    ("羅馬廣場|羅馬貝格廣場|Römerberg", 50.1105, 8.682, "sp"), ("美因塔|觀景台|Main Tower", 50.1125, 8.6722, "sp"), ("愛情鎖橋|Eiserner Steg", 50.108, 8.6822, "s"),   # DE frankfurt
+    ("微縮景觀世界|小人國|Miniatur Wunderland", 53.5438, 9.9888, "sp"), ("易北愛樂廳|音樂廳|Elbphilharmonie", 53.5413, 9.9841, "sp"), ("倉庫城|世界遺產|Speicherstadt", 53.5438, 9.993, "sp"),   # DE hamburg
+    ("科隆大教堂|大教堂|Kölner Dom", 50.9413, 6.9583, "sp"), ("霍亨索倫橋|愛情鎖橋|Hohenzollernbrücke", 50.9414, 6.9656, "sp"), ("巧克力博物館|瑞士蓮|Schokoladenmuseum Köln", 50.9321, 6.9643, "s"),   # DE cologne
+    ("海德堡城堡|海德堡古堡|Schloss Heidelberg", 49.4106, 8.7156, "s"), ("卡爾特奧多橋|Karl-Theodor-Brücke", 49.4138, 8.7098, "s"), ("哲學家之路|哲學家小徑|Philosophenweg", 49.4155, 8.703, "sp"),   # DE heidelberg
     ("普勒恩萊|小廣場|Plönlein", 49.3751, 10.1794, "s"), ("德國聖誕博物館|聖誕節博物館|Deutsches Weihnachtsmuseum", 49.3767, 10.1788, "s"), ("羅騰堡市政廳|市政廳塔|Rathaus Rothenburg", 49.3772, 10.1786, "s"),   # DE rothenburg
-    ("薩爾斯堡要塞|高薩爾斯堡城堡|Festung Hohensalzburg", 47.7951, 13.0471, "s"), ("米拉貝爾宮|米拉貝爾花園|Schloss Mirabell", 47.8056, 13.0418, "s"), ("莫札特出生地|莫札特故居|Mozarts Geburtshaus", 47.8, 13.0435, "s"),   # AT salzburg
-    ("哈修塔特|哈爾施塔特|Hallstatt", 47.5622, 13.6493, "s"), ("哈修塔特市集廣場|市集廣場|Marktplatz Hallstatt", 47.5621, 13.6493, "s"), ("哈修塔特鹽礦|Salzwelten Hallstatt", 47.5614, 13.64, "s"),   # AT hallstatt
-    ("黃金屋頂|金色屋頂|Goldenes Dachl", 47.2686, 11.3933, "s"), ("因斯布魯克皇宮|霍夫堡皇宮|Hofburg Innsbruck", 47.2691, 11.3944, "s"), ("施華洛世奇水晶世界|水晶世界|Swarovski Kristallwelten", 47.2945, 11.6005, "s"),   # AT innsbruck
-    ("庫倫洛夫城堡|克魯姆洛夫城堡|Státní hrad a zámek Český Krumlov", 48.8128, 14.3152, "s"), ("城堡塔|彩繪塔|Zámecká věž", 48.8124, 14.3163, "s"), ("城堡花園|Zámecká zahrada", 48.8112, 14.3091, "s"),   # CZ cesky-krumlov
-    ("磨坊溫泉迴廊|溫泉迴廊|Mlýnská kolonáda", 50.225, 12.8824, "s"), ("市集溫泉迴廊|溫泉迴廊|Tržní kolonáda", 50.2228, 12.884, "s"), ("溫泉迴廊|間歇泉|Vřídelní kolonáda", 50.223, 12.8846, "s"),   # CZ karlovy-vary
-    ("日內瓦大噴泉|大噴泉|Jet d'Eau", 46.2074, 6.1559, "s"), ("日內瓦花鐘|Horloge Fleurie", 46.2041, 6.151, "s"), ("聖彼得大教堂|日內瓦大教堂|Cathédrale Saint-Pierre", 46.2011, 6.1485, "s"),   # CH geneva
-    ("伯恩鐘樓|時鐘塔|Zytglogge", 46.9479, 7.4477, "s"), ("熊公園|伯恩熊|Bärenpark", 46.9481, 7.4596, "s"), ("伯恩大教堂|大教堂|Berner Münster", 46.9472, 7.4513, "s"),   # CH bern
-    ("驚訝洞|鐘乳石洞|Hang Sửng Sốt", 20.8447, 107.0905, "s"), ("天宮洞|鐘乳石洞|Động Thiên Cung", 20.9127, 107.0172, "s"), ("木頭洞|鐘乳石洞|Hang Đầu Gỗ", 20.9107, 107.018, "s"),   # VN ha-long
+    ("薩爾斯堡要塞|高薩爾斯堡城堡|Festung Hohensalzburg", 47.7951, 13.0471, "sp"), ("米拉貝爾宮|米拉貝爾花園|Schloss Mirabell", 47.8056, 13.0418, "sp"), ("莫札特出生地|莫札特故居|Mozarts Geburtshaus", 47.8, 13.0435, "sp"),   # AT salzburg
+    ("哈修塔特|哈爾施塔特|Hallstatt", 47.5622, 13.6493, "sp"), ("哈修塔特市集廣場|市集廣場|Marktplatz Hallstatt", 47.5621, 13.6493, "s"), ("哈修塔特鹽礦|Salzwelten Hallstatt", 47.5614, 13.64, "sp"),   # AT hallstatt
+    ("黃金屋頂|金色屋頂|Goldenes Dachl", 47.2686, 11.3933, "sp"), ("因斯布魯克皇宮|霍夫堡皇宮|Hofburg Innsbruck", 47.2691, 11.3944, "s"), ("施華洛世奇水晶世界|水晶世界|Swarovski Kristallwelten", 47.2945, 11.6005, "sp"),   # AT innsbruck
+    ("庫倫洛夫城堡|克魯姆洛夫城堡|Státní hrad a zámek Český Krumlov", 48.8128, 14.3152, "sp"), ("城堡塔|彩繪塔|Zámecká věž", 48.8124, 14.3163, "sp"), ("城堡花園|Zámecká zahrada", 48.8111, 14.3092, "s"),   # CZ cesky-krumlov
+    ("磨坊溫泉迴廊|溫泉迴廊|Mlýnská kolonáda", 50.2252, 12.882, "s"), ("市集溫泉迴廊|溫泉迴廊|Tržní kolonáda", 50.2228, 12.884, "s"), ("溫泉迴廊|間歇泉|Vřídelní kolonáda", 50.223, 12.8846, "s"),   # CZ karlovy-vary
+    ("日內瓦大噴泉|大噴泉|Jet d'Eau", 46.2074, 6.1559, "sp"), ("日內瓦花鐘|Horloge Fleurie", 46.2041, 6.151, "s"), ("聖彼得大教堂|日內瓦大教堂|Cathédrale Saint-Pierre", 46.2011, 6.1485, "sp"),   # CH geneva
+    ("伯恩鐘樓|時鐘塔|Zytglogge", 46.9479, 7.4477, "s"), ("熊公園|伯恩熊|Bärenpark", 46.9481, 7.4596, "sp"), ("伯恩大教堂|大教堂|Berner Münster", 46.9472, 7.4513, "sp"),   # CH bern
+    ("驚訝洞|鐘乳石洞|Hang Sửng Sốt", 20.8447, 107.0905, "s"), ("天宮洞|鐘乳石洞|Động Thiên Cung", 20.9105, 107.019, "s"), ("木頭洞|鐘乳石洞|Hang Đầu Gỗ", 20.9107, 107.018, "s"),   # VN ha-long
     ("番西邦峰纜車|番西邦|Sun World Fansipan Legend", 22.333, 103.823, "s"), ("番西邦峰|越南最高峰|Fansipan", 22.3033, 103.7751, "s"), ("貓貓村|吉吉村|Bản Cát Cát", 22.33, 103.832, "s"),   # VN sa-pa
     ("長安生態旅遊區|長安名勝|Tràng An", 20.253, 105.918, "s"), ("陸龍灣|Tam Cốc", 20.216, 105.936, "s"), ("碧洞寺|碧峒古寺|Chùa Bích Động", 20.218, 105.915, "s"),   # VN ninh-binh
     ("紅沙丘|美奈沙丘|Đồi Cát Bay", 10.948, 108.297, "s"), ("白沙丘|Bàu Trắng", 11.065, 108.427, "s"), ("仙女溪|仙人溪|Suối Tiên", 10.951, 108.259, "s"),   # VN mui-ne
-    ("桂河大橋|死亡鐵路|สะพานข้ามแม่น้ำแคว", 14.041, 99.5037, "s"), ("盟軍公墓|戰爭公墓|สุสานทหารสัมพันธมิตรดอนรัก", 14.0316, 99.5255, "s"), ("泰緬鐵路博物館|博物館|ศูนย์รถไฟไทย-พม่า", 14.0318, 99.5243, "s"),   # TH kanchanaburi
+    ("桂河大橋|死亡鐵路|สะพานข้ามแม่น้ำแคว", 14.041, 99.5037, "sp"), ("盟軍公墓|戰爭公墓|สุสานทหารสัมพันธมิตรดอนรัก", 14.0316, 99.5255, "s"), ("泰緬鐵路博物館|博物館|ศูนย์รถไฟไทย-พม่า", 14.0318, 99.5243, "sp"),   # TH kanchanaburi
     ("考艾國家公園|國家公園|อุทยานแห่งชาติเขาใหญ่", 14.439, 101.372, "s"), ("黑蘇瓦瀑布|น้ำตกเหวสุวัต", 14.435, 101.415, "s"), ("格蘭蒙特酒莊|กราน-มอนเต้", 14.5682, 101.2777, "s"),   # TH khao-yai
-    ("拜縣大峽谷|大峽谷|ปาย แคนยอน", 19.3065, 98.453, "s"), ("拜縣步行街|ถนนคนเดินปาย", 19.359, 98.441, "s"), ("二戰紀念橋|拜縣歷史橋|สะพานประวัติศาสตร์ท่าปาย", 19.2974, 98.4654, "s"),   # TH pai
-    ("馬來西亞樂高樂園|樂高樂園|Legoland Malaysia Resort", 1.4266, 103.629, "s"), ("新山城市廣場|購物中心|Johor Bahru City Square", 1.4617, 103.7644, "s"), ("光大購物中心|KOMTAR|Komtar JBCC", 1.463, 103.763, "s"),   # MY johor-bahru
-    ("二奶巷|怡保老街|Concubine Lane", 4.5968, 101.0783, "s"), ("凱利古堡|凱利城堡|Kellie's Castle", 4.4743, 101.0877, "s"), ("三寶洞|洞穴寺廟|Sam Poh Tong Temple", 4.564, 101.115, "s"),   # MY ipoh
-    ("寶樂茶園|BOH茶園|BOH Tea Centre Sungai Palas", 4.516, 101.415, "s"), ("巴拉特茶園|Cameron Valley Tea House", 4.453, 101.369, "s"), ("苔蘚森林|苔蘚步道|Mossy Forest", 4.524, 101.382, "s"),   # MY cameron-highlands
-    ("大潟湖|Big Lagoon", 11.1536, 119.3215, "s"), ("小潟湖|Small Lagoon", 11.1566, 119.3211, "s"), ("秘密潟湖|Secret Lagoon", 11.145, 119.3123, "s"),   # PH el-nido
-    ("海濱步道|海鮮燒烤|Puerto Princesa Baywalk", 9.7441, 118.7318, "s"), ("聖母無玷始胎主教座堂|藍色教堂|Immaculate Conception Cathedral", 9.74, 118.731, "s"), ("夸特爾廣場|二戰遺址|Plaza Cuartel", 9.7402, 118.7292, "s"),   # PH puerto-princesa
-    ("婆羅浮屠|Candi Borobudur", -7.6079, 110.2038, "s"), ("普蘭巴南|印度教神廟|Candi Prambanan", -7.752, 110.4915, "s"), ("日惹王宮|日惹皇宮|Keraton Yogyakarta", -7.8053, 110.3642, "s"),   # ID yogyakarta
-    ("金邊皇宮|柬埔寨王宮|Royal Palace", 11.5638, 104.9312, "s"), ("銀閣寺|Silver Pagoda", 11.5622, 104.9316, "s"), ("柬埔寨國家博物館|國家博物館|National Museum of Cambodia", 11.5659, 104.929, "s"),   # KH phnom-penh
-    ("萬代橋|信濃川", 37.9196, 139.051, "s"), ("朱鷺展覽館|朱鷺展望台|朱鷺メッセ", 37.9258, 139.059, "s"), ("新潟水族館|Marinepia日本海|新潟市水族館マリンピア日本海", 37.9224, 139.0262, "s"),   # JP niigata
-    ("GALA湯澤滑雪場|滑雪場|ガーラ湯沢スキー場", 36.9491, 138.801, "s"), ("湯澤高原|空中纜車|湯沢高原パノラマパーク", 36.9401, 138.8041, "s"), ("苗場滑雪場|滑雪場|苗場スキー場", 36.7919, 138.7848, "s"),   # JP yuzawa
-    ("睡魔之家|睡魔祭|ねぶたの家 ワ・ラッセ", 40.8302, 140.7356, "s"), ("青森縣觀光物產館|ASPAM|青森県観光物産館アスパム", 40.8296, 140.7409, "s"), ("A-FACTORY|蘋果酒工房", 40.8303, 140.7365, "s"),   # JP aomori
-    ("弘前城", 40.608, 140.464, "s"), ("弘前公園", 40.6075, 140.465, "s"), ("弘前紅磚倉庫美術館|奈良美智|弘前れんが倉庫美術館", 40.5975, 140.472, "s"),   # JP hirosaki
-    ("千秋公園|久保田城", 39.723, 140.123, "s"), ("秋田市民市場", 39.7155, 140.127, "s"), ("秋田縣立美術館|藤田嗣治|秋田県立美術館", 39.718, 140.121, "s"),   # JP akita
-    ("角館武家屋敷|武家屋敷", 39.599, 140.5615, "s"), ("青柳家|武家屋敷", 39.6005, 140.5625, "s"), ("石黑家|武家屋敷|石黒家", 39.6015, 140.5625, "s"),   # JP kakunodate
-    ("永平寺|曹洞宗|大本山永平寺", 36.056, 136.356, "s"), ("福井縣立恐龍博物館|恐龍博物館|福井県立恐竜博物館", 36.083, 136.5066, "s"), ("東尋坊", 36.2378, 136.1253, "s"),   # JP fukui
-    ("大塚國際美術館|陶板名畫|大塚国際美術館", 34.2323, 134.6387, "s"), ("渦之道|鳴門漩渦|渦の道", 34.2362, 134.6421, "s"), ("鳴門公園|鳴門漩渦", 34.2358, 134.6403, "s"),   # JP tokushima
-    ("高知城|現存天守", 33.5607, 133.5315, "s"), ("弘人市場|廣目市場|ひろめ市場", 33.5608, 133.5358, "s"), ("坂本龍馬像|桂浜", 33.497, 133.575, "s"),   # JP kochi
-    ("佐賀城|佐賀城本丸歷史館|佐賀城跡", 33.246, 130.302, "s"), ("祐德稻荷神社|日本三大稻荷|祐徳稲荷神社", 33.0736, 130.108, "s"), ("武雄市圖書館|最美圖書館|武雄市図書館", 33.1891, 130.0236, "s"),   # JP saga
-    ("青島神社|鬼之洗衣板", 31.8048, 131.475, "s"), ("鬼之洗衣板|青島", 31.804, 131.474, "s"), ("鳳凰休息站|日南海岸|道の駅フェニックス", 31.7689, 131.4784, "s"),   # JP miyazaki
-    ("高千穗峽|高千穂峡", 32.7015, 131.3008, "s"), ("真名井瀑布|高千穗峽|真名井の滝", 32.7019, 131.301, "s"), ("高千穗神社|夜神樂|高千穂神社", 32.7065, 131.3022, "s"),   # JP takachiho
-    ("綾丸岬|觀景台|あやまる岬", 28.473, 129.718, "s"), ("土盛海岸", 28.4615, 129.7186, "s"), ("大濱海濱公園|大浜海浜公園", 28.4027, 129.4553, "s"),   # JP amami
-    ("國王公園|植物園|Kings Park", -31.9622, 115.8372, "s"), ("伊莉莎白碼頭|Elizabeth Quay", -31.958, 115.857, "s"), ("天鵝鐘塔|The Bell Tower", -31.959, 115.8583, "s"),   # AU perth
+    ("拜縣大峽谷|大峽谷|ปาย แคนยอน", 19.3061, 98.4527, "sp"), ("拜縣步行街|ถนนคนเดินปาย", 19.3595, 98.4411, "s"), ("二戰紀念橋|拜縣歷史橋|สะพานประวัติศาสตร์ท่าปาย", 19.2974, 98.4654, "s"),   # TH pai
+    ("馬來西亞樂高樂園|樂高樂園|Legoland Malaysia Resort", 1.4276, 103.63, "s"), ("新山城市廣場|購物中心|Johor Bahru City Square", 1.4617, 103.7644, "s"), ("光大購物中心|KOMTAR|Komtar JBCC", 1.463, 103.763, "s"),   # MY johor-bahru
+    ("二奶巷|怡保老街|Concubine Lane", 4.5968, 101.0783, "sp"), ("凱利古堡|凱利城堡|Kellie's Castle", 4.4743, 101.0877, "sp"), ("三寶洞|洞穴寺廟|Sam Poh Tong Temple", 4.564, 101.115, "s"),   # MY ipoh
+    ("寶樂茶園|BOH茶園|BOH Tea Centre Sungai Palas", 4.516, 101.415, "s"), ("巴拉特茶園|Cameron Valley Tea House", 4.453, 101.369, "sp"), ("苔蘚森林|苔蘚步道|Mossy Forest", 4.524, 101.382, "sp"),   # MY cameron-highlands
+    ("秘密潟湖|Secret Lagoon", 11.1455, 119.3127, "s"), ("清水島|Shimizu Island", 11.1389, 119.3186, "s"), ("七突擊隊海灘|Seven Commandos Beach", 11.1737, 119.3788, "s"),   # PH el-nido
+    ("海濱步道|海鮮燒烤|Puerto Princesa Baywalk", 9.744, 118.73, "s"), ("聖母無玷始胎主教座堂|藍色教堂|Immaculate Conception Cathedral", 9.74, 118.731, "sp"), ("夸特爾廣場|二戰遺址|Plaza Cuartel", 9.7402, 118.7292, "sp"),   # PH puerto-princesa
+    ("婆羅浮屠|Candi Borobudur", -7.6079, 110.2038, "s"), ("普蘭巴南|印度教神廟|Candi Prambanan", -7.752, 110.4915, "sp"), ("日惹王宮|日惹皇宮|Keraton Yogyakarta", -7.8053, 110.3642, "s"),   # ID yogyakarta
+    ("金邊皇宮|柬埔寨王宮|Royal Palace", 11.5638, 104.9312, "sp"), ("銀閣寺|Silver Pagoda", 11.5622, 104.9316, "s"), ("柬埔寨國家博物館|國家博物館|National Museum of Cambodia", 11.5659, 104.929, "sp"),   # KH phnom-penh
+    ("萬代橋|信濃川", 37.9196, 139.051, "sp"), ("朱鷺展覽館|朱鷺展望台|朱鷺メッセ", 37.9258, 139.059, "s"), ("新潟水族館|Marinepia日本海|新潟市水族館マリンピア日本海", 37.9236, 139.0279, "sp"),   # JP niigata
+    ("GALA湯澤滑雪場|滑雪場|ガーラ湯沢スキー場", 36.9507, 138.7995, "s"), ("湯澤高原|空中纜車|湯沢高原パノラマパーク", 36.9401, 138.8041, "s"), ("苗場滑雪場|滑雪場|苗場スキー場", 36.7919, 138.7848, "s"),   # JP yuzawa
+    ("睡魔之家|睡魔祭|ねぶたの家 ワ・ラッセ", 40.8302, 140.7356, "sp"), ("青森縣觀光物產館|ASPAM|青森県観光物産館アスパム", 40.8296, 140.7409, "s"), ("A-FACTORY|蘋果酒工房", 40.8303, 140.7365, "s"),   # JP aomori
+    ("弘前城", 40.608, 140.464, "sp"), ("弘前公園", 40.6075, 140.465, "sp"), ("弘前紅磚倉庫美術館|奈良美智|弘前れんが倉庫美術館", 40.5975, 140.472, "s"),   # JP hirosaki
+    ("千秋公園|久保田城", 39.723, 140.123, "sp"), ("秋田市民市場", 39.7155, 140.127, "s"), ("秋田縣立美術館|藤田嗣治|秋田県立美術館", 39.718, 140.121, "sp"),   # JP akita
+    ("角館武家屋敷|武家屋敷", 39.599, 140.5615, "sp"), ("青柳家|武家屋敷", 39.6005, 140.5625, "sp"), ("石黑家|武家屋敷|石黒家", 39.6015, 140.5625, "sp"),   # JP kakunodate
+    ("永平寺|曹洞宗|大本山永平寺", 36.056, 136.356, "sp"), ("福井縣立恐龍博物館|恐龍博物館|福井県立恐竜博物館", 36.083, 136.5066, "sp"), ("東尋坊", 36.2378, 136.1253, "sp"),   # JP fukui
+    ("大塚國際美術館|陶板名畫|大塚国際美術館", 34.2323, 134.6387, "sp"), ("渦之道|鳴門漩渦|渦の道", 34.2377, 134.643, "sp"), ("鳴門公園|鳴門漩渦", 34.236, 134.642, "sp"),   # JP tokushima
+    ("高知城|現存天守", 33.5607, 133.5315, "sp"), ("弘人市場|廣目市場|ひろめ市場", 33.5608, 133.5358, "s"), ("坂本龍馬像|桂浜", 33.497, 133.575, "sp"),   # JP kochi
+    ("佐賀城|佐賀城本丸歷史館|佐賀城跡", 33.246, 130.302, "sp"), ("祐德稻荷神社|日本三大稻荷|祐徳稲荷神社", 33.0736, 130.108, "s"), ("武雄市圖書館|最美圖書館|武雄市図書館", 33.1891, 130.0236, "s"),   # JP saga
+    ("青島神社|鬼之洗衣板", 31.8048, 131.475, "sp"), ("鬼之洗衣板|青島", 31.804, 131.474, "sp"), ("鳳凰休息站|日南海岸|道の駅フェニックス", 31.7691, 131.4786, "sp"),   # JP miyazaki
+    ("高千穗峽|高千穂峡", 32.7015, 131.3008, "sp"), ("真名井瀑布|高千穗峽|真名井の滝", 32.7019, 131.301, "s"), ("高千穗神社|夜神樂|高千穂神社", 32.7065, 131.3022, "sp"),   # JP takachiho
+    ("綾丸岬|觀景台|あやまる岬", 28.473, 129.718, "sp"), ("土盛海岸", 28.4614, 129.7187, "s"), ("大濱海濱公園|大浜海浜公園", 28.4027, 129.4553, "sp"),   # JP amami
+    ("國王公園|植物園|Kings Park", -31.961, 115.833, "sp"), ("伊莉莎白碼頭|Elizabeth Quay", -31.958, 115.857, "sp"), ("天鵝鐘塔|The Bell Tower", -31.959, 115.8583, "sp"),   # AU perth
     ("阿德雷德中央市場|Adelaide Central Market", -34.9296, 138.5975, "s"), ("阿德雷德橢圓球場|Adelaide Oval", -34.9156, 138.5961, "s"), ("阿德雷德植物園|植物園|Adelaide Botanic Garden", -34.9204, 138.6109, "s"),   # AU adelaide
-    ("薩拉曼卡市集|薩拉曼卡市場|Salamanca Market", -42.8867, 147.332, "s"), ("MONA美術館|古今藝術博物館|Mona", -42.8126, 147.261, "s"), ("威靈頓山|觀景台|Mount Wellington", -42.896, 147.237, "s"),   # AU hobart
-    ("蒂帕帕博物館|紐西蘭國家博物館|Museum of New Zealand Te Papa Tongarewa", -41.2905, 174.7821, "s"), ("威靈頓纜車|紅色纜車|Wellington Cable Car", -41.2847, 174.7747, "s"), ("維多利亞山|觀景台|Mount Victoria", -41.296, 174.7945, "s"),   # NZ wellington
-    ("瓦納卡之樹|孤獨樹|That Wānaka Tree", -44.6985, 169.118, "s"), ("瓦納卡湖|Lake Wānaka", -44.6973, 169.1299, "s"), ("迷宮世界|益智世界|Puzzling World", -44.6966, 169.161, "s"),   # NZ wanaka
-    ("好牧羊人教堂|牧羊人教堂|Church of the Good Shepherd", -44.003, 170.482, "s"), ("蒂卡波湖|特卡波湖|Lake Tekapo", -43.99, 170.49, "s"), ("暗夜星空計畫|Dark Sky Project", -44.0033, 170.4771, "s"),   # NZ tekapo-mount-cook
-    ("蒙特婁聖母院|諾特丹聖母大教堂|Basilique Notre-Dame de Montréal", 45.5045, -73.5561, "s"), ("皇家山公園|皇家山|Parc du Mont-Royal", 45.5035, -73.5911, "s"), ("聖約瑟夫大教堂|聖若瑟聖堂|L'Oratoire Saint-Joseph du Mont-Royal", 45.492, -73.617, "s"),   # CA montreal
+    ("薩拉曼卡市集|薩拉曼卡市場|Salamanca Market", -42.8867, 147.332, "sp"), ("MONA美術館|古今藝術博物館|Mona", -42.8126, 147.261, "sp"), ("威靈頓山|觀景台|Mount Wellington", -42.896, 147.237, "sp"),   # AU hobart
+    ("蒂帕帕博物館|紐西蘭國家博物館|Museum of New Zealand Te Papa Tongarewa", -41.2905, 174.7821, "sp"), ("威靈頓纜車|紅色纜車|Wellington Cable Car", -41.2847, 174.7747, "s"), ("維多利亞山|觀景台|Mount Victoria", -41.296, 174.7945, "sp"),   # NZ wellington
+    ("瓦納卡之樹|孤獨樹|That Wānaka Tree", -44.6985, 169.118, "sp"), ("瓦納卡湖|Lake Wānaka", -44.6958, 169.1323, "s"), ("迷宮世界|益智世界|Puzzling World", -44.6966, 169.161, "sp"),   # NZ wanaka
+    ("好牧羊人教堂|牧羊人教堂|Church of the Good Shepherd", -44.003, 170.482, "sp"), ("蒂卡波湖|特卡波湖|Lake Tekapo", -43.99, 170.49, "sp"), ("暗夜星空計畫|Dark Sky Project", -44.0033, 170.4771, "s"),   # NZ tekapo-mount-cook
+    ("蒙特婁聖母院|諾特丹聖母大教堂|Basilique Notre-Dame de Montréal", 45.5045, -73.5561, "s"), ("皇家山公園|皇家山|Parc du Mont-Royal", 45.5016, -73.5932, "s"), ("聖約瑟夫大教堂|聖若瑟聖堂|L'Oratoire Saint-Joseph du Mont-Royal", 45.492, -73.617, "s"),   # CA montreal
     ("達夫林平台|觀景台|Terrasse Dufferin", 46.8118, -71.2043, "s"), ("小香普蘭街|小尚普蘭區|Quartier Petit Champlain", 46.8115, -71.203, "s"), ("魁北克城堡|Citadelle de Québec", 46.8084, -71.2108, "s"),   # CA quebec-city
-    ("布查特花園|布查花園|The Butchart Gardens", 48.5637, -123.4687, "s"), ("卑詩省議會大廈|省議會|British Columbia Parliament Buildings", 48.4194, -123.3703, "s"), ("皇家卑詩博物館|博物館|Royal BC Museum", 48.4198, -123.3676, "s"),   # CA victoria-bc
-    ("托利松保護區|Torrey Pines State Natural Reserve", 32.9209, -117.2515, "s"), ("拉斯美洲Outlet|Outlet|Las Americas Premium Outlets", 32.5441, -117.0389, "s"), ("聖地牙哥動物園|San Diego Zoo", 32.736, -117.151, "s"),   # US san-diego
-    ("自由之路|自由步道|Freedom Trail", 42.3554, -71.064, "s"), ("波士頓公園|波士頓公共綠地|Boston Common", 42.3665, -71.0617, "s"), ("波士頓公共花園|天鵝船|Boston Public Garden", 42.3541, -71.07, "s"),   # US boston
-    ("The White House", 38.8977, -77.0365, "s"), ("美國國會大廈|國會大廈|United States Capitol", 38.8899, -77.0091, "s"), ("林肯紀念堂|Lincoln Memorial", 38.8893, -77.0502, "s"),   # US washington-dc
-    ("大豆子|Cloud Gate", 41.8827, -87.6233, "s"), ("千禧公園|Millennium Park", 41.8826, -87.6226, "s"), ("芝加哥藝術博物館|芝加哥美術館|Art Institute of Chicago", 41.8796, -87.6237, "s"),   # US chicago
-    ("自由鐘|Liberty Bell", 39.9496, -75.1503, "s"), ("獨立廳|獨立宮|Independence Hall", 39.9489, -75.15, "s"), ("費城美術館|費城藝術博物館|Philadelphia Museum of Art", 39.9656, -75.181, "s"),   # US philadelphia
-    ("神奇王國|迪士尼世界|Magic Kingdom Park", 28.4177, -81.5812, "s"), ("未來世界|艾波卡特|EPCOT", 28.372, -81.5491, "s"), ("迪士尼好萊塢影城|星際大戰|Disney's Hollywood Studios", 28.3575, -81.5583, "s"),   # US orlando
-    ("哈雷阿卡拉國家公園|Haleakalā National Park", 20.7204, -156.1552, "s"), ("哈納公路|天堂之路|Road to Hana", 20.8661, -156.1762, "s"), ("伊奧谷|伊奧山谷|ʻĪao Valley State Monument", 20.8809, -156.545, "s"),   # US maui
-    ("貝倫塔|世界遺產|Torre de Belém", 38.6916, -9.216, "s"), ("傑羅尼莫斯修道院|熱羅尼莫斯修道院|Mosteiro dos Jerónimos", 38.6979, -9.2068, "s"), ("發現者紀念碑|大航海紀念碑|Padrão dos Descobrimentos", 38.6936, -9.2057, "s"),   # PT lisbon
-    ("萊羅書店|哈利波特書店|Livraria Lello", 41.1469, -8.6148, "s"), ("路易一世大橋|路易斯一世鐵橋|Ponte Dom Luís I", 41.1399, -8.6094, "s"), ("里貝拉|Cais da Ribeira", 41.1406, -8.6128, "s"),   # PT porto
-    ("雅典衛城|Ακρόπολη", 37.9715, 23.7261, "s"), ("帕德嫩神廟|帕特農神廟|Παρθενώνας", 37.9715, 23.7266, "s"), ("衛城博物館|博物館|Μουσείο Ακρόπολης", 37.9714, 23.7262, "s"),   # GR athens
-    ("伊亞城堡|伊亞夕陽|Oia Castle", 36.4603, 25.3727, "s"), ("伊亞小鎮|Oia", 36.4618, 25.3774, "s"), ("三鐘教堂|Three Bells of Fira", 36.424, 25.429, "s"),   # GR santorini
-    ("匈牙利國會大廈|國會大廈|Országház", 47.5071, 19.0457, "s"), ("漁人堡|觀景台|Halászbástya", 47.5022, 19.0348, "s"), ("布達城堡|布達皇宮|Budavári Palota", 47.4962, 19.0396, "s"),   # HU budapest
-    ("布魯塞爾大廣場|黃金大廣場|Grand-Place", 50.8467, 4.3525, "s"), ("尿尿小童|尿尿小童雕像|Manneken Pis", 50.845, 4.35, "s"), ("原子塔|原子球塔|Atomium", 50.8949, 4.3415, "s"),   # BE brussels
-    ("布魯日鐘樓|Belfort", 51.2083, 3.2247, "s"), ("布魯日市集廣場|市集廣場|Markt", 51.2087, 3.2242, "s"), ("玫瑰堤岸|運河拍照點|Rozenhoedkaai", 51.207, 3.2265, "s"),   # BE bruges
-    ("杜布羅夫尼克城牆|古城牆|Gradske zidine", 42.6416, 18.1075, "s"), ("聖勞倫斯堡壘|Tvrđava Lovrijenac", 42.6406, 18.1043, "s"), ("史特拉敦大道|Stradun", 42.6412, 18.109, "s"),   # HR dubrovnik
+    ("布查特花園|布查花園|The Butchart Gardens", 48.5636, -123.4706, "sp"), ("卑詩省議會大廈|省議會|British Columbia Parliament Buildings", 48.4194, -123.3703, "s"), ("皇家卑詩博物館|博物館|Royal BC Museum", 48.4198, -123.3676, "sp"),   # CA victoria-bc
+    ("托利松保護區|Torrey Pines State Natural Reserve", 32.9209, -117.2515, "s"), ("拉斯美洲Outlet|Outlet|Las Americas Premium Outlets", 32.5433, -117.0384, "sp"), ("聖地牙哥動物園|San Diego Zoo", 32.736, -117.151, "sp"),   # US san-diego
+    ("自由之路|自由步道|Freedom Trail", 42.3554, -71.064, "s"), ("波士頓公園|波士頓公共綠地|Boston Common", 42.355, -71.0656, "sp"), ("波士頓公共花園|天鵝船|Boston Public Garden", 42.3541, -71.07, "sp"),   # US boston
+    ("The White House", 38.8977, -77.0365, "s"), ("美國國會大廈|國會大廈|United States Capitol", 38.8899, -77.0091, "sp"), ("林肯紀念堂|Lincoln Memorial", 38.8893, -77.0502, "sp"),   # US washington-dc
+    ("大豆子|Cloud Gate", 41.8827, -87.6233, "s"), ("千禧公園|Millennium Park", 41.8826, -87.6226, "sp"), ("芝加哥藝術博物館|芝加哥美術館|Art Institute of Chicago", 41.8796, -87.6237, "sp"),   # US chicago
+    ("自由鐘|Liberty Bell", 39.9496, -75.1503, "sp"), ("獨立廳|獨立宮|Independence Hall", 39.9489, -75.15, "sp"), ("費城美術館|費城藝術博物館|Philadelphia Museum of Art", 39.9656, -75.181, "sp"),   # US philadelphia
+    ("神奇王國|迪士尼世界|Magic Kingdom Park", 28.4177, -81.5812, "s"), ("未來世界|艾波卡特|EPCOT", 28.371, -81.55, "sp"), ("迪士尼好萊塢影城|星際大戰|Disney's Hollywood Studios", 28.3575, -81.5583, "sp"),   # US orlando
+    ("哈雷阿卡拉國家公園|Haleakalā National Park", 20.7204, -156.1552, "s"), ("伊奧谷|伊奧山谷|ʻĪao Valley State Monument", 20.8809, -156.5452, "sp"), ("黑沙灘|威亞納帕納帕|Waiʻānapanapa State Park", 20.7876, -156.0031, "sp"),   # US maui
+    ("貝倫塔|世界遺產|Torre de Belém", 38.6916, -9.216, "sp"), ("傑羅尼莫斯修道院|熱羅尼莫斯修道院|Mosteiro dos Jerónimos", 38.6979, -9.2068, "sp"), ("發現者紀念碑|大航海紀念碑|Padrão dos Descobrimentos", 38.6936, -9.2057, "sp"),   # PT lisbon
+    ("萊羅書店|哈利波特書店|Livraria Lello", 41.1469, -8.6148, "sp"), ("路易一世大橋|路易斯一世鐵橋|Ponte Dom Luís I", 41.1399, -8.6094, "s"), ("里貝拉|Cais da Ribeira", 41.1406, -8.6128, "s"),   # PT porto
+    ("雅典衛城|Ακρόπολη", 37.9715, 23.7261, "sp"), ("帕德嫩神廟|帕特農神廟|Παρθενώνας", 37.9715, 23.7266, "sp"), ("衛城博物館|博物館|Μουσείο Ακρόπολης", 37.9685, 23.7285, "sp"),   # GR athens
+    ("伊亞城堡|伊亞夕陽|Oia Castle", 36.4603, 25.3727, "s"), ("伊亞小鎮|Oia", 36.4618, 25.3774, "sp"), ("三鐘教堂|Three Bells of Fira", 36.424, 25.429, "s"),   # GR santorini
+    ("匈牙利國會大廈|國會大廈|Országház", 47.5071, 19.0457, "sp"), ("漁人堡|觀景台|Halászbástya", 47.5022, 19.0348, "sp"), ("布達城堡|布達皇宮|Budavári Palota", 47.4962, 19.0396, "sp"),   # HU budapest
+    ("布魯塞爾大廣場|黃金大廣場|Grand-Place", 50.8467, 4.3525, "sp"), ("尿尿小童|尿尿小童雕像|Manneken Pis", 50.845, 4.35, "sp"), ("原子塔|原子球塔|Atomium", 50.8949, 4.3415, "sp"),   # BE brussels
+    ("布魯日鐘樓|Belfort", 51.2083, 3.2247, "sp"), ("布魯日市集廣場|市集廣場|Markt", 51.2087, 3.2242, "sp"), ("玫瑰堤岸|運河拍照點|Rozenhoedkaai", 51.207, 3.2265, "s"),   # BE bruges
+    ("杜布羅夫尼克城牆|古城牆|Gradske zidine", 42.6416, 18.1075, "s"), ("聖勞倫斯堡壘|Tvrđava Lovrijenac", 42.6406, 18.1043, "s"), ("史特拉敦大道|Stradun", 42.6412, 18.109, "sp"),   # HR dubrovnik
     ("聖馬可教堂|彩磚屋頂|Crkva sv. Marka", 45.8164, 15.9736, "s"), ("札格瑞布大教堂|聖母升天大教堂|Katedrala Uznesenja Blažene Djevice Marije", 45.8145, 15.9797, "s"), ("多拉茨市場|紅傘市場|Tržnica Dolac", 45.8142, 15.9775, "s"),   # HR zagreb
-    ("戴克里先宮|羅馬皇宮|Dioklecijanova palača", 43.5083, 16.4402, "s"), ("聖多米努斯大教堂|Katedrala sv. Duje", 43.5081, 16.4404, "s"), ("列柱廣場|戴克里先宮|Peristil", 43.5083, 16.44, "s"),   # HR split
-    ("十六湖國家公園|普利特維采湖|Nacionalni park Plitvička jezera", 44.88, 15.616, "s"), ("大瀑布|十六湖|Veliki slap", 44.9025, 15.6079, "s"),   # HR plitvice
-    ("盧比安納城堡|Ljubljanski grad", 46.0489, 14.5085, "s"), ("飛龍橋|Zmajski most", 46.0521, 14.5105, "s"), ("三重橋|Tromostovje", 46.0511, 14.5062, "s"),   # SI ljubljana
-    ("布雷德湖|布萊德湖|Blejsko jezero", 46.364, 14.094, "s"), ("布雷德島|湖心島|Blejski otok", 46.3622, 14.0903, "s"), ("布雷德城堡|Blejski grad", 46.37, 14.1007, "s"),   # SI bled
-    ("瓦維爾城堡|瓦維爾皇家城堡|Zamek Królewski na Wawelu", 50.054, 19.9354, "s"), ("瓦維爾主教座堂|大教堂|Katedra Wawelska", 50.0547, 19.9354, "s"), ("中央集市廣場|中央廣場|Rynek Główny", 50.0617, 19.9373, "s"),   # PL krakow
-    ("奧斯威辛集中營|奧許維茲集中營|Państwowe Muzeum Auschwitz-Birkenau", 50.0267, 19.2035, "s"), ("比克瑙集中營|奧斯威辛二號營|Auschwitz II-Birkenau", 50.0343, 19.181, "s"),   # PL auschwitz
-    ("小美人魚|美人魚雕像|Den lille Havfrue", 55.6929, 12.5993, "s"), ("彩色屋|Nyhavn", 55.6798, 12.5915, "s"), ("蒂沃利樂園|趣伏里樂園|Tivoli", 55.6737, 12.5681, "s"),   # DK copenhagen
-    ("瓦薩沉船博物館|瓦薩博物館|Vasamuseet", 59.328, 18.0914, "s"), ("斯堪森|露天博物館|Skansen", 59.3261, 18.1035, "s"), ("斯德哥爾摩老城|Gamla stan", 59.325, 18.0708, "s"),   # SE stockholm
-    ("維格蘭雕塑公園|維格蘭公園|Vigelandsparken", 59.927, 10.7003, "s"), ("奧斯陸歌劇院|歌劇院|Operahuset", 59.9075, 10.7531, "s"), ("孟克美術館|MUNCH", 59.9059, 10.755, "s"),   # NO oslo
-    ("布呂根|木屋區|Bryggen", 60.3975, 5.3245, "s"), ("弗洛伊恩纜車|登山纜車|Fløibanen", 60.3964, 5.3286, "s"), ("弗洛伊恩山|觀景台|Fløyen", 60.3945, 5.343, "s"),   # NO bergen
-    ("北極大教堂|冰海大教堂|Ishavskatedralen", 69.6481, 18.9875, "s"), ("特羅姆瑟纜車|Fjellheisen", 69.641, 18.985, "s"), ("極地博物館|水族館|Polaria", 69.6437, 18.948, "s"),   # NO tromso
-    ("赫爾辛基大教堂|白教堂|Helsingin tuomiokirkko", 60.1704, 24.9522, "s"), ("岩石教堂|Temppeliaukion kirkko", 60.173, 24.9252, "s"), ("芬蘭堡|海上要塞|Suomenlinna", 60.1454, 24.9881, "s"),   # FI helsinki
-    ("聖誕老人村|北極圈|Santa Claus Village", 66.5436, 25.8473, "s"), ("聖誕老人辦公室|聖誕老人|Santa Claus Office", 66.5434, 25.8475, "s"), ("聖誕老人郵局|明信片|Santa Claus Main Post Office", 66.5437, 25.8468, "s"),   # FI rovaniemi
+    ("戴克里先宮|羅馬皇宮|Dioklecijanova palača", 43.5083, 16.4402, "s"), ("聖多米努斯大教堂|Katedrala sv. Duje", 43.5081, 16.4404, "s"), ("列柱廣場|戴克里先宮|Peristil", 43.5083, 16.44, "sp"),   # HR split
+    ("十六湖國家公園|普利特維采湖|Nacionalni park Plitvička jezera", 44.8859, 15.6121, "sp"), ("大瀑布|十六湖|Veliki slap", 44.903, 15.61, "s"),   # HR plitvice
+    ("盧比安納城堡|Ljubljanski grad", 46.0489, 14.5085, "s"), ("飛龍橋|Zmajski most", 46.0521, 14.5105, "s"), ("三重橋|Tromostovje", 46.0511, 14.5062, "sp"),   # SI ljubljana
+    ("布雷德湖|布萊德湖|Blejsko jezero", 46.364, 14.094, "sp"), ("布雷德島|湖心島|Blejski otok", 46.3622, 14.0903, "s"), ("布雷德城堡|Blejski grad", 46.37, 14.1007, "sp"),   # SI bled
+    ("瓦維爾城堡|瓦維爾皇家城堡|Zamek Królewski na Wawelu", 50.054, 19.9354, "sp"), ("瓦維爾主教座堂|大教堂|Katedra Wawelska", 50.0547, 19.9354, "sp"), ("中央集市廣場|中央廣場|Rynek Główny", 50.0617, 19.9373, "sp"),   # PL krakow
+    ("奧斯威辛集中營|奧許維茲集中營|Państwowe Muzeum Auschwitz-Birkenau", 50.0267, 19.2035, "s"), ("比克瑙集中營|奧斯威辛二號營|Auschwitz II-Birkenau", 50.0343, 19.181, "sp"),   # PL auschwitz
+    ("小美人魚|美人魚雕像|Den lille Havfrue", 55.6929, 12.5993, "s"), ("彩色屋|Nyhavn", 55.6798, 12.5915, "sp"), ("蒂沃利樂園|趣伏里樂園|Tivoli", 55.6737, 12.5681, "sp"),   # DK copenhagen
+    ("瓦薩沉船博物館|瓦薩博物館|Vasamuseet", 59.328, 18.0914, "sp"), ("斯堪森|露天博物館|Skansen", 59.3261, 18.1035, "sp"), ("斯德哥爾摩老城|Gamla stan", 59.325, 18.0708, "sp"),   # SE stockholm
+    ("維格蘭雕塑公園|維格蘭公園|Vigelandsparken", 59.927, 10.7003, "s"), ("奧斯陸歌劇院|歌劇院|Operahuset", 59.9075, 10.7531, "sp"), ("孟克美術館|MUNCH", 59.9059, 10.755, "sp"),   # NO oslo
+    ("布呂根|木屋區|Bryggen", 60.3975, 5.3245, "sp"), ("弗洛伊恩纜車|登山纜車|Fløibanen", 60.3964, 5.3286, "sp"), ("弗洛伊恩山|觀景台|Fløyen", 60.3945, 5.343, "sp"),   # NO bergen
+    ("北極大教堂|冰海大教堂|Ishavskatedralen", 69.6481, 18.9875, "s"), ("特羅姆瑟纜車|Fjellheisen", 69.641, 18.985, "s"), ("極地博物館|水族館|Polaria", 69.6437, 18.948, "sp"),   # NO tromso
+    ("赫爾辛基大教堂|白教堂|Helsingin tuomiokirkko", 60.1704, 24.9522, "sp"), ("岩石教堂|Temppeliaukion kirkko", 60.173, 24.9252, "sp"), ("芬蘭堡|海上要塞|Suomenlinna", 60.1454, 24.9881, "sp"),   # FI helsinki
+    ("聖誕老人村|北極圈|Santa Claus Village", 66.5436, 25.8473, "sp"), ("聖誕老人辦公室|聖誕老人|Santa Claus Office", 66.5434, 25.8475, "sp"), ("聖誕老人郵局|明信片|Santa Claus Main Post Office", 66.5437, 25.8468, "s"),   # FI rovaniemi
     ("哈爾格林姆教堂|管風琴教堂|Hallgrímskirkja", 64.1417, -21.9266, "s"), ("哈帕音樂廳|音樂廳|Harpa", 64.1504, -21.9325, "s"), ("太陽航海者|維京船雕塑|Sólfar", 64.1476, -21.9223, "s"),   # IS reykjavik
     ("藍湖溫泉|Bláa Lónið", 63.8804, -22.4495, "s"),   # IS blue-lagoon
-    ("黃金瀑布|Gullfoss", 64.3271, -20.1199, "s"), ("間歇泉|史托克間歇泉|Geysir", 64.3127, -20.3007, "s"), ("辛格維利爾國家公園|國家公園|Þingvellir", 64.2559, -21.1295, "s"),   # IS golden-circle
-    ("哈里發塔|杜拜塔|Burj Khalifa", 25.1972, 55.2744, "s"), ("杜拜購物中心|杜拜mall|The Dubai Mall", 25.1975, 55.279, "s"), ("杜拜噴泉|The Dubai Fountain", 25.1953, 55.275, "s"),   # AE dubai
-    ("謝赫扎耶德大清真寺|大清真寺|Sheikh Zayed Grand Mosque", 24.4128, 54.475, "s"), ("阿布達比羅浮宮|羅浮宮|Louvre Abu Dhabi", 24.5337, 54.3983, "s"), ("總統府|國家宮殿|Qasr Al Watan", 24.4625, 54.305, "s"),   # AE abu-dhabi
-    ("馬列魚市場|魚市場|Malé Fish Market", 4.1799, 73.5096, "s"), ("馬列傳統市場|Malé Local Market", 4.1803, 73.5099, "s"), ("古清真寺|珊瑚清真寺|Hukuru Miskiy", 4.178, 73.5123, "s"),   # MV maldives
-    ("大佛塔|Pha That Luang", 17.9764, 102.6368, "s"), ("凱旋門|勝利門|Patuxai", 17.9705, 102.6186, "s"), ("西薩格寺|沙格庫寺|Wat Si Saket", 17.9634, 102.6117, "s"),   # LA vientiane
-    ("香通寺|生命之樹|Wat Xieng Thong", 19.8977, 102.1433, "s"), ("普西山|Phousi Hill", 19.8901, 102.1376, "s"), ("關西瀑布|光西瀑布|Kuang Si Falls", 19.749, 101.993, "s"),   # LA luang-prabang
+    ("黃金瀑布|Gullfoss", 64.3271, -20.1199, "sp"), ("間歇泉|史托克間歇泉|Geysir", 64.3127, -20.3007, "sp"), ("辛格維利爾國家公園|國家公園|Þingvellir", 64.2559, -21.1295, "sp"),   # IS golden-circle
+    ("哈里發塔|杜拜塔|Burj Khalifa", 25.1972, 55.2744, "sp"), ("杜拜購物中心|杜拜mall|The Dubai Mall", 25.1975, 55.279, "s"), ("杜拜噴泉|The Dubai Fountain", 25.1953, 55.275, "s"),   # AE dubai
+    ("謝赫扎耶德大清真寺|大清真寺|Sheikh Zayed Grand Mosque", 24.4128, 54.475, "sp"), ("阿布達比羅浮宮|羅浮宮|Louvre Abu Dhabi", 24.5337, 54.3983, "sp"), ("總統府|國家宮殿|Qasr Al Watan", 24.4625, 54.305, "sp"),   # AE abu-dhabi
+    ("馬列魚市場|魚市場|Malé Fish Market", 4.1778, 73.5075, "s"), ("馬列傳統市場|Malé Local Market", 4.1775, 73.5082, "s"), ("古清真寺|珊瑚清真寺|Hukuru Miskiy", 4.178, 73.5123, "s"),   # MV maldives
+    ("大佛塔|Pha That Luang", 17.9764, 102.6368, "s"), ("凱旋門|勝利門|Patuxai", 17.9705, 102.6186, "sp"), ("西薩格寺|沙格庫寺|Wat Si Saket", 17.9634, 102.6117, "s"),   # LA vientiane
+    ("香通寺|生命之樹|Wat Xieng Thong", 19.8977, 102.1433, "sp"), ("普西山|Phousi Hill", 19.8901, 102.1376, "sp"), ("關西瀑布|光西瀑布|Kuang Si Falls", 19.749, 101.993, "sp"),   # LA luang-prabang
 ]
 # 英文介面的介紹。
 ENGLISH = [("Taipei 101", 25.0339, 121.5645), ("National Palace Museum", 25.1024, 121.5485), ("Shilin Night Market", 25.0880, 121.5241), ("Tokyo Tower", 35.6586, 139.7454), ("Senso-ji", 35.7148, 139.7967),
