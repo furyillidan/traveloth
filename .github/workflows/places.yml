@@ -70,6 +70,61 @@ on:
           - vancouver
           - toronto
           - banff
+          - madrid
+          - toledo
+          - andalucia
+          - nice
+          - lyon
+          - alsace
+          - mont-saint-michel
+          - naples
+          - edinburgh
+          - manchester
+          - oxford
+          - cambridge
+          - bath
+          - berlin
+          - frankfurt
+          - hamburg
+          - cologne
+          - heidelberg
+          - rothenburg
+          - salzburg
+          - hallstatt
+          - innsbruck
+          - cesky-krumlov
+          - karlovy-vary
+          - yogyakarta
+          - perth
+          - adelaide
+          - hobart
+          - boston
+          - washington-dc
+          - chicago
+          - philadelphia
+          - orlando
+          - montreal
+          - quebec-city
+          - lisbon
+          - porto
+          - greece
+          - hungary
+          - brussels
+          - bruges
+          - croatia
+          - slovenia
+          - krakow
+          - copenhagen
+          - stockholm
+          - oslo
+          - bergen
+          - tromso
+          - helsinki
+          - rovaniemi
+          - iceland
+          - uae
+          - maldives
+          - laos
 
 permissions:
   contents: write
