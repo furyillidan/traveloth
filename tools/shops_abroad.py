@@ -10,15 +10,17 @@ import re
 
 import shops_asia as asia
 import shops_europe as europe
+import shops_cities as cities
 import shops_names as called
 import shops_seasons as seasons
 import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
 import shops_west  # noqa: F401  瑞士、德國、土耳其、紐西蘭、加拿大，和義大利多加的城市
+import shops_more  # noqa: F401  葡萄牙、希臘、匈牙利、比利時、克羅埃西亞、斯洛維尼亞、波蘭、北歐、冰島、阿聯
 import shops_words as more
 
 MIN_CONFIDENCE = 0.7
 # 店很少的地方，來源給的可信度普遍偏低（帛琉的 Jasmine Thai 是 0.51），門檻放寬這麼多。
-LENIENT = {"PW": 0.2, "KH": 0.1}
+LENIENT = {"PW": 0.2, "KH": 0.1, "LA": 0.1, "MV": 0.1}
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
 # 飯店、景點原本留 1,500，伊斯坦堡、羅馬市中心有七百多家（多半是飯店）被砍掉，改 3,000。
 # 吃的原本 9,000，曼谷、倫敦、紐約市中心會砍到真的店，2026-12-29 改 12,000（最大一格壓縮後約 0.55 MB）。
@@ -90,8 +92,8 @@ for _k in WORDS:
     PLACE_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.PLACES.get(_k, []), *more.PLACES.get(_all, [])]]
 STORES = {k: [(re.compile(a, re.I if k in WEST_AND_ASIA else 0), b) for a, b in v] for k, v in {**more.STORES, **europe.STORES}.items()}
 for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
-    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"]]]
-    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in called.PLACES.get(_k, [])]
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"], *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k in ("food", "cafe", "bakery", "bar"))]]
+    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*called.PLACES.get(_k, []), *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k not in ("food", "cafe", "bakery", "bar"))]]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
     if _k not in europe.COUNTRIES:
         FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_FOOD]
@@ -276,13 +278,13 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
-FAMOUS = {k: [*v, *called.SIGHTS.get(k, [])] for k, v in FAMOUS.items()}
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
           "大王山葵農場 大王芥末農場 山葵 芥末 水車小屋 黑澤明"}
 SOURCES = {k: [v[0] for v in places] for k, places in FAMOUS.items()}
-FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*| ?[-–]? ?[\u1780-\u17ff].*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
+FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*| ?[-–]? ?[\u0e80-\u0eff\u1780-\u17ff].*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
 # 店名裡的地名：打「弘大 咖啡」「心齋橋」也找得到（日文漢字由 KANJI 換）。
 AREAS = [("홍대", "弘大"), ("명동", "明洞"), ("강남", "江南"), ("이태원", "梨泰院"), ("성수", "聖水"), ("동대문", "東大門"), ("남대문", "南大門"), ("인사동", "仁寺洞"), ("신촌", "新村"), ("이대", "梨大"), ("연남", "延南洞"), ("익선동", "益善洞"), ("북촌", "北村"),
          ("서촌", "西村"), ("삼청", "三清洞"), ("압구정", "狎鷗亭"), ("가로수길", "林蔭道 新沙洞"), ("신사", "新沙"), ("잠실", "蠶室"), ("종로", "鐘路"), ("을지로", "乙支路"), ("여의도", "汝矣島"), ("건대", "建大"), ("해운대", "海雲台"), ("광안리", "廣安里"), ("서면", "西面"), ("남포", "南浦洞"),
@@ -297,10 +299,13 @@ def local_name(pattern, chinese, country):
     return f"{name}（{chinese}）" if country == "KR" else name
 
 
-def famous(name, path, country):
+def famous(name, path, country, lat, lon):
     if set(path[:1]) & {"food_and_drink", "lodging", "travel_and_transportation", "education"} and country == "JP" or path[:1] == ["lodging"] or "parking" in path:
         return None
-    place = next((place for pattern, place in FAMOUS[country] if pattern.fullmatch(name)), None)
+    # 同名的挑最近的；離三十公里以上是別的城市剛好同名（每個城市都有「市集廣場」「中央市場」），照一般的規則看。吃的和商店有分店，離一公里半以上就當分店。
+    place = min((place for pattern, place in FAMOUS[country] if pattern.fullmatch(name)), key=lambda p: meters((0, lat, lon), (0, p[2], p[3])), default=None)
+    if place and meters((0, lat, lon), (0, place[2], place[3])) > (1500 if place[0] in FOOD or place[0] == "gift" else 30_000):
+        return None
     # 羅浮宮旁邊也有叫 Le Louvre 的餐廳。
     return None if place and country in europe.COUNTRIES and (path[:1] == ["travel_and_transportation"] or place[0] == "sight" and path[:1] in (["food_and_drink"], ["services_and_business"], ["shopping"])) else place
 
@@ -362,7 +367,7 @@ def clean_phone(phone, country):
     if country in WEST_AND_ASIA:
         code = asia.CALLING[country]
         local = digits[len(code):].lstrip("0")
-        if country in ("GU", "PW"):   # 七碼
+        if country in ("GU", "PW", "MV"):   # 七碼
             return f"+{code[:1]} {code[1:]}-{local[:3]}-{local[3:]}" if country == "GU" and digits.startswith(code) and len(local) == 7 else \
                 f"+{code} {local[:3]}-{local[3:]}" if digits.startswith(code) and len(local) == 7 else ""
         if country == "ID":   # 手機 812-xxxx-xxxx、市話 361-xxxxxx
@@ -422,6 +427,10 @@ NATURE_CORE = re.compile(r"[（(].*?[)）]|[,，–-].*$|\b(the|beach|park|trail
 ELSEWHERE = {k: re.compile(v, re.I) for k, v in more.NATURE_ELSEWHERE.items()}
 
 
+INLAND = [(40.35, -3.80, 40.55, -3.55), (39.80, -4.05, 39.90, -3.95), (37.30, -6.05, 37.45, -5.90), (37.10, -3.65, 37.25, -3.55),   # 馬德里、托雷多、塞維亞、格拉納達
+          (53.40, -2.35, 53.55, -2.15), (28.30, -81.65, 28.65, -81.30), (50.75, 4.25, 50.95, 4.50)]   # 曼徹斯特、奧蘭多、布魯塞爾
+
+
 def nature_words(path, name, confidence, row, country):
     """海灘、瀑布、步道、纜車的中文關鍵字；不是就空的。"""
     if len(name) > 40 or NOT_NATURE.search(name) or path[:1] in (["food_and_drink"], ["lodging"], ["shopping"], ["education"], ["health_care"]):
@@ -435,6 +444,8 @@ def nature_words(path, name, confidence, row, country):
         return []
     for wanted, pattern, least, words in NATURE:
         if confidence >= least and (wanted is None or (path and path[-1] in wanted)) and pattern.search(name) and len(re.sub(r"\W", "", pattern.sub("", name))) >= 2:
+            if "海灘" in words and any(s <= lat < n and w <= lon < e for s, w, n, e in INLAND) or "洞穴" in words and country == "FR" and not re.search("grotte", name, re.I):
+                return []   # 不靠海的城市：海灘都是打卡打錯地方；法文的 cave 是酒窖
             return words
     return []
 
@@ -557,6 +568,31 @@ def is_minor(name, path, common, confidence):
     return bool(MINOR.search(name)) and confidence < 0.97 and not common and "tourist_attraction" not in path
 
 
+def without_branches(found, country):
+    """「Splash - Marina Mall」「Lids Mall of Berlin」是商場（市場）裡的店：附近有名字更短、包在它裡面的，就改成商店，不當商場。
+    同一個商場登記了好幾次、位置差一兩公里的，留最可靠的。"""
+    if country not in europe.COUNTRIES:
+        return found
+    flat = lambda shop: re.sub(r"\W|^the ", "", shop[0].lower())
+    big = [(flat(s), s) for _, s in found if s[3] in ("mall", "market")]
+    big += [(flat([n]), (n, lat, lon)) for names, kind, _, lat, lon in cities.CITIES.get(country, []) if kind in ("mall", "market") for n in names.split("|")]   # 別的寫法
+    big = [(n, s) for n, s in big if len(n) >= 5]
+    result, malls = [], []
+    for score, shop in sorted(found, key=lambda f: -f[0]):
+        if shop[3] in ("mall", "market") and (country in europe.STRICT_MALLS or europe.new_city(*shop[1:3])):
+            name = flat(shop)
+            if shop[3] == "mall" and len(name) >= 8:
+                if any(n == name and meters(shop, m) < 2000 for n, m in malls):
+                    continue
+                malls.append((name, shop))
+            if any(name.find(n) >= 2 and meters(shop, o) < (4000 if len(n) >= 8 else 1000) for n, o in big) \
+                    and not re.match(r"centro ?comercial|centre ?commercial|shopping|westfield|mercado|dubai|.{0,14}(kauppa|bevás)", name):
+                shop[3] = "gift"
+                shop[7] = " ".join(w for w in shop[7].split() if w not in ("購物中心", "商場", "百貨", "市場", "市集"))
+        result.append((score, shop))
+    return result
+
+
 def shops(rows, country, cuisines, box):
     """整理好的店 [店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 關鍵字]；一格太多家時挑可靠的。"""
     found, stores, seen, nearest = [], [], collections.defaultdict(list), {}
@@ -572,7 +608,7 @@ def shops(rows, country, cuisines, box):
         path = (row["taxonomy"] or {}).get("hierarchy") or []
         names = row["names"] or {}
         name = clean_name(names.get("primary")) or (food_name(names.get("primary")) if path[:1] == ["food_and_drink"] else hotel_name(names.get("primary")) if path[:1] == ["lodging"] and confidence >= 0.9 else "")
-        known = name and famous(name, path, country)
+        known = name and famous(name, path, country, row["bbox"]["ymin"], row["bbox"]["xmin"])
         kind = known[0] if known else name and kind_of(path, name, confidence, country)
         store = store_words(path, name, confidence, country) if name and not known and kind not in FOOD else []
         store = store or (local_store(path, name, confidence, country) if name and not known and not kind else [])
@@ -590,7 +626,7 @@ def shops(rows, country, cuisines, box):
             continue
         if not known and spot(row) in piled:
             continue
-        if not known and kind == "sight" and country in europe.COUNTRIES and europe.fake_sight(name, country):
+        if not known and kind == "sight" and country in europe.COUNTRIES and europe.fake_sight(name, country, row["bbox"]["ymin"], row["bbox"]["xmin"]):
             continue
         common = dict(names.get("common") or [])
         if not known and not nature and kind in ("sight", "temple") and (is_minor(name, path, common, confidence) or re.search("丁目|児童|어린이|근린|소공원", name)):
@@ -620,8 +656,8 @@ def shops(rows, country, cuisines, box):
         if country in WEST_AND_ASIA:
             words += [w for w in asia.KIND_WORDS.get(kind, "").split() if w not in words and w not in name]
             words += [w for pattern, chinese in europe.LOCAL_AREAS.get(country) or [*asia.AREAS, *asia.LOCAL_AREAS.get(country, [])] if pattern.search(name) for w in chinese.split() if w not in words]
-        # 泰文、柬埔寨文看不懂，跟韓文一樣後面寫賣什麼。
-        if country in ("TH", "KH") and not re.search("[A-Za-z一-龥]", name):
+        # 泰文、柬埔寨文、寮文、希臘文、阿拉伯文看不懂，跟韓文一樣後面寫賣什麼。
+        if country in ("TH", "KH", "LA", "GR", "AE") and not re.search("[A-Za-z一-龥]", name):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"
@@ -658,6 +694,7 @@ def shops(rows, country, cuisines, box):
         if words in PINNED and words in nearest:
             nearest[words][1][1:3] = [lat, lon]
     found += [(9, shop) for _, shop in nearest.values()]
+    found = without_branches(found, country)
     cells = collections.defaultdict(list)
     for score, shop in found:
         cells[math.floor(shop[1] * 20 + 1e-6), math.floor(shop[2] * 20 + 1e-6), shop[3] in FOOD].append((score, shop))

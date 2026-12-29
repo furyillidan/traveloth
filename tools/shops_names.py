@@ -508,3 +508,26 @@ _more(PLACES, {   # 2026-12-29 清查補到的景點
     "AU": [("twelve apostles marine", "十二門徒石 海洋國家公園")],
     "KR": [("(hyatt|sheraton|holiday inn|hotel|호텔).*(incheon|인천)|(incheon|인천).*(hotel|호텔)", "仁川")],
 })
+
+_more(SHOPS, {   # 2026-12-29 加的城市：當地名產和名店
+    "ES": [("san gin[ée]s", "聖希內斯 吉拿棒 排隊名店"), ("cocido|la bola|malacat[íi]n", "馬德里燉菜 鷹嘴豆燉肉"), ("bot[íi]n", "波丁餐廳 世界最古老餐廳 烤乳豬"), ("calamares", "炸花枝三明治 炸魷魚圈"), ("casa mira|turr[óo]n", "杏仁糖 杜隆糖 伴手禮")],
+    "FR": [("bouchon", "里昂小館 里昂菜"), ("flammekueche|tarte flamb", "火焰烤餅 阿爾薩斯披薩"), ("choucroute|winstub", "酸菜豬腳 阿爾薩斯菜"), ("socca", "鷹嘴豆餅 尼斯小吃"), ("ni[çc]ois", "尼斯沙拉 尼斯菜"), ("paul bocuse|bocuse", "保羅博古斯 米其林"), ("m[èe]re poulard", "普拉媽媽 歐姆蛋 排隊名店"), ("pralus|praluline", "玫瑰杏仁糖 紅色杏仁麵包"), ("fenocchio", "尼斯老店 冰淇淋 排隊名店"), ("pain d'[ée]pices", "薑餅 香料麵包 伴手禮"), ("kouglof|kougelhopf", "咕咕霍夫 奶油圓蛋糕")],
+    "IT": [("da michele", "米凱萊披薩 享受吧一個人的旅行 排隊名店"), ("sorbillo", "索爾比洛披薩 排隊名店"), ("sfogliatell|attanasio|pintauro", "千層酥 貝殼酥"), ("pizza fritta|friggitori|cuoppo", "炸披薩 炸物"), ("\\bbab[àa]\\b", "蘭姆酒蛋糕"), ("gambrinus", "百年咖啡館"), ("limoncello|limon", "檸檬酒 檸檬"), ("delizi[ae]", "檸檬蛋糕 甜點")],
+    "GB": [("haggis", "羊雜肚 蘇格蘭菜 哈吉斯"), ("whisk(e)?y", "威士忌"), ("elephant house", "大象咖啡館 哈利波特"), ("sally lunn", "莎莉露麵包 百年老店"), ("pump room", "幫浦室 下午茶"), ("fitzbillies", "黏黏包 切爾西麵包"), ("cavern", "洞穴俱樂部 披頭四"), ("kilt|tartan|cashmere", "蘇格蘭裙 格紋 羊絨 伴手禮"), ("shortbread", "奶油酥餅 伴手禮")],
+    "DE": [("curry ?wurst|curry 36|konnopke|curry", "咖哩香腸"), ("mustafa", "慕斯塔法 沙威瑪 排隊名店"), ("apfelwein|ebbelwoi|wagner|gemalte", "蘋果酒 法蘭克福菜"), ("k[öo]lsch|fr[üu]h|peters brauhaus|g[äa]ffel|brauhaus", "科隆啤酒 啤酒 豬腳"), ("schneeball", "雪球 雪球餅"), ("fischbr[öo]tchen|br[üu]cke 10", "魚肉三明治 漢堡市名產"), ("franzbr[öo]tchen", "肉桂捲 漢堡市名產"), ("k[äa]the wohlfahrt", "聖誕飾品 聖誕村 伴手禮"), ("studentenkuss|kn[öo]sel", "學生之吻 巧克力 伴手禮"), ("miniatur wunderland", "微縮景觀世界")],
+    "AT": [("mozartkugel|f[üu]rst", "莫札特巧克力 伴手禮"), ("nockerl", "薩爾斯堡舒芙蕾"), ("bosna", "香腸堡 薩爾斯堡小吃"), ("caf[ée] tomaselli", "百年咖啡館"), ("st\\.? peter stiftskulinarium", "歐洲最古老餐廳")],
+    "CZ": [("oplatk", "溫泉餅 伴手禮"), ("becherovka", "藥草酒 溫泉酒 伴手禮"), ("\\bmoser\\b", "水晶玻璃 伴手禮")],
+    "CH": [("caf[ée] de paris", "巴黎咖啡館 牛排 排隊名店"), ("bains des p[âa]quis", "起司鍋 溫泉"), ("rösti|r[öo]sti", "瑞士薯餅")],
+    "US": [("cheesesteak|pat's king|geno's", "費城起司牛肉堡 起司牛肉三明治"), ("deep dish|giordano|lou malnati|pequod", "芝加哥深盤披薩 深盤披薩"), ("portillo", "芝加哥熱狗 熱狗"), ("garrett", "爆米花 伴手禮 排隊名店"), ("clam chowder|chowder|union oyster|legal sea", "蛤蜊巧達湯 海鮮"), ("lobster roll|neptune oyster", "龍蝦堡 龍蝦捲"), ("mike's pastry|modern pastry|cannoli", "起司捲 義式甜點 排隊名店"), ("half[- ]smoke|ben's chili", "辣肉醬熱狗 排隊名店"), ("fish taco", "魚肉塔可"), ("shave ice", "夏威夷剉冰"), ("mama's fish", "海鮮 排隊名店")],
+    "CA": [("poutine|la banquise", "肉汁起司薯條"), ("smoked meat|schwartz", "煙燻牛肉三明治 排隊名店"), ("bagel", "貝果 蒙特婁貝果"), ("cabane [àa] sucre|[ée]rable|maple", "楓糖 楓糖屋"), ("empress", "帝后飯店 下午茶")],
+    "AU": [("haigh", "海格巧克力 巧克力 伴手禮"), ("scallop pie", "干貝派"), ("mures", "海鮮")],
+    "NZ": [("patagonia chocol", "巧克力 冰淇淋"), ("salmon", "鮭魚 生魚片"), ("kai kart|fergburger", "漢堡")],
+    "VN": [("chả mực", "花枝餅 下龍灣名產"), ("cơm cháy", "鍋巴飯 寧平名產"), ("thịt dê|\\bdê\\b", "山羊肉 寧平名產"), ("lẩu cá|cá hồi", "鮭魚火鍋 沙壩名產"), ("thắng cố", "馬肉鍋")],
+    "ID": [("gudeg", "菠蘿蜜燉菜 日惹名產"), ("bakpia", "綠豆餅 日惹名產 伴手禮"), ("sate klatak", "鐵籤羊肉沙嗲"), ("batik", "蠟染 巴迪布 伴手禮"), ("kopi jos", "木炭咖啡"), ("raminten", "日惹菜")],
+    "MY": [("nga choy kai|bean sprout|芽菜[雞鸡]|老黄|老黃", "芽菜雞 怡保名產"), ("white coffee|白咖啡", "白咖啡 怡保名產"), ("plan b", "早午餐"), ("tong sui", "糖水街 夜市"), ("boh tea|tea plantation|\\bboh\\b", "茶園 茶"), ("strawberr", "草莓園 草莓"), ("bak kut teh|肉骨茶", "肉骨茶"), ("hiap joo", "協裕麵包 香蕉蛋糕 排隊名店")],
+    "PH": [("tamilok", "船蛆 巴拉望小吃"), ("crocolandia|crocodile sisig", "鱷魚肉"), ("kalui", "巴拉望菜 排隊名店")],
+})
+
+_more(SHOPS, {
+    "JP": [("たれ ?カツ|タレカツ", "醬汁豬排丼 新潟豬排丼"), ("へぎそば", "片木蕎麥麵 新潟蕎麥麵"), ("笹団子", "竹葉糰子 伴手禮"), ("ぽんしゅ館", "清酒博物館 試喝清酒"), ("味噌カレー牛乳", "味噌咖哩牛奶拉麵"), ("のっけ丼", "自選海鮮丼 海鮮丼"), ("アップルパイ", "蘋果派"), ("きりたんぽ", "烤米棒鍋 秋田名產"), ("稲庭", "稻庭烏龍麵"), ("比内地鶏|比内鶏", "比內地雞 親子丼"), ("ババヘラ", "玫瑰花冰淇淋"), ("ソースカツ|ヨーロッパ軒", "醬汁豬排丼 福井名產"), ("越前(がに|そば|おろし)", "越前螃蟹 蘿蔔泥蕎麥麵"), ("水ようかん|水羊羹", "水羊羹"), ("徳島ラーメン|いのたに", "德島拉麵"), ("鳴門金時|なると金時", "鳴門金時 地瓜 伴手禮"), ("鰹|かつお|明神丸", "稻草燒鰹魚 炙燒鰹魚"), ("皿鉢", "皿鉢料理 高知名產"), ("鍋焼きラーメン", "鍋燒拉麵"), ("ひろめ", "弘人市場"), ("佐賀牛", "佐賀牛"), ("シシリアンライス", "西西里飯"), ("温泉湯どうふ|湯どうふ|湯豆腐", "溫泉湯豆腐 湯豆腐"), ("呼子|いか(刺|活)", "呼子花枝 花枝生魚片"), ("チキン南蛮|おぐら", "南蠻雞 宮崎名產"), ("宮崎牛", "宮崎牛"), ("冷や汁|冷汁", "冷湯飯 宮崎名產"), ("高千穂牛", "高千穗牛"), ("流しそうめん", "流水麵 流水素麵"), ("鶏飯|けいはん", "雞飯 奄美名產"), ("黒糖", "黑糖"), ("大島紬", "大島紬 泥染 伴手禮"), ("津軽", "津輕"), ("こぎん", "小巾刺繡 伴手禮"), ("いぶりがっこ", "煙燻蘿蔔 秋田名產 伴手禮")],
+})

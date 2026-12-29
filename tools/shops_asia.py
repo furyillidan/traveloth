@@ -6,7 +6,7 @@
 """
 import re
 
-COUNTRIES = ("HK", "MO", "TH", "VN", "SG", "MY", "PH", "ID", "GU", "PW", "KH")
+COUNTRIES = ("HK", "MO", "TH", "VN", "SG", "MY", "PH", "ID", "GU", "PW", "KH", "LA", "MV")
 
 # 英文、中文店名，每一國都用。英文要整個字才算（I 不分大小寫）。
 FOOD = [
@@ -61,10 +61,14 @@ KHMER = [("នំបញ្ចុក|khmer noodle", "柬式米線 米線"), ("គ
          ("ឡុកឡាក់|lok ?lak", "柬式炒牛肉 牛肉"), ("អាម៉ុក|\\bamok", "阿莫克 椰漿蒸魚"), ("គោ", "牛肉"), ("ត្រី", "魚 海鮮"), ("បង្គា", "蝦 海鮮"), ("គ្រឿងសមុទ្រ", "海鮮"), ("ក្ដាម|ក្តាម", "螃蟹 海鮮"), ("ឆា", "熱炒"), ("ភីហ្សា", "披薩 比薩"), ("កាហ្វេ|កាហ្វែ", "咖啡 咖啡廳"), ("តែគុជ|តែទឹកដោះគោ", "珍珠奶茶 手搖"),
          ("បង្អែម", "甜點 甜湯"), ("នំប៉័ង|នំបុ័ង|នំបុ័ង", "麵包 法國麵包"), ("នំ(?!បញ្ចុក)", "糕點 甜點"), ("ការ៉េម", "冰淇淋"), ("ម្លប់ចេក|អាហារ|ភោជ|ម្ហូប|ផ្ទះបាយ|khmer|cambodia", "柬埔寨菜 高棉菜"), ("\\bhalal|muslim", "清真"), ("crocodile", "鱷魚肉"), ("apsara|dinner show", "晚餐秀 仙女舞 表演")]
 KHMER_PLACES = [("ផ្សាររាត្រី", "夜市"), ("ផ្សារទំនើប", "超市 購物中心"), ("ផ្សារ|\\bph?sar\\b", "市場 傳統市場"), ("វត្ត|ប្រាសាទ|prasat", "寺廟"), ("សណ្ឋាគារ", "飯店 旅館 住宿"), ("ផ្ទះសំណាក់", "民宿 住宿"), ("រីសត", "度假村 住宿"), ("អនុស្សាវរីយ៍", "伴手禮 紀念品"), ("villas?\\b", "Villa 別墅 住宿"), ("ម៉ាស្សា", "按摩")]
+LAO = [("ເຂົ້າປຽກ|kh?ao (piak|piek)", "寮國米線 米線"), ("ເຂົ້າຊອຍ|kh?ao soi", "龍坡邦米線 番茄肉醬米線"), ("ເຝີ|\\b(fer|feu|pho)\\b", "河粉"), ("ຕຳ|tam mak hoong|papaya salad", "涼拌木瓜 青木瓜沙拉"), ("ປີ້ງ|ping kai", "烤雞 燒烤"), ("ຊີ້ນດາດ|sin ?dad", "寮國燒肉 燒肉 火鍋"), ("ເຂົ້າຈີ່|baguette|kh?ao jee", "法國麵包 法棍三明治"), ("ເບຍ|beer ?lao", "寮國啤酒 啤酒"), ("ກາເຟ|ຄາເຟ|dao coffee|sinouk", "寮國咖啡 咖啡 咖啡廳"), ("ເບເກີຣີ|joma", "麵包 蛋糕 咖啡廳"), ("ອາຫານທະເລ", "海鮮"), ("ຮ້ານອາຫານ|\\blaos?\\b.*(food|kitchen|restaurant)", "寮國菜"), ("luang prabang (food|cuisine)|tamarind|manda de laos|dyen sabai", "寮國菜 排隊名店")]
+LAO_PLACES = [("ຕະຫຼາດກາງຄືນ|ຕະຫລາດກາງຄືນ", "夜市"), ("ຕະຫຼາດ|ຕະຫລາດ|\\btalat\\b", "市場"), ("ໂຮງແຮມ", "飯店 住宿"), ("ເຮືອນພັກ|ບ້ານພັກ", "民宿 住宿"), ("^ວັດ", "寺廟"), ("ຮ້ານຂາຍຢາ", "藥局")]
+MALDIVIAN = [("hotaa|teashop|tea ?shop", "馬爾地夫小吃 茶館"), ("mas ?huni|maldivian", "馬爾地夫菜 鮪魚"), ("tuna|seafood|fish|lobster|\\bmas\\b", "海鮮 鮪魚"), ("curry|\\bindian\\b|biryani", "印度 咖哩"), ("undersea|underwater|subsix|ithaa", "海底餐廳 水下餐廳"), ("beach (club|bar|grill)|sunset", "海灘餐廳 景觀餐廳")]
 PALAUAN = [("bento", "便當"), ("carp", "海鮮 中式"), ("\\btaj\\b", "印度 咖哩"), ("\\bbem ?ermii", "漢堡"), ("elilai", "景觀餐廳 海鮮"), ("drop ?off", "海鮮 酒吧"), ("rock island", "披薩 美式"), ("brew", "啤酒"), ("mog mog", "海鮮")]
 WORDS = {
     "ID": [*INDONESIAN, *FOOD, None, *INDONESIAN_PLACES, *PLACES], "GU": [*CHAMORRO, *FOOD, None, *PLACES], "PW": [*PALAUAN, *FOOD, None, *PLACES],
     "KH": [*KHMER, *FOOD, None, *KHMER_PLACES, *PLACES],
+    "LA": [*LAO, *FOOD, None, *LAO_PLACES, *PLACES], "MV": [*MALDIVIAN, *FOOD, None, *PLACES],
     "HK": [*FOOD, None, *PLACES], "MO": [*FOOD, None, *PLACES], "SG": [*MALAY, *FOOD, None, *PLACES], "MY": [*MALAY, *FOOD, None, *PLACES], "PH": [*FILIPINO, *FOOD, None, *PLACES],
     "TH": [*THAI, *FOOD, None, *THAI_PLACES, *PLACES],
     # 越南文的詞要整個字才算（「cá」不是「các」）。
@@ -93,6 +97,11 @@ MORE_OTHERS = {
     "GU": [("mall", {"department_store", "shopping_mall", "shopping"}, r"^(micronesia mall|guam premier outlets?|tumon sands plaza|agana shopping center|the plaza( shopping cent(er|re))?|jp superstore|t galleria.*|.*village of donki)$"),
            ("gift", {"shopping"}, r"^abc stores?|souvenir|^k-?mart$|^ross( dress.*)?$|^pay-?less super|^cost-?u-?less|don don donki"),
            ("market", {"market", "shopping", "arts_and_entertainment"}, r"night market|farmers.? market|^chamorro village$")],
+    "LA": [("gift", {"market", "shopping", "food_and_beverage_store"}, r"super ?market|mini ?mart|m-point|home ideal"),
+           ("mall", {"department_store", "shopping_mall", "shopping"}, r"^(vientiane cent(er|re)|parkson.*|talat sao( (shopping )?mall)?|view ?mall.*|itecc.*|world trade center.*|vangthong.*)$"),
+           ("market", {"market", "shopping", "food_and_beverage_store"}, r"^(?!.*(supermarket|mini|guest)).*(?:night market|morning market|^talat |^ຕະຫຼາດ|^ຕະຫລາດ)"),
+           ("gift", {"shopping", "arts_and_entertainment", "cultural_and_historic", "lifestyle_services"}, r"souvenir|ock pop tok|ma te sai|silk|handicraft|textile|weav|craft|caruso lao|t.?shop lai")],
+    "MV": [("mall", {"department_store", "shopping_mall", "shopping"}, r"^(sto (trade cent.*|people.?s choice)|centro mall.*|orchid mag.*)$"), ("market", {"market", "shopping", "food_and_beverage_store"}, r"^(male.?.? )?(fish|local) market$"), ("gift", {"shopping"}, r"souvenir|gift shop|super ?mart|agora|redwave|handicraft")],
     "PW": [("mall", {"department_store", "shopping_mall", "shopping"}, r"^(wctc.*|surangel.*super.*)$"), ("gift", {"shopping"}, r"souvenir|gift shop|^surangel|^wctc|storyboard")],
     "KH": [("gift", {"market", "shopping", "food_and_beverage_store"}, r"super ?market|^triangle market"),
            ("market", {"market", "shopping", "food_and_beverage_store"}, r"^(?!.*(supermarket|mini|ទំនើប|apsara|triangle|asia market|guest)).*(?:night market|farmers.? market|^ph?sar |^ផ្សារ(?!.*សាខា))"),
@@ -113,6 +122,7 @@ TRADITIONAL = str.maketrans(dict(zip(
 
 # 有名、維基百科不一定有或叫法不同的地方。（名字, 種類, 中文名字和別名, 緯度, 經度）
 FAMOUS = {
+    "LA": [], "MV": [],   # 景點在 shops_cities.py
     "HK": [("Temple Street Night Market|廟街夜市|廟街", "market", "廟街夜市", 22.3066, 114.1698), ("Ladies.? Market|女人街", "market", "女人街 通菜街", 22.3187, 114.1707), ("Stanley Market|赤柱市集", "market", "赤柱市集", 22.2190, 114.2125), ("Victoria Peak|太平山頂|The Peak", "sight", "太平山頂 山頂 夜景", 22.2712, 114.1500),
            ("Avenue of Stars|星光大道", "sight", "星光大道 維多利亞港", 22.2930, 114.1750), ("Hong Kong Disneyland( Resort)?|香港迪士尼樂園", "sight", "香港迪士尼樂園", 22.3130, 114.0413), ("Ocean Park( Hong Kong)?|香港海洋公園", "sight", "香港海洋公園", 22.2466, 114.1757), ("Ngong Ping 360|昂坪360", "sight", "昂坪360 纜車 大佛", 22.2894, 113.9405)],
     "MO": [("官也街|Rua do Cunha", "market", "官也街 手信 伴手禮", 22.1537, 113.5568), ("大三巴牌坊|Ruins of St\\.? Paul.*", "sight", "大三巴牌坊", 22.1976, 113.5408), ("議事亭前地|Senado Square", "sight", "議事亭前地 噴水池", 22.1936, 113.5399)],
@@ -217,12 +227,14 @@ FAMOUS = {
            ("Ngerchelong Stone Monoliths|Badrulchau( Stone Monoliths)?", "sight", "巨石群 石柱群", 7.7099, 134.6319), ("WCTC( Shopping Cent(er|re))?", "mall", "WCTC 購物中心 超市 伴手禮", 7.3425, 134.4780), ("Surangel'?s?( and Sons| & Sons)?( Supercenter)?.*", "mall", "Surangel 超市 伴手禮", 7.3418, 134.4784)],
 }
 
-CALLING = {"HK": "852", "MO": "853", "TH": "66", "VN": "84", "SG": "65", "MY": "60", "PH": "63", "ID": "62", "GU": "1671", "PW": "680", "KH": "855"}
+CALLING = {"HK": "852", "MO": "853", "TH": "66", "VN": "84", "SG": "65", "MY": "60", "PH": "63", "ID": "62", "GU": "1671", "PW": "680", "KH": "855", "LA": "856", "MV": "960"}
 # 只在那一國比對的地名（曼谷也有叫 Bali 的店）。
 LOCAL_AREAS = {
     "ID": [(r"\bkuta\b", "庫塔"), (r"seminyak", "水明漾 塞米亞克"), (r"canggu|berawa|pererenan", "倉古 長谷"), (r"\bubud\b", "烏布"), (r"uluwatu|pecatu", "烏魯瓦圖"), (r"jimbaran", "金巴蘭"), (r"nusa dua", "努沙杜瓦"), (r"\bsanur\b", "沙努爾"), (r"legian", "雷吉安"), (r"penida", "佩尼達島 珀尼達島"), (r"lembongan", "藍夢島"),
            (r"denpasar", "登巴薩 丹帕沙"), (r"kintamani", "京打馬尼 金塔馬尼"), (r"lovina", "羅威那"), (r"\bamed\b", "艾湄灣 阿湄"), (r"bedugul", "貝都古"), (r"\bbali\b", "峇里島 巴里島")],
     "GU": [(r"tumon", "杜夢灣"), (r"tamuning", "塔穆寧"), (r"hag[aå]t[nñ]a|\bagana\b", "阿加尼亞"), (r"\bguam\b", "關島")],
+    "LA": [(r"vientiane|ວຽງຈັນ|viengchan", "永珍 萬象"), (r"luang ?pra?bang|ຫຼວງພະບາງ|ຫລວງພະບາງ", "龍坡邦 琅勃拉邦"), (r"mekong|ແມ່ນ້ຳຂອງ", "湄公河"), (r"\blaos?\b", "寮國")],
+    "MV": [(r"mal[eé]\b|mal[eé].?city", "馬列"), (r"hulhu ?mal[eé]", "胡魯馬列"), (r"maafushi", "瑪夫西島"), (r"maldives", "馬爾地夫")],
     "PW": [(r"koror", "科羅"), (r"peleliu", "貝里琉島"), (r"\bpalau\b", "帛琉")],
     "KH": [(r"siem ?reap|សៀមរាប", "暹粒"), (r"\bangkor\b|អង្គរ", "吳哥"), (r"wat bo\b", "瓦波路"), (r"pub street", "酒吧街"), (r"cambodia", "柬埔寨")],
 }

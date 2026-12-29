@@ -35,7 +35,7 @@ _FOOD = [
 ]
 _PLACES = [
     (r"apart|appart|flats?\b|studios?\b|residen[cz]", "公寓式酒店 住宿"), (r"hostel|auberge de jeunesse|ostello|backpack", "青旅 青年旅館 住宿"), (r"b ?& ?b\b|bed (and|&) breakfast|guest ?house|chambres? d.h[ôo]te|affittacamere|\brooms?\b|camere", "民宿 住宿"), (r"h[ôo]tel|\binn\b|albergo|suites?\b|domus|palace", "飯店 旅館 住宿"),
-    (r"mus[ée]e|museum|museo|musei", "博物館 美術館"), (r"galler(y|ia)|galerie", "美術館 藝廊"), (r"ch[âa]teau|castle|castel", "城堡"), (r"\bzoo\b|bioparco", "動物園 親子"), (r"aquarium|acquario", "水族館 親子"), (r"puces|\bflea\b|brocante|antiques?.*market|vintage market", "跳蚤市場 二手 古董市集"), (r"^(?!.*(super|hyper|inter|carrefour|express|bon march|luggage|simply)).*(\bmarch[ée]|\bmarket\b|\bmercat)", "市集 市場"), (r"outlet", "Outlet 暢貨中心"), (r"duty ?free|tax ?free", "免稅店 退稅"),
+    (r"mus[ée]e|museum|museo|musei", "博物館 美術館"), (r"galler(y|ia(?! commerciale))|galerie", "美術館 藝廊"), (r"ch[âa]teau|castle|castel", "城堡"), (r"\bzoo\b|bioparco", "動物園 親子"), (r"aquarium|acquario", "水族館 親子"), (r"puces|\bflea\b|brocante|antiques?.*market|vintage market", "跳蚤市場 二手 古董市集"), (r"^(?!.*(super|hyper|inter|carrefour|express|bon march|luggage|simply)).*(\bmarch[ée]|\bmarket\b|\bmercat)", "市集 市場"), (r"outlet", "Outlet 暢貨中心"), (r"duty ?free|tax ?free", "免稅店 退稅"),
     (r"disney", "迪士尼"), (r"souvenir|\bgifts?\b|cadeaux", "伴手禮 紀念品"),
 ]
 WORDS = {
@@ -71,12 +71,24 @@ NOT_SIGHTS_HERE = {
 OTHER_CITIES = {"FR": r"\bparis\b", "GB": r"\blondon\b", "IT": r"\brom[ae]\b", "ES": r"barcelona", "NL": r"amsterdam", "CZ": r"\b(prague|praha)\b", "AT": r"\b(vienna|wien)\b"}
 
 
+STRICT_MALLS = set()   # 這些國家（和後來加的城市）的「某牌子 - 某商場」不算商場（shops_abroad.py 的 branches）
 OWN_SIGHTS = {}   # 澳洲、美國用自己的一套（shops_english.py），不看 NOT_SIGHTS
 CLEAN_PHONE = {}
 
 
-def fake_sight(name, country):
+# 上面那些「有名的地方」都是第一個城市的；後來加的城市（薩爾斯堡的莫札特故居、馬德里的國家博物館）只擋外國的名字和打卡亂取的。
+FAR_FAKE = r"museo del jam[óo]n|veterin|louvre|eiffel|vatican|coloss|versaill|british mus|sagrada|statue of lib|tattoo|sidewalk|human zoo|zoo art|my house|\bhome\b|\bsex\b|erotic|cannabis|bitcoin|gestito"
+NEW_CITIES = []   # shops_more.py 填：後來加的城市的範圍
+
+
+def new_city(lat, lon):
+    return any(s <= lat < n and w <= lon < e for s, w, n, e in NEW_CITIES)
+
+
+def fake_sight(name, country, lat=0, lon=0):
     """名字像打卡亂取的：提到有名的地方卻對不上，或提到別的國家的城市。"""
+    if new_city(lat, lon):
+        return any(re.search(p, name, re.I) for p in (FAR_FAKE, *(v for k, v in OTHER_CITIES.items() if k != country)))
     if country in OWN_SIGHTS:
         return any(re.search(p, name, re.I) for p in (OWN_SIGHTS[country], *(v for k, v in OTHER_CITIES.items() if k != country)))
     italian = r"delle cere|delle ill?usioni" if country != "IT" else "^$"
@@ -110,7 +122,7 @@ _LUXURY = [
 ]
 _COMMON = [
     *_LUXURY, (r"\buniqlo\b", "優衣庫 UNIQLO 衣服 服飾"), (r"^muji\b", "無印良品 MUJI 生活用品"), (r"^zara( |$)|^h ?& ?m( |$)|^mango( |$)|^cos$", "衣服 服飾"), (r"^sephora", "絲芙蘭 化妝品 美妝"), (r"^primark", "平價衣服 服飾"), (r"^lush( |$)", "手工皂 浴球 伴手禮"), (r"^disney ?store", "迪士尼商店 玩具"), (r"^(the )?lego\W*$|^(the )?lego\b.*(store|shop|harrods)", "樂高 玩具"), (r"^pop ?mart", "泡泡瑪特 公仔"), (r"^(foot locker|jd sports|nike( |$)|adidas( |$))", "球鞋 鞋店"), (r"^decathlon", "迪卡儂 運動用品"),
-    (r"nannybag|luggage storage|left luggage|\bconsigne|deposito bagagli|bagbnb|stasher", "寄放行李 行李寄存 寄物"), (r"bureau de change|currency exchange|money exchange|foreign exchange|cambio (valut|val)|^change (?!ma |de |ton|day|health|acc|home|assem|man|your|mak|for )|no1 currency", "換錢 換匯 匯兌"), (r"^(?!.*(tantr|naturi|[ée]roti|yoni|lingam|sensu|nuru|\bnud|adult|escort|body ?to ?body|happy|outcall|gay|for men|homme)).*(\bmassages?\b|massaggi)", "按摩 SPA"), (r"cooking class|cours de cuisine|la cuisine paris|cooking school", "料理教室"), (r"twinings|whittard|mariage fr[èe]res|kusmi|\bdammann|palais des th[ée]s|bird (&|and) blend", "茶葉 伴手禮"), (r"official.*(shop|store)|club shop|megastore", "球衣 紀念品"),
+    (r"nannybag|luggage storage|left luggage|\bconsigne|deposito bagagli|bagbnb|stasher", "寄放行李 行李寄存 寄物"), (r"bureau de change|currency exchange|money exchange|foreign exchange|cambio (valut|val)|^change (?!ma |de |ton|day|health|acc|home|assem|man|your|mak|for |lingerie|clothing)|no1 currency", "換錢 換匯 匯兌"), (r"^(?!.*(tantr|naturi|[ée]roti|yoni|lingam|sensu|nuru|\bnud|adult|escort|body ?to ?body|happy|outcall|gay|for men|homme)).*(\bmassages?\b|massaggi)", "按摩 SPA"), (r"cooking class|cours de cuisine|la cuisine paris|cooking school", "料理教室"), (r"twinings|whittard|mariage fr[èe]res|kusmi|\bdammann|palais des th[ée]s|bird (&|and) blend", "茶葉 伴手禮"), (r"official.*(shop|store)|club shop|megastore", "球衣 紀念品"),
 ]
 STORE_OK, TIDY = {}, {}   # 國家 → 函式（shops_west.py 填）：店家要不要收、關鍵字要不要拿掉
 _SUPER = "超市 伴手禮"
@@ -149,6 +161,8 @@ LOCAL_AREAS = {k: [(re.compile(a, re.I), b) for a, b in v] for k, v in LOCAL_ARE
 
 def clean_phone(digits, country):
     """法國 1-23-45-67-89、英國 20-7946-0000、義大利市話前面的 0 要留著（06-1234567）。"""
+    if country == "FR" and digits.startswith("377") and len(digits) == 11:   # 摩納哥
+        return f"+377 {digits[3:5]}-{digits[5:7]}-{digits[7:9]}-{digits[9:]}"
     code = CALLING[country]
     if not digits.startswith(code):
         return ""
@@ -173,6 +187,8 @@ def clean_phone(digits, country):
         return f"+33 {local[0]}-{local[1:3]}-{local[3:5]}-{local[5:7]}-{local[7:]}" if len(local) == 9 else ""
     if len(local) != 10:
         return ""
+    if re.match(r"1\d1|11", local):   # 愛丁堡 131、利物浦 151、曼徹斯特 161
+        return f"+44 {local[:3]}-{local[3:6]}-{local[6:]}"
     return f"+44 {local[:2]}-{local[2:6]}-{local[6:]}" if local.startswith("2") else f"+44 {local[:4]}-{local[4:]}"
 
 
