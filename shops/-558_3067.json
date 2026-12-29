@@ -1,6 +1,7 @@
 [
 ["Liquorland Coombabah",-27.89982,153.38544,"gift","+61 7-3734-0846","Coombabah Shopping Centre, Shop 8/21 Hansford Rd, Gold Coast","","酒專賣 葡萄酒 紅酒"],
 ["Avalon Residential Resort",-27.89981,153.37645,"hotel","+61 7-5577-5933","138 Hansford Rd, Gold Coast","","渡假村 飯店 住宿 度假村 旅館"],
+["Coombabah Plaza",-27.89981,153.38589,"mall","+61 7-5537-1544","21 Hansford Rd, Gold Coast","","購物中心 商場 百貨"],
 ["Charmed Cafe",-27.89971,153.38599,"food","+61 7-5529-6645","21 Hansford Rd, Coombabah","","咖啡 咖啡廳 咖啡店"],
 ["Fragrance of India",-27.89971,153.38599,"food","+61 7-5501-5944","21 Hansford Rd Shop 5, Coombabah","indian","印度 咖哩 印度料理 印度菜"],
 ["Iga Coombabah",-27.89971,153.38599,"gift","","23/21 Hansford Rd, Coombabah","","超市 伴手禮 Tim Tam"],
@@ -89,6 +90,7 @@
 ["Taste My Bean",-27.87743,153.37523,"cafe","","52 Cres Ave, Hope Island","","咖啡廳 咖啡 咖啡店"],
 ["Osha Kitchen and Bar",-27.87741,153.36395,"food","+61 478-928-934","TC01/99 Broadwater Ave, Gold Coast","thai","泰式 泰式料理 泰國菜"],
 ["Subway",-27.87739,153.36337,"food","+61 7-5514-0877","Shop FF03/99-103 Broadwater Ave, Gold Coast","","潛艇堡 三明治"],
+["Hope Island Marketplace",-27.87737,153.36388,"mall","+61 447-306-622","99 Broadwater Ave, Gold Coast","","購物中心 商場 百貨"],
 ["Doughed - Bakehouse Cafe",-27.87734,153.36292,"bakery","+61 478-165-110","99-103 Broadwater Ave, Gold Coast","bakery","咖啡 咖啡廳 麵包 咖啡店"],
 ["Yatai by Hatori Karaage",-27.87728,153.36443,"food","+61 486-118-817","Td03 99 Broadwater Ave Hope Island Marketplace, Gold Coast","japanese","日式 日本料理 日式料理"],
 ["LOCA Cafe",-27.87717,153.3752,"cafe","+61 7-5514-0122","52 Crescent Ave, Gold Coast","coffee_shop","咖啡 咖啡廳 咖啡店"],

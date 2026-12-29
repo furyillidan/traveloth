@@ -94,6 +94,7 @@
 ["Paradise By The Slice",37.91972,-122.50887,"food","+1 415-496-9484","5641 Paradise Dr, Corte Madera","pizza","披薩 比薩 Pizza"],
 ["Demby | Co.",37.91978,-122.50879,"food","","5643 Paradise Dr, Corte Madera","","糖果 伴手禮"],
 ["Marin Joe's Restaurant",37.92253,-122.51332,"food","+1 415-924-2081","1585 Casa Buena Dr, Corte Madera","steak_house","牛排"],
+["Americas Best Value Inn Corte Madera San Francisco",37.92267,-122.51362,"hotel","+1 415-924-3570","1595 Casa Buena Dr, Corte Madera","","飯店 旅館 住宿 舊金山"],
 ["Super Duper Burgers",37.92421,-122.51314,"food","","5839 Paradise Dr., Corte Madera","burger","漢堡"],
 ["Denny's",37.92427,-122.51315,"food","+1 415-924-9202","5839 Paradise Dr, Corte Madera","","美式早餐 鬆餅 早餐 美式 美式餐廳"],
 ["P.F. Chang's",37.9243,-122.51164,"food","+1 415-413-9890","301 Corte Madera Town Center","chinese","中式 中餐 中華料理"],
@@ -259,6 +260,7 @@
 ["The Cheese Steak Shop",37.93802,-122.53368,"food","+1 415-924-9000","596 Magnolia Ave, Larkspur","","費城牛肉三明治 牛排 起司 乳酪 三明治"],
 ["Baskin-Robbins",37.93802,-122.53356,"food","+1 415-924-3786","596 Magnolia Ave, Larkspur","ice_cream","冰淇淋"],
 ["Cafe Lucano",37.93804,-122.53384,"food","+1 415-924-5050","574 Magnolia Ave, Larkspur","italian","咖啡 咖啡廳 義式 義大利麵 義大利菜 咖啡店 義大利料理"],
+["Corte Madera Town Center",37.93808,-122.51768,"mall","","Larkspur","","購物中心 商場 百貨"],
 ["East Meet West",37.93885,-122.53391,"food","","1 Larkspur Plaza Dr","thai","泰式 泰式料理 泰國菜"],
 ["Toy World",37.94,-122.51501,"gift","+1 415-461-4642","2094 Redwood Hwy, Greenbrae","","玩具 玩具店"],
 ["Escalle Winery",37.94143,-122.53913,"bar","","771 Magnolia Ave, Larkspur","","葡萄酒 紅酒"],
@@ -268,6 +270,7 @@
 ["Coffee Roo",37.94374,-122.53642,"cafe","+1 415-299-3211","1251 S Eliseo Dr, Greenbrae","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Golden Gate Ferry",37.94458,-122.50888,"sight","+1 415-455-2000","101 E Sir Francis Drake Blvd, Larkspur","","遊船 坐船 渡輪"],
 ["Cartwright Hotel Company Llc",37.94473,-122.50551,"hotel","","125 E Sir Francis Drake Blvd Ste 200, Larkspur","","飯店 旅館 住宿"],
+["Larkspur Hotels And Restaurants",37.94473,-122.50551,"hotel","","125 E Sir Francis Drake Blvd Ste 200, Larkspur","","飯店 旅館 住宿"],
 ["Papa Murphy's Take 'N' Bake Pizza",37.9454,-122.523,"food","+1 415-461-1731","318 Bon Air Ctr, Greenbrae","pizza","披薩 比薩"],
 ["Subway",37.94542,-122.52234,"food","+1 415-461-8882","332 Bon Air Ctr, Greenbrae","","潛艇堡 三明治"],
 ["Gott's Roadside",37.94548,-122.52333,"food","+1 415-785-4233","302 Bon Air Center, Larkspur","","美式 美式餐廳"],
@@ -326,5 +329,6 @@
 ["Shake Shack",37.94813,-122.50947,"food","+1 628-212-2050","1401 Larkspur Landing Circle","burger","SHAKE SHACK 漢堡 奶昔 ShakeShack 搖搖漢堡"],
 ["The Bistro - Eat. Drink. Connect.®",37.94835,-122.50816,"food","","2500 Larkspur Landing Cir","american","美式 美式餐廳"],
 ["Green Beans Coffee",37.94863,-122.51007,"cafe","+1 415-461-4023","900 Larkspur Landing Cir Ste 281","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Courtyard by Marriott San Francisco Larkspur Landing/Marin County",37.94863,-122.50794,"hotel","+1 415-925-1800","2500 Larkspur Landing Cir","","飯店 旅館 住宿 舊金山"],
 ["Greenbrae Grill",37.94867,-122.53603,"cafe","+1 415-925-7000","250 Bon Air Rd, Greenbrae","","燒烤 烤肉 咖啡廳 咖啡 咖啡店"]
 ]

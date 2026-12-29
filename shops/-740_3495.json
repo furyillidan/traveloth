@@ -42,6 +42,8 @@
 ["Villa Maria Estate Winery",-36.98016,174.76714,"bar","+64 9-255-0660","118 Montgomerie Rd, Auckland","","酒莊 葡萄酒 紅酒"],
 ["Flying Fish Restaurant",-36.97915,174.78709,"food","+64 9-275-4100","63 Westney Rd, Auckland","",""],
 ["Te Maroro Restaurant",-36.97892,174.7865,"food","+64 9-275-4100","63 Westney Rd, Auckland","",""],
+["JetPark Auckland Airport Hotel & Conference Centre",-36.97891,174.7867,"hotel","+64 9-275-4100","63 Westney Rd, Auckland","","飯店 旅館 住宿 奧克蘭"],
+["JetPark Hotel Auckland Airport & Conference Centre",-36.97891,174.78671,"hotel","+64 9-275-4100","63 Westney Rd, Auckland","","飯店 旅館 住宿 奧克蘭"],
 ["Ezi-Rent Car Hire Auckland",-36.97858,174.78064,"gift","+64 800-49-3473","30 Rennie Drive, Airport Oaks, Auckland","","租車 奧克蘭"],
 ["Thai Nee Cafe",-36.97772,174.77768,"cafe","+64 9-255-5636","56 Aintree Ave, Auckland","","泰式 咖啡 咖啡廳 咖啡店 泰式料理 泰國菜"],
 ["Central Bakery",-36.97597,174.79674,"bakery","+64 9-275-9133","745 Massey Rd, Auckland","bakery","麵包 法國麵包"],
@@ -87,6 +89,7 @@
 ["Pizza Hut Mangere Central",-36.96968,174.79733,"food","","40 Orly Avenue, Mangere, Auckland, New Zealand","pizza","披薩 比薩"],
 ["Blue Sea Laundromat",-36.96952,174.79904,"gift","+64 21-0882-1899","15/93 Bader Drive Mangere town, Auckland","","自助洗衣 洗衣店"],
 ["The Cheesecake Shop",-36.96943,174.79686,"bakery","","Shop 9, 38 Orly Avenue, Mangere Town Centre, Auckland, 2022","bakery","蛋糕 起司蛋糕 起司 乳酪 麵包"],
+["Mangere Town Centre",-36.96941,174.79974,"mall","+64 9-275-7078","93 Bader Dr, Auckland","","購物中心 商場 百貨"],
 ["Chicking Mangere",-36.96937,174.7971,"food","+64 9-256-0497","2/44 Orly Ave, Auckland","","速食"],
 ["Subway",-36.96922,174.79688,"food","+64 9-257-0086","7/44 Orly Ave Shop 7, Auckland","","潛艇堡 三明治"],
 ["Mangere Pharmacy",-36.96907,174.79968,"gift","+64 9-255-0101","Mangere Town Centre, Shop 48, 93 Bader Drive, Auckland","","藥局 藥房"],
@@ -103,7 +106,7 @@
 ["Silveroaks Inn Silverpoint",-36.96443,174.78625,"hotel","+64 9-275-3499","138 McKenzie Rd, Auckland","","飯店 旅館 住宿"],
 ["Auckland Airport Motel",-36.96438,174.78647,"hotel","+64 9-275-3499","138 McKenzie Rd, Auckland","","汽車旅館 住宿 飯店 旅館 奧克蘭"],
 ["Community Cafe",-36.96314,174.79401,"cafe","+64 800-023-3476","Fresh Gallery, 5/46 Fair Mall, Ōtara Town Centre, Auckland","","咖啡 咖啡廳 咖啡店"],
-["Airport Travelair Motor Inn",-36.95626,174.78955,"hotel","+64 9-275-9039","15 McKenzie Rd, Auckland","","汽車旅館 住宿 飯店 旅館"],
+["Airport Travelair Motor Inn",-36.95626,174.78955,"hotel","+64 9-275-9039","15 McKenzie Rd, Auckland","","汽車旅館 住宿 飯店 旅館 民宿 Airport Travel Air Motor Inn - Double or Twin Room"],
 ["Mangere Bridge Tavern",-36.95016,174.79102,"bar","+64 9-636-7135","123 Coronation Rd, Auckland","","酒吧 啤酒 運動酒吧"],
 ["Wanderers Club, Mangere",-36.95004,174.79132,"bar","+64 9-636-7135","123 Coronation Rd, Auckland","","酒吧"]
 ]

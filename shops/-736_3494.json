@@ -1,5 +1,6 @@
 [
 ["Hillcrest Central Pharmacy",-36.79919,174.7305,"gift","+64 9-480-9000","66 Moore St, Auckland","","藥局 藥房"],
+["Northcote Town Centre",-36.79862,174.74458,"mall","+64 27-496-6283","Lake Road, Auckland","","購物中心 商場 百貨"],
 ["Lazeez kebabs&burgers",-36.79851,174.70079,"food","+64 9-558-5623","154 Birkdale Rd, Auckland","","沙威瑪 土耳其烤肉 漢堡 土耳其菜 土耳其料理"],
 ["Birkdale Bakehouse",-36.7985,174.70076,"bakery","+64 9-483-3789","150 Birkdale Road, Auckland","bakery","麵包"],
 ["Birkdale Self-Service Laundromat",-36.79848,174.70088,"gift","+64 9-482-3009","154 Birkdale Rd, Auckland","","自助洗衣 洗衣店"],
@@ -212,6 +213,7 @@
 ["Mum’s Chicken",-36.76348,174.7372,"food","","10A/20 Link Drive, Wairau Valley","","炸雞"],
 ["Wow Buffet",-36.76344,174.73782,"food","+64 9-440-9899","29 Link Dr, Auckland","","吃到飽 自助餐"],
 ["Haruhi Japanese Kitchen [春日]",-36.76343,174.73689,"food","","20 Link Dr, Auckland","japanese","日式 日本料理 日式料理"],
+["Aristotles North Shore Motel and Conference Centre",-36.76335,174.73642,"hotel","+64 9-444-1177","20C Link Dr, Auckland","","汽車旅館 住宿 飯店 旅館"],
 ["정담 Jung Dam",-36.76332,174.73718,"food","+64 9-441-7080","20A Link Drive, Wairau Valley","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["Sierra Cafe Link Drive",-36.76328,174.73723,"cafe","+64 9-444-8480","20 Link Drive, Auckland","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Smart Wash Laundromat",-36.76324,174.73708,"gift","+64 22-400-6001","20A Link Dr, Auckland","","自助洗衣 洗衣店"],

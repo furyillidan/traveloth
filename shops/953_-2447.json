@@ -324,6 +324,7 @@
 ["Big Tuna",47.66101,-122.31744,"food","+1 206-633-0378","4336 Roosevelt Way NE, Seattle","sushi","壽司 生魚片 日式料理"],
 ["Teriyaki Plus",47.66101,-122.31744,"food","+1 206-633-0378","4336 Roosevelt Way NE #B, Seattle","japanese","照燒 日式 日本料理 日式料理"],
 ["The Unity Museum",47.66101,-122.3133,"sight","+1 206-390-9982","4341 University Wy NE, Seattle","","博物館 美術館"],
+["Wallingford Center",47.66102,-122.33556,"mall","+1 206-547-7246","1815 N 45th St, Seattle","","購物中心 商場 百貨"],
 ["My Restaurant One",47.66102,-122.31394,"food","+1 206-545-4490","1301 NE 45th St, Seattle","breakfast","早午餐 早餐"],
 ["Matt's Gourment Hot Dogs",47.66103,-122.31394,"food","+1 206-545-4490","1301 NE 45th St, Seattle","","熱狗 香腸 速食"],
 ["Gossip Espresso & Tea",47.66103,-122.31349,"food","","4343 University Way NE, Seattle","","咖啡 咖啡廳 咖啡店"],
@@ -1135,5 +1136,6 @@
 ["Marie Callender's",47.69911,-122.32813,"food","+1 206-526-5785","9538 1st Ave NE, Seattle","","美式 美式餐廳"],
 ["NSC North Star Dining Room",47.69913,-122.33323,"food","","9600 College Way N, Seattle","","美食街 美食廣場"],
 ["Columbus Motor Inn",47.69915,-122.34496,"hotel","+1 206-524-8880","9613 Aurora Ave N, Seattle","","汽車旅館 住宿 飯店 旅館"],
-["Olympic Foods of Washington",47.69915,-122.32699,"food","+1 206-526-2710","9709 3rd Ave NE, Seattle","",""]
+["Olympic Foods of Washington",47.69915,-122.32699,"food","+1 206-526-2710","9709 3rd Ave NE, Seattle","",""],
+["Hampton Inn and Suites by Hilton Seattle Northgate",47.69939,-122.32812,"hotel","+1 206-522-6991","9550 1st Ave NE, Seattle","","飯店 旅館 住宿 西雅圖"]
 ]

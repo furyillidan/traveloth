@@ -88,6 +88,7 @@
 ["커피앳웍스（咖啡）",37.46801,126.43397,"cafe","","중구 운서동 2868","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Coffee at Works",37.46801,126.43723,"cafe","","Incheon 중구 제2터미널대로 446","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Paul Bassett",37.46803,126.43231,"cafe","+82 32-743-7682","영종구 운서동 2868","","咖啡 咖啡廳 咖啡店"],
+["Walkerhill Transit Hotel- Incheon International Airport",37.46806,126.43606,"hotel","","Incheon","","飯店 旅館 住宿 仁川"],
 ["RIMOWA",37.46809,126.43456,"gift","+82 32-743-8481","Jung District 3F Incheon International Airport Terminal 2, 2","","行李箱"],
 ["Cali Grill",37.46809,126.43895,"food","","","korean","韓式 韓國料理 韓式料理 韓國菜"],
 ["Prestige Lounge, Korean Air, Incheon Int Airport",37.46814,126.43735,"bar","","Incheon","",""],
@@ -137,5 +138,6 @@
 ["Tour Les Jours",37.47953,126.44088,"bakery","","인천광역시 2840 운서동","bakery","麵包"],
 ["KAL 캐터링 센터",37.48112,126.44856,"food","","인천광역시 중구 운서동 2840-12","","美食街 美食廣場"],
 ["Bar T2",37.48114,126.42013,"bar","","Jung gu IBC II 340 Je2terminal daero","","酒吧"],
-["La Cuisine",37.48116,126.4202,"food","+82 32-310-7220","Jung-gu 340 Je2terminal Daero","",""]
+["La Cuisine",37.48116,126.4202,"food","+82 32-310-7220","Jung-gu 340 Je2terminal Daero","",""],
+["Ibis Styles Ambassador Incheon Airport",37.48121,126.42018,"hotel","+82 32-310-7200","Incheon 340 Je2terminal dae-ro","",""]
 ]

@@ -172,6 +172,7 @@
 ["Dive Funatics",10.283,123.99697,"gift","+63 94-7893-6560","Datag, Maribago, Mactan, Lapu-lapu City, Cebu","","潛水 浮潛"],
 ["Big Boss Dive",10.28312,123.9973,"gift","+63 90-6479-3949","Datag Baybayon, Lapu-Lapu City","","潛水 浮潛 水肺潛水"],
 ["Civet Coffee",10.2832,123.99361,"cafe","","Cebu Business Park, Lapu-Lapu City","","咖啡 咖啡廳 咖啡店"],
+["Shangs Island Town Center",10.28322,123.99335,"mall","+63 32-505-2102","Datag, M.L. Quezon National Highway, Lapu-Lapu City","","購物中心 商場 百貨"],
 ["Cocodrip Roastery Coffee Shop",10.28324,123.99363,"cafe","+63 99-5027-3954","Unit 12B, Shangs Island Town Center, COCODRIP ROASTERY COFFEE SHOP, DA","coffee_shop","咖啡店 傳統咖啡 咖啡 咖啡廳"],
 ["J Lounge",10.28324,123.9951,"bar","+63 32-494-5215","J Park, Datag, Lapu-Lapu City","",""],
 ["Free Crew Diving Center",10.28331,123.99699,"gift","+63 96-6180-1449","Datag Baybayon Maribago, Lapu-Lapu City","","潛水 浮潛 水肺潛水"],
@@ -364,6 +365,7 @@
 ["Hikay Cafe Bar and Restaurant",10.2966,123.9844,"food","+63 93-2737-4164","Pajac-Maribago Rd, Lapu-Lapu City, Cebu","","咖啡 咖啡廳 菲律賓菜 咖啡店"],
 ["Savemore Market",10.29662,123.98428,"market","+63 2833-8863","Pajac-Maribago Rd, Lapu-Lapu City","","市場"],
 ["Café Henry",10.29664,123.976,"cafe","+63 91-9866-8169","Happy Homes Mactan, Lapu-Lapu City","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Primark Town Center",10.29671,123.98415,"mall","+63 91-9084-0850","Primark Center Mactan, Lapu-Lapu City","","購物中心 商場 百貨"],
 ["Oriental Spice Gourmet",10.29681,123.9642,"food","+63 91-7321-5780","Maximo V. Patalinjug Jr. Ave, Lapu-Lapu City","","亞洲料理"],
 ["Cafe LiBrew",10.29693,123.96493,"cafe","+63 92-0506-6101","2nd Flr. Wat Ever KTV, Mactan Town Center, Lapu-Lapu City","","咖啡 咖啡廳 咖啡店"],
 ["OYO 493 Bria Mactan",10.29694,123.97334,"hotel","+63 28-548-8234","Basak-Sudtunggan Road, Lapu-Lapu City","","飯店 旅館 住宿"],
@@ -392,5 +394,6 @@
 ["Wash 'n Dry Pajac Laundry Shop",10.29965,123.97842,"gift","+63 94-5592-3041","Pajac-Maribago Rd, Lapu-Lapu City","","自助洗衣 洗衣店"],
 ["Drickoi's",10.29974,123.97778,"cafe","+63 97-7177-7701","Unit 20, Hmall, Back building, Lapu-Lapu City","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Rose Pharmacy MEPZ II Basak",10.29984,123.96526,"gift","+63 90-8893-5124","Southgate Plaza, MEPZ 2 Rd, Lapu-Lapu City","","藥局 藥房"],
-["Coffee Hub",10.29984,123.97849,"cafe","","C-PLAZA, Pajac-Maribago Rd, Lapu-Lapu City","coffee_shop","咖啡 咖啡廳 咖啡店"]
+["Coffee Hub",10.29984,123.97849,"cafe","","C-PLAZA, Pajac-Maribago Rd, Lapu-Lapu City","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Gaisano Grand Plaza Mactan",10.29996,123.96244,"mall","+63 98-1741-0327","Pueblo Verde, Pajo-Basak-Marigondon Rd, Lapu-Lapu City","","購物中心 商場 百貨"]
 ]
