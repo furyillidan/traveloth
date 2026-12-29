@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-28T0210",
+ "version": "2026-12-29T1022",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -2242,6 +2242,1392 @@
    "count": 43,
    "file": "lake-louise.json",
    "bytes": 2860
+  },
+  {
+   "id": "niigata",
+   "name": "新潟",
+   "bbox": [
+    37.8,
+    138.95,
+    38.0,
+    139.15
+   ],
+   "version": "2026-12-29T0908",
+   "count": 1173,
+   "file": "niigata.json",
+   "bytes": 70933
+  },
+  {
+   "id": "yuzawa",
+   "name": "越後湯澤",
+   "bbox": [
+    36.75,
+    138.7,
+    37.0,
+    138.85
+   ],
+   "version": "2026-12-29T0908",
+   "count": 128,
+   "file": "yuzawa.json",
+   "bytes": 8250
+  },
+  {
+   "id": "aomori",
+   "name": "青森",
+   "bbox": [
+    40.6,
+    140.65,
+    40.95,
+    140.9
+   ],
+   "version": "2026-12-29T0910",
+   "count": 805,
+   "file": "aomori.json",
+   "bytes": 46418
+  },
+  {
+   "id": "hirosaki",
+   "name": "弘前",
+   "bbox": [
+    40.55,
+    140.4,
+    40.7,
+    140.55
+   ],
+   "version": "2026-12-29T0910",
+   "count": 365,
+   "file": "hirosaki.json",
+   "bytes": 22694
+  },
+  {
+   "id": "akita",
+   "name": "秋田",
+   "bbox": [
+    39.65,
+    140.05,
+    39.8,
+    140.2
+   ],
+   "version": "2026-12-29T0910",
+   "count": 982,
+   "file": "akita.json",
+   "bytes": 58651
+  },
+  {
+   "id": "kakunodate",
+   "name": "角館、田澤湖",
+   "bbox": [
+    39.55,
+    140.5,
+    39.8,
+    140.75
+   ],
+   "version": "2026-12-29T0910",
+   "count": 141,
+   "file": "kakunodate.json",
+   "bytes": 8480
+  },
+  {
+   "id": "fukui",
+   "name": "福井",
+   "bbox": [
+    35.95,
+    136.1,
+    36.3,
+    136.55
+   ],
+   "version": "2026-12-29T0908",
+   "count": 1132,
+   "file": "fukui.json",
+   "bytes": 70697
+  },
+  {
+   "id": "tokushima",
+   "name": "德島、鳴門",
+   "bbox": [
+    34.0,
+    134.4,
+    34.3,
+    134.7
+   ],
+   "version": "2026-12-29T0909",
+   "count": 714,
+   "file": "tokushima.json",
+   "bytes": 47723
+  },
+  {
+   "id": "kochi",
+   "name": "高知",
+   "bbox": [
+    33.45,
+    133.45,
+    33.7,
+    133.8
+   ],
+   "version": "2026-12-29T0909",
+   "count": 391,
+   "file": "kochi.json",
+   "bytes": 24385
+  },
+  {
+   "id": "saga",
+   "name": "佐賀、嬉野、武雄",
+   "bbox": [
+    33.05,
+    129.85,
+    33.35,
+    130.4
+   ],
+   "version": "2026-12-29T0908",
+   "count": 545,
+   "file": "saga.json",
+   "bytes": 35888
+  },
+  {
+   "id": "miyazaki",
+   "name": "宮崎",
+   "bbox": [
+    31.6,
+    131.3,
+    32.0,
+    131.5
+   ],
+   "version": "2026-12-29T0908",
+   "count": 304,
+   "file": "miyazaki.json",
+   "bytes": 19616
+  },
+  {
+   "id": "takachiho",
+   "name": "高千穗",
+   "bbox": [
+    32.65,
+    131.25,
+    32.8,
+    131.4
+   ],
+   "version": "2026-12-29T0908",
+   "count": 69,
+   "file": "takachiho.json",
+   "bytes": 4356
+  },
+  {
+   "id": "amami",
+   "name": "奄美大島",
+   "bbox": [
+    28.25,
+    129.35,
+    28.55,
+    129.75
+   ],
+   "version": "2026-12-29T0908",
+   "count": 184,
+   "file": "amami.json",
+   "bytes": 11460
+  },
+  {
+   "id": "kanchanaburi",
+   "name": "北碧",
+   "bbox": [
+    13.9,
+    99.3,
+    14.15,
+    99.65
+   ],
+   "version": "2026-12-29T0911",
+   "count": 209,
+   "file": "kanchanaburi.json",
+   "bytes": 12855
+  },
+  {
+   "id": "khao-yai",
+   "name": "考艾",
+   "bbox": [
+    14.25,
+    101.25,
+    14.75,
+    101.6
+   ],
+   "version": "2026-12-29T0911",
+   "count": 211,
+   "file": "khao-yai.json",
+   "bytes": 13454
+  },
+  {
+   "id": "pai",
+   "name": "拜縣",
+   "bbox": [
+    19.25,
+    98.35,
+    19.45,
+    98.5
+   ],
+   "version": "2026-12-29T0911",
+   "count": 394,
+   "file": "pai.json",
+   "bytes": 23082
+  },
+  {
+   "id": "johor-bahru",
+   "name": "新山",
+   "bbox": [
+    1.4,
+    103.55,
+    1.7,
+    103.9
+   ],
+   "version": "2026-12-29T0912",
+   "count": 2822,
+   "file": "johor-bahru.json",
+   "bytes": 186672
+  },
+  {
+   "id": "ipoh",
+   "name": "怡保",
+   "bbox": [
+    4.45,
+    101.0,
+    4.7,
+    101.2
+   ],
+   "version": "2026-12-29T0912",
+   "count": 903,
+   "file": "ipoh.json",
+   "bytes": 62412
+  },
+  {
+   "id": "cameron-highlands",
+   "name": "金馬崙高原",
+   "bbox": [
+    4.4,
+    101.3,
+    4.6,
+    101.45
+   ],
+   "version": "2026-12-29T0912",
+   "count": 347,
+   "file": "cameron-highlands.json",
+   "bytes": 25604
+  },
+  {
+   "id": "el-nido",
+   "name": "愛妮島",
+   "bbox": [
+    11.05,
+    119.25,
+    11.35,
+    119.5
+   ],
+   "version": "2026-12-29T0914",
+   "count": 378,
+   "file": "el-nido.json",
+   "bytes": 22361
+  },
+  {
+   "id": "puerto-princesa",
+   "name": "公主港",
+   "bbox": [
+    9.65,
+    118.65,
+    9.9,
+    118.85
+   ],
+   "version": "2026-12-29T0914",
+   "count": 356,
+   "file": "puerto-princesa.json",
+   "bytes": 24007
+  },
+  {
+   "id": "yogyakarta",
+   "name": "日惹",
+   "bbox": [
+    -7.95,
+    110.15,
+    -7.55,
+    110.55
+   ],
+   "version": "2026-12-29T0944",
+   "count": 3025,
+   "file": "yogyakarta.json",
+   "bytes": 198458
+  },
+  {
+   "id": "phnom-penh",
+   "name": "金邊",
+   "bbox": [
+    11.45,
+    104.8,
+    11.65,
+    105.0
+   ],
+   "version": "2026-12-29T0915",
+   "count": 2213,
+   "file": "phnom-penh.json",
+   "bytes": 152256
+  },
+  {
+   "id": "nice-monaco",
+   "name": "尼斯、摩納哥",
+   "bbox": [
+    43.65,
+    7.15,
+    43.8,
+    7.5
+   ],
+   "version": "2026-12-29T0925",
+   "count": 2578,
+   "file": "nice-monaco.json",
+   "bytes": 199077
+  },
+  {
+   "id": "lyon",
+   "name": "里昂",
+   "bbox": [
+    45.7,
+    4.75,
+    45.8,
+    4.95
+   ],
+   "version": "2026-12-29T0926",
+   "count": 4047,
+   "file": "lyon.json",
+   "bytes": 386672
+  },
+  {
+   "id": "strasbourg",
+   "name": "史特拉斯堡",
+   "bbox": [
+    48.5,
+    7.65,
+    48.65,
+    7.85
+   ],
+   "version": "2026-12-29T0926",
+   "count": 1861,
+   "file": "strasbourg.json",
+   "bytes": 183346
+  },
+  {
+   "id": "colmar",
+   "name": "科瑪",
+   "bbox": [
+    48.0,
+    7.25,
+    48.25,
+    7.4
+   ],
+   "version": "2026-12-29T0926",
+   "count": 814,
+   "file": "colmar.json",
+   "bytes": 64612
+  },
+  {
+   "id": "mont-saint-michel",
+   "name": "聖米歇爾山",
+   "bbox": [
+    48.55,
+    -1.55,
+    48.7,
+    -1.4
+   ],
+   "version": "2026-12-29T0927",
+   "count": 161,
+   "file": "mont-saint-michel.json",
+   "bytes": 10993
+  },
+  {
+   "id": "edinburgh",
+   "name": "愛丁堡",
+   "bbox": [
+    55.85,
+    -3.4,
+    56.0,
+    -3.05
+   ],
+   "version": "2026-12-29T0929",
+   "count": 2664,
+   "file": "edinburgh.json",
+   "bytes": 235115
+  },
+  {
+   "id": "manchester",
+   "name": "曼徹斯特",
+   "bbox": [
+    53.4,
+    -2.35,
+    53.55,
+    -2.15
+   ],
+   "version": "2026-12-29T0928",
+   "count": 2040,
+   "file": "manchester.json",
+   "bytes": 167066
+  },
+  {
+   "id": "liverpool",
+   "name": "利物浦",
+   "bbox": [
+    53.35,
+    -3.05,
+    53.45,
+    -2.85
+   ],
+   "version": "2026-12-29T0928",
+   "count": 1115,
+   "file": "liverpool.json",
+   "bytes": 82260
+  },
+  {
+   "id": "oxford",
+   "name": "牛津、比斯特購物村",
+   "bbox": [
+    51.7,
+    -1.4,
+    51.9,
+    -1.1
+   ],
+   "version": "2026-12-29T0930",
+   "count": 897,
+   "file": "oxford.json",
+   "bytes": 87791
+  },
+  {
+   "id": "cambridge",
+   "name": "劍橋",
+   "bbox": [
+    52.15,
+    0.05,
+    52.25,
+    0.2
+   ],
+   "version": "2026-12-29T0930",
+   "count": 597,
+   "file": "cambridge.json",
+   "bytes": 59227
+  },
+  {
+   "id": "bath",
+   "name": "巴斯",
+   "bbox": [
+    51.35,
+    -2.45,
+    51.45,
+    -2.3
+   ],
+   "version": "2026-12-29T0931",
+   "count": 566,
+   "file": "bath.json",
+   "bytes": 42017
+  },
+  {
+   "id": "naples",
+   "name": "拿坡里、龐貝",
+   "bbox": [
+    40.7,
+    14.1,
+    40.95,
+    14.55
+   ],
+   "version": "2026-12-29T0927",
+   "count": 4425,
+   "file": "naples.json",
+   "bytes": 311815
+  },
+  {
+   "id": "amalfi",
+   "name": "阿瑪菲海岸、蘇連多、卡布里",
+   "bbox": [
+    40.5,
+    14.15,
+    40.7,
+    14.7
+   ],
+   "version": "2026-12-29T0927",
+   "count": 1383,
+   "file": "amalfi.json",
+   "bytes": 91924
+  },
+  {
+   "id": "madrid",
+   "name": "馬德里",
+   "bbox": [
+    40.35,
+    -3.8,
+    40.55,
+    -3.55
+   ],
+   "version": "2026-12-29T0921",
+   "count": 8596,
+   "file": "madrid.json",
+   "bytes": 662777
+  },
+  {
+   "id": "toledo",
+   "name": "托雷多",
+   "bbox": [
+    39.8,
+    -4.05,
+    39.9,
+    -3.95
+   ],
+   "version": "2026-12-29T0922",
+   "count": 408,
+   "file": "toledo.json",
+   "bytes": 31084
+  },
+  {
+   "id": "seville",
+   "name": "塞維亞",
+   "bbox": [
+    37.3,
+    -6.05,
+    37.45,
+    -5.9
+   ],
+   "version": "2026-12-29T0923",
+   "count": 1884,
+   "file": "seville.json",
+   "bytes": 140592
+  },
+  {
+   "id": "granada",
+   "name": "格拉納達",
+   "bbox": [
+    37.1,
+    -3.65,
+    37.25,
+    -3.55
+   ],
+   "version": "2026-12-29T0923",
+   "count": 1468,
+   "file": "granada.json",
+   "bytes": 117080
+  },
+  {
+   "id": "cesky-krumlov",
+   "name": "庫倫洛夫",
+   "bbox": [
+    48.75,
+    14.25,
+    48.85,
+    14.4
+   ],
+   "version": "2026-12-29T0943",
+   "count": 497,
+   "file": "cesky-krumlov.json",
+   "bytes": 40241
+  },
+  {
+   "id": "karlovy-vary",
+   "name": "卡羅維瓦利",
+   "bbox": [
+    50.15,
+    12.7,
+    50.3,
+    12.95
+   ],
+   "version": "2026-12-29T0943",
+   "count": 513,
+   "file": "karlovy-vary.json",
+   "bytes": 37980
+  },
+  {
+   "id": "salzburg",
+   "name": "薩爾斯堡",
+   "bbox": [
+    47.7,
+    12.95,
+    47.9,
+    13.15
+   ],
+   "version": "2026-12-29T0940",
+   "count": 1355,
+   "file": "salzburg.json",
+   "bytes": 125526
+  },
+  {
+   "id": "hallstatt",
+   "name": "哈修塔特",
+   "bbox": [
+    47.5,
+    13.55,
+    47.65,
+    13.75
+   ],
+   "version": "2026-12-29T0941",
+   "count": 139,
+   "file": "hallstatt.json",
+   "bytes": 9559
+  },
+  {
+   "id": "innsbruck",
+   "name": "因斯布魯克",
+   "bbox": [
+    47.2,
+    11.3,
+    47.35,
+    11.65
+   ],
+   "version": "2026-12-29T0942",
+   "count": 1360,
+   "file": "innsbruck.json",
+   "bytes": 120190
+  },
+  {
+   "id": "geneva",
+   "name": "日內瓦",
+   "bbox": [
+    46.15,
+    6.05,
+    46.3,
+    6.25
+   ],
+   "version": "2026-12-29T0918",
+   "count": 1956,
+   "file": "geneva.json",
+   "bytes": 185815
+  },
+  {
+   "id": "bern",
+   "name": "伯恩",
+   "bbox": [
+    46.9,
+    7.35,
+    47.0,
+    7.5
+   ],
+   "version": "2026-12-29T0918",
+   "count": 1079,
+   "file": "bern.json",
+   "bytes": 107977
+  },
+  {
+   "id": "berlin",
+   "name": "柏林",
+   "bbox": [
+    52.4,
+    13.2,
+    52.6,
+    13.55
+   ],
+   "version": "2026-12-29T0932",
+   "count": 16192,
+   "file": "berlin.json",
+   "bytes": 1422346
+  },
+  {
+   "id": "potsdam",
+   "name": "波茨坦",
+   "bbox": [
+    52.35,
+    13.0,
+    52.45,
+    13.15
+   ],
+   "version": "2026-12-29T0932",
+   "count": 881,
+   "file": "potsdam.json",
+   "bytes": 85187
+  },
+  {
+   "id": "frankfurt",
+   "name": "法蘭克福",
+   "bbox": [
+    50.0,
+    8.55,
+    50.2,
+    8.8
+   ],
+   "version": "2026-12-29T0948",
+   "count": 4408,
+   "file": "frankfurt.json",
+   "bytes": 435519
+  },
+  {
+   "id": "hamburg",
+   "name": "漢堡",
+   "bbox": [
+    53.5,
+    9.85,
+    53.65,
+    10.1
+   ],
+   "version": "2026-12-29T0933",
+   "count": 5147,
+   "file": "hamburg.json",
+   "bytes": 495198
+  },
+  {
+   "id": "cologne",
+   "name": "科隆",
+   "bbox": [
+    50.75,
+    6.85,
+    51.0,
+    7.1
+   ],
+   "version": "2026-12-29T0934",
+   "count": 4243,
+   "file": "cologne.json",
+   "bytes": 390352
+  },
+  {
+   "id": "heidelberg",
+   "name": "海德堡",
+   "bbox": [
+    49.35,
+    8.6,
+    49.45,
+    8.75
+   ],
+   "version": "2026-12-29T0935",
+   "count": 968,
+   "file": "heidelberg.json",
+   "bytes": 92982
+  },
+  {
+   "id": "perth",
+   "name": "伯斯",
+   "bbox": [
+    -32.1,
+    115.7,
+    -31.8,
+    115.95
+   ],
+   "version": "2026-12-29T0945",
+   "count": 2383,
+   "file": "perth.json",
+   "bytes": 183692
+  },
+  {
+   "id": "adelaide",
+   "name": "阿德雷德",
+   "bbox": [
+    -35.05,
+    138.45,
+    -34.85,
+    138.85
+   ],
+   "version": "2026-12-29T0946",
+   "count": 1867,
+   "file": "adelaide.json",
+   "bytes": 142556
+  },
+  {
+   "id": "hobart",
+   "name": "荷巴特",
+   "bbox": [
+    -42.95,
+    147.2,
+    -42.65,
+    147.5
+   ],
+   "version": "2026-12-29T0947",
+   "count": 529,
+   "file": "hobart.json",
+   "bytes": 43084
+  },
+  {
+   "id": "wellington",
+   "name": "威靈頓",
+   "bbox": [
+    -41.35,
+    174.7,
+    -41.25,
+    174.85
+   ],
+   "version": "2026-12-29T0920",
+   "count": 806,
+   "file": "wellington.json",
+   "bytes": 73073
+  },
+  {
+   "id": "wanaka",
+   "name": "瓦納卡",
+   "bbox": [
+    -44.75,
+    169.0,
+    -44.65,
+    169.25
+   ],
+   "version": "2026-12-29T0920",
+   "count": 105,
+   "file": "wanaka.json",
+   "bytes": 8419
+  },
+  {
+   "id": "tekapo-mount-cook",
+   "name": "蒂卡波湖、庫克山",
+   "bbox": [
+    -44.3,
+    170.05,
+    -43.65,
+    170.6
+   ],
+   "version": "2026-12-29T0920",
+   "count": 97,
+   "file": "tekapo-mount-cook.json",
+   "bytes": 7278
+  },
+  {
+   "id": "montreal",
+   "name": "蒙特婁",
+   "bbox": [
+    45.4,
+    -73.7,
+    45.6,
+    -73.5
+   ],
+   "version": "2026-12-29T0952",
+   "count": 3861,
+   "file": "montreal.json",
+   "bytes": 369730
+  },
+  {
+   "id": "quebec-city",
+   "name": "魁北克市",
+   "bbox": [
+    46.75,
+    -71.35,
+    46.9,
+    -71.1
+   ],
+   "version": "2026-12-29T0952",
+   "count": 909,
+   "file": "quebec-city.json",
+   "bytes": 78146
+  },
+  {
+   "id": "victoria-bc",
+   "name": "維多利亞（加拿大）",
+   "bbox": [
+    48.4,
+    -123.5,
+    48.6,
+    -123.3
+   ],
+   "version": "2026-12-29T0924",
+   "count": 751,
+   "file": "victoria-bc.json",
+   "bytes": 72799
+  },
+  {
+   "id": "boston",
+   "name": "波士頓",
+   "bbox": [
+    42.25,
+    -71.2,
+    42.45,
+    -70.95
+   ],
+   "version": "2026-12-29T0949",
+   "count": 3257,
+   "file": "boston.json",
+   "bytes": 301885
+  },
+  {
+   "id": "washington-dc",
+   "name": "華盛頓",
+   "bbox": [
+    38.8,
+    -77.15,
+    39.0,
+    -76.95
+   ],
+   "version": "2026-12-29T0949",
+   "count": 2302,
+   "file": "washington-dc.json",
+   "bytes": 250190
+  },
+  {
+   "id": "chicago",
+   "name": "芝加哥",
+   "bbox": [
+    41.75,
+    -87.75,
+    42.0,
+    -87.55
+   ],
+   "version": "2026-12-29T0950",
+   "count": 4171,
+   "file": "chicago.json",
+   "bytes": 413470
+  },
+  {
+   "id": "philadelphia",
+   "name": "費城",
+   "bbox": [
+    39.85,
+    -75.25,
+    40.05,
+    -75.1
+   ],
+   "version": "2026-12-29T0951",
+   "count": 1825,
+   "file": "philadelphia.json",
+   "bytes": 189976
+  },
+  {
+   "id": "san-diego",
+   "name": "聖地牙哥",
+   "bbox": [
+    32.5,
+    -117.3,
+    32.95,
+    -117.0
+   ],
+   "version": "2026-12-29T0918",
+   "count": 3008,
+   "file": "san-diego.json",
+   "bytes": 273072
+  },
+  {
+   "id": "orlando",
+   "name": "奧蘭多",
+   "bbox": [
+    28.3,
+    -81.65,
+    28.65,
+    -81.3
+   ],
+   "version": "2026-12-29T1011",
+   "count": 2232,
+   "file": "orlando.json",
+   "bytes": 183880
+  },
+  {
+   "id": "maui",
+   "name": "茂宜島",
+   "bbox": [
+    20.55,
+    -156.75,
+    21.05,
+    -155.95
+   ],
+   "version": "2026-12-29T0915",
+   "count": 503,
+   "file": "maui.json",
+   "bytes": 36675
+  },
+  {
+   "id": "lisbon",
+   "name": "里斯本、辛特拉",
+   "bbox": [
+    38.65,
+    -9.55,
+    38.85,
+    -9.05
+   ],
+   "version": "2026-12-29T0953",
+   "count": 8421,
+   "file": "lisbon.json",
+   "bytes": 685349
+  },
+  {
+   "id": "porto",
+   "name": "波多",
+   "bbox": [
+    41.1,
+    -8.75,
+    41.2,
+    -8.55
+   ],
+   "version": "2026-12-29T0954",
+   "count": 3433,
+   "file": "porto.json",
+   "bytes": 272815
+  },
+  {
+   "id": "athens",
+   "name": "雅典",
+   "bbox": [
+    37.85,
+    23.6,
+    38.05,
+    23.85
+   ],
+   "version": "2026-12-29T0956",
+   "count": 4673,
+   "file": "athens.json",
+   "bytes": 342149
+  },
+  {
+   "id": "santorini",
+   "name": "聖托里尼",
+   "bbox": [
+    36.3,
+    25.3,
+    36.5,
+    25.5
+   ],
+   "version": "2026-12-29T0956",
+   "count": 804,
+   "file": "santorini.json",
+   "bytes": 46323
+  },
+  {
+   "id": "budapest",
+   "name": "布達佩斯",
+   "bbox": [
+    47.4,
+    18.95,
+    47.6,
+    19.2
+   ],
+   "version": "2026-12-29T0958",
+   "count": 5425,
+   "file": "budapest.json",
+   "bytes": 525859
+  },
+  {
+   "id": "brussels",
+   "name": "布魯塞爾",
+   "bbox": [
+    50.75,
+    4.25,
+    50.95,
+    4.5
+   ],
+   "version": "2026-12-29T0958",
+   "count": 4639,
+   "file": "brussels.json",
+   "bytes": 373553
+  },
+  {
+   "id": "bruges",
+   "name": "布魯日",
+   "bbox": [
+    51.15,
+    3.15,
+    51.25,
+    3.3
+   ],
+   "version": "2026-12-29T1000",
+   "count": 935,
+   "file": "bruges.json",
+   "bytes": 71727
+  },
+  {
+   "id": "dubrovnik",
+   "name": "杜布羅夫尼克",
+   "bbox": [
+    42.6,
+    18.0,
+    42.7,
+    18.2
+   ],
+   "version": "2026-12-29T1002",
+   "count": 471,
+   "file": "dubrovnik.json",
+   "bytes": 29879
+  },
+  {
+   "id": "zagreb",
+   "name": "札格瑞布",
+   "bbox": [
+    45.75,
+    15.85,
+    45.85,
+    16.1
+   ],
+   "version": "2026-12-29T1002",
+   "count": 2173,
+   "file": "zagreb.json",
+   "bytes": 172547
+  },
+  {
+   "id": "split",
+   "name": "斯普利特",
+   "bbox": [
+    43.45,
+    16.35,
+    43.55,
+    16.55
+   ],
+   "version": "2026-12-29T1002",
+   "count": 970,
+   "file": "split.json",
+   "bytes": 63817
+  },
+  {
+   "id": "plitvice",
+   "name": "十六湖國家公園",
+   "bbox": [
+    44.8,
+    15.55,
+    44.95,
+    15.7
+   ],
+   "version": "2026-12-29T1002",
+   "count": 141,
+   "file": "plitvice.json",
+   "bytes": 9012
+  },
+  {
+   "id": "ljubljana",
+   "name": "盧比安納",
+   "bbox": [
+    46.0,
+    14.45,
+    46.1,
+    14.6
+   ],
+   "version": "2026-12-29T1004",
+   "count": 1044,
+   "file": "ljubljana.json",
+   "bytes": 93340
+  },
+  {
+   "id": "bled",
+   "name": "布雷德湖",
+   "bbox": [
+    46.3,
+    14.0,
+    46.4,
+    14.15
+   ],
+   "version": "2026-12-29T1004",
+   "count": 175,
+   "file": "bled.json",
+   "bytes": 12855
+  },
+  {
+   "id": "krakow",
+   "name": "克拉科夫",
+   "bbox": [
+    49.95,
+    19.85,
+    50.15,
+    20.1
+   ],
+   "version": "2026-12-29T1006",
+   "count": 3217,
+   "file": "krakow.json",
+   "bytes": 264665
+  },
+  {
+   "id": "auschwitz",
+   "name": "奧斯威辛",
+   "bbox": [
+    50.0,
+    19.15,
+    50.05,
+    19.25
+   ],
+   "version": "2026-12-29T1006",
+   "count": 106,
+   "file": "auschwitz.json",
+   "bytes": 9404
+  },
+  {
+   "id": "copenhagen",
+   "name": "哥本哈根",
+   "bbox": [
+    55.6,
+    12.45,
+    55.75,
+    12.7
+   ],
+   "version": "2026-12-29T1022",
+   "count": 3533,
+   "file": "copenhagen.json",
+   "bytes": 273892
+  },
+  {
+   "id": "stockholm",
+   "name": "斯德哥爾摩",
+   "bbox": [
+    59.25,
+    17.9,
+    59.4,
+    18.2
+   ],
+   "version": "2026-12-29T1012",
+   "count": 4115,
+   "file": "stockholm.json",
+   "bytes": 366045
+  },
+  {
+   "id": "oslo",
+   "name": "奧斯陸",
+   "bbox": [
+    59.85,
+    10.6,
+    60.0,
+    10.9
+   ],
+   "version": "2026-12-29T1013",
+   "count": 1645,
+   "file": "oslo.json",
+   "bytes": 128101
+  },
+  {
+   "id": "bergen",
+   "name": "卑爾根",
+   "bbox": [
+    60.3,
+    5.2,
+    60.45,
+    5.45
+   ],
+   "version": "2026-12-29T1014",
+   "count": 703,
+   "file": "bergen.json",
+   "bytes": 52959
+  },
+  {
+   "id": "tromso",
+   "name": "特羅姆瑟",
+   "bbox": [
+    69.6,
+    18.8,
+    69.7,
+    19.1
+   ],
+   "version": "2026-12-29T1015",
+   "count": 213,
+   "file": "tromso.json",
+   "bytes": 15367
+  },
+  {
+   "id": "helsinki",
+   "name": "赫爾辛基",
+   "bbox": [
+    60.1,
+    24.8,
+    60.25,
+    25.1
+   ],
+   "version": "2026-12-29T1016",
+   "count": 2756,
+   "file": "helsinki.json",
+   "bytes": 274136
+  },
+  {
+   "id": "rovaniemi",
+   "name": "羅瓦涅米",
+   "bbox": [
+    66.45,
+    25.6,
+    66.6,
+    25.9
+   ],
+   "version": "2026-12-29T1016",
+   "count": 170,
+   "file": "rovaniemi.json",
+   "bytes": 13799
+  },
+  {
+   "id": "reykjavik",
+   "name": "雷克雅維克",
+   "bbox": [
+    64.05,
+    -22.1,
+    64.2,
+    -21.7
+   ],
+   "version": "2026-12-29T1017",
+   "count": 721,
+   "file": "reykjavik.json",
+   "bytes": 58688
+  },
+  {
+   "id": "blue-lagoon",
+   "name": "藍湖溫泉",
+   "bbox": [
+    63.85,
+    -22.5,
+    63.9,
+    -22.4
+   ],
+   "version": "2026-12-29T1017",
+   "count": 12,
+   "file": "blue-lagoon.json",
+   "bytes": 929
+  },
+  {
+   "id": "golden-circle",
+   "name": "冰島黃金圈",
+   "bbox": [
+    64.15,
+    -21.25,
+    64.35,
+    -20.05
+   ],
+   "version": "2026-12-29T1017",
+   "count": 86,
+   "file": "golden-circle.json",
+   "bytes": 5194
+  },
+  {
+   "id": "dubai",
+   "name": "杜拜",
+   "bbox": [
+    24.95,
+    54.95,
+    25.35,
+    55.45
+   ],
+   "version": "2026-12-29T1018",
+   "count": 5061,
+   "file": "dubai.json",
+   "bytes": 334566
+  },
+  {
+   "id": "abu-dhabi",
+   "name": "阿布達比",
+   "bbox": [
+    24.3,
+    54.25,
+    24.6,
+    54.7
+   ],
+   "version": "2026-12-29T1018",
+   "count": 2249,
+   "file": "abu-dhabi.json",
+   "bytes": 142932
+  },
+  {
+   "id": "maldives",
+   "name": "馬爾地夫",
+   "bbox": [
+    3.75,
+    73.3,
+    4.5,
+    73.7
+   ],
+   "version": "2026-12-29T1019",
+   "count": 786,
+   "file": "maldives.json",
+   "bytes": 44663
+  },
+  {
+   "id": "vientiane",
+   "name": "永珍",
+   "bbox": [
+    17.9,
+    102.55,
+    18.05,
+    102.8
+   ],
+   "version": "2026-12-29T1019",
+   "count": 1274,
+   "file": "vientiane.json",
+   "bytes": 86387
+  },
+  {
+   "id": "luang-prabang",
+   "name": "龍坡邦",
+   "bbox": [
+    19.7,
+    101.95,
+    20.1,
+    102.25
+   ],
+   "version": "2026-12-29T1019",
+   "count": 782,
+   "file": "luang-prabang.json",
+   "bytes": 50937
   },
   {
    "id": "taiwan-food",
