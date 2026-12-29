@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-29T1047",
+ "version": "2026-12-29T1053",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -3680,10 +3680,10 @@
     18.05,
     102.8
    ],
-   "version": "2026-12-29T1019",
-   "count": 1274,
+   "version": "2026-12-29T1053",
+   "count": 1281,
    "file": "vientiane.json",
-   "bytes": 86387
+   "bytes": 86812
   },
   {
    "id": "luang-prabang",
@@ -3694,10 +3694,10 @@
     20.1,
     102.25
    ],
-   "version": "2026-12-29T1019",
-   "count": 782,
+   "version": "2026-12-29T1053",
+   "count": 799,
    "file": "luang-prabang.json",
-   "bytes": 50937
+   "bytes": 51887
   },
   {
    "id": "taiwan-food",
