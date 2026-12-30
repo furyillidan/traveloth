@@ -19,6 +19,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 import gen_places
+import old_streets
 
 AGENT = {"User-Agent": "travel-intro-builder/1.0"}
 CACHE = os.environ.get("WIKI_CACHE")
@@ -218,7 +219,20 @@ def choose(scope, points):
     return [grown(box) for _, box, options in cities() if options.get("id") in ids]
 
 
+def scan_ids(ids):
+    """指定編號的（老街名單上、不在城市範圍裡的）；位置由名單給。"""
+    found = {i: {"p": [0, 0], "count": 0, "title": {}} for i in ids}
+    for part in chunks(sorted(ids), 100):
+        for row in sparql("SELECT ?i ?zh ?en ?n WHERE { VALUES ?i {" + " ".join("wd:" + i for i in part) + "} ?i wikibase:sitelinks ?n . "
+                          "OPTIONAL { ?z schema:about ?i; schema:isPartOf <https://zh.wikipedia.org/>; schema:name ?zh } "
+                          "OPTIONAL { ?e schema:about ?i; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?en } }"):
+            found[row["i"]["value"].rsplit("/", 1)[1]].update(count=int(row["n"]["value"]), title={k: row[k]["value"] for k in ("zh", "en") if k in row})
+    return [(k, v) for k, v in found.items() if v["title"]]
+
+
 def scan(box):
+    if isinstance(box, list):
+        return scan_ids(box)
     south, west, north, east = box
     try:
         rows = sparql(f'''SELECT ?i ?c ?zh ?en ?n WHERE {{
@@ -260,6 +274,7 @@ GONE = re.compile(r"destroyed|demolished|proposed|battle|siege|event|\bcity\b|co
 ALWAYS = {"Q131330", "Q207870", "Q673418", "Q138101", "Q311", "Q272208", "Q746647", "Q13397", "Q189417", "Q13677",
           # 聖索菲亞（標「已結束」）、米蘭艾曼紐二世迴廊、最後的晚餐、五漁村、馬納羅拉、君士坦丁堡城牆和競技場、達豪集中營紀念館。
           "Q12506", "Q51112", "Q128910", "Q275639", "Q917970", "Q89917", "Q387548", "Q151198"}
+ALWAYS |= {p["id"] for p in old_streets.PLACES if p["id"]}   # 老街名單（祇園、哥特區…種類多半是「街區」「城市」）
 LANDMARK = re.compile(r"\barch\b|fountain|observatory", re.I)
 
 
