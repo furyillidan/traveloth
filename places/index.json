@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-30T0122",
+ "version": "2026-12-30T0621",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -3768,6 +3768,202 @@
    "count": 5924,
    "file": "taiwan-camp.json",
    "bytes": 439333
+  },
+  {
+   "id": "koh-phi-phi",
+   "name": "皮皮島",
+   "bbox": [
+    7.65,
+    98.7,
+    7.85,
+    98.85
+   ],
+   "version": "2026-12-30T0614",
+   "count": 203,
+   "file": "koh-phi-phi.json",
+   "bytes": 11338
+  },
+  {
+   "id": "koh-lanta",
+   "name": "蘭塔島",
+   "bbox": [
+    7.45,
+    99.0,
+    7.7,
+    99.15
+   ],
+   "version": "2026-12-30T0614",
+   "count": 431,
+   "file": "koh-lanta.json",
+   "bytes": 27661
+  },
+  {
+   "id": "koh-chang",
+   "name": "象島",
+   "bbox": [
+    11.95,
+    102.25,
+    12.2,
+    102.45
+   ],
+   "version": "2026-12-30T0614",
+   "count": 303,
+   "file": "koh-chang.json",
+   "bytes": 18258
+  },
+  {
+   "id": "koh-samet",
+   "name": "沙美島",
+   "bbox": [
+    12.5,
+    101.4,
+    12.6,
+    101.5
+   ],
+   "version": "2026-12-30T0614",
+   "count": 144,
+   "file": "koh-samet.json",
+   "bytes": 7908
+  },
+  {
+   "id": "hue",
+   "name": "順化",
+   "bbox": [
+    16.35,
+    107.45,
+    16.6,
+    107.7
+   ],
+   "version": "2026-12-30T0614",
+   "count": 740,
+   "file": "hue.json",
+   "bytes": 52369
+  },
+  {
+   "id": "pamukkale",
+   "name": "棉堡",
+   "bbox": [
+    37.75,
+    29.0,
+    38.0,
+    29.2
+   ],
+   "version": "2026-12-30T0619",
+   "count": 311,
+   "file": "pamukkale.json",
+   "bytes": 19122
+  },
+  {
+   "id": "ephesus",
+   "name": "以弗所、庫薩達瑟",
+   "bbox": [
+    37.8,
+    27.2,
+    38.0,
+    27.45
+   ],
+   "version": "2026-12-30T0619",
+   "count": 425,
+   "file": "ephesus.json",
+   "bytes": 25153
+  },
+  {
+   "id": "stonehenge",
+   "name": "巨石陣、索爾茲伯里",
+   "bbox": [
+    51.05,
+    -1.9,
+    51.2,
+    -1.75
+   ],
+   "version": "2026-12-30T0618",
+   "count": 236,
+   "file": "stonehenge.json",
+   "bytes": 17303
+  },
+  {
+   "id": "cotswolds",
+   "name": "科茲窩",
+   "bbox": [
+    51.7,
+    -2.0,
+    52.1,
+    -1.6
+   ],
+   "version": "2026-12-30T0618",
+   "count": 663,
+   "file": "cotswolds.json",
+   "bytes": 43473
+  },
+  {
+   "id": "york",
+   "name": "約克",
+   "bbox": [
+    53.9,
+    -1.2,
+    54.0,
+    -1.0
+   ],
+   "version": "2026-12-30T0620",
+   "count": 801,
+   "file": "york.json",
+   "bytes": 65072
+  },
+  {
+   "id": "giethoorn",
+   "name": "羊角村",
+   "bbox": [
+    52.65,
+    6.0,
+    52.8,
+    6.2
+   ],
+   "version": "2026-12-30T0621",
+   "count": 172,
+   "file": "giethoorn.json",
+   "bytes": 14107
+  },
+  {
+   "id": "montreux",
+   "name": "蒙特勒",
+   "bbox": [
+    46.35,
+    6.8,
+    46.5,
+    7.0
+   ],
+   "version": "2026-12-30T0616",
+   "count": 458,
+   "file": "montreux.json",
+   "bytes": 38733
+  },
+  {
+   "id": "page",
+   "name": "羚羊峽谷、馬蹄灣",
+   "bbox": [
+    36.8,
+    -111.6,
+    37.0,
+    -111.3
+   ],
+   "version": "2026-12-30T0615",
+   "count": 105,
+   "file": "page.json",
+   "bytes": 8579
+  },
+  {
+   "id": "whistler",
+   "name": "惠斯勒",
+   "bbox": [
+    50.05,
+    -123.05,
+    50.2,
+    -122.85
+   ],
+   "version": "2026-12-30T0620",
+   "count": 152,
+   "file": "whistler.json",
+   "bytes": 12184
   }
  ]
 }
