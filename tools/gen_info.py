@@ -378,7 +378,7 @@ def old_towns(found):
             item = {"n": [place["zh"]], "names": [], "p": place["p"], "r": 600, "t": {}, "s": "old", "a": "", "city": ""}
             bare.append(item)
         # 名字、位置照名單的（維基百科叫「外台伯河」，台灣習慣叫「越台伯河區」）；原本的名字留著，照樣搜得到。
-        item["names"] = list(dict.fromkeys([plain(place["zh"]), plain(place["en"]), plain(item["n"][0]), *item["names"]]))
+        item["names"] = list(dict.fromkeys([plain(place["zh"]), plain(place["en"]), *map(plain, place["names"]), plain(item["n"][0]), *item["names"]]))
         item.update(n=[place["zh"]], p=place["p"], k="sight", h="老街", e=place["en"])
     return bare
 
