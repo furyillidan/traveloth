@@ -13,6 +13,7 @@ import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
 import shops_dishes as dishes
+import shops_fun as fun
 import shops_trips as trips
 import shops_names as called
 import shops_seasons as seasons
@@ -637,6 +638,8 @@ def shops(rows, country, cuisines, box):
         nature = nature_words(path, name, confidence, row, country) if name and not known and not store and kind not in FOOD and kind != "hotel" else []
         if name and not known and not store and not nature and not kind:
             nature = asia_sight_words(path, name, confidence, row, country)
+        if name and not known and not store and not nature and not kind:
+            store = fun.words(path, name, confidence, country)
         store = store or nature
         if country in CANNABIS and CANNABIS[country].search(name) and not re.search(r"hotel|hostel", name, re.I):
             continue
