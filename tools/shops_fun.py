@@ -54,6 +54,8 @@ PATHS = {k: (re.compile(a, re.I), b, c.split()) for k, (a, b, c) in PATHS.items(
 LOCAL = {k: [(re.compile(a, re.I), b.split()) for a, b in v] for k, v in LOCAL.items()}
 NOT = re.compile(NOT, re.I)
 
+# 先用一條粗篩（這些字都沒有就不用逐條比），快很多；FUN 加新的一列時這裡也要有它的字。
+ANY = re.compile(r"div(e|ing)|scuba|snork|kayak|cano|paddle|sup |boat|bo+te?n?|verhuur|gondola|tour|cruise|glid|para|bal+o+n|scuola|zip|tree|raft|bung|ski|snow|sci\b|rid(e|es|ing)|trail|pony|atv|quad|jeep|heli|flight|plane|watch|whale|dolphin|ghost|haunt|hop|sightseeing|bus|trip|excursi|escursi|cook|elephant|surf|wake|fly|sea ?walk|banana|fish|kart|luge|range|bike|cycl|v[ée]lo|fiets|bici|fahrrad|duty|sandemans|buceo|submarin|plong|dalış|tauch|dù lượn|lặn|tekne|thuyền|cưỡi ngựa|xe đạp|nấu ăn|paseo|passegg|clase|corso|tandem|segway|tyrol|mongol|montgolf|globo|verleih|kanu|safari|[^\x00-\u024f\u1e00-\u1eff]", re.I)
 
 def words(path, name, confidence, country):
     """活動店家的中文關鍵字；不是就空的。"""
@@ -62,11 +64,9 @@ def words(path, name, confidence, country):
     for pattern, found in LOCAL.get(country, []):
         if confidence >= 0.8 and pattern.search(name):
             return found
-    if NOT.search(name):
-        return []
-    if confidence >= LEAST:
+    if confidence >= LEAST and ANY.search(name) and not NOT.search(name):
         found = [w for pattern, b, where in FUN if (where is None or country in where) and pattern.search(name) for w in b]
         if found and (path[0] != "education" or "烹飪課" in found or "衝浪課" in found or "潛水" in found or "滑雪" in found):
             return list(dict.fromkeys(found))
     good, least, found = PATHS.get(path[-1], (None, 1.1, []))
-    return found if confidence >= least and good.search(name) else []
+    return found if confidence >= least and good.search(name) and not NOT.search(name) else []
