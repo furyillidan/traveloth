@@ -22,6 +22,8 @@
     k  種類（sight…，跟 shops/ 的種類一樣）；有寫的搜尋分頁才會列出來
     a  地址
     w  維基資料的編號（App 不讀，方便查是哪一條）
+    h  「老街」：老街名單上的（old_streets.py），App 1.5 的「老街散步」不看名字直接收
+    e  英文名（名單上的才有），英文介面用
     c  維基百科大約有幾種語言介紹它，當作有不有名（App 不讀；決定要不要列進搜尋）
 - 來源：台灣景點先用觀光署的（tad，政府資料開放授權條款第 1 版），其他地方、英文、觀光署沒有的用維基百科（wiki，CC BY-SA 4.0，見 gen_wiki.py）。
 - 介紹一定要連出處一起顯示。不要跟 places/（ODbL）、shops/（CDLA）混成同一個檔。
@@ -41,6 +43,7 @@ import urllib.request
 import zipfile
 
 import gen_wiki
+import old_streets
 
 URL = "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip"
 MIN_TEXT, MAX_TEXT = 30, 500
@@ -302,9 +305,12 @@ def finish(items):
                 extra.append(name)
         entry = {"n": item["n"] + [own] * (own != item["n"][0]) + extra}
         kinds = kind_words(item) if item["k"] else []
+        if item.get("h"):   # 搜尋分頁打「老街」也找得到
+            kinds = [w for w in ("老街", "老城區") if w not in plain(item["n"][0]) and w not in kinds] + kinds
         if kinds:
             entry["n"].append(KIND_MARK + KIND_MARK.join(kinds))
-        entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a", "c") if item.get(k))
+        entry.update((k, item[k]) for k in ("p", "r", "t", "s", "k", "a", "c", "h", "e") if item.get(k))
+        entry.setdefault("t", {})   # 只有名字和位置的
         if "id" in item:
             entry["w"] = item["id"]
         result.append(entry)
@@ -315,6 +321,7 @@ def stored(folder):
     """info/ 裡現有的維基百科項目（別名都在 n 裡）。"""
     rows = [i for path in sorted(pathlib.Path(folder).glob("*_*.json")) for i in json.loads(path.read_text()) if i["s"] == "wiki"]
     for row in rows:
+        row.pop("h", None), row.pop("e", None)   # 每次照 old_streets.py 重新標
         row["n"] = [n for n in row["n"] if not n.startswith(KIND_MARK)]
     return [{"k": "", "a": "", "city": "", **i, "n": i["n"][:1], "names": [plain(n) for n in [*i["n"], *gen_wiki.MORE_NAMES.get(i["w"], [])]], "id": i["w"]} for i in rows]
 
@@ -355,6 +362,27 @@ def wikipedia(official, found):
     return kept
 
 
+def old_towns(found):
+    """老街名單：已經有介紹的標上去，沒有的去抓；維基百科也沒有的只列名字和位置。"""
+    have = {i["id"]: i for i in found}
+    missing = [p["id"] for p in old_streets.PLACES if p["id"] and p["id"] not in have]
+    if missing:
+        new = {i["id"]: i for i in gen_wiki.items(plain, clean, MIN_TEXT, [missing])}
+        print("老街名單補介紹", len(new), "/", len(missing), "沒有的：", sorted(set(missing) - set(new)), flush=True)
+        found += new.values()
+        have.update(new)
+    bare = []
+    for place in old_streets.PLACES:
+        item = have.get(place["id"])
+        if item is None:
+            item = {"n": [place["zh"]], "names": [], "p": place["p"], "r": 600, "t": {}, "s": "old", "a": "", "city": ""}
+            bare.append(item)
+        # 名字、位置照名單的（維基百科叫「外台伯河」，台灣習慣叫「越台伯河區」）；原本的名字留著，照樣搜得到。
+        item["names"] = list(dict.fromkeys([plain(place["zh"]), plain(place["en"]), plain(item["n"][0]), *item["names"]]))
+        item.update(n=[place["zh"]], p=place["p"], k="sight", h="老街", e=place["en"])
+    return bare
+
+
 def write(folder, items):
     folder = pathlib.Path(folder)
     index = folder / "index.json"
@@ -377,7 +405,7 @@ def write(folder, items):
     index.write_text(json.dumps({
         "format": 1, "updated": datetime.date.today().isoformat(), "count": len(items), "reach": REACH,
         "sources": {"tad": f"資料來源：交通部觀光署 {year}「觀光資訊資料庫」，依政府資料開放授權條款第 1 版（data.gov.tw/license）使用",
-                    "wiki": "資料來源：維基百科 Wikipedia（CC BY-SA 4.0），內容有刪節"},
+                    "wiki": "資料來源：維基百科 Wikipedia（CC BY-SA 4.0），內容有刪節", "old": "懶得趕路整理"},
         "strip": STRIP, "cells": codes}, ensure_ascii=False, indent=1) + "\n")
     print("共", len(items), "筆，", len(cells), "塊")
 
@@ -396,6 +424,7 @@ def main(folder, *options):
         print("補知名度", len(known), "/", len(unknown), flush=True)
         for item in unknown:
             item["c"] = known.get(item["id"], 0)
+    bare = old_towns(found)
     listed = [i for i in found if not i["k"] and well_known(i)]
     for item in listed:
         item["k"] = "sight"
@@ -403,7 +432,7 @@ def main(folder, *options):
     wiki = wikipedia(official, found)
     if len(wiki) < 10_000:
         sys.exit(f"維基百科只有 {len(wiki)} 筆，不換")
-    write(folder, finish(official) + finish(wiki))
+    write(folder, finish(official) + finish(wiki + bare))
 
 
 if __name__ == "__main__":
