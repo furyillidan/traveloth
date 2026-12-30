@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-29T1057",
+ "version": "2026-12-30T0122",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -3596,7 +3596,7 @@
     64.2,
     -21.7
    ],
-   "version": "2026-12-29T1017",
+   "version": "2026-12-30T0122",
    "count": 721,
    "file": "reykjavik.json",
    "bytes": 58688
@@ -3610,7 +3610,7 @@
     63.9,
     -22.4
    ],
-   "version": "2026-12-29T1017",
+   "version": "2026-12-30T0122",
    "count": 12,
    "file": "blue-lagoon.json",
    "bytes": 929
@@ -3619,15 +3619,15 @@
    "id": "golden-circle",
    "name": "冰島黃金圈",
    "bbox": [
-    64.15,
+    64.1,
     -21.25,
     64.35,
     -20.05
    ],
-   "version": "2026-12-29T1017",
-   "count": 86,
+   "version": "2026-12-30T0122",
+   "count": 111,
    "file": "golden-circle.json",
-   "bytes": 5194
+   "bytes": 6969
   },
   {
    "id": "dubai",
