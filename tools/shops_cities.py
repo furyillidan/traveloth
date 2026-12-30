@@ -513,6 +513,8 @@ CITIES = {
         ("Hang Sửng Sốt|Sung Sot Cave|Surprise Cave", "sight", "驚訝洞 鐘乳石洞 下龍灣", 20.8447, 107.0905),
         ("Động Thiên Cung|Thien Cung Cave", "sight", "天宮洞 鐘乳石洞 下龍灣", 20.9105, 107.019),
         ("Hang Đầu Gỗ|Dau Go Cave", "sight", "木頭洞 鐘乳石洞 下龍灣", 20.9107, 107.018),
+        ("Đảo Ti Tốp|Đảo Titov|Titop Island|Ti Top Island", "sight", "天堂島 迪多夫島 觀景台 下龍灣", 20.859, 107.0801),
+        ("Hòn Trống Mái|Hòn Gà Chọi", "sight", "鬥雞石 下龍灣", 20.8903, 107.0261),
         ("Sun World Hạ Long|Sun World Ha Long|Sun World Halong Complex|Sun World Hạ Long Park|Sunworld halong park", "sight", "太陽世界 下龍樂園 主題樂園 遊樂園", 20.9554, 107.0495),
         ("Vòng quay Mặt Trời|Sun Wheel", "sight", "太陽摩天輪 摩天輪", 20.9567, 107.0716),
         ("Cáp treo Nữ Hoàng|Queen Cable Car|Cáp Treo Nữ Hoàng", "sight", "女王纜車 纜車", 20.9557, 107.0505),
@@ -659,6 +661,7 @@ CITIES = {
         ("Taraw Cliff|Canopy Walk El Nido|El Nido Canopy Walk", "sight", "塔勞懸崖 天空步道 觀景台", 11.1783, 119.3898),
         ("El Nido Beach", "sight", "愛妮島海灘 海灘", 11.182, 119.39),
         ("Lio Beach|Lio Tourism Estate", "sight", "里奧海灘 海灘", 11.208, 119.41),
+        ("Helicopter Island|Dilumacad Island", "sight", "直升機島 浮潛 跳島", 11.2011, 119.3381),
         # puerto-princesa
         ("Puerto Princesa Baywalk|Baywalk Park|Puerto Princesa City Baywalk|City Baywalk", "sight", "海濱步道 海鮮燒烤 夕陽", 9.744, 118.73),
         ("Immaculate Conception Cathedral|Immaculate Conception Cathedral Parish|Immaculate Conception Parish Cathedral", "sight", "聖母無玷始胎主教座堂 藍色教堂", 9.74, 118.731),
@@ -667,6 +670,7 @@ CITIES = {
         ("Baker's Hill", "sight", "貝克山 麵包 伴手禮", 9.8074, 118.7344),
         ("Mitra's Ranch|Mitra Ranch|Giant Slide Rancho Mitra Palawan", "sight", "米特拉牧場 觀景", 9.8113, 118.7356),
         ("Iwahig Prison and Penal Farm", "sight", "伊瓦希監獄 開放式監獄", 9.7436, 118.6611),
+        ("Honda Bay", "sight", "本田灣 跳島 浮潛", 9.89, 118.7833),
         ("SM City Puerto Princesa", "mall", "SM購物中心 購物中心", 9.743, 118.739),
         ("Robinsons Palawan|Robinsons Place Palawan", "mall", "羅賓森購物中心 購物中心", 9.7671, 118.7482),
         ("Badjao Seafront Restaurant", "food", "海上餐廳 海鮮 紅樹林", 9.728, 118.7497),
@@ -1631,6 +1635,7 @@ CITIES = {
         ("Laugarvatn Fontana|Fontana", "sight", "豐塔納溫泉 溫泉", 64.2143, -20.73),
         ("Friðheimar", "food", "番茄溫室餐廳 番茄湯 排隊名店", 64.178, -20.445),
         ("Brúarfoss", "sight", "藍色瀑布 布魯瓦瀑布 瀑布", 64.2643, -20.5157),
+        ("Secret Lagoon|Gamla Laugin", "sight", "秘密潟湖 溫泉", 64.1371, -20.3295),
     ],
     "AE": [
         # dubai
@@ -1743,8 +1748,6 @@ CITIES = {
 NAMES = {
     "VN": [
         ("^(?:Vịnh Hạ Long|Ha Long Bay|Halong Bay)$", "sight", "下龍灣 世界遺產 遊船"),
-        ("^(?:Đảo Ti Tốp|Đảo Titov|Titop Island|Ti Top Island)$", "sight", "天堂島 迪多夫島 觀景台 下龍灣"),
-        ("^(?:Hòn Trống Mái|Hòn Gà Chọi)$", "sight", "鬥雞石 下龍灣"),
         ("^(?:Thác Tình Yêu|Love Waterfall)$", "sight", "愛情瀑布 瀑布"),
         ("^(?:Moana Sapa|Moana Sa Pa)$", "sight", "莫阿娜 沙壩網美景點 天空之手"),
         ("^(?:Bãi biển Mũi Né|Mui Ne Beach)$", "sight", "美奈海灘 海灘"),
@@ -1766,9 +1769,7 @@ NAMES = {
     "PH": [
         ("^(?:Small Lagoon)$", "sight", "小潟湖 跳島 獨木舟"),
         ("^(?:Corong Corong Beach)$", "sight", "科隆科隆海灘 夕陽 海灘"),
-        ("^(?:Helicopter Island)$", "sight", "直升機島 浮潛 跳島"),
         ("^(?:Pinagbuyutan Island)$", "sight", "皮納布尤坦島 跳島"),
-        ("^(?:Honda Bay)$", "sight", "本田灣 跳島 浮潛"),
         ("^(?:KaLui|Ka Lui|KaLui Restaurant|Kalui Restaurant)$", "food", "KaLui 海鮮餐廳 菲律賓菜 排隊名店"),
     ],
     "JP": [
@@ -1795,9 +1796,6 @@ NAMES = {
     ],
     "NO": [
         ("^(?:Karl Johans gate)$", "sight", "卡爾約翰大道 購物街"),
-    ],
-    "IS": [
-        ("^(?:Secret Lagoon|Gamla Laugin)$", "sight", "秘密潟湖 溫泉"),
     ],
     "MV": [
         ("^(?:Tsunami Monument)$", "sight", "海嘯紀念碑"),

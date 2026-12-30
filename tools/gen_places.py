@@ -295,7 +295,7 @@ REGIONS = [
     ("羅瓦涅米", (66.45, 25.60, 66.60, 25.90), {"id": "rovaniemi", "zh": True, "latin": True}),
     ("雷克雅維克", (64.05, -22.10, 64.20, -21.70), {"id": "reykjavik", "zh": True, "latin": True}),
     ("藍湖溫泉", (63.85, -22.50, 63.90, -22.40), {"id": "blue-lagoon", "zh": True, "latin": True}),
-    ("冰島黃金圈", (64.15, -21.25, 64.35, -20.05), {"id": "golden-circle", "zh": True, "latin": True}),
+    ("冰島黃金圈", (64.10, -21.25, 64.35, -20.05), {"id": "golden-circle", "zh": True, "latin": True}),
     ("杜拜", (24.95, 54.95, 25.35, 55.45), {"id": "dubai", "zh": True, "latin": True}),
     ("阿布達比", (24.30, 54.25, 24.60, 54.70), {"id": "abu-dhabi", "zh": True, "latin": True}),
     ("馬爾地夫", (3.75, 73.30, 4.50, 73.70), {"id": "maldives", "zh": True, "latin": True}),
