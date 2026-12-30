@@ -2,6 +2,7 @@
 HOTELS 只用在住宿；CHAINS 用在吃的；MALLS 用在百貨、購物中心。"""
 
 HOTELS = [
+    (r"^studio city (macau|hotel)|新濠影[匯滙]", "新濠影匯"),
     # 萬豪
     (r"jw marriott|jw ?マリオット|jw ?메리어트", "JW萬豪 萬豪"), (r"marriott|マリオット|메리어트|แมริออท", "萬豪"), (r"ritz[- ]?carlton|リッツ・?カールトン|리츠칼튼", "麗思卡爾頓 麗池卡登"),
     (r"\bst\.? regis|セントレジス", "瑞吉"), (r"^(the )?w (hotels?( |$)|(barcelona|london|paris|new york|chicago|philadelphia|montreal|toronto|boston|hollywood|south beach|washington|san francisco|seattle|dubai|bangkok|singapore|kuala lumpur|bali|osaka|seoul|hong kong|taipei|macau|sydney|melbourne|brisbane|rome|budapest|prague|edinburgh|istanbul|amsterdam|verbier|koh samui|maldives|abu dhabi|algarve|ibiza)( |$|,))", "W飯店 W酒店"), (r"westin|ウェスティン|웨스틴", "威斯汀"), (r"four points|フォーポイント|포포인츠", "福朋喜來登 福朋 喜來登"),
@@ -211,6 +212,10 @@ LANDMARKS = {
 # 台灣旅客常講的叫法。EAT 用在吃的，SHOP 用在其他。
 EAT = {
     "JP": [
+        (r"すみっコぐらし", "角落生物 角落小夥伴"),
+        (r"猫カフェ|ねこカフェ|cat caf[eé]", "貓咖啡 貓咪咖啡廳"),
+        (r"(?<!マー)メイド ?(喫茶|カフェ)|めいど ?(喫茶|カフェ)|maid ?caf[eé]|あっとほぉーむ|アットホームカフェ", "女僕咖啡 女僕咖啡廳"),
+        (r"博多一幸舎", "一幸舍 博多一幸舍"),
         (r"勝博殿|とんかつ.{0,6}さぼてん|新宿さぼてん", "勝博殿 炸豬排"),
         (r"名代 ?宇奈とと|宇奈とと", "名代宇奈鳥 宇奈鳥 鰻魚飯"),
         (r"(元祖)? ?串かつ ?.{0,3}だるま(?!ま)", "達摩炸串 炸串達摩 大阪炸串"),
@@ -235,6 +240,7 @@ EAT = {
         (r"鳴門鯛焼", "鳴門鯛魚燒 鯛魚燒"),
     ],
     "KR": [
+        (r"밀면", "小麥冷麵 釜山小麥冷麵"),
         (r"팔색삼겹살|팔색", "八色烤肉 八色五花肉"),
         (r"신당동.{0,4}떡볶이|마복림", "新堂洞辣炒年糕 新堂洞 辣炒年糕"),
         (r"우래옥", "又來屋 平壤冷麵"),
@@ -256,9 +262,11 @@ EAT = {
         (r"bee cheng hiang|美珍香|비첸향", "美珍香 肉乾 肉干 伴手禮"),
     ],
     "VN": [
+        (r"b[úu]n ri[êe]u", "蟹湯米線 番茄蟹湯米線"),
+        (r"c[àa] ph[êe] phin", "滴漏咖啡 越南滴漏咖啡"),
         (r"bánh mì|banh mi", "越式三明治 越南法國麵包"),
         (r"cà phê muối|cafe muối|ca phe muoi", "鹽咖啡"),
-        (r"cao lầu|cao lau", "高樓麵"),
+        (r"cao lầu|cao lau", "高樓麵 三層白米線 會安乾麵"),
         (r"^white rose|bông hồng trắng|bánh bao bánh vạc", "白玫瑰 白玫瑰餃子"),
         (r"cơm gà.{0,12}(hội an|bà buội|bà nga|long)", "會安雞飯 雞飯"),
         (r"bánh xèo|banh xeo", "越南煎餅 煎餅"),
@@ -266,6 +274,7 @@ EAT = {
         (r"bee cheng hiang|美珍香|비첸향", "美珍香 肉乾 肉干 伴手禮"),
     ],
     "HK": [
+        (r"mak man kee|麥文記", "麥文記 雲吞麵"),
         (r"mak.?s noodle|麥奀", "麥奀雲吞麵 麥奀記 雲吞麵"),
         (r"kam wah (cafe|café)|金華冰", "金華冰廳 菠蘿油"),
         (r"四季煲仔飯|four seasons.*clay", "四季煲仔飯"),
@@ -298,10 +307,14 @@ EAT = {
         (r"bee cheng hiang|美珍香|비첸향", "美珍香 肉乾 肉干 伴手禮"),
     ],
     "ID": [
+        (r"bebek (bengil|tepi)|^dirty duck", "髒鴨餐廳 髒鴨飯"),
         (r"bee cheng hiang|美珍香|비첸향", "美珍香 肉乾 肉干 伴手禮"),
     ],
 }
 SHOP = {
+    "US": [(r"^liberty bell", "自由之鐘"), (r"^the high ?line$", "高線公園")],
+    "GB": [(r"^(the )?royal mile", "皇家哩路 皇家英里大道")],
+    "ES": [(r"^casa batll", "巴特由之家 巴特略之家")],
     "JP": [
         (r"ツルハドラッグ|ツルハ", "鶴羽 鶴羽藥妝 藥妝"),
         (r"スギ薬局|スギドラッグ", "杉藥局 藥妝"),
@@ -349,3 +362,18 @@ SHOP = {
         (r"^petronas (twin )?towers?", "雙子塔 雙峰塔"),
     ],
 }
+
+# 來源把診所、銀行、房仲、社區大樓標成餐廳的，不收；名字裡有「賣吃的」字眼（醫院裡的咖啡店、社區門口的麵攤）照收。
+NOT_EATERY = {
+    "KR": r"(의원|치과|치과병원|경찰서|부동산|아파트|초등학교)$",
+    "JP": r"^医療法人|(医院|歯科|クリニック|保育園|不動産|整骨院|美容室|漢方薬局)$",
+    "TH": r"^(คลินิก|โรงพยาบาล|ธนาคาร|โรงเรียน|สำนักงาน|บริษัท|หมู่บ้าน)",
+    "VN": r"^(nha khoa|phòng khám|bất động sản|công ty|văn phòng|chung cư|trường (tiểu|trung|mầm|đại|cao)|bệnh viện|ngân hàng)",
+    "HK": r"中醫|中医|(診所|幼稚園)$", "MO": r"中醫|(診所|幼稚園)$",
+    "US": r"(realty|real estate|dentistry|insurance|family clinic)$",
+}
+EATERY = (r"cafe|café|coffee|cà phê|\bbar\b|\bbia\b|quán|phở|bún|bánh|cơm|trà|food|bistro|kitchen|pizza|candy|카페|커피|식당|カフェ|コーヒー|珈琲|喫茶|レストラン|食堂|デリ|タリーズ"
+          r"|ร้าน|กาแฟ|คาเฟ่|อาหาร|ซีฟู้ด|หมู(?!่)|ข้าว|ก๋วย|เตี๋ยว|ชา(?!ว)|ครัว|ขนม|ลูกชิ้น|ก๋ว|ส้มตำ|ลาบ|ไก่|ปลา|กุ้ง|เบเกอ|餐廳|茶|湯|粥|麵")
+# 來源的 diner 在亞洲是小吃店、小館子，comfort food 是家常菜，bar and grill 是燒烤；歐美才是美式餐廳。
+SMALL_EATERY = {"diner": "小吃 小館", "comfort_food_restaurant": "家常菜", "bar_and_grill_restaurant": "燒烤"}
+REALLY_AMERICAN = r"americ|\bdiner\b|\busa\b|new york|burger|steak|hot ?dog|\bwings?\b|\bribs?\b|\bbbq\b|アメリカ|ダイナー|バーガー|ステーキ|미국|아메리|버거|스테이크|다이너|สเต็ก|เบอร์เกอร์|美式|漢堡"

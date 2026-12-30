@@ -396,6 +396,12 @@ def clean_phone(phone, country):
 HOTEL_BRANDS = [(re.compile(a, re.I), b.split()) for a, b in [*brands.HOTELS, *brands.STAYS]]
 
 
+SMALL_COUNTRIES = {"JP", "KR", *asia.COUNTRIES} - {"GU"}   # 關島是美國
+REALLY_AMERICAN = re.compile(brands.REALLY_AMERICAN, re.I)
+NOT_EATERY = {k: re.compile(v, re.I) for k, v in brands.NOT_EATERY.items()}
+EATERY = re.compile(brands.EATERY, re.I)
+
+
 def keywords(name, path, names, country, is_food):
     """（中文關鍵字, 看店名就知道賣什麼的那一個）。"""
     found, first = [], ""
@@ -409,7 +415,8 @@ def keywords(name, path, names, country, is_food):
             found += table[category].split()
             break
     if country not in europe.COUNTRIES and path and path[-1] not in CATEGORY_WORDS:   # 墨西哥菜、西班牙菜這種亞洲的表沒有的
-        found += europe.CATEGORIES.get(path[-1], "").split()
+        small = brands.SMALL_EATERY.get(path[-1]) if country in SMALL_COUNTRIES and not REALLY_AMERICAN.search(name) else None
+        found += (small or europe.CATEGORIES.get(path[-1], "")).split()
     traditional = name.translate(KANJI) if country == "JP" else name.translate(asia.TRADITIONAL) if country in WEST_AND_ASIA else ""
     if traditional and traditional != name:
         found.append(traditional)
@@ -537,6 +544,8 @@ def kind_of(path, name, confidence, country):
         plain = SOFT.sub(" ", name) if FOODISH.search(SOFT.sub(" ", name)) else name
         if NOT_FOOD.search(plain) or (country in WEST_AND_ASIA and LOCAL_NOT_FOOD[country].search(plain)) or SKIP_FOOD_PATHS & set(path) \
                 or ("food_truck_stand" in path and (country in TRUCK_COUNTRIES or TRUCKS.search(name) or CONVENIENCE.search(name))):
+            return None
+        if country in NOT_EATERY and NOT_EATERY[country].search(name.strip()) and not EATERY.search(name):
             return None
         if "bakery" in path:
             return "bakery"
