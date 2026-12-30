@@ -12,6 +12,7 @@ import shops_asia as asia
 import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
+import shops_dishes as dishes
 import shops_trips as trips
 import shops_names as called
 import shops_seasons as seasons
@@ -97,7 +98,7 @@ for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
     FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"], *((a, b) for a, k, b in [*cities.NAMES.get(_k, []), *trips.NAMES.get(_k, [])] if k in ("food", "cafe", "bakery", "bar"))]]
     PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*called.PLACES.get(_k, []), *((a, b) for a, k, b in [*cities.NAMES.get(_k, []), *trips.NAMES.get(_k, [])] if k not in ("food", "cafe", "bakery", "bar"))]]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
-    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.EAT.get(_k, []), *brands.CHAINS, *brands.PLAIN]]
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.EAT.get(_k, []), *brands.CHAINS, *brands.PLAIN, *dishes.EVERYWHERE, *dishes.LOCAL.get(_k, [])]]
     PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.SHOP.get(_k, []), *brands.MALLS]]
     if _k not in europe.COUNTRIES:
         FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_FOOD]
