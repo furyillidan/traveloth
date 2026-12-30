@@ -101,7 +101,6 @@ PARKS = {
         ('Kungsträdgården', 'sight', '國王花園 公園 櫻花', 59.3313, 18.0716),
     ],
     'AE': [
-        ('Dubai Safari Park', 'sight', '杜拜野生動物園 動物園 親子', 25.1745, 55.4475),
         ('Zabeel Park', 'sight', '扎比爾公園 公園', 25.2349, 55.2974),
         ('Al Barsha Pond Park', 'sight', '巴沙公園 公園', 25.1033, 55.2026),
     ],
