@@ -13,6 +13,7 @@ import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
 import shops_dishes as dishes
+import shops_prayer as prayer
 import shops_fun as fun
 import shops_trips as trips
 import shops_names as called
@@ -284,7 +285,7 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
-FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *prayer.CITIES.get(k, []), *prayer.PARKS.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
@@ -686,6 +687,8 @@ def shops(rows, country, cuisines, box):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"
+        if country in ("SG", "MY") and kind == "temple" and prayer.HINDU.search(" ".join([name, *path]).lower()):
+            words += [w for w in ("印度廟", "興都廟") if w not in words]
         if kind == "hotel":
             words += [w for pattern, chinese in HOTEL_BRANDS if pattern.search(name) for w in chinese if w not in words and w not in name]
             words += [w for w in ("飯店", "旅館", "住宿") if w not in words and w not in name and not re.search(r"camp|キャンプ|캠핑|露營", name, re.I)]   # 日本、韓國只寫英文名的以前沒有
