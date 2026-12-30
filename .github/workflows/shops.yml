@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 排隊中的那次會停在按下去時的舊版；前一輪已經換過檔的話，索引會衝突推不上去。
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,5 +39,5 @@ jobs:
           git add shops tools/names_report.json
           if git diff --cached --quiet; then echo "沒有變"; exit 0; fi
           git commit -m "更新店家資料（Overture Maps）"
-          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push && exit 0; sleep 15; done
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 15; done
           exit 1
