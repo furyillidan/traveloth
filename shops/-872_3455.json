@@ -3,7 +3,7 @@
 ["Scarborough Fare",-43.57317,172.76961,"cafe","+64 3-326-7923","147 Esplanade, Christchurch","","咖啡廳 咖啡 咖啡店 Ocean Cafe & Bar Scarborough"],
 ["Nayland Street Bistro",-43.57141,172.76183,"food","","68 Nayland St, Christchurch","","小酒館 餐酒館"],
 ["Clink",-43.56995,172.75926,"bar","+64 3-326-5353","27 - 29 Wakefield Ave, Christchurch","",""],
-["Bohemian Bakery",-43.56984,172.7599,"bakery","+64 3-326-3357","51 Nayland Street, Sumner","bakery","麵包 法國麵包"],
+["Bohemian Bakery",-43.56984,172.7599,"bakery","+64 3-326-3357","51 Nayland Street, Sumner","bakery","麵包"],
 ["Maru Kitchen",-43.56979,172.75978,"food","","45 Nayland St, Christchurch","sushi","壽司 生魚片 日式料理"],
 ["Cafe Lapines",-43.56977,172.75929,"food","+64 3-926-3899","38 Nayland St, Christchurch","vietnamese","咖啡 咖啡廳 越式 咖啡店 越南料理 越南菜"],
 ["Cornershop Bistro",-43.5697,172.75914,"food","+64 3-326-6720","32 Nayland St, Christchurch","","小酒館 餐酒館"],
@@ -40,6 +40,7 @@
 ["Cave Rock Guest House",-43.56719,172.75871,"hotel","+64 27-436-0212","16 Esplanade, Christchurch","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Brigittes Sumner",-43.56706,172.75916,"cafe","+64 3-244-0481","22A Esplanade, Christchurch","","咖啡廳 咖啡 咖啡店"],
 ["Sumner Ice Cream Parlour & Takeaways",-43.56701,172.75917,"food","+64 3-326-5358","22A Esplanade, Christchurch","ice_cream","冰淇淋"],
+["Stoked Surf School Sumner",-43.56701,172.7597,"gift","+64 27-865-3324","26 Esplanade, Christchurch","","衝浪 衝浪課"],
 ["Beach Bar",-43.56678,172.75906,"bar","+64 3-326-7226","25 Esplanade, Christchurch","","酒吧"],
 ["Sumner Beach",-43.56677,172.75899,"sight","","Cave Rock Courts, 11 Marriner St, Christchurch","","薩姆納海灘 海灘"]
 ]

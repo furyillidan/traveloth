@@ -1,6 +1,7 @@
 [
 ["Albergo Suisse Bellevue",44.14415,9.63858,"hotel","+39 018-7818065","Località Minali, 2, Monterosso al Mare","","飯店 旅館 住宿"],
 ["Spiaggia il Gigante",44.14449,9.64444,"sight","","Monterosso al Mare","","海灘 沙灘"],
+["Carnassa Cinque Terre Kayak Tour",44.14462,9.647,"gift","+39 348-6185603","Via Fegina, 9bis, Monterosso al Mare","","獨木舟 划船 SUP立槳 五漁村"],
 ["Ristorante Barabba",44.14485,9.64524,"food","","Via Padre Giovanni Semeria, 42, Monterosso al Mare","","義大利菜 義大利麵 義大利料理 義式"],
 ["Bar \"Il Gigante\"",44.14486,9.6443,"bar","","Via Fegina, 138, Monterosso al Mare","","咖啡 義式咖啡 酒吧"],
 ["Barabba In White",44.14487,9.64509,"food","+39 335-5230082","Via Fegina, 11, Monterosso al Mare","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -55,7 +56,7 @@
 ["Hotel Punta Mesco",44.14652,9.64624,"hotel","+39 018-7817495","VIA MOLINELLI 35, MONTEROSSO AL MARE","","飯店 旅館 住宿"],
 ["Miachi Rooms",44.14654,9.64288,"hotel","+39 331-1184113","VIA 4 NOVEMBRE 45, MONTEROSSO AL MARE","","民宿 住宿 飯店 旅館"],
 ["La Taverna di Monterosso",44.14659,9.64633,"food","+39 018-7829111","Via Molinelli, 39, Monterosso al Mare","italian","義大利菜 義式 義大利麵 蒙特羅索 義大利料理"],
-["Azienda Agricola Agriturismo Vétua",44.14662,9.6417,"bar","+39 351-3872482","loc. Fuisso, Via IV Novembre, Monterosso al Mare","","葡萄酒 紅酒"],
+["Azienda Agricola Agriturismo Vétua",44.14662,9.6417,"bar","+39 351-3872482","loc. Fuisso, Via IV Novembre, Monterosso al Mare","","農莊餐廳 農莊 葡萄酒 紅酒"],
 ["Affittacamere Lo Scoglio",44.14662,9.64285,"hotel","+39 388-8818374","VIA 4 NOVEMBRE 3, MONTEROSSO AL MARE","","民宿 住宿 飯店 旅館"],
 ["Monterosso bed and sea",44.14666,9.64513,"hotel","+39 327-7133426","Via Padre Semeria, Monterosso al Mare","","飯店 旅館 住宿 蒙特羅索"],
 ["Affittacamere Arcobaleno",44.14672,9.6426,"hotel","+39 018-7809183","VIA 4 NOVEMBRE 75, MONTEROSSO AL MARE","","民宿 住宿 飯店 旅館"],

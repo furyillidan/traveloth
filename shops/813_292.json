@@ -32,7 +32,7 @@
 ["Luigi's Bar",40.65031,14.61279,"cafe","","Via San Giovanni del Toro 1, Ravello","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Casa Mariannina",40.65036,14.64129,"hotel","+39 089-853609","Via Santa Scala, 1, Maiori","","飯店 旅館 住宿"],
 ["Il Faro Di Capo D'orso",40.65038,14.62581,"food","+39 089-877022","Strada Statale Amalfitana, 44, Minori","italian","義式 義大利麵 義大利菜 義大利料理"],
-["Panificio Il Fornaio",40.65039,14.64225,"bakery","+39 349-6537123","Corso Reginna, 69, Maiori","bakery","麵包 法國麵包"],
+["Panificio Il Fornaio",40.65039,14.64225,"bakery","+39 349-6537123","Corso Reginna, 69, Maiori","bakery","麵包"],
 ["King's Bar",40.65042,14.64259,"bar","+39 333-8348006","Corso Reginna, 94, Maiori","","酒吧"],
 ["La Vecchia Cantina",40.65049,14.61117,"food","+39 089-8586203","VIA DELLA MARRA 15, RAVELLO","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Cantine Marisa Cuomo",40.65051,14.62692,"bar","+39 089-830348","VIA GIOVAMBATTISTA LAMA 16, FURORE","","葡萄酒 紅酒"],
@@ -71,6 +71,7 @@
 ["Minori Apartment",40.65112,14.62618,"hotel","+39 089-858597","VIA GERARDO AMATO 10, MINORI","","公寓式酒店 住宿 飯店 旅館"],
 ["Hotel Minori Palace",40.65112,14.62689,"hotel","+39 089-851506","C.so Vittorio Emanuele, 70, Minori","","飯店 旅館 住宿"],
 ["MP Rooftop",40.65114,14.62677,"food","+39 089-851506","Corso Vittorio Emanuele, 70, Minori","","高空酒吧 景觀 夜景 頂樓 屋頂酒吧"],
+["Cooking Class Amalfi Coast Marco e Tano",40.65117,14.60559,"gift","+39 366-2286580","Via Lama di Priso, 1A, Scala","","烹飪課 料理課 體驗 阿瑪菲"],
 ["La Dea Bendata",40.6512,14.62813,"hotel","","VIA LAMA 41, MINORI","","飯店 旅館 住宿"],
 ["Caffetteria Baci e Abbracci - S. Erasmo -",40.65122,14.61167,"food","+39 081-930374","Via Roma, 27, Ravello","ice_cream","咖啡 咖啡廳 冰淇淋 咖啡店"],
 ["La Terrazza",40.65124,14.64295,"food","+39 089-2880857","Via Confalone, 1, Maiori","italian","高空酒吧 景觀 夜景 義式 義大利麵 義大利菜 義大利料理 屋頂酒吧"],
@@ -103,6 +104,7 @@
 ["Casa Raffelina",40.6521,14.62596,"hotel","+39 333-5777612","CORSO VITTORIO EMANUELE 106, MINORI","","飯店 旅館 住宿"],
 ["Casa Vacanze - Minori Centro",40.65223,14.62563,"hotel","","CORSO VITTORIO EMANUELE 117, MINORI","","飯店 旅館 住宿"],
 ["Casa Amorino",40.65238,14.62486,"hotel","+39 089-853375","V. Villamena, 1/3, Minori","","飯店 旅館 住宿"],
+["Sotto i Limoni - Cooking Classes & Lemon Tours",40.6524,14.629,"gift","","Località Annunziata, 6, Minori","","烹飪課 料理課 體驗"],
 ["B&b Il Vetraio",40.65261,14.61243,"hotel","+39 339-3447453","VIALE PARCO DELLA RIMEMBRANZA 37, RAVELLO","","民宿 住宿 飯店 旅館"],
 ["San Domenico Accommodation",40.65274,14.64306,"hotel","+39 347-8231354","Via Roma, 6, Maiori","","飯店 旅館 住宿"],
 ["A casa di Mike",40.65281,14.62363,"hotel","+39 347-6510704","Via Villa Amena, 20, Minori","","飯店 旅館 住宿"],
@@ -184,10 +186,10 @@
 ["Ristorante L'Infinito",40.69699,14.61147,"food","+39 089-855264","via Costantino di Lieto, TRAMONTI","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Il Frescale Country House",40.69741,14.62332,"hotel","+39 089-876317","Via Fiscale, Tramonti","","飯店 旅館 住宿"],
 ["Liquori Badia",40.6981,14.6123,"bar","+39 328-9631878","Piazza Cesarano, 42, Tramonti","","酒廠"],
-["Panificio Imperato Antonio",40.69823,14.61268,"bakery","+39 089-855347","Piazza Cesarano, 20, Tramonti","bakery","麵包 法國麵包"],
+["Panificio Imperato Antonio",40.69823,14.61268,"bakery","+39 089-855347","Piazza Cesarano, 20, Tramonti","bakery","麵包"],
 ["Camping Selva Ranna",40.69867,14.61125,"sight","+39 342-0007025","Strada Chiunzi, Tramonti","","露營 露營區 營地"],
-["Agriturismo da Regina",40.69894,14.64741,"food","+39 089-876007","Via Vaccaro, 90, Tramonti","italian","義式 義大利麵 義大利菜 義大利料理"],
+["Agriturismo da Regina",40.69894,14.64741,"food","+39 089-876007","Via Vaccaro, 90, Tramonti","italian","農莊餐廳 農莊 義式 義大利麵 義大利菜 義大利料理"],
 ["Bar Coccorullo",40.69963,14.61967,"bar","+39 089-876285","Via S. Felice, 97, Tramonti","","咖啡 義式咖啡 酒吧"],
 ["L'oasi di leo Minimarket e Bar",40.69968,14.62034,"bar","+39 334-2559144","Tramonti 72","","酒吧"],
-["Agriturismo Costiera Amalfitana",40.69974,14.61821,"food","+39 089-856192","Via Falcone, 21, Tramonti","italian","義式 義大利麵 義大利菜 阿瑪菲 義大利料理"]
+["Agriturismo Costiera Amalfitana",40.69974,14.61821,"food","+39 089-856192","Via Falcone, 21, Tramonti","italian","農莊餐廳 農莊 義式 義大利麵 義大利菜 阿瑪菲 義大利料理"]
 ]

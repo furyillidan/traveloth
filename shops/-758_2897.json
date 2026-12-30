@@ -55,13 +55,13 @@
 ["BWS",-37.85799,144.88861,"gift","+61 3-9397-6042","121 Victoria St, Melbourne","","酒專賣 葡萄酒 紅酒"],
 ["Rifle Club Hotel",-37.85798,144.88892,"bar","+61 3-9397-6073","121 Victoria St, Melbourne","","澳洲酒館 酒吧 啤酒 英式酒吧"],
 ["Priceline Pharmacy",-37.85798,144.89775,"gift","+61 3-9397-5114","19-21 Douglas Parade, Melbourne","","藥妝 保健食品 便宜藥妝 藥局 藥房"],
-["Marazita Bros.",-37.85793,144.89757,"food","+61 3-9399-9092","19-21 Douglas Pde, Melbourne","","熟食 火腿起司"],
-["Hot Golden Bakery",-37.85789,144.88229,"bakery","+61 3-9397-3905","7/71-79 Kororoit Creek Rd, Melbourne","bakery","麵包 法國麵包"],
-["Bakers Delight",-37.85789,144.89792,"bakery","+61 3-9397-1718","32 Douglas Parade, Melbourne","bakery","麵包 法國麵包 連鎖麵包店"],
+["Marazita Bros.",-37.85793,144.89757,"food","+61 3-9399-9092","19-21 Douglas Pde, Melbourne","","熟食 三明治"],
+["Hot Golden Bakery",-37.85789,144.88229,"bakery","+61 3-9397-3905","7/71-79 Kororoit Creek Rd, Melbourne","bakery","麵包"],
+["Bakers Delight",-37.85789,144.89792,"bakery","+61 3-9397-1718","32 Douglas Parade, Melbourne","bakery","麵包 連鎖麵包店"],
 ["Pizza d'Asporto",-37.85785,144.8821,"food","+61 3-9397-2033","Rifle Range Shopping Centre, Shop 11/71 Kororoit Creek Rd, Melbourne","italian","披薩 比薩 義式 義大利麵 義大利菜 義大利料理"],
 ["Bristol Hotel",-37.85785,144.89027,"bar","+61 3-9397-6088","190 Ferguson Street, Williamstown","","澳洲酒館 酒吧 啤酒 英式酒吧"],
 ["Woolworths",-37.85784,144.88234,"gift","+61 3-8347-6596","71 Kororoit Creek Rd, Melbourne","","超市 伴手禮 Tim Tam"],
-["Routleys Bakery Cafe",-37.85783,144.89745,"cafe","","56 Douglas Pde, Williamstown","","麵包 法國麵包 咖啡 咖啡廳 咖啡店"],
+["Routleys Bakery Cafe",-37.85783,144.89745,"cafe","","56 Douglas Pde, Williamstown","","麵包 咖啡 咖啡廳 咖啡店"],
 ["Feeling Thai Cuisine",-37.85782,144.88217,"food","+61 414-170-299","71-79 Kororoit Creek Rd, Melbourne","thai","泰式 泰國菜 泰式料理"],
 ["Book and Paper Williamstown",-37.85781,144.89796,"gift","+61 3-9397-7784","36 Douglas Parade, Melbourne","","書局 書店"],
 ["Coffeeism",-37.8578,144.88219,"cafe","+61 3-9397-2633","71-79 Kororoit Creek Rd, Melbourne","","咖啡 咖啡廳 咖啡店"],
@@ -111,5 +111,6 @@
 ["Zan Zanz",-37.8518,144.86761,"cafe","+61 404-926-926","2/110 Maddox Rd, Melbourne","","咖啡廳 咖啡 咖啡店"],
 ["Sealand Seafood Distribution",-37.85173,144.86256,"food","+61 412-087-890","34 Chelmsford St, Williamstown","seafood","海鮮 生蠔"],
 ["Provence",-37.85137,144.88669,"cafe","+61 3-9818-3736","Power Medical Centre Dr Tomkin Monica, 125 Power St, Melbourne","","咖啡廳 咖啡 咖啡店"],
-["Marks Quality Cakes",-37.85092,144.8746,"bakery","+61 3-9397-4677","1 Akuna Dr, Melbourne","bakery","甜點 蛋糕 麵包"]
+["Marks Quality Cakes",-37.85092,144.8746,"bakery","+61 3-9397-4677","1 Akuna Dr, Melbourne","bakery","甜點 蛋糕 麵包"],
+["City Edge Motorcycles & City Jet Ski",-37.85043,144.86658,"gift","","5-7 Macaulay St Factory 4, Williamstown","","水上活動 水上摩托車 拖曳傘"]
 ]

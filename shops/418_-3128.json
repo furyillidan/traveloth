@@ -1,6 +1,6 @@
 [
 ["Oli Oli Pizza",20.90101,-156.37222,"food","+1 808-219-1709","63 Anohou St, Paia","pizza","披薩 比薩"],
-["Paia Fish market",20.90219,-156.37178,"food","+1 808-579-8030","Paia","","夏威夷菜 夏威夷料理"],
+["Paia Fish market",20.90219,-156.37178,"food","+1 808-579-8030","Paia","","海鮮 魚 夏威夷菜 夏威夷料理"],
 ["Aloha Massages",20.90624,-156.37416,"gift","+1 808-268-6807","381 Baldwin Ave, Paia","","按摩 SPA"],
 ["Island Fresh Café",20.90773,-156.37532,"cafe","+1 808-495-3133","381 Baldwin Ave, Paia","","咖啡 咖啡廳 咖啡店"],
 ["Mangolani Inn",20.90876,-156.37619,"hotel","+1 808-298-4839","325 Baldwin Ave, Paia","","飯店 旅館 住宿"],
@@ -32,9 +32,9 @@
 ["Vana Paia",20.91587,-156.38191,"food","+1 808-579-6002","93 Hana Hwy #3, Paia","","西班牙小菜 Tapas"],
 ["The Boba Bar",20.91588,-156.3813,"cafe","","2 Baldwin Ave, Paia","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Choice Healthy Kitchen + Juice Bar PAIA",20.9159,-156.38092,"food","+1 808-661-7711","11 Baldwin Ave, Paia","vegetarian","果汁 素食 冰沙 蔬食"],
-["Paia Fish Market Restaurant",20.91592,-156.38129,"food","+1 808-579-8030","100 Hana Hwy, Paia","seafood","海鮮"],
+["Paia Fish Market Restaurant",20.91592,-156.38129,"food","+1 808-579-8030","100 Hana Hwy, Paia","seafood","海鮮 魚"],
 ["Birkenstock",20.91599,-156.3821,"gift","+1 808-579-8303","93 Hana Hwy, Paia","","鞋店 球鞋 運動鞋 鞋子"],
-["Hana Picnic Lunch Company",20.91599,-156.38167,"food","+1 808-579-8686","99 Hana Hwy, Paia","","熟食 火腿起司"],
+["Hana Picnic Lunch Company",20.91599,-156.38167,"food","+1 808-579-8686","99 Hana Hwy, Paia","","熟食 三明治"],
 ["Paia Gelato",20.91599,-156.38161,"food","+1 808-579-9201","99 Hana Hwy C, Paia","dessert","冰淇淋 義式冰淇淋"],
 ["Paia Beach",20.916,-156.38164,"sight","+1 808-579-3080","43 Hana Hwy, Paia","","海灘 沙灘"],
 ["Milagros Food Co.",20.91603,-156.38106,"food","+1 808-579-8755","3 Baldwin Ave, Paia","","墨西哥菜 墨西哥料理"],
@@ -61,7 +61,7 @@
 ["The Gingerbread House",20.92339,-156.36995,"hotel","","19 Aolani Pl, Paia","","飯店 旅館 住宿"],
 ["Kuau Inn",20.92571,-156.36853,"hotel","+1 808-579-6046","676 Hana Hwy, Paia","","飯店 旅館 住宿"],
 ["Ho'okipa Beach",20.92576,-156.36859,"sight","","Paia","","海灘 沙灘"],
-["Mama's Fish House",20.92904,-156.367,"food","+1 808-579-8488","799 Poho Pl, Paia","seafood","媽媽魚屋 海鮮 景觀餐廳 排隊名店"],
+["Mama's Fish House",20.92904,-156.367,"food","+1 808-579-8488","799 Poho Pl, Paia","seafood","媽媽魚屋 海鮮 景觀餐廳 排隊名店 魚"],
 ["Mama Fish House Beach",20.92908,-156.36723,"sight","","135 Aleiki Pl, Paia","","海灘 沙灘"],
 ["Ho'okipa Beach Park",20.93425,-156.35608,"sight","+1 808-572-8122","179 Hana Hwy, Paia","","胡基帕海灘 海龜 衝浪"]
 ]

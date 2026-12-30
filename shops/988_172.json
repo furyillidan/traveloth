@@ -72,7 +72,7 @@
 ["Flammkuchenhof",49.41788,8.64245,"food","+49 6221-7263018","Pariser Weg 1, Heidelberg","","德國菜"],
 ["Hauhecke",49.41962,8.64582,"bar","+49 4962-21831642","Karolingerweg 10, Heidelberg","","酒吧"],
 ["Rene's Kitchen",49.42048,8.6477,"food","+49 176-82443160","Adlerstraße 51, Heidelberg","",""],
-["Hans Breitenstein Bakery",49.42303,8.64893,"bakery","+49 6221-831555","Wallstraße 21, Heidelberg","bakery","麵包 法國麵包"],
+["Hans Breitenstein Bakery",49.42303,8.64893,"bakery","+49 6221-831555","Wallstraße 21, Heidelberg","bakery","麵包"],
 ["de Vino Joachim Mennig Weinimport",49.42326,8.64401,"bar","+49 4962-21914090","Maaßstr. 22, Heidelberg","","葡萄酒 紅酒"],
 ["Straßenfutter",49.42339,8.64669,"food","+49 4962-21840963","Maaßstraße 27, Heidelberg","","餐車 小吃 街頭小吃"],
 ["Zum Hirsch",49.4234,8.64669,"food","+49 6221-840963","Maaßstraße 27, Heidelberg","","德國菜"],
@@ -117,5 +117,6 @@
 ["Hemberger Andreas Bäckerei",49.44876,8.61189,"bakery","+49 4962-032656","Hauptstr. 94, Edingen-Neckarhausen","bakery","麵包"],
 ["Pizzeria Angelo GmbH Edingen",49.44899,8.6115,"food","+49 6203-1079786","Hauptstraße 100, Edingen-Neckarhausen","italian","披薩 比薩 義式 義大利麵 義大利菜 Pizza 義大利料理"],
 ["Ristorante Da Agostino Brühl",49.44941,8.6104,"food","+49 6202-9453913","Mannheimer Straße 5, Edingen-Neckarhausen","","義大利菜 義大利麵 義大利料理 義式"],
+["Seahorse Tauchausrüstungs- und Tauchschule GmbH",49.44954,8.60881,"gift","+49 4962-0381033","Mannheimer Straße 17, Edingen-Neckarhausen","","潛水 浮潛 水肺潛水"],
 ["Aylin's Pizza & Kebabhaus",49.44955,8.61095,"food","","Hauptstraße 108, Edingen-Neckarhausen","","沙威瑪 土耳其烤肉 披薩 比薩 烤肉"]
 ]

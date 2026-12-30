@@ -11,7 +11,7 @@
 ["Freshly Squeezed",43.15559,-79.16829,"cafe","+1 289-434-4205","300 Taylor Rd, Niagara-on-the-Lake","","果汁 冰沙"],
 ["Starbucks",43.15569,-79.1687,"cafe","+1 905-685-7043","300 Taylor Road Pad M, Niagara-on-the-Lake","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["Tim Hortons",43.15608,-79.17025,"cafe","+1 905-682-3305","300 Taylor Rd, Unit 901, Niagara On The Lake","","提姆霍頓 國民咖啡 甜甜圈 咖啡 TimHortons 咖啡廳 咖啡店"],
-["Imperial Meats",43.15613,-79.17011,"food","+1 905-682-3434","300 Taylor Rd, Niagara-on-the-Lake","","熟食 火腿起司"],
+["Imperial Meats",43.15613,-79.17011,"food","+1 905-682-3434","300 Taylor Rd, Niagara-on-the-Lake","","熟食 三明治"],
 ["NOTL Outlet Mall",43.15619,-79.17028,"food","","300 Taylor Rd, Niagara-on-the-Lake","","速食"],
 ["BeaverTails",43.15621,-79.17036,"food","+1 905-685-5762","300 Taylor Road, Niagara-on-the-Lake","dessert","河狸尾巴 海狸尾巴 甜點"],
 ["Chilero",43.15623,-79.17097,"food","","300 Taylor Rd, Niagara-on-the-Lake","","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
@@ -84,5 +84,6 @@
 ["Southbrook Organic Vineyards",43.18959,-79.16148,"bar","+1 905-641-2548","581 Niagara Stone Rd, Niagara-on-the-Lake","","冰酒 酒莊 葡萄酒 紅酒"],
 ["Avondale Dairy Bar",43.19056,-79.19016,"food","+1 905-687-7403","461 Stewart Rd, Niagara-on-the-Lake","ice_cream","冰淇淋"],
 ["The Hare Wine Co.",43.19515,-79.15633,"bar","+1 905-684-4994","769 Niagara Stone Rd, Niagara-on-the-Lake","","葡萄酒 紅酒"],
+["Grape and Wine Tours",43.19561,-79.1567,"gift","+1 905-682-4920","758 Niagara Stone Rd, Niagara-on-the-Lake","","導覽 在地導覽 一日遊"],
 ["De Simone Vineyards",43.19888,-79.1517,"bar","+1 905-684-1547","865 Niagara Stone Rd, Niagara-on-the-Lake","","冰酒 酒莊 葡萄酒 紅酒"]
 ]
