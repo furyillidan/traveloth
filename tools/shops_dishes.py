@@ -3,12 +3,12 @@
 # 哪一國都可能出現的。
 EVERYWHERE = [
     (r"\bbiryani\b|\bbiriyani\b", "印度香飯 印度菜"), (r"\bdosas?\b", "印度薄餅 南印度菜"), (r"\bmasala\b", "印度菜 咖哩"), (r"\bpitas?\b", "口袋餅 中東菜"),
-    (r"\bmomos\b|\bmomo (house|hut|cafe|king|point)\b", "尼泊爾餃子"), (r"\bjerk\b|\bjamaican\b", "牙買加烤雞 加勒比菜"), (r"(?<!red )\bwings\b|\bchicken wing\b", "雞翅 炸雞"),
+    (r"\bmomos\b|\bmomo (house|hut|king|point)\b", "尼泊爾餃子"), (r"\bjerk\b|\bjamaican\b", "牙買加烤雞 加勒比菜"), (r"(?<!red )\bwings\b|\bchicken wing\b", "雞翅 炸雞"),
     (r"\bempanadas?\b", "餡餅"), (r"\buy?i?gh?ur\b", "新疆菜 維吾爾菜"), (r"\bteppan(yaki)?\b", "鐵板燒"), (r"\bpok[eèé]( ?(bowl|bar|house|shop))?\b", "夏威夷生魚飯"),
     (r"shawa?rma", "沙威瑪 中東菜"), (r"samgyup ?s", "韓式烤肉 五花肉"), (r"\boakberry\b|\ba[çc]a[íi]\b", "巴西莓 果昔碗"), (r"\bsoups?\b(?! kitchen)", "湯"),
     (r"\bcouscous\b", "北非小米 摩洛哥菜"), (r"\bfish (market|house|restaurant|grill|shack)\b", "海鮮 魚"), (r"\bnando'?s\b", "南多士 葡式烤雞"),
 ]
-_WEST = [(r"\bwok\b", "中餐 快炒"), (r"\bantojitos\b", "墨西哥小吃 墨西哥菜"), (r"\bbakehouse\b", "麵包 麵包店")]
+_WEST = [(r"\bwok\b", "中餐 快炒"), (r"\bantojitos\b", "拉丁美洲小吃 墨西哥小吃"), (r"\bbakehouse\b", "麵包 麵包店")]
 
 LOCAL = {
     "JP": [(r"^グリル|グリル$", "洋食 西餐"), (r"^からやま", "炸雞 唐揚"), (r"ダイニング ?バー", "餐酒館 酒吧")],
