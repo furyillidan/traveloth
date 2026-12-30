@@ -35,12 +35,14 @@ FUN = [
     (r"\bsurf(ing)? ?-?(school|lessons?|camp|academy|rentals?|hire|class|adventures?)|サーフィン(スクール|体験)|서핑|escuela de surf|[ée]cole de surf", "衝浪 衝浪課", None),
     (r"jet ?-?skis?\b|para ?-?sail|wake ?-?(board|park)|fly ?-?board|sea ?walk(er|ing)|banana boat|マリンスポーツ|수상 ?(레저|스키)", "水上活動 水上摩托車 拖曳傘", None),
     (r"(sport ?-?|deep sea |sea |night |ice |fly )?fishing (charters?|trips?|tours?|guides?)", "釣魚 出海釣魚", None),
+    (r"\bduty.?free\b(?!.*(diplomat|car\b|cars|office|gmbh|americas (inc|llc)))", "免稅店 伴手禮", None),
     (r"go-?karts?|karting|カート(場|ランド)|고카트|\bluge\b", "卡丁車 賽車", None),
     (r"(?<!police )(shooting|gun) range(?!.*school)|실탄사격", "射擊場 靶場", None),
     (r"\b(bike|bicycle|cycle|e-?bike|vélo|velo)s? ?-?(rentals?|hire|rent)\b|rent ?-?a ?-?bike|fietsverhuur|fietsenverhuur|location (de )?v[ée]los?|alquiler (de )?bici|noleggio bici|fahrradverleih|レンタサイクル|レンタルサイクル|자전거 ?(대여|렌탈)|cho thuê xe đạp|เช่าจักรยาน", "租腳踏車 腳踏車 單車出租", None),
 ]
 # 名字沒寫、但來源分類夠清楚的：分類 → （店名要有的字, 可信度, 中文詞）。
 PATHS = {
+    "duty_free_store": (r"duty|tax.?free|免税|免稅|면세|dufry|heinemann|king power|dfs\b|travel retail|aelia|lotte|shilla", 0.65, "免稅店 伴手禮"),
     "water_park": (r"aqua(?!tic)|water ?(park|world|slide)|splash|slide|ウォーター|워터|아쿠아|สวนน้ำ|\bwet\b|lagoon|wave|công viên nước", 0.75, "水上樂園 玩水 親子"),
     "ski_and_snowboard_store": (r"\bskis?\b|snow|board|sport|スキー|스키|\bevo\b", 0.85, "滑雪用品 租雪具 滑雪"),
 }
