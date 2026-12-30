@@ -306,6 +306,21 @@ REGIONS = [
     ("台灣其他景點住宿", (21.7, 118.0, 26.5, 122.2), {"id": "taiwan-sight", "kinds": SIGHT_KINDS}),
     # 露營用：全台灣的營地、加油站、超市、戶外用品、淋浴間、溫泉澡堂（山上也要有，城市的格子涵蓋不到）。
     ("台灣露營", (21.85, 119.95, 25.35, 122.05), {"id": "taiwan-camp", "kinds": CAMP_KINDS, "step": 0.5}),
+    # 2026-12-30 加的。
+    ("皮皮島", (7.65, 98.70, 7.85, 98.85), {"id": "koh-phi-phi", "zh": True}),
+    ("蘭塔島", (7.45, 99.00, 7.70, 99.15), {"id": "koh-lanta", "zh": True}),
+    ("象島", (11.95, 102.25, 12.20, 102.45), {"id": "koh-chang", "zh": True}),
+    ("沙美島", (12.50, 101.40, 12.60, 101.50), {"id": "koh-samet", "zh": True}),
+    ("順化", (16.35, 107.45, 16.60, 107.70), {"id": "hue"}),
+    ("棉堡", (37.75, 29.00, 38.00, 29.20), {"id": "pamukkale", "zh": True, "latin": True}),
+    ("以弗所、庫薩達瑟", (37.80, 27.20, 38.00, 27.45), {"id": "ephesus", "zh": True, "latin": True}),
+    ("巨石陣、索爾茲伯里", (51.05, -1.90, 51.20, -1.75), {"id": "stonehenge", "zh": True, "latin": True}),
+    ("科茲窩", (51.70, -2.00, 52.10, -1.60), {"id": "cotswolds", "zh": True, "latin": True}),
+    ("約克", (53.90, -1.20, 54.00, -1.00), {"id": "york", "zh": True, "latin": True}),
+    ("羊角村", (52.65, 6.00, 52.80, 6.20), {"id": "giethoorn", "zh": True, "latin": True}),
+    ("蒙特勒", (46.35, 6.80, 46.50, 7.00), {"id": "montreux", "zh": True, "latin": True}),
+    ("羚羊峽谷、馬蹄灣", (36.80, -111.60, 37.00, -111.30), {"id": "page", "zh": True, "latin": True}),
+    ("惠斯勒", (50.05, -123.05, 50.20, -122.85), {"id": "whistler", "zh": True, "latin": True}),
 ]
 
 ENDPOINTS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",

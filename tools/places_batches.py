@@ -41,10 +41,10 @@ BATCHES = {
     "macau": ("china/macau", ["macau"]),
     "korea": ("south-korea", ["seoul", "busan", "jeju", "gyeongju", "daegu", "incheon", "yeosu", "suncheon", "pohang", "andong",
                                "chuncheon-gapyeong", "tongyeong-geoje"]),
-    "thailand": ("thailand", ["bangkok", "chiang-mai", "phuket", "pattaya", "krabi", "samui", "hua-hin", "koh-phangan", "koh-tao", "ayutthaya", "chiang-rai", "maeklong", "kanchanaburi", "khao-yai", "pai"]),
+    "thailand": ("thailand", ["bangkok", "chiang-mai", "phuket", "pattaya", "krabi", "samui", "hua-hin", "koh-phangan", "koh-tao", "ayutthaya", "chiang-rai", "maeklong", "kanchanaburi", "khao-yai", "pai", "koh-phi-phi", "koh-lanta", "koh-chang", "koh-samet"]),
     "malaysia-singapore": ("malaysia-singapore-brunei", ["kuala-lumpur", "singapore", "penang", "malacca",
                                                          "kota-kinabalu", "langkawi", "putrajaya", "genting", "johor-bahru", "ipoh", "cameron-highlands"]),
-    "vietnam": ("vietnam", ["hanoi", "ho-chi-minh", "da-nang", "nha-trang", "phu-quoc", "da-lat", "ha-long", "sa-pa", "ninh-binh", "mui-ne"]),
+    "vietnam": ("vietnam", ["hanoi", "ho-chi-minh", "da-nang", "nha-trang", "phu-quoc", "da-lat", "ha-long", "sa-pa", "ninh-binh", "mui-ne", "hue"]),
     "philippines": ("philippines", ["manila", "cebu", "boracay", "bohol", "el-nido", "puerto-princesa"]),
     "cambodia": ("cambodia", ["siem-reap", "phnom-penh"]),
     "bali": ("indonesia/nusa-tenggara", ["bali"]),
@@ -66,7 +66,7 @@ BATCHES = {
     "los-angeles": ("../north-america/us/california/socal", ["los-angeles", "anaheim", "malibu", "long-beach", "san-diego"]),
     "san-francisco": ("../north-america/us/california/norcal", ["san-francisco", "silicon-valley", "marin"]),
     "las-vegas": ("../north-america/us/nevada", ["las-vegas"]),
-    "grand-canyon": ("../north-america/us/arizona", ["grand-canyon"]),
+    "grand-canyon": ("../north-america/us/arizona", ["grand-canyon", "page"]),
     "hawaii": ("../north-america/us/hawaii", ["oahu", "maui"]),
     "seattle": ("../north-america/us/washington", ["seattle"]),
     # 2026-12-27 加的。鏡像有切得比較小的就用鏡像的（義大利各大區、土耳其各區、多倫多一帶）。
@@ -74,13 +74,13 @@ BATCHES = {
     "florence": (MIRROR + "../europe/italy/toscana", ["florence", "pisa"]),
     "milan": (MIRROR + "../europe/italy/lombardia", ["milan"]),
     "cinque-terre": (MIRROR + "../europe/italy/liguria", ["cinque-terre"]),
-    "switzerland": ("../europe/switzerland", ["zurich", "rhine-falls", "lucerne", "titlis", "interlaken-jungfrau", "zermatt", "geneva", "bern"]),
+    "switzerland": ("../europe/switzerland", ["zurich", "rhine-falls", "lucerne", "titlis", "interlaken-jungfrau", "zermatt", "geneva", "bern", "montreux"]),
     "munich": ("../europe/germany/bayern/oberbayern", ["munich"]),
     "neuschwanstein": ("../europe/germany/bayern/schwaben", ["neuschwanstein"]),
     "istanbul": (MIRROR + "../europe/turkey/marmara", ["istanbul"]),
     "cappadocia": (MIRROR + "../europe/turkey/central_anatolia", ["cappadocia"]),
     "new-zealand": ("../australia-oceania/new-zealand", ["auckland", "hobbiton", "rotorua", "queenstown", "glenorchy", "christchurch", "wellington", "wanaka", "tekapo-mount-cook"]),
-    "vancouver": ("../north-america/canada/british-columbia", ["vancouver", "victoria-bc"]),
+    "vancouver": ("../north-america/canada/british-columbia", ["vancouver", "victoria-bc", "whistler"]),
     "toronto": (MIRROR + "../north-america/canada/ontario/golden_horseshoe", ["toronto", "niagara"]),
     "banff": ("../north-america/canada/alberta", ["banff", "lake-louise"]),
     # 2026-12-29 加的。鏡像有小檔的用鏡像，沒有的用 Geofabrik。
@@ -96,7 +96,7 @@ BATCHES = {
     "manchester": (MIRROR + "../europe/united_kingdom/england/north_west", ["manchester", "liverpool"]),
     "oxford": (MIRROR + "../europe/united_kingdom/england/south_east", ["oxford"]),
     "cambridge": (MIRROR + "../europe/united_kingdom/england/east", ["cambridge"]),
-    "bath": (MIRROR + "../europe/united_kingdom/england/south_west", ["bath"]),
+    "bath": (MIRROR + "../europe/united_kingdom/england/south_west", ["bath", "stonehenge", "cotswolds"]),
     "berlin": ("../europe/germany/brandenburg", ["berlin", "potsdam"]),
     "frankfurt": ("../europe/germany/hessen", ["frankfurt"]),
     "hamburg": ("../europe/germany/hamburg", ["hamburg"]),
@@ -139,6 +139,10 @@ BATCHES = {
     "uae": (MIRROR + "../asia/united_arab_emirates", ["dubai", "abu-dhabi"]),
     "maldives": (MIRROR + "../asia/maldives", ["maldives"]),
     "laos": (MIRROR + "../asia/laos", ["vientiane", "luang-prabang"]),
+    # 2026-12-30 加的。
+    "aegean": (MIRROR + "../europe/turkey/aegean", ["pamukkale", "ephesus"]),
+    "york": (MIRROR + "../europe/united_kingdom/england/yorkshire_and_the_humber", ["york"]),
+    "giethoorn": (MIRROR + "../europe/netherlands/overijssel", ["giethoorn"]),
 }
 
 

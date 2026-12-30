@@ -125,6 +125,9 @@ on:
           - uae
           - maldives
           - laos
+          - aegean
+          - york
+          - giethoorn
 
 permissions:
   contents: write

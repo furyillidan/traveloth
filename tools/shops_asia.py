@@ -230,6 +230,8 @@ FAMOUS = {
 CALLING = {"HK": "852", "MO": "853", "TH": "66", "VN": "84", "SG": "65", "MY": "60", "PH": "63", "ID": "62", "GU": "1671", "PW": "680", "KH": "855", "LA": "856", "MV": "960"}
 # 只在那一國比對的地名（曼谷也有叫 Bali 的店）。
 LOCAL_AREAS = {
+    "TH": [(r"phi ?phi|พีพี", "皮皮島 PP島"), (r"\blanta|ลันตา", "蘭塔島"), (r"(koh|ko) chang\b|เกาะช้าง", "象島"), (r"same[td]\b|เสม็ด", "沙美島")],
+    "VN": [(r"\bhu[eế]\b", "順化")],
     "ID": [(r"\bkuta\b", "庫塔"), (r"seminyak", "水明漾 塞米亞克"), (r"canggu|berawa|pererenan", "倉古 長谷"), (r"\bubud\b", "烏布"), (r"uluwatu|pecatu", "烏魯瓦圖"), (r"jimbaran", "金巴蘭"), (r"nusa dua", "努沙杜瓦"), (r"\bsanur\b", "沙努爾"), (r"legian", "雷吉安"), (r"penida", "佩尼達島 珀尼達島"), (r"lembongan", "藍夢島"),
            (r"denpasar", "登巴薩 丹帕沙"), (r"kintamani", "京打馬尼 金塔馬尼"), (r"lovina", "羅威那"), (r"\bamed\b", "艾湄灣 阿湄"), (r"bedugul", "貝都古"), (r"\bbali\b", "峇里島 巴里島")],
     "GU": [(r"tumon", "杜夢灣"), (r"tamuning", "塔穆寧"), (r"hag[aå]t[nñ]a|\bagana\b", "阿加尼亞"), (r"\bguam\b", "關島")],

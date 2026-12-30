@@ -132,6 +132,9 @@ europe.FAMOUS.update({k: [] for k in COUNTRIES})   # 景點在 shops_cities.py
 
 # 已有國家後來加的城市（跟 gen_shops.py 的 ABROAD 一樣）。
 europe.NEW_CITIES += [
+    (51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00),   # GB：巨石陣、科茲窩、約克
+    (52.65, 6.00, 52.80, 6.20), (46.35, 6.80, 46.50, 7.00), (37.75, 29.00, 38.00, 29.20), (37.80, 27.20, 38.00, 27.45),   # NL 羊角村、CH 蒙特勒、TR 棉堡和以弗所
+    (36.80, -111.60, 37.00, -111.30), (50.05, -123.05, 50.20, -122.85),   # US 羚羊峽谷、CA 惠斯勒
     (43.65, 7.15, 43.80, 7.50), (45.70, 4.75, 45.80, 4.95), (48.50, 7.65, 48.65, 7.85), (48.00, 7.25, 48.25, 7.40), (48.55, -1.55, 48.70, -1.40),   # FR
     (55.85, -3.40, 56.00, -3.05), (53.40, -2.35, 53.55, -2.15), (53.35, -3.05, 53.45, -2.85), (51.70, -1.40, 51.90, -1.10), (52.15, 0.05, 52.25, 0.20), (51.35, -2.45, 51.45, -2.30),   # GB
     (40.70, 14.10, 40.95, 14.55), (40.50, 14.15, 40.70, 14.70),   # IT
@@ -150,15 +153,18 @@ _LETTERS_BY_COUNTRY = {
     "ES": [(r"\bmadrid\b", "馬德里")],
     "FR": [(r"\bnice\b(?=.*(hotel|airport|gare|vieux|old))|^nice\b", "尼斯"), (r"monaco|monte[- ]?carlo", "摩納哥 蒙地卡羅"), (r"\blyon", "里昂"), (r"strasbourg", "史特拉斯堡"), (r"\bcolmar\b", "科爾馬"), (r"mont[- ]saint[- ]michel", "聖米歇爾山")],
     "IT": [(r"napoli|naples", "拿坡里 那不勒斯"), (r"amalfi", "阿瑪菲"), (r"positano", "波西塔諾"), (r"sorrento", "蘇連多"), (r"pompe[ii]i?", "龐貝"), (r"\bcapri\b", "卡布里島")],
-    "GB": [(r"edinburgh", "愛丁堡"), (r"manchester", "曼徹斯特"), (r"liverpool", "利物浦"), (r"cambridge", "劍橋"), (r"\boxford\b", "牛津"), (r"^bath\b|\bin bath$", "巴斯")],
+    "GB": [(r"edinburgh", "愛丁堡"), (r"manchester", "曼徹斯特"), (r"liverpool", "利物浦"), (r"cambridge", "劍橋"), (r"\boxford\b", "牛津"), (r"^bath\b|\bin bath$", "巴斯"),
+           (r"(?<!new )(?<!of )\byork\b(?!shire)", "約克"), (r"salisbury", "索爾茲伯里 索茲斯柏立"), (r"stonehenge", "巨石陣"), (r"cotswold", "科茲窩 科茲沃爾德"), (r"bourton", "水上伯頓"), (r"\bbibury", "拜伯里")],
     "DE": [(r"berlin", "柏林"), (r"potsdam", "波茲坦"), (r"frankfurt", "法蘭克福"), (r"hamburg(?!er)", "漢堡市"), (r"k[öo]ln|cologne", "科隆"), (r"heidelberg", "海德堡"), (r"rothenburg", "羅騰堡")],
     "AT": [(r"salzburg", "薩爾斯堡 薩爾茲堡"), (r"hallstatt", "哈修塔特 哈爾施塔特"), (r"innsbruck", "因斯布魯克")],
     "CZ": [(r"karlovy vary|carlsbad", "卡羅維瓦利")],
-    "CH": [(r"gen[eè]ve|geneva|\bgenf\b", "日內瓦"), (r"\bbern\b", "伯恩")],
+    "CH": [(r"gen[eè]ve|geneva|\bgenf\b", "日內瓦"), (r"\bbern\b", "伯恩"), (r"montreux", "蒙特勒 蒙投"), (r"\bvevey\b", "沃韋 威維")],
     "AU": [(r"\bperth\b", "伯斯"), (r"fremantle", "費里曼圖"), (r"adelaide", "阿德雷德"), (r"hobart", "荷巴特"), (r"tasmania", "塔斯馬尼亞")],
     "NZ": [(r"wellington(?! boot)", "威靈頓"), (r"w[aā]naka", "瓦納卡"), (r"tekapo", "蒂卡波"), (r"mt\.? cook|mount cook|aoraki", "庫克山")],
-    "CA": [(r"montr[ée]al", "蒙特婁"), (r"qu[ée]bec", "魁北克"), (r"\bvictoria\b(?!'s)", "維多利亞")],
-    "US": [(r"\bboston\b", "波士頓"), (r"washington,? d\.?c", "華盛頓"), (r"\bchicago\b", "芝加哥"), (r"philadelphia|\bphilly\b", "費城"), (r"san diego", "聖地牙哥"), (r"orlando", "奧蘭多"), (r"\bmaui\b", "茂宜島 茂伊島")],
+    "NL": [(r"giethoorn", "羊角村")],
+    "TR": [(r"pamukkale", "棉堡 帕木克卡萊"), (r"ku[sş]adas[ıi]", "庫薩達瑟 庫薩達斯"), (r"\bsel[cç]uk\b", "塞爾丘克"), (r"\bephesus\b", "以弗所"), (r"[sş]irince", "席林傑"), (r"denizli", "代尼茲利")],
+    "CA": [(r"montr[ée]al", "蒙特婁"), (r"qu[ée]bec", "魁北克"), (r"\bvictoria\b(?!'s)", "維多利亞"), (r"whistler", "惠斯勒")],
+    "US": [(r"\bboston\b", "波士頓"), (r"washington,? d\.?c", "華盛頓"), (r"\bchicago\b", "芝加哥"), (r"philadelphia|\bphilly\b", "費城"), (r"san diego", "聖地牙哥"), (r"orlando", "奧蘭多"), (r"\bmaui\b", "茂宜島 茂伊島"), (r"antelope canyon", "羚羊峽谷"), (r"horseshoe bend", "馬蹄灣"), (r"lake powell", "鮑威爾湖 包偉湖")],
 }
 
 # 已有國家後來加的城市名：App 選了城市再搜尋時用得到，店名有城市名的也看得懂。
