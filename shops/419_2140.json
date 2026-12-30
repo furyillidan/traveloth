@@ -1,5 +1,6 @@
 [
 ["The Yen Residences Halong",20.95003,107.03899,"hotel","+84 33-462-3626","Sun Plaza Grand World Halong, Đường Hạ Long","","飯店 旅館 住宿"],
+["Chợ đêm Hạ Long Bazaar",20.95005,107.04315,"market","","Quảng trường Mặt Trời, Lê Thánh Tông - Thành phố Hạ Long - T. Quảng Ni","","下龍夜市 夜市 市場 宵夜 小吃"],
 ["Minh Châu Hotel and Coffee",20.95006,107.03837,"hotel","+84 88-896-6786","9A Cái Dăm, Hạ Long","","飯店 旅館 住宿"],
 ["Maris Hotel and Coffee",20.9501,107.03983,"hotel","+84 35-755-5288","Sun Plaza Grand World, Số E341, Hạ Long","","飯店 旅館 住宿"],
 ["Ala Carte Ha Long Bay Homestay",20.95014,107.03838,"hotel","+84 78-240-8276","Quảng trường Hạ Long Marina, Đường Hoàng Quốc Việt, Bãi Cháy, TP Hạ Lo","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
@@ -7,6 +8,7 @@
 ["Hải Sản Thanh Nga",20.95023,107.03808,"food","+84 96-716-4456","chợ Ngô Quyền, Tp Bắc Giang","seafood","海鮮"],
 ["Khách sạn Hạ Long",20.95024,107.03806,"hotel","+84 96-740-0365","Hà Anh Hotel, 565 Đường Hạ Long","","飯店 旅館 住宿"],
 ["ASEAN Ha Long Hotel",20.95024,107.03808,"hotel","+84 97-552-2299","Đường Hậu Cần, phường Bãi Cháy, Hạ Long","","飯店 旅館 住宿"],
+["Bãi Tắm Bãi Cháy",20.95024,107.03808,"sight","+84 33-382-4867","Hạ Long, Bãi Cháy","","拜齋海灘 白齋海灘 海灘"],
 ["Hạ Long Plus Hotel",20.95024,107.03808,"hotel","+84 36-561-3338","\"Tổ 1, Khu 2, Thành phố Hạ Long, Ha Long, Vietnam\"","","飯店 旅館 住宿"],
 ["Mr CK Green Bay",20.95024,107.03808,"hotel","+84 96-948-1558","Mr CK Green Bay Đường Hoàng Quốc Việt, Hạ Long","","飯店 旅館 住宿"],
 ["NhÀ HÀNg TrÂU VÀNg",20.95024,107.03808,"food","","Bến xe Bãi Cháy, Hạ Long","","越式 餐廳 越南料理 越南菜"],
@@ -264,7 +266,6 @@
 ["Song Lộc Hotel Hạ Long",20.95638,107.02174,"hotel","+84 96-196-5399","2 Đường Hạ Long","","飯店 旅館 住宿"],
 ["Khách Sạn Vườn Đào Bãi Cháy",20.9564,107.04646,"hotel","+84 86-939-1078","Vườn đào, Bãi cháy, Hạ Long","","飯店 旅館 住宿"],
 ["Hạ Long Victoria Hotel",20.95641,107.04876,"hotel","+84 90-625-2888","98 Hạ Long","","飯店 旅館 住宿"],
-["Halong Bãi Cháy Beach",20.95641,107.04916,"sight","","Quảng Ninh, Hạ Long","","海灘 沙灘"],
 ["Bánh Cuốn Chả Mực Hạ Long Phạm Ngọc",20.95643,107.01631,"food","+84 91-114-3333","Hạ Long","","粉捲 越式腸粉 花枝餅 下龍灣名產"],
 ["Royal Lotus Hotel Halong",20.95643,107.01818,"hotel","+84 20-3626-9999","Ô A13, Lô 1, Khu Đô thị Đông Hùng Thắng, 2 Đại lộ Hạ Long Marine","","飯店 旅館 住宿"],
 ["Bon Cafe",20.95645,107.02009,"cafe","+84 33-381-5569","Cái Dăm","","咖啡 咖啡廳 咖啡店"],
