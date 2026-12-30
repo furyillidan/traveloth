@@ -7,7 +7,7 @@ import re
 LEAST = 0.6
 NOT_PATHS = {"food_and_drink", "lodging", "health_care", "geographic_entities"}
 # 批發、修理、買賣船、協會、廣告、個人打卡。
-NOT = (r"santander|swim(ming)? (school|academy)|swim academy|大学|営業所|予約センター|エージェンシー|株式会社|productions?\b|\bfilms?\b|communications|hair|detail|locker|helium|flor(al|ist|al)|flowers|candles|repair|teknik servis|servic(e|ing) (cent|dept)|dealer|\bsales?\b|\bsupply\b|supplies|wholesale|storage|insurance|parts\b|manufactur|equipment (co|ltd)|commercial div|\bdiving board|dive bar|dive watch|\bclub\b|associat|federation|foundation|society|council|\bteam\b|"
+NOT = (r"santander|\bsecurity\b|swim(ming)? (school|academy)|swim academy|大学|営業所|予約センター|エージェンシー|株式会社|productions?\b|\bfilms?\b|communications|hair|detail|locker|helium|flor(al|ist|al)|flowers|candles|repair|teknik servis|servic(e|ing) (cent|dept)|dealer|\bsales?\b|\bsupply\b|supplies|wholesale|storage|insurance|parts\b|manufactur|equipment (co|ltd)|commercial div|\bdiving board|dive bar|dive watch|\bclub\b|associat|federation|foundation|society|council|\bteam\b|"
        r"championship|festival|\brace\b|racing club|photograph|marketing|consult|academy award|\bpools?\b|party (rental|supply|hire)|bounce|inflatable|jumping castle|balloon (decor|art|shop|bouquet|deliver|garland|twist)|\bbuketi|parking|\bboat ?yard|boat ?works|"
        r"marine (service|supply)|trailer|apartment|vacation home|school bus|visa\b|recruit|real ?estate|former|closed|修理|販売|買取|工場|協会|連盟|同好会|部$|협회|동호회|연맹|수리|ซ่อม|sửa|[!?❤️~]")
 FUN = [
