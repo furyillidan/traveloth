@@ -12,6 +12,7 @@ import shops_asia as asia
 import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
+import shops_trips as trips
 import shops_names as called
 import shops_seasons as seasons
 import shops_english  # noqa: F401  把澳洲、美國併進 europe 的表
@@ -93,8 +94,8 @@ for _k in WORDS:
     PLACE_WORDS[_k] += [(re.compile(a, _flags), b) for a, b in [*more.PLACES.get(_k, []), *more.PLACES.get(_all, [])]]
 STORES = {k: [(re.compile(a, re.I if k in WEST_AND_ASIA else 0), b) for a, b in v] for k, v in {**more.STORES, **europe.STORES}.items()}
 for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
-    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"], *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k in ("food", "cafe", "bakery", "bar"))]]
-    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*called.PLACES.get(_k, []), *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k not in ("food", "cafe", "bakery", "bar"))]]
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"], *((a, b) for a, k, b in [*cities.NAMES.get(_k, []), *trips.NAMES.get(_k, [])] if k in ("food", "cafe", "bakery", "bar"))]]
+    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*called.PLACES.get(_k, []), *((a, b) for a, k, b in [*cities.NAMES.get(_k, []), *trips.NAMES.get(_k, [])] if k not in ("food", "cafe", "bakery", "bar"))]]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
     FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.EAT.get(_k, []), *brands.CHAINS, *brands.PLAIN]]
     PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.SHOP.get(_k, []), *brands.MALLS]]
@@ -281,7 +282,7 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
-FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
