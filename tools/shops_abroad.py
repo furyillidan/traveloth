@@ -9,6 +9,7 @@ import math
 import re
 
 import shops_asia as asia
+import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
 import shops_names as called
@@ -95,6 +96,8 @@ for _k in WORDS:   # 每一國共用的（shops_words.py 最下面）
     FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*more.SHARED_FOOD, *called.SHOPS.get(_k, []), *called.SHOPS["ALL"], *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k in ("food", "cafe", "bakery", "bar"))]]
     PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*called.PLACES.get(_k, []), *((a, b) for a, k, b in cities.NAMES.get(_k, []) if k not in ("food", "cafe", "bakery", "bar"))]]
     STORES[_k] += [(re.compile(a, re.I), b) for a, b in more.SHARED_STORES]
+    FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in [*brands.CHAINS, *brands.PLAIN]]
+    PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in brands.MALLS]
     if _k not in europe.COUNTRIES:
         FOOD_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_FOOD]
         PLACE_WORDS[_k] += [(re.compile(a, re.I), b) for a, b in more.ASIA_PLACES]
@@ -388,6 +391,9 @@ def clean_phone(phone, country):
     return f"+{code} {local[:area]}-{local[area:-4]}-{local[-4:]}"
 
 
+HOTEL_BRANDS = [(re.compile(a, re.I), b.split()) for a, b in [*brands.HOTELS, *brands.STAYS]]
+
+
 def keywords(name, path, names, country, is_food):
     """（中文關鍵字, 看店名就知道賣什麼的那一個）。"""
     found, first = [], ""
@@ -661,6 +667,9 @@ def shops(rows, country, cuisines, box):
             hint = known[1].split()[0] if known else first or HINTS.get(kind, "")
             if hint and len(name) + len(hint) < 48:
                 name = f"{name}（{hint}）"
+        if kind == "hotel":
+            words += [w for pattern, chinese in HOTEL_BRANDS if pattern.search(name) for w in chinese if w not in words and w not in name]
+            words += [w for w in ("飯店", "旅館", "住宿") if w not in words and w not in name and not re.search(r"camp|キャンプ|캠핑|露營", name, re.I)]   # 日本、韓國只寫英文名的以前沒有
         words = same_things(words, name, country)
         if country in europe.TIDY:
             words = europe.TIDY[country](words, kind, name)
