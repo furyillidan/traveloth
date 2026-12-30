@@ -1,6 +1,6 @@
 [
 ["Starbucks",28.3556,-81.31034,"cafe","+1 407-979-4734","14259 Nona North Road, Orlando","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["Chipotle Mexican Grill",28.35563,-81.31038,"food","","14229 Nona North Road, Orlando","","墨西哥菜 塔可 燒烤 烤肉 速食 墨西哥料理 塔可餅 捲餅"],
+["Chipotle Mexican Grill",28.35563,-81.31038,"food","","14229 Nona North Road, Orlando","","墨西哥菜 塔可 燒烤 烤肉 墨西哥料理 速食 塔可餅 捲餅"],
 ["McDonald's",28.35605,-81.30952,"food","","6015 Beth Rd, Orlando","","麥當勞 速食"],
 ["Chick-fil-A",28.35621,-81.31035,"food","","14239 Nona North Road, Orlando","","炸雞 速食"],
 ["Starbucks",28.35643,-81.31046,"cafe","","14324 Boggy Creek Rd, Orlando","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
@@ -14,8 +14,8 @@
 ["Barnes & Noble",28.36504,-81.30251,"gift","","6039 Lake Nona Blvd, Orlando","","書店"],
 ["Cañonita at Lake Nona West",28.36546,-81.30247,"food","+1 407-214-7448","5947 Lake Nona Blvd, Orlando","",""],
 ["Giovanni's Pizzeria & Kitchen",28.36564,-81.31205,"food","+1 407-857-4992","14177 Lake Nona Blvd, Orlando","italian","披薩 比薩 義式 義大利麵 義大利菜 Pizza 義大利料理"],
-["Nordstrom Rack",28.36626,-81.30588,"gift","","6015 Lake Nona Blvd, Orlando","","折扣服飾 便宜名牌 衣服"],
-["SpringHill Suites",28.36649,-81.31127,"hotel","+1 407-313-3012","13700 Boggy Creek Rd., Orlando","","飯店 旅館 住宿"],
+["Nordstrom Rack",28.36626,-81.30588,"gift","","6015 Lake Nona Blvd, Orlando","","折扣服飾 便宜名牌 衣服 諾德斯特龍 折扣百貨 Outlet"],
+["SpringHill Suites",28.36649,-81.31127,"hotel","+1 407-313-3012","13700 Boggy Creek Rd., Orlando","","飯店 旅館 住宿 萬豪"],
 ["Starbucks",28.36682,-81.30416,"cafe","","6065 Lake Nona Blvd, Orlando","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["Target",28.36818,-81.30323,"gift","","6065 Lake Nona Blvd, Orlando","","超市 平價百貨 生活用品"],
 ["Tacos La Milpa",28.38427,-81.31626,"food","+1 925-446-7492","12340 Boggy Creek Rd, Orlando","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],

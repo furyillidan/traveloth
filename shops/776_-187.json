@@ -17,12 +17,12 @@
 ["Sintra's Farming Family",38.80224,-9.34292,"hotel","+351 920-24-6261","Rua Mercado 12, Sintra","","飯店 旅館 住宿 辛特拉"],
 ["Tentações",38.80243,-9.33694,"cafe","+351 215-83-3212","Rua Manuel Guimarães 1A, Urbanização Cabeço da Fonte, 2725-677 Mem Mar","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Sushi Friendly",38.80305,-9.34447,"food","+351 926-73-7369","Praceta Rocha Martins 21 D, Sintra","","壽司 生魚片 日式料理"],
-["Mythus Snack Bar",38.80316,-9.34014,"cafe","+351 927-05-3468","R. Viana Mota 39 Lj A, Sintra","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Mythus Snack Bar",38.80316,-9.34014,"cafe","+351 927-05-3468","R. Viana Mota 39 Lj A, Sintra","coffee_shop","小吃 點心 咖啡 咖啡廳 咖啡店 街頭小吃"],
 ["Sun House - Alojamento - Near Sintra",38.80329,-9.3187,"hotel","+351 918-39-5500","R. Cedros 15, Sintra","","民宿 住宿 飯店 旅館 辛特拉"],
 ["Café Central Snack - Bar",38.80338,-9.34136,"cafe","+351 219-21-3610","Estrada de Algueirão 95A, Sintra","","咖啡 咖啡廳 咖啡店"],
 ["Café Parque",38.80344,-9.34508,"cafe","+351 211-65-0920","Praceta Rocha Martins 28a, Sintra","","咖啡 咖啡廳 咖啡店"],
 ["Churrasco",38.80357,-9.34136,"food","+351 214-05-8950","R. Padre Manuel da Nóbrega, Sintra","",""],
-["Malabaristesfera Ristorante Italiano E Pizzeria",38.80358,-9.33849,"food","+351 932-38-8849","Rua dos Morés 69, Sintra","pizza","披薩 比薩 義大利菜 義大利麵 Pizza 義大利料理"],
+["Malabaristesfera Ristorante Italiano E Pizzeria",38.80358,-9.33849,"food","+351 932-38-8849","Rua dos Morés 69, Sintra","pizza","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
 ["Cervejaria Ponto De Encontro",38.80387,-9.3427,"bar","+351 241-36-3560","Rua Capitão Pais Falcato, 8, Algueirão","","啤酒 海鮮 葡萄牙菜 英式酒吧 酒吧"],
 ["Restaurante Ponto De Encontro",38.80389,-9.34264,"food","+351 218-07-7007","R. Casal da Cavaleira 13 A, Sintra","","西班牙小菜 Tapas"],
 ["Sr. Prego",38.80474,-9.33707,"food","+351 219-20-0604","R. da Igreja n6, Sintra","",""],
@@ -54,7 +54,7 @@
 ["Garden Lodge Sintra",38.84419,-9.33784,"hotel","","Sintra","","飯店 旅館 住宿 辛特拉"],
 ["O Rocha",38.84499,-9.33632,"food","+351 219-27-1103","Av. da Aviação Portuguesa 62, Sintra","","地中海料理"],
 ["Cafe Central De Morelena",38.84528,-9.31718,"cafe","+351 219-27-0280","Perto de: Cafe Central De Morelena, 38.84515929027301,-9.3172161186026","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["O Avião Café Snack Bar",38.84636,-9.33783,"cafe","+351 219-67-2615","Avenida dos Combatentes do Ultramar 28, Sintra","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["O Avião Café Snack Bar",38.84636,-9.33783,"cafe","+351 219-67-2615","Avenida dos Combatentes do Ultramar 28, Sintra","coffee_shop","咖啡 咖啡廳 小吃 點心 咖啡店 街頭小吃"],
 ["Café Restaurante Avenida",38.84671,-9.34067,"food","+351 219-27-0586","Av. Combatentes do Ultramar 88, Sintra","","咖啡 咖啡廳 咖啡店"],
 ["Restaurante O Lavrador",38.84692,-9.33194,"food","+351 219-27-9603","Avenida Aviação Portuguesa 29R/CF, Sintra","",""]
 ]

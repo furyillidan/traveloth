@@ -1,11 +1,11 @@
 [
 ["Starbucks",51.85001,-1.22955,"cafe","+44 1869-717355","Bicester Road Bicester, Oxfordshire","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["Costa Coffee",51.85011,-1.22934,"cafe","+44 8456-008545","A34, Bicester","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Costa Coffee",51.85011,-1.22934,"cafe","+44 8456-008545","A34, Bicester","coffee_shop","咖啡 咖啡廳 咖世家 連鎖咖啡 咖啡店"],
 ["KFC Weston-on-the-Green - Bicester Road",51.85051,-1.22911,"food","+44 20-3038-1394","A34 A34, Bicester","","炸雞 肯德基 速食"],
-["Marks and Spencer",51.85072,-1.22859,"gift","+44 1869-351107","Bicester Road Weston-On-The-Green","","瑪莎 超市 伴手禮 餅乾"],
+["Marks and Spencer",51.85072,-1.22859,"gift","+44 1869-351107","Bicester Road Weston-On-The-Green","","瑪莎 超市 伴手禮 餅乾 瑪莎百貨 馬莎百貨"],
 ["M&S Foodhall",51.85073,-1.22837,"gift","+44 1869-351107","A34, Bicester","","瑪莎 超市 伴手禮 餅乾"],
 ["M&S Simply Food",51.85075,-1.22835,"gift","","Bicester Road Weston-On-The-Green","","瑪莎 超市 伴手禮 餅乾"],
-["Costa Express",51.85201,-1.22485,"cafe","","Weston-on-the-Green Bicester","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Costa Express",51.85201,-1.22485,"cafe","","Weston-on-the-Green Bicester","coffee_shop","咖世家 連鎖咖啡 咖啡 咖啡廳 咖啡店"],
 ["The Chequers",51.85708,-1.22188,"bar","+44 1869-368480","Northampton Rd, Bicester","","英式酒吧 酒吧 啤酒"],
 ["Weston Manor Hotel",51.85733,-1.22231,"hotel","+44 1869-350621","Northampton Road, Bicester","","飯店 旅館 住宿"],
 ["The Milk Shed",51.86127,-1.22199,"cafe","+44 1869-571374","Manor Farm, Northampton Rd, Bicester","","咖啡廳 咖啡 咖啡店"],
@@ -15,6 +15,6 @@
 ["Ben Jonson Spud Pub",51.86567,-1.22734,"bar","+44 1869-350222","Bicester","","啤酒 酒吧 英式酒吧"],
 ["Cherwell Valley",51.86647,-1.22785,"food","+44 1869-346060","Bicester","",""],
 ["Westfield Court House B&B",51.86651,-1.2298,"hotel","+44 1869-350777","North Lane, Bicester","","民宿 住宿 飯店 旅館"],
-["Travelodge",51.88868,-1.22707,"hotel","","Northampton Road, Bicester","","飯店 旅館 住宿"],
+["Travelodge",51.88868,-1.22707,"hotel","","Northampton Road, Bicester","","飯店 旅館 住宿 旅客之家"],
 ["Afternoon Tea",51.8891,-1.2003,"food","+44 1869-241204","Bicester Hotel Golf and Spa Akeman St, Chesterton","","下午茶"]
 ]

@@ -1,6 +1,6 @@
 [
-["Ciao Ciao Ristorante Pizzeria",46.95773,8.34171,"food","+41 41-610-15-16","Gruobstrasse 1, Ennetmoos","pizza","披薩 比薩 義大利菜 義大利麵 Pizza 義大利料理"],
-["Da Pippo Ristorante Pizzeria",46.95774,8.34171,"food","+41 41-530-42-46","Gruobstrasse 1, Ennetmoos","pizza","披薩 比薩 義大利菜 義大利麵 Pizza 義大利料理"],
+["Ciao Ciao Ristorante Pizzeria",46.95773,8.34171,"food","+41 41-610-15-16","Gruobstrasse 1, Ennetmoos","pizza","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
+["Da Pippo Ristorante Pizzeria",46.95774,8.34171,"food","+41 41-530-42-46","Gruobstrasse 1, Ennetmoos","pizza","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
 ["Siebe Dupf Kellerei AG, Stans",46.96883,8.34511,"bar","+41 41-610-62-11","Galgenried 6, Stans","","酒廠"],
 ["Esalen Massage",46.97378,8.33844,"gift","+41 76-366-61-12","Rotzbergstrasse 1, Stansstad","","按摩 SPA"],
 ["Kafi Figaro",46.97469,8.34292,"food","+41 41-610-93-93","Feld 5, Stansstad","","自助餐"],
@@ -29,7 +29,7 @@
 ["Seerestaurant Belvédère",46.98335,8.31195,"food","+41 41-630-30-35","Seestrasse 18B, Hergiswil","",""],
 ["Seehotel Belvedere",46.98359,8.31201,"hotel","+41 41-632-33-33","Seestrasse 18, Hergiswil NW","","飯店 旅館 住宿"],
 ["Restaurant Felsenblick",46.98369,8.31139,"food","+41 41-630-36-36","Seestrasse 13, Hergiswil","",""],
-["Rungruang Thai Restaurant & Takeaway",46.98398,8.31143,"food","+41 41-630-15-50","Dorfplatz 1, Hergiswil NW","thai","泰式 泰式料理 泰國菜"],
+["Rungruang Thai Restaurant & Takeaway",46.98398,8.31143,"food","+41 41-630-15-50","Dorfplatz 1, Hergiswil NW","thai","泰式 泰國菜 泰式料理"],
 ["Nabucco",46.98436,8.31099,"food","+41 41-630-39-39","Dorfplatz 4, Hergiswil","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Sommerbar - Rossliplatz am See in Hergiswil NW",46.98458,8.31128,"food","+41 79-616-65-15","Seestr, Hergiswil","",""],
 ["Son Tovell Olivenöl Schweiz",46.98518,8.31081,"food","+41 79-581-18-78","Neuschwändistrasse 54c, Engelberg","",""],

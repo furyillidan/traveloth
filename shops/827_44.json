@@ -4,7 +4,7 @@
 ["Casa Carmen Port Olímpic",41.38771,2.20221,"food","+34 931-315-593","del Port Olímpic, Balcó Gastronòmic del Port Olímpic, Moll de Gregal","",""],
 ["El Celler del Roxci",41.38784,2.20155,"food","+34 932-251-965","Moll de Gregal, 26, Barcelona","","葡萄酒 香艾酒 紅酒"],
 ["Las Muns",41.38784,2.20209,"food","","Moll de Gregal, 33, Barcelona","","拉丁美洲菜"],
-["La Taberna Gallega",41.38796,2.20146,"food","+34 932-211-524","Moll de Gregal, 23, Barcelona","seafood","海鮮"],
+["La Taberna Gallega",41.38796,2.20146,"food","+34 932-211-524","Moll de Gregal, 23, Barcelona","seafood","小酒館 海鮮"],
 ["El Cangrejo Loco",41.38797,2.20205,"food","+34 938-205-654","Moll de Gregal, 29, Loc 4, Barcelona","seafood","海鮮"],
 ["Nuara",41.38813,2.20154,"food","+34 932-216-704","Moll de Gregal, Local 11, Barcelona","","地中海料理"],
 ["Tocca",41.38818,2.2017,"food","+34 932-218-460","Moll del Gregal, 20-21, Barcelona","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -44,7 +44,7 @@
 ["Can Fisher",41.39474,2.2064,"food","+34 935-971-840","Av. del Litoral, 64, Barcelona","seafood","海鮮"],
 ["El Santet",41.39478,2.20067,"bar","+34 603-941-156","Av. d'Icària, 215, Barcelona","","酒吧"],
 ["Rinrada Thai Massage Studio",41.39495,2.20043,"gift","+34 612-501-000","Carrer De Badajoz 10, Barcelona","","按摩 SPA 公寓式酒店 住宿"],
-["Al 13 Sports Bar",41.39495,2.20101,"bar","+34 930-243-875","Carrer del Taulat, 1, Barcelona","","運動酒吧 酒吧"],
+["Al 13 Sports Bar",41.39495,2.20101,"bar","+34 930-243-875","Carrer del Taulat, 1, Barcelona","","運動酒吧 看球 酒吧"],
 ["Mantra Ritual Thai Massage",41.39499,2.20048,"gift","+34 612-501-000","Calle Badajoz, 10, Barcelona","","按摩 SPA"],
 ["El Chiringuito",41.3953,2.2075,"bar","+34 648-943-803","Platja del Bogatell, S/N, Barcelona","","酒吧"],
 ["Platja Del Poble Nou",41.39601,2.20836,"sight","","Barcelona","","海灘 沙灘 Playa para Perros Bcn"],
@@ -65,7 +65,7 @@
 ["Marbella Beach Barcelona City",41.3983,2.21193,"sight","","Platja de la Mar Bella, Avinguda del Litoral, 82, Barcelona","","海灘 沙灘 巴塞隆納 Mar bella (playa nudista)"],
 ["Hostal Poblenou Bed & Breakfast",41.39831,2.20434,"hotel","+34 932-212-601","Carrer del Taulat, 30, Barcelona","","民宿 平價旅館 住宿 飯店 旅館 新村區"],
 ["Chiringuito BeGay",41.39833,2.2119,"bar","+34 608-302-454","Platja De La Mar Bella, Barcelona","","酒吧"],
-["Vrutal | Vegan Burger Poblenou",41.39836,2.20502,"food","+34 934-914-806","Rambla del Poblenou, 16, Bajos 4, Barcelona","burger","漢堡 素食 新村區 蔬食"],
+["Vrutal | Vegan Burger Poblenou",41.39836,2.20502,"food","+34 934-914-806","Rambla del Poblenou, 16, Bajos 4, Barcelona","burger","漢堡 素食 蔬食 新村區"],
 ["QuickGreek",41.39837,2.20482,"food","+34 936-675-803","Rambla del Poblenou, 11, Barcelona","","希臘菜 希臘料理"],
 ["Blu Bar",41.39841,2.20458,"bar","+34 932-210-971","Rambla del Poblenou, 11, 11-13, Barcelona","","酒吧"],
 ["Da Nanni Pizzeria",41.39841,2.20492,"food","+34 930-117-166","Rambla Del Poblenou 20, Barcelona","pizza","披薩 比薩 Pizza"],
@@ -74,7 +74,7 @@
 ["La Real",41.39851,2.20355,"food","+34 937-204-049","C. del Dr. Trueta, 218, Barcelona","burger","漢堡"],
 ["La Mar Bella",41.39851,2.20444,"food","+34 932-254-427","Carrer del Taulat, 81, Barcelona","seafood","海鮮"],
 ["Da Nanni BCN",41.39853,2.20477,"food","+34 930-117-166","Rambla del Poblenou, 20, Barcelona","italian","義式 義大利麵 義大利菜 巴塞隆納 義大利料理"],
-["Taberna Trueta 218",41.39861,2.20368,"food","+34 933-158-455","Carrer Del Doctor Trueta 218, Barcelona","","西班牙小菜 Tapas"],
+["Taberna Trueta 218",41.39861,2.20368,"food","+34 933-158-455","Carrer Del Doctor Trueta 218, Barcelona","","小酒館 西班牙小菜 Tapas"],
 ["Kuletos",41.39866,2.20376,"food","+34 932-254-394","Carrer del Dr. Trueta Nº 220, Barcelona","","西班牙菜 西班牙料理"],
 ["Repúblic Cafè",41.39868,2.20453,"cafe","+34 667-687-250","Rambla del Poblenou, 22, Barcelona","","咖啡 咖啡廳 咖啡店"],
 ["Hansen Bar",41.39869,2.20421,"food","+34 932-216-079","Rambla del Poblenou, 19, Barcelona","",""],
@@ -144,5 +144,5 @@
 ["La Esquineta",41.3999,2.20313,"food","+34 932-777-244","Carrer de Marià Aguiló, 96, Barcelona","pizza","披薩 比薩 Pizza"],
 ["La Roda",41.39991,2.20257,"food","+34 933-003-138","Rambla del Poblenou, 45, Barcelona","","西班牙菜 西班牙料理"],
 ["Lo De Mili",41.39996,2.20548,"cafe","","18 Carrer de l'Amistat, Barcelona","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Travelodge Barcelona Poblenou",41.39998,2.20099,"hotel","+34 936-241-802","Carrer De Llull 170, Barcelona","","飯店 旅館 住宿 新村區 巴塞隆納"]
+["Travelodge Barcelona Poblenou",41.39998,2.20099,"hotel","+34 936-241-802","Carrer De Llull 170, Barcelona","","飯店 旅館 住宿 新村區 巴塞隆納 旅客之家"]
 ]

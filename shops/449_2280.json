@@ -32,7 +32,7 @@
 ["Kazutoyo",22.45164,114.0024,"food","+852 2338-9002","Shop 13, Lower Ground Level, Tin Yiu Plaza, New Territories","sushi","壽司 生魚片 日式料理"],
 ["仙跡岩 - 嘉湖會所店",22.45168,114.00066,"food","+852 2345-8138","Tin Wu Rd, 1號嘉湖會所P樓","chinese","中式 中餐 中華料理"],
 ["Rural Burgerism",22.45168,114.00094,"food","+852 5400-2269","Tin Wu Rd, D10 1/F, New Territories","burger","漢堡"],
-["Mamma Mia Italian Restaurant",22.45169,114.00134,"food","+852 2813-6689","新北江商場二樓53號鋪（金銘潮州粉麵樓上","italian","義式 義大利麵 義大利料理"],
+["Mamma Mia Italian Restaurant",22.45169,114.00134,"food","+852 2813-6689","新北江商場二樓53號鋪（金銘潮州粉麵樓上","italian","義大利料理 義式 義大利麵"],
 ["潤記餐廳",22.45173,114.03004,"cafe","+852 2880-0983","德業街12號寶威大廈","","茶餐廳 冰室"],
 ["肥佬肉餅專門店",22.45176,114.0013,"food","+852 9518-3084","Kingswood Richly Plaza, 1號 Tin Wu Rd","",""],
 ["坤記粥店",22.45179,114.00129,"food","","1 Tin Wu Rd, New Territories","chinese","中式 中餐 中華料理 粥粉麵"],
@@ -88,7 +88,7 @@
 ["Green River Restaurant",22.4569,114.00404,"food","+852 3691-8093","Shop 117, 1/F, Fortune Kingswood 2, 12-18 Tin Yan Rd, Hong Kong","chinese","粵菜 港式"],
 ["彩逸皇宮",22.45691,114.00402,"food","+852 2254-3322","天恩路12-18號置富嘉湖二期","chinese","中式 中餐 中華料理"],
 ["羊城海鮮酒家",22.45692,114.00367,"food","","Kingswood Ginza, 18 Tian En Lu, New Territories","","飲茶 港點 腸粉 蝦餃"],
-["China Land Restaurant",22.45692,114.00395,"food","+852 2146-1881","置 富 嘉 湖 百老匯 戲院 號 置 富 嘉 湖 二 期 2 樓 216A 至 F 舖, 12 Tin Yan Rd","chinese","中式 中餐 中華料理"],
+["China Land Restaurant",22.45692,114.00395,"food","+852 2146-1881","置 富 嘉 湖 百老匯 戲院 號 置 富 嘉 湖 二 期 2 樓 216A 至 F 舖, 12 Tin Yan Rd","chinese","中餐 中國菜 中式 中華料理"],
 ["Tai Hing",22.45693,114.00516,"cafe","+852 2897-1566","Shop 102, 1/F, Fortune Kingswood 2, 12-18 Tin Yan Rd, Tin Shui Wai, Ho","","太興 茶餐廳 冰室"],
 ["Ten Ren's Tea 天仁茗茶",22.45695,114.00391,"cafe","+852 5726-4468","Shop G28, G/F, +WOO (Phase 2), Tin Shui Wai","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
 ["Tokyo Tsukiji",22.45697,114.00492,"food","+852 2267-9208","Eat East (Fortune Kingswood), Kingswood Ginza, 18 Tin Yan Rd, New Terr","japanese","涮涮鍋 日式 日本料理 日式料理"],
@@ -201,5 +201,5 @@
 ["牛奶冰室",22.47759,114.04518,"food","","錦綉花園c座地下4號舖","","茶餐廳 菠蘿包 菠蘿油 絲襪奶茶 西多士 蛋治"],
 ["大家樂",22.47765,114.04555,"food","+852 2471-1209","教育路9-13號興發大廈","","速食 咖啡 咖啡廳 咖啡店 Cafe de Coral"],
 ["喜悅軒",22.4778,114.04542,"food","+852 2668-0562","錦綉花園市中心b座","chinese","中式 中餐 中華料理"],
-["Chicken Factory (錦銹花園店)",22.47783,114.0454,"food","+852 2443-6951","New Territories","","炸雞"]
+["Chicken Factory (錦銹花園店)",22.47783,114.0454,"food","+852 2443-6951","New Territories","","雞肉 炸雞"]
 ]

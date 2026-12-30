@@ -18,7 +18,7 @@
 ["Le Royal",43.75222,7.43909,"bar","","7, ave. de France, Roquebrune-Cap-Martin","","酒吧"],
 ["Boulangerie Sbcf",43.75224,7.43925,"bakery","+33 4-93-96-11-64","8 avenue de France, Roquebrune Cap Martin","bakery","麵包 法國麵包"],
 ["Le Fournil De Lulu",43.75225,7.43905,"food","+33 6-31-54-60-08","7 avenue de France, Roquebrune-Cap-Martin","burger","漢堡"],
-["Oltre Bistrot",43.75232,7.4391,"food","+33 6-51-47-32-98","7 Av. de France, Roquebrune-Cap-Martin","","小酒館 法式 法國料理"],
+["Oltre Bistrot",43.75232,7.4391,"food","+33 6-51-47-32-98","7 Av. de France, Roquebrune-Cap-Martin","","小酒館 法式 餐酒館 法國料理"],
 ["Siciliana",43.75235,7.43908,"food","","7 avenue de France, Roquebrune Cap Martin","pizza","披薩 比薩 Pizza"],
 ["Le Vietnam",43.75253,7.4395,"food","+33 4-93-78-69-78","16 avenue de France, Roquebrune-Cap-Martin","vietnamese","越式 越南料理 越南菜"],
 ["Pizza Di Famiglia",43.75256,7.43946,"food","+33 4-93-83-98-43","11 avenue de France, Roquebrune Cap Martin","pizza","披薩 比薩"],
@@ -38,7 +38,7 @@
 ["Restaurant Beau Séjour",43.78656,7.44364,"food","+33 4-93-41-46-15","14 Place de la République, Gorbio","",""],
 ["Patisserie Gérard Canet",43.78674,7.44412,"bakery","+33 4-93-72-32-21","Sablettes, Voute 3 Esplanade Des Sablettes, Gorbio","bakery","甜點 蛋糕 麵包"],
 ["Bar-Restaurant Les Terrasses",43.78679,7.44363,"food","","88 Place de la République, Gorbio","",""],
-["Bistrot de L'Orme",43.78679,7.44366,"food","+33 4-93-57-41-37","88 Pl. de la République, Gorbio","french","小酒館 法式 法國菜 法國料理"],
+["Bistrot de L'Orme",43.78679,7.44366,"food","+33 4-93-57-41-37","88 Pl. de la République, Gorbio","french","小酒館 法式 餐酒館 法國菜 法國料理"],
 ["Restaurant La Cassolette",43.78697,7.44355,"food","+33 4-93-04-63-82","20 avenue du Général de Gaulle, La Brigue","french","法式 法國菜 法國料理"],
 ["Gîte L'hermitage",43.78771,7.44382,"hotel","","68 avenue du Général de Gaulle, Gorbio","","飯店 旅館 住宿"],
 ["Camping la giandolla",43.78814,7.44344,"sight","+33 6-30-78-33-74","44 Chem. du Doyen Pierre Rochard, Gorbio","","露營 露營區 營地"]

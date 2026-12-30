@@ -1,11 +1,11 @@
 [
-["Osteria Da Bardin",44.15197,9.78468,"food","+39 018-71312377","STRADA PROVINCIALE DELLA VAL GRAVEGLIA 55, RICCÒ DEL GOLFO DI SPEZIA","","義大利菜 義大利麵 義大利料理"],
+["Osteria Da Bardin",44.15197,9.78468,"food","+39 018-71312377","STRADA PROVINCIALE DELLA VAL GRAVEGLIA 55, RICCÒ DEL GOLFO DI SPEZIA","","義大利菜 義大利麵 義大利料理 義式"],
 ["Villa Daura",44.15216,9.76221,"hotel","+39 351-5168512","VIA ROMA 54, RICCÒ DEL GOLFO DI SPEZIA","","飯店 旅館 住宿"],
-["Ristorante Pizzeria Golden Hen",44.15302,9.76563,"food","+39 339-4896494","VIA AURELIA 231, RICCÒ DEL GOLFO DI SPEZIA","","披薩 比薩 義大利菜 義大利麵 Pizza 義大利料理"],
+["Ristorante Pizzeria Golden Hen",44.15302,9.76563,"food","+39 339-4896494","VIA AURELIA 231, RICCÒ DEL GOLFO DI SPEZIA","","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
 ["Bed and Breakfast / Ristorante Golden Hen",44.15302,9.76566,"hotel","+39 334-8994177","Via Aurelia, 231, Riccò del Golfo di Spezia","","民宿 住宿 飯店 旅館"],
 ["Hotel Luna Rossa",44.1531,9.7852,"hotel","+39 018-7769806","Via Valle 4 B, Riccò del Golfo di Spezia","","飯店 旅館 住宿"],
 ["Locanda Ca' D'anna",44.15312,9.78503,"hotel","+39 320-7586877","VIA VALLE 4, RICCÒ DEL GOLFO DI SPEZIA","","飯店 旅館 住宿"],
-["Ristorante Da Pietro",44.15322,9.7835,"food","+39 018-7769525","Via Graveglia Bivio di Polverara, 36, Riccò del Golfo di Spezia","italian","義大利菜 義大利麵 義式 義大利料理"],
+["Ristorante Da Pietro",44.15322,9.7835,"food","+39 018-7769525","Via Graveglia Bivio di Polverara, 36, Riccò del Golfo di Spezia","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Farmacia Valdivara",44.15379,9.76502,"gift","+39 018-7925122","V. Aurelia, 201, Riccò del Golfo di Spezia","","藥局 藥妝 藥房"],
 ["Carrefour Express",44.15444,9.76449,"gift","+39 018-7925036","SS1 VIA AURELIA 162, Riccò Del Golfo","","超市 伴手禮"],
 ["Pasticceria Bar Codeglia",44.15447,9.76467,"bakery","+39 018-7926064","Via Aurelia, 185, Riccò del Golfo di Spezia","bakery","甜點 蛋糕 麵包"],
@@ -17,7 +17,7 @@
 ["I Gelsi e I Castagni",44.15744,9.79467,"hotel","+39 371-5408587","Via Valle, 17, Riccò del Golfo di Spezia","","飯店 旅館 住宿"],
 ["Domus Antiqua B&b",44.15763,9.75114,"hotel","+39 366-1019612","VIA SAN BARTOLOMEO 38, RICCÒ DEL GOLFO DI SPEZIA","","民宿 住宿 飯店 旅館"],
 ["Le Rondini",44.16171,9.75889,"hotel","+39 018-7925143","Via Aurelia, 3, Riccò del Golfo di Spezia","","飯店 旅館 住宿"],
-["Trattoria La Pineta",44.16174,9.79152,"food","+39 018-7769002","VIA VALLE 21, RICCÒ DEL GOLFO DI SPEZIA","italian","義大利菜 義大利麵 義式 義大利料理"],
+["Trattoria La Pineta",44.16174,9.79152,"food","+39 018-7769002","VIA VALLE 21, RICCÒ DEL GOLFO DI SPEZIA","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["agriturismo la pineta",44.16251,9.79156,"hotel","+39 018-7769002","Via Valle, 25, Riccò del Golfo di Spezia","","飯店 旅館 住宿"],
 ["Agriturismo La Pineta di Polverara",44.16256,9.79139,"food","+39 018-7769002","Via Valle, 25, Riccò del Golfo di Spezia","",""],
 ["Bed & Breakfast La Fontanella",44.16377,9.7924,"hotel","+39 328-7399129","Via Valle, 57, Riccò del Golfo di Spezia","","民宿 住宿 飯店 旅館"],
@@ -33,5 +33,5 @@
 ["Caffetteria Del Ponte",44.19605,9.76819,"bar","+39 018-7883705","Beverino","","咖啡 咖啡廳 酒吧 咖啡店"],
 ["Al Castello Da Annamaria",44.19794,9.78639,"hotel","+39 333-1017095","Via Roma, 1, Beverino","","城堡 飯店 旅館 住宿"],
 ["Hotel Palazzo costa",44.19799,9.78563,"hotel","+39 018-7918117","15 Via Castagnarossa, Beverino","","飯店 旅館 住宿"],
-["Osteria del Castello",44.19808,9.78636,"food","+39 370-3277447","Via Roma, 21, Beverino","","義大利菜 義大利麵 義大利料理"]
+["Osteria del Castello",44.19808,9.78636,"food","+39 370-3277447","Via Roma, 21, Beverino","","義大利菜 義大利麵 義大利料理 義式"]
 ]

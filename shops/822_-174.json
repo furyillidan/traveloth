@@ -19,7 +19,7 @@
 ["Gaia Surf House",41.11113,-8.6619,"hotel","+351 912-27-2639","Rua do Alto das Chaquedas 381, Vila Nova de Gaia","","飯店 旅館 住宿 加亞新城"],
 ["Paredão Bar",41.1126,-8.66272,"bar","+351 227-72-0693","Av. da Beira-Mar 2780, Vila Nova de Gaia","","調酒 酒吧 雞尾酒"],
 ["Oficina Do Pão",41.11305,-8.65036,"bakery","+351 227-13-5958","Av. Poe. Eugénio de Andrade 1687, Vila Nova de Gaia","bakery","麵包"],
-["Ristorante Pizzeria S. Martino",41.11396,-8.66218,"food","+351 224-03-0083","Rua de Salgueiros 49, Vila Nova de Gaia","italian","披薩 比薩 義大利菜 義大利麵 義式 Pizza 義大利料理"],
+["Ristorante Pizzeria S. Martino",41.11396,-8.66218,"food","+351 224-03-0083","Rua de Salgueiros 49, Vila Nova de Gaia","italian","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
 ["Ar de Mar",41.11513,-8.66295,"cafe","+351 227-72-0693","Avenida Beira Mar, Vila Nova de Gaia","","咖啡廳 咖啡 咖啡店"],
 ["Arco E Meio",41.11621,-8.65927,"bar","","Av. de Diogo Leite 438, Vila Nova de Gaia","","葡萄酒 酒吧 紅酒"],
 ["Grão d'Areia",41.11641,-8.6629,"food","+351 916-05-7558","Avenida Beira-mar, Praia de Canide-Norte, Vila Nova de Gaia","",""],
@@ -95,7 +95,7 @@
 ["Caffa Rio - Coffee And Brunch",41.1407,-8.65146,"cafe","","700–774 Avenida Afonso de Albuquerque, Vila Nova de Gaia","","早午餐 早餐 咖啡 咖啡廳 咖啡店"],
 ["Kaffa Rio",41.14071,-8.65179,"food","+351 964-01-3979","Avenida Deocleciano Monteiro 71, Loja 3, Vila Nova de Gaia","",""],
 ["Kanpai Marina",41.14104,-8.65063,"food","+351 912-30-8494","R. da Praia 624, Vila Nova de Gaia","sushi","壽司 生魚片 日式料理"],
-["Klan Cucina Italiana Restaurante",41.14112,-8.6508,"food","+351 915-68-1091","R. da Praia 624, Vila Nova de Gaia","",""],
+["Klan Cucina Italiana Restaurante",41.14112,-8.6508,"food","+351 915-68-1091","R. da Praia 624, Vila Nova de Gaia","","義大利料理 義式"],
 ["Kanpai Downtown",41.14114,-8.65059,"food","+351 918-94-4112","Rua da Praia 602, Vila Nova de Gaia","japanese","日式 日本料理 日式料理"],
 ["Restaurante Carvão",41.14124,-8.65071,"food","+351 967-93-7297","Rua da Praia, nº 602, Vila Nova de Gaia","","葡萄牙菜"],
 ["Douro Captain",41.14131,-8.6501,"hotel","+351 960-17-6574","R. da Praia 430, Vila Nova de Gaia","","飯店 旅館 住宿"],
@@ -113,7 +113,7 @@
 ["BONDLAIR - Concept Store",41.14778,-8.66752,"food","+351 937-00-8030","R. do Passeio Alegre 558, Porto","",""],
 ["Oporto Café",41.14783,-8.67292,"food","+351 226-10-3187","Avenida Dom Carlos I, nº 8, Oporto","","咖啡 咖啡廳 波多 波爾圖 咖啡店"],
 ["Champ's Palmeiras",41.14785,-8.66591,"food","+351 221-17-2785","R. do Passeio Alegre 398A, Porto","","速食"],
-["Fozzini Ristorante",41.14793,-8.66589,"food","+351 939-22-7010","R. do Passeio Alegre 390, Porto","italian","義大利菜 義大利麵 義式 義大利料理"],
+["Fozzini Ristorante",41.14793,-8.66589,"food","+351 939-22-7010","R. do Passeio Alegre 390, Porto","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Cremosi",41.14799,-8.6657,"food","+351 221-11-1914","R. do Passeio Alegre 372, Porto","ice_cream","冰淇淋"],
 ["Adega Cantareira",41.14804,-8.66581,"food","+351 226-18-1571","Rua Passeio Alegre, 384, Porto","","小酒館 葡萄牙菜"],
 ["Casa da Belavista",41.14805,-8.66769,"hotel","+351 226-18-9117","Calçada Serrubia 2 - 4 Foz do Douro, Calçada de Serrúbia 2 4, Porto","","飯店 旅館 住宿"],
@@ -140,7 +140,7 @@
 ["Casa das Laranjas",41.14944,-8.66975,"hotel","+351 965-44-5624","R. das Laranjeiras 86, Porto","","飯店 旅館 住宿"],
 ["A Capoeira",41.14964,-8.67437,"food","+351 226-18-1589","Esplanada do Castelo 63, Porto","","葡萄牙菜"],
 ["Hotel Boa-Vista",41.14969,-8.67373,"hotel","+351 225-32-0020","Esplanada do Castelo 58 Foz do Douro, Porto","","飯店 旅館 住宿"],
-["Manog - Enoteca Italiana no Porto",41.1497,-8.67542,"bar","+351 226-16-1251","Porto","","葡萄酒 酒吧 波多 波爾圖 紅酒"],
+["Manog - Enoteca Italiana no Porto",41.1497,-8.67542,"bar","+351 226-16-1251","Porto","","葡萄酒 紅酒 酒吧 波多 波爾圖"],
 ["Boteco da Dona",41.14991,-8.67378,"food","","Rua Padre Luis Cabral - 1º, Porto","","巴西菜"],
 ["Alternative Burger",41.14992,-8.65248,"food","+351 221-13-3275","Porto","vegan","漢堡 素食 純素 蔬食"],
 ["Casa da Foz",41.14994,-8.67418,"food","+351 226-17-7636","R. do Padre Luís Cabral 1150, Porto","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -148,5 +148,5 @@
 ["Petiscos.Come",41.14994,-8.65249,"food","+351 934-78-1825","Rua das Condominhas 175, Porto","","葡式小菜 Tapas"],
 ["Casa Aberta Open Bar Food House",41.14996,-8.67341,"food","+351 915-96-3272","R. do Padre Luís Cabral nº 1080, Porto","steak_house","牛排"],
 ["Museu dos Presuntos",41.14996,-8.67328,"sight","+351 226-10-2022","R. do Padre Luís Cabral 1070, Porto","","博物館 美術館"],
-["Eleven Sports Bar Foz",41.14998,-8.67586,"bar","+351 910-22-0754","Esplanada do Castelo 133, Porto","","英式酒吧 酒吧 啤酒"]
+["Eleven Sports Bar Foz",41.14998,-8.67586,"bar","+351 910-22-0754","Esplanada do Castelo 133, Porto","","運動酒吧 看球 英式酒吧 酒吧 啤酒"]
 ]

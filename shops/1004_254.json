@@ -16,10 +16,10 @@
 ["Lékárna Azalea",50.23793,12.7454,"gift","+420 720-749-408","Tovární 1057, Chodov","","藥局 藥妝 藥房"],
 ["Fast Food Baron",50.23871,12.74897,"food","+420 775-609-614","Komenského 470, Chodov","","速食"],
 ["Cukrárna ONDRA s.r.o.",50.23871,12.74899,"food","+420 775-746-769","Komenského 470, Chodov","","甜點 蛋糕 糖果 伴手禮"],
-["Ristorante Andolini",50.23872,12.74888,"food","+420 731-887-227","Komenského 470, Chodov","pizza","義大利菜 義大利麵 披薩 比薩 Pizza 義大利料理"],
+["Ristorante Andolini",50.23872,12.74888,"food","+420 731-887-227","Komenského 470, Chodov","pizza","義大利菜 義大利麵 義大利料理 義式 披薩 比薩 Pizza"],
 ["Okénko na Staráku",50.23891,12.74845,"food","+420 775-404-775","Staroměstská 1107, Chodov","","速食"],
 ["Kafe U Kočky",50.23941,12.74894,"cafe","+420 728-635-241","Staroměstská 848, Chodov","coffee_shop","咖啡 咖啡廳 咖啡店"],
-["Super Kebab Chodov",50.23962,12.74783,"food","+420 777-999-823","Karlovarská 1161, Chodov","","沙威瑪 土耳其烤肉"],
+["Super Kebab Chodov",50.23962,12.74783,"food","+420 777-999-823","Karlovarská 1161, Chodov","","沙威瑪 土耳其烤肉 烤肉"],
 ["My My Fast Food",50.2399,12.74735,"food","+420 775-609-614","Rooseveltova 846, Chodov","",""],
 ["Bublina",50.23992,12.74914,"cafe","+420 724-096-561","nám. Míru 38, Chodov","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Honey Bunny Club",50.24022,12.7472,"food","+420 739-898-510","Rooseveltova 1014, Chodov","",""],
@@ -30,12 +30,12 @@
 ["Srdcovka KASS",50.2424,12.74102,"food","+420 603-383-512","nám. ČSM 1022, Chodov","burger","漢堡"],
 ["Penzion Harmonie",50.24312,12.74691,"hotel","+420 352-665-326","Jiráskova 785, Chodov","","民宿 住宿 飯店 旅館"],
 ["Sparta Herna Max Power",50.24353,12.74426,"food","+420 352-665-870","Husova 1064/1064, Chodov","",""],
-["Sport bar 7",50.24419,12.74564,"bar","+420 777-888-816","Čapkova 787, Chodov","","酒吧"],
+["Sport bar 7",50.24419,12.74564,"bar","+420 777-888-816","Čapkova 787, Chodov","","運動酒吧 看球 酒吧"],
 ["Restaurace Skleník",50.24457,12.73892,"food","","U Koupaliště 812, Chodov","",""],
 ["Jitka Červenková",50.2448,12.73921,"bar","+420 608-028-751","U Koupaliště 809, Chodov","","酒吧"],
 ["Penny",50.24484,12.74187,"gift","","U Koupaliště 1081, Chodov","","超市 伴手禮"],
 ["Hotel Nautilus",50.24513,12.74821,"hotel","+420 601-111-007","Podebradova 355, Chodov","","飯店 旅館 住宿"],
 ["Oáza",50.24548,12.73932,"bar","+420 352-665-233","U Koupaliště 1090, Chodov","","英式酒吧 酒吧 啤酒"],
 ["Restaurant Joky",50.24963,12.72579,"food","+420 725-896-789","Stará Chodovská 111","",""],
-["Pension U Sotona",50.24984,12.72457,"hotel","+420 737-819-513","Stará Chodovská 47","","飯店 旅館 住宿"]
+["Pension U Sotona",50.24984,12.72457,"hotel","+420 737-819-513","Stará Chodovská 47","","飯店 旅館 住宿 民宿"]
 ]
