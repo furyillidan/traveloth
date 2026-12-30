@@ -1,6 +1,7 @@
 [
 ["L'infinity's Lounge bar",43.6586,7.20481,"bar","","Saint-Laurent-du-Var","",""],
 ["Le Nouveau Monde",43.65896,7.20534,"cafe","","Terminal 2, Nice","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Aelia Duty Free",43.65946,7.20615,"gift","+33 4-93-21-44-69","Terminal 2, Nice","","免稅店 伴手禮 退稅"],
 ["Petrossian",43.6595,7.20599,"food","","Terminal 2, Nice","seafood","海鮮"],
 ["Fragonard",43.65955,7.20612,"gift","","Terminal 2, Nice","","香水 香水博物館 伴手禮"],
 ["Starbucks",43.65961,7.20566,"cafe","","Terminal 2, Nice","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
@@ -11,6 +12,7 @@
 ["Saleya",43.65974,7.20592,"food","","Aéroport Nice Cote D'Azur Terminal 2","",""],
 ["Meridien Monte Carlo",43.65974,7.20613,"hotel","","Nice","","飯店 旅館 住宿 摩納哥 蒙地卡羅"],
 ["Radical - Luggage Storage Nice Airport T2",43.65977,7.20577,"gift","+33 7-56-28-87-10","aéroport de Nice","","寄放行李 行李寄存 寄物 尼斯 行李寄放"],
+["Duty Free",43.65979,7.21441,"gift","+33 8-20-42-33-33","Rue Costes et Bellonte, 06206 Nice, France","","免稅店 伴手禮 退稅"],
 ["Le Restaurant Estivale",43.65984,7.20594,"food","+33 4-89-88-98-82","Nice Côte d'Azur International Airport, Rue Costes et Bellonte","","地中海料理"],
 ["Bar de la Plage",43.65985,7.20541,"food","+33 4-83-76-27-85","Aéroport Nice Côte Azur","",""],
 ["Pokawa",43.65987,7.20648,"food","","Rue Costes et Bellonte, Nice","","速食"],
@@ -50,6 +52,7 @@
 ["Longchamp",43.66465,7.20323,"gift","","AEROPORT NICE-COTE D'AZUR","","瓏驤 包包 水餃包"],
 ["Hermes",43.66478,7.21299,"gift","+33 4-93-21-58-97","19 Rue Costes et Bellonte, Nice","","愛馬仕 精品 包包 名牌"],
 ["Hotel De Paris Montecarlo",43.66483,7.21297,"hotel","","Nice","","飯店 旅館 住宿 巴黎 摩納哥 蒙地卡羅"],
+["Aelia Duty Free",43.66484,7.21263,"gift","+33 8-20-42-33-33","Salle d'embarquement, 43°39'54.2N 7°12'47.3E Terminal 1, Nice","","免稅店 伴手禮 退稅"],
 ["Saint Tropez France",43.66484,7.21282,"food","","Nice","",""],
 ["Starbucks",43.66489,7.21255,"cafe","+33 4-89-88-98-44","Rue Costes Et Bellonte, Nice","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["GoldCar",43.66489,7.21363,"gift","+33 1-85-65-47-04","aéroport Nice Cote D’Azur, Centre Des Loueurs","","租車"],

@@ -122,6 +122,7 @@
 ["Zigolini",50.03138,8.57277,"cafe","","Terminal 3, Concourse J, Frankfurt am Main","","咖啡廳 咖啡 咖啡店"],
 ["Amore",50.0324,8.57992,"food","","Terminal 3, Concourse H, Frankfurt am Main","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Brew'd",50.0324,8.57992,"cafe","","Terminal 3, Concourse H, Frankfurt am Main","coffee_shop","啤酒 酒吧 咖啡 咖啡廳 咖啡店"],
+["Heinemann Duty Free",50.0324,8.57992,"gift","","Terminal 3, Concourse H, Frankfurt am Main","","免稅店 伴手禮 退稅"],
 ["IntercityHotel Frankfurt Airport",50.0328,8.59218,"hotel","+49 69-697099","Am Luftbrückendenkmal 1, Frankfurt am Main","","飯店 旅館 住宿 機場 法蘭克福"],
 ["Ju52",50.03306,8.59224,"bar","+49 69-69709506","Am Luftbrückendenkmal 1, Frankfurt am Main","","酒吧"],
 ["Fluggi",50.03317,8.59215,"food","","Am Luftbrückendenkmal 1, Frankfurt-Sud","",""],
@@ -215,6 +216,7 @@
 ["Heberer's",50.0481,8.5693,"bakery","+49 6196-99860","Hugo Eckener Ring, Frankfurt am Main","bakery","麵包"],
 ["Goethe Bar",50.0481,8.57309,"bar","+49 151-72488994","Flughafen FFM 1, Frankfurt am Main","","酒吧"],
 ["sushi to fly",50.04812,8.56781,"food","","Terminal 1, Frankfurt","sushi","壽司 生魚片 日式料理"],
+["Frankfurt Duty Free",50.04818,8.57384,"gift","","Terminal 1, Frankfurt am Main","","免稅店 伴手禮 退稅 法蘭克福"],
 ["Burger King",50.04819,8.57448,"food","","Hugo-Eckener-Ring, Frankfurt","","漢堡 漢堡王 速食"],
 ["Lufthansa First Class Lounge A (Schengen)",50.0482,8.56828,"bar","","Terminal 1, Departure area A, next to gate A13, Frankfurt am Main","","機場貴賓室 貴賓室"],
 ["Coa Asian Feel Good Food",50.04827,8.56839,"food","+49 69-69027545","Frankfurt Am Main","",""],
@@ -240,6 +242,7 @@
 ["Beyond",50.0489,8.57245,"bar","+49 69-65007260","Terminal 1, Concourse B, Frankfurt am Main","","酒吧"],
 ["Lufthansa Business Lounge A26",50.04894,8.56835,"bar","+49 69-86799799","one level up at, Terminal 1, Hall A, Ebene 3, Gate A26, Frankfurt am M","","機場貴賓室 貴賓室"],
 ["Follow-me Bar",50.04906,8.55787,"food","","Airportring Gebäude 367, Frankfurt am Main","","小酒館 餐酒館"],
+["HEINEMANN DUTY FREE",50.04909,8.56945,"gift","","TERMINAL 1Z NON SCHENGEN, AIRSIDE, FRANKFURT AIRPORT","","免稅店 伴手禮 退稅"],
 ["Meyer Deli Coffee Kitchen",50.0492,8.56946,"cafe","+49 69-69029265","Hugo-Eckener-Ring 1, Frankfurt am Main","","咖啡 咖啡廳 熟食 三明治 咖啡店"],
 ["Canteen Blauer Salon",50.04927,8.56581,"food","","Flughafen FFM 302, Frankfurt am Main","","自助餐"],
 ["Grabandfly",50.04928,8.58004,"cafe","","Terminal 2, Frankfurt am Main","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -250,5 +253,6 @@
 ["BIRKENSTOCK STORE",50.04972,8.57147,"gift","+49 69-69030304","1 Hugo-Eckener-Ring, Frankfurt am Main","","勃肯鞋 鞋店 鞋子"],
 ["Rituals",50.04976,8.57087,"gift","+49 69-95799429","1 Hugo Eckener Ring, Frankfurt","","保養品 伴手禮"],
 ["Lufthansa First Class Terminal",50.0498,8.56425,"bar","","Flughafen Frankfurt am Main 212","",""],
-["Bookstore",50.04996,8.57053,"gift","","Terminal 1, Frankfurt am Main","","書局 書店"]
+["Bookstore",50.04996,8.57053,"gift","","Terminal 1, Frankfurt am Main","","書局 書店"],
+["Duty Free First Class Terminal",50.04998,8.56426,"gift","","Terminal 1, Frankfurt am Main","","免稅店 伴手禮 退稅"]
 ]
