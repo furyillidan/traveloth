@@ -286,6 +286,8 @@ FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *brands.
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
           "大王山葵農場 大王芥末農場 山葵 芥末 水車小屋 黑澤明"}
+# 重點商場的座標是店裡各家店的中間點，比來源那一筆可靠（來源的六本木之丘、中央世界差了一公里多）。
+PINNED |= {row[2] for rows in brands.LANDMARKS.values() for row in rows}
 SOURCES = {k: [v[0] for v in places] for k, places in FAMOUS.items()}
 FAMOUS = {k: [(re.compile(f"(?:{a})(?: ?[(（].*|, .*| ?[-–]? ?[\u0e80-\u0eff\u1780-\u17ff].*)?"), (kind, words, lat, lon)) for a, kind, words, lat, lon in v] for k, v in FAMOUS.items()}
 # 店名裡的地名：打「弘大 咖啡」「心齋橋」也找得到（日文漢字由 KANJI 換）。
