@@ -1,15 +1,15 @@
 """各國有名的老街、老城（App 主題分頁「老街散步」用，2026-12-30）；名字看不出是老街的靠這張表。給 gen_info.py 用。
 
-- 一行一個：中文名 | 英文名 | 緯度 | 經度 | 維基資料編號（沒有就空著，只列名字和位置，沒有介紹）。
+- 一行一個：中文名（後面可以用 / 加別的叫法，例如日文，跟 Apple 地圖的對得上才不會列兩次） | 英文名 | 緯度 | 經度 | 維基資料編號（沒有就空著，只列名字和位置，沒有介紹）。
 - 座標先跟維基資料、OpenStreetMap 核對過（差 150 公尺以上的改正），是大概的中心。
 - 加一行就好，不用更新 App；名字本身就是「〇〇老街」「〇〇商店街」「〇〇古城」的 App 自己認得，不用加。
 """
 TEXT = """
-東茶屋街 | Higashi Chaya District | 36.5724 | 136.6667 | Q5897562
+東茶屋街/ひがし茶屋街 | Higashi Chaya District | 36.5724 | 136.6667 | Q5897562
 主計町茶屋街 | Kazuemachi Chaya District | 36.5727 | 136.6640 | Q11368794
-西茶屋街 | Nishi Chaya District | 36.5569 | 136.6474
+西茶屋街/にし茶屋街 | Nishi Chaya District | 36.5569 | 136.6474
 長町武家屋敷跡 | Nagamachi | 36.5647 | 136.6505 | Q11653513
-高山三町老街 | Sanmachi | 36.1420 | 137.2595
+高山三町老街/三町筋/さんまち通り/古い町並 | Sanmachi | 36.1420 | 137.2595
 川越藏造老街 | Kawagoe Kurazukuri Street | 35.9235 | 139.4830
 妻籠宿 | Tsumago-juku | 35.5770 | 137.5950 | Q1079904
 馬籠宿 | Magome-juku | 35.5270 | 137.5680 | Q1433284
@@ -37,14 +37,14 @@ TEXT = """
 北野異人館街 | Kitano-cho | 34.7010 | 135.1900 | Q5363751
 谷中銀座 | Yanaka Ginza | 35.7277 | 139.7650
 柴又帝釋天參道 | Shibamata | 35.7580 | 139.8780
-仲見世通 | Nakamise-dori | 35.7125 | 139.7965
+仲見世通/仲見世商店街/仲見世 | Nakamise-dori | 35.7125 | 139.7965
 佐原老街 | Sawara | 35.8891 | 140.4975
 知覽武家屋敷 | Chiran | 31.3770 | 130.4430 | Q11545903
 竹富島 | Taketomi | 24.3300 | 124.0880 | Q474560
 壺屋通 | Tsuboya | 26.2130 | 127.6920
 有松 | Arimatsu | 35.0680 | 136.9710 | Q4790689
 伊根舟屋 | Ine funaya | 35.6749 | 135.2888
-北村韓屋村 | Bukchon Hanok Village | 37.5826 | 126.9836 | Q490981
+北村韓屋村/북촌한옥마을 | Bukchon Hanok Village | 37.5826 | 126.9836 | Q490981
 首爾西村 | Seochon | 37.5790 | 126.9710 | Q13902883
 益善洞 | Ikseon-dong | 37.5740 | 126.9900 | Q16188499
 仁寺洞 | Insa-dong | 37.5740 | 126.9850 | Q488678
@@ -59,7 +59,7 @@ TEXT = """
 砵典乍街 | Pottinger Street | 22.2825 | 114.1555 | Q7235365
 大澳 | Tai O | 22.2540 | 113.8640 | Q2497224
 官也街 | Rua do Cunha | 22.1535 | 113.5565 | Q7375637
-澳門歷史城區 | Historic Centre of | 22.1935 | 113.5395 | Q2601433
+澳門歷史城區 | Historic Centre of Macau | 22.1935 | 113.5395 | Q2601433
 福隆新街 | Rua da Felicidade | 22.1943 | 113.5376
 瘋堂斜巷 | St. Lazarus Quarter | 22.1971 | 113.5449
 豫園 | Yuyuan Bazaar | 31.2289 | 121.4880
@@ -158,7 +158,7 @@ TEXT = """
 波特貝羅路 | Portobello Road | 51.5160 | -0.2050 | Q1813941
 肉鋪街 | The Shambles | 53.9595 | -1.0800 | Q7763628
 皇家一英里 | Royal Mile | 55.9500 | -3.1880 | Q852908
-愛丁堡老城 | Edinburgh Old Town | 55.9480 | -3.1910 | Q591133
+愛丁堡老城/愛丁堡古城 | Edinburgh Old Town | 55.9480 | -3.1910 | Q591133
 維多利亞街 | Victoria Street | 55.9487 | -3.1937
 拜伯里 | Bibury | 51.7590 | -1.8330 | Q856722
 坦普爾酒吧區 | Temple Bar | 53.3455 | -6.2640 | Q920229
@@ -223,4 +223,4 @@ TEXT = """
 箭鎮 | Arrowtown | -44.9390 | 168.8330 | Q703016
 """
 ROWS = [[c.strip() for c in line.split("|")] for line in TEXT.strip().splitlines() if line.strip() and not line.startswith("#")]
-PLACES = [{"zh": r[0], "en": r[1], "p": [float(r[2]), float(r[3])], "id": r[4] if len(r) > 4 else ""} for r in ROWS]
+PLACES = [{"zh": r[0].split("/")[0], "names": r[0].split("/")[1:], "en": r[1], "p": [float(r[2]), float(r[3])], "id": r[4] if len(r) > 4 else ""} for r in ROWS]
