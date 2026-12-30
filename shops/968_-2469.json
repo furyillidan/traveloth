@@ -7,6 +7,7 @@
 ["Howl Brewing",48.42799,-123.41431,"bar","+1 778-977-4695","1209 Lyall St, Esquimalt","","啤酒 酒吧"],
 ["Wardroom Esq",48.42845,-123.42947,"bar","","1586 Esquimalt Rd","","酒吧"],
 ["Esquimalt Farmers Market",48.42862,-123.41262,"market","","527 Fraser St, Esquimalt","","市集 市場"],
+["I Love Victoria Sightseeing Tours & Services Inc",48.42895,-123.42067,"gift","+1 250-858-5580","512 Sturdee St, Victoria","","遊船 租船 坐船 維多利亞"],
 ["Ample Eatery",48.42909,-123.41724,"food","+1 250-590-8622","522 Admirals Rd, Victoria","",""],
 ["Vietnam Garden Restaurant",48.42923,-123.41709,"food","+1 250-384-3033","524 Admirals Rd, Esquimalt","vietnamese","越式 越南料理 越南菜"],
 ["Pizza Factory",48.42944,-123.40213,"food","+1 250-386-7888","939B Esquimalt Rd, Victoria","pizza","披薩 比薩"],
@@ -52,6 +53,7 @@
 ["Paisley Restaurant",48.43117,-123.40011,"food","+1 250-380-1105","880B Esquimalt Rd, Victoria","","美式 美式餐廳"],
 ["Trafalgar House Inn",48.43123,-123.4016,"hotel","+1 250-381-8811","622 Head St, Victoria","","飯店 旅館 住宿"],
 ["The Lancaster",48.43319,-123.41734,"bar","","687 Admirals Rd, Esquimalt","","英式酒吧 酒吧 啤酒"],
+["Go Kayak",48.43678,-123.41476,"gift","+1 250-477-9881","1215 Lockley Rd, Esquimalt","","獨木舟 划船 SUP立槳"],
 ["Canada Bread",48.43709,-123.4011,"bakery","+1 250-383-7511","931B Ellery St Unit B, Victoria","bakery","麵包"],
 ["Thrive and Shine Bistro",48.43771,-123.42108,"cafe","+1 250-361-3463","829a Admirals Rd, Esquimalt","","小酒館 餐酒館 咖啡廳 咖啡 咖啡店"],
 ["Canadian Forces Base Pharmacy (Esquimalt)",48.43858,-123.41579,"gift","","1200 Colville Rd, Esquimalt","","藥局 藥房"],
@@ -78,6 +80,6 @@
 ["Rexall",48.44941,-123.4265,"gift","+1 250-385-1800","1511 Admirals Rd, Victoria","","藥妝 藥局 藥房"],
 ["Four Seasons Musical Theatre",48.44948,-123.42583,"sight","+1 250-478-0329","1500A Admirals Rd, Esquimalt","","劇院 戲院 表演 看戲"],
 ["spiceler indian restaurant",48.44978,-123.42589,"food","+1 778-406-2223","102-1517 Admirals Rd, Victoria","","印度 咖哩 印度料理 印度菜"],
-["Pho and Wok",48.44997,-123.42642,"food","+1 778-406-2223","1517 Admirals Rd # 102, Victoria","","越南河粉 河粉"],
+["Pho and Wok",48.44997,-123.42642,"food","+1 778-406-2223","1517 Admirals Rd # 102, Victoria","","越南河粉 河粉 中餐 快炒"],
 ["Gyrosa Fresh Greek",48.44999,-123.42629,"food","+1 250-380-2555","1517 Admirals Rd #102, View Royal","","希臘菜 希臘料理"]
 ]

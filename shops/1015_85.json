@@ -1,6 +1,7 @@
 [
 ["Le Wine",50.75074,4.27053,"bar","+32 2-356-3300","A. VAUCAMPSLAAN 110, BEERSEL","","葡萄酒 酒吧 紅酒"],
 ["Hotel Studio Shelter",50.75089,4.25856,"hotel","+32 2-361-3345","Pallieterweidestraat 69, Halle","","公寓式酒店 住宿 飯店 旅館"],
+["Karting / The Pole",50.75178,4.2596,"gift","+32 2-361-5511","A. Vaucampslaan 26, Beersel","","卡丁車 賽車"],
 ["Colruyt DC Bilkensveld",50.75259,4.25108,"gift","","Bilkensveld 2, Halle","","超市 伴手禮"],
 ["Gust",50.75275,4.26215,"cafe","","A. Vaucampslaan 30B, Beersel","coffee_shop","咖啡"],
 ["De Molen",50.75309,4.27567,"food","+32 2-356-2913","WATERMOLENSTRAAT 81, BEERSEL","","比利時菜 淡菜薯條"],
@@ -59,7 +60,7 @@
 ["Brouwerij Lindemans",50.79478,4.2914,"bar","+32 2-569-0390","Buitenplas 2, Sint-Pieters-Leeuw","","啤酒"],
 ["Vissershof",50.79512,4.27756,"bar","+32 2-377-3549","Spaanseweg 2, Sint-Pieters-Leeuw","","酒吧"],
 ["De Kraanvogel",50.79537,4.28447,"food","+32 2-377-8688","BERGENSESTEENWEG 212, SINT-PIETERS-LEEUW","chinese","中式 中餐 中華料理"],
-["Wok & Teppan Yaki",50.79543,4.28463,"food","","Sint-Pieters-Leeuw","","吃到飽 自助餐"],
+["Wok & Teppan Yaki",50.79543,4.28463,"food","","Sint-Pieters-Leeuw","","鐵板燒 吃到飽 自助餐"],
 ["San Remo",50.79625,4.28557,"food","+32 2-377-2581","Bergensesteenweg 219, Sint-Pieters-Leeuw","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Colruyt",50.79647,4.28744,"gift","+32 2-378-1684","Brusselsesteenweg 201, Sint-Pieters-Leeuw","","超市 伴手禮"],
 ["Belle-Vue",50.79821,4.28578,"bar","+32 2-371-4300","Bergensesteenweg 144, Sint-Pieters-Leeuw","","啤酒"],

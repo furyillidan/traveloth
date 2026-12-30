@@ -41,6 +41,7 @@
 ["Casa Trattoria",43.80693,11.29329,"food","+39 055-59143","PIAZZA MINO DA FIESOLE 9","","義大利菜 義大利麵 義大利料理 義式"],
 ["Café Deja Vu",43.80693,11.2933,"bar","+39 055-59216","Piazza Mino da Fiesole, 11","","咖啡 咖啡廳 酒吧 咖啡店"],
 ["Ferro Battuto Gelato Artigianale e Oltre",43.80694,11.29303,"food","+39 370-1302832","Piazza Mino da Fiesole, 8","ice_cream","冰淇淋"],
+["Fiesole Bike tours",43.80695,11.29246,"gift","+39 345-3350926","Piazza Mino da Fiesole","","導覽 在地導覽 一日遊"],
 ["Bar Vacirca",43.80695,11.29417,"bar","+39 055-599870","Piazza Giuseppe Garibaldi 13, Fiesole","","咖啡 義式咖啡 酒吧"],
 ["B&b Le Cannelle",43.80696,11.29661,"hotel","+39 055-5978336","VIA ANTONIO GRAMSCI 52, FIESOLE","","民宿 住宿 飯店 旅館"],
 ["Caffè Al N.5 di Falli Maurizio e C. SAS",43.80697,11.29298,"bar","+39 055-3921341","Piazza Mino 5, Fiesole","","咖啡 咖啡廳 酒吧 咖啡店"],
@@ -72,6 +73,7 @@
 ["Casa Vacanze Villa Le Statue",43.81708,11.28055,"hotel","+39 338-5956971","VIA BOLOGNESE 234, FIRENZE","","飯店 旅館 住宿"],
 ["Caffe Lorenzo",43.81919,11.29495,"cafe","+39 055-5040005","Piazza della Repubblica, 7, Fiesole","","咖啡 咖啡廳 咖啡店"],
 ["La Botteghina Della Nonna Nina",43.8204,11.25373,"food","+39 340-4803193","VIA DELLE MASSE 18, FLORENCE","","美式 燒烤 美式餐廳"],
+["Valley Horse Riding",43.82198,11.25622,"gift","+39 335-8024833","azienda la valle, Via Nuova del Mulino 32, Firenze","","騎馬"],
 ["Birreria Bei Bei",43.82215,11.25527,"bar","","Via delle Masse, 38, Firenze","","啤酒 酒吧 啤酒花園"],
 ["The Food Factory",43.82306,11.29781,"food","+39 055-473727","VIA FAENTINA 169-3, FIESOLE","",""],
 ["Lo Strettoio",43.82368,11.25029,"food","+39 055-4250227","Via di Serpiolle, 7, Firenze","italian","義式 義大利麵 義大利菜 義大利料理"],
@@ -86,6 +88,6 @@
 ["La Paggeria",43.84225,11.29066,"hotel","+39 055-401362","VIA DI BASCIANO 130, VAGLIA","","飯店 旅館 住宿"],
 ["Farmacia di Montorsoli",43.84283,11.2893,"gift","+39 351-7648641","Via Bolognese, 103, Sesto Fiorentino","","藥局 藥妝 藥房"],
 ["Ristorante albergo \"Le terrazze di Nappino\"",43.84418,11.28992,"hotel","+39 055-401434","Via Montorsoli, 263, Vaglia","","飯店 旅館 住宿"],
-["Agriturismo Cercina Vecchia",43.84536,11.26861,"food","+39 370-3065665","VIA VECCHIA DI CERCINA 2, SESTO FIORENTINO","italian","義式 義大利麵 義大利菜 義大利料理"],
+["Agriturismo Cercina Vecchia",43.84536,11.26861,"food","+39 370-3065665","VIA VECCHIA DI CERCINA 2, SESTO FIORENTINO","italian","農莊餐廳 農莊 義式 義大利麵 義大利菜 義大利料理"],
 ["Trattoria I Ricchi",43.84726,11.26838,"food","+39 055-402045","Via Docciola, 14, Sesto Fiorentino","italian","義大利菜 義大利麵 義大利料理 義式"]
 ]

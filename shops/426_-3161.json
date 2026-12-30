@@ -60,7 +60,7 @@
 ["Subway",21.31938,-158.01495,"food","+1 808-689-5667","91-1001 Kaimalie St Suite B-104, Ewa Beach","","潛艇堡 三明治"],
 ["KFC",21.3196,-158.01523,"food","+1 808-689-0407","91-1001 Kaimalie St, Ewa Beach","","炸雞 肯德基 速食"],
 ["Hoakalei Country Club",21.3199,-158.02325,"sight","+1 808-853-4343","91-1001 Kaimalie St, ‘Ewa Beach","","高爾夫球場 高爾夫 打球"],
-["Napoleon's Bakery (Ewa)",21.32027,-158.01482,"bakery","+1 808-687-3500","Fort Weaver Road, ‘Ewa Beach","bakery","麵包 法國麵包"],
+["Napoleon's Bakery (Ewa)",21.32027,-158.01482,"bakery","+1 808-687-3500","Fort Weaver Road, ‘Ewa Beach","bakery","麵包"],
 ["Safeway",21.32437,-158.02602,"gift","+1 808-683-3200","91-1119 Keaunui Dr, Ewa Beach","","超市 伴手禮"],
 ["Barbers Point Golf Course",21.32476,-158.03889,"sight","+1 808-682-2098","2249 Essex Rd, ‘Ewa Villages","","高爾夫球場 高爾夫 打球"],
 ["Buffalo Wild Wings",21.32576,-158.02216,"bar","+1 808-685-0494","91-1061 Keaunui Dr N-1, Ewa Beach","","雞翅 炸雞 運動酒吧 酒吧"],
@@ -128,5 +128,5 @@
 ["Fairway Tavern",21.34367,-158.04063,"food","+1 808-687-3450","91-1760 Park Row, Ewa Beach","","酒吧 啤酒 美式 燒烤 美式餐廳"],
 ["Rubys",21.34476,-158.03986,"food","+1 808-384-0988","91-1790 Park Row, Ewa Beach","","速食"],
 ["Zippy's Ewa",21.34909,-158.02768,"food","+1 808-687-3500","91-1717 Fort Weaver Rd, Ewa Beach","","夏威夷漢堡飯 夏威夷菜 夏威夷烤肉 夏威夷料理"],
-["Napoleon's Bakery",21.34913,-158.02759,"bakery","+1 808-687-3500","91-1717 Fort Weaver Rd, Ewa Beach","bakery","麵包 法國麵包"]
+["Napoleon's Bakery",21.34913,-158.02759,"bakery","+1 808-687-3500","91-1717 Fort Weaver Rd, Ewa Beach","bakery","麵包"]
 ]

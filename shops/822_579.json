@@ -17,7 +17,7 @@
 ["Kemal Koçak Restaurant İstanbul",41.10154,28.96223,"food","","Hamidiye Mahallesi, Selvi Caddesi, İhlas Sokak, No:5, İstanbul","","伊斯坦堡"],
 ["Komşu Fırın",41.10177,28.99231,"bakery","+90 850-200-30-57","Galatasaray Türk Telekom Doğu Bloku 2.Kat Kağıthane, İstanbul","bakery","麵包"],
 ["Söğüt 1299 Restaurant - Çamlıvadi",41.10208,28.96107,"food","+90 533-065-38-38","Hamidiye mah. Selvi cad. Işık sok, Vadi Sitesi No:5, Kağıthane","",""],
-["THE ART OF BAKERY",41.10225,28.98659,"food","","Huzur Mah., İstanbul","","麵包 法國麵包 美食街 美食廣場"],
+["THE ART OF BAKERY",41.10225,28.98659,"food","","Huzur Mah., İstanbul","","麵包 美食街 美食廣場"],
 ["CarrefourSA",41.10228,28.96153,"gift","","Hamidiye Mah. Selçuklu Cad, Işık Sk., Kağıthane","","超市 伴手禮"],
 ["Mövenpick Living Saklıvadi",41.10238,28.99831,"hotel","+90 850-833-29-53","Ayazağa, 215. Sk. No: 10, Kağıthane","","飯店 旅館 住宿 瑞享"],
 ["Too Burger - Vadi İstanbul",41.10246,28.98357,"food","+90 212-611-01-01","Cendere Cad. A2 blok No:110/1b, Kağıthane","burger","漢堡 伊斯坦堡"],
@@ -49,7 +49,7 @@
 ["Simit Sarayı",41.10338,28.99142,"food","","2-Huzur Mah., Nef Stadyumu K8 Kapı Girişi 4. Kat., Sarıyer","","芝麻圈 土耳其貝果 早餐 貝果"],
 ["Bahçıvan Gıda",41.10352,28.98733,"food","+90 224-441-36-34","\"Gıda Sitesi İzmir Yol 103 Sok, O BLK. Daire: 21\", Kağıthane","","土耳其早餐 早餐"],
 ["Mövenpick Living Istanbul Saklivadi",41.10389,28.97971,"hotel","","Ayazaga Mahallesi 215 Sokak, No 10 B, Sariyer, 34475 ISTANBUL","","飯店 旅館 住宿 伊斯坦堡 瑞享"],
-["Magnolia Bakery",41.10394,28.98578,"bakery","+90 531-724-50-65","Ayazağa Mahallesi Azerbeycan Caddesi No:3J, İç Kapı:1 2-3 D:2.Blok, Sa","bakery","麵包 法國麵包"],
+["Magnolia Bakery",41.10394,28.98578,"bakery","+90 531-724-50-65","Ayazağa Mahallesi Azerbeycan Caddesi No:3J, İç Kapı:1 2-3 D:2.Blok, Sa","bakery","麵包"],
 ["Doka Gelato Vadi",41.10398,28.98137,"food","+90 537-581-38-87","Vadistanbul Teras Evler, 215. Sk. D:3.Blok, Kağıthane","ice_cream","冰淇淋"],
 ["Barrafina Brasserie",41.10403,28.98631,"food","","AYAZAĞA MAH. CENDERE CAD. 3/A NO:109 0 İ. KAPI NO:2 SARIYER/İSTANBUL","","餐酒館 法式 法國料理"],
 ["The Ordinary Vadistanbul",41.1041,28.98591,"food","","Ayazağa Mah. Azerbaycan Cad. No: 3 / J (2. Blok) İç Kapı No: 4 Ayazağa","italian","義式 義大利麵 義大利菜 伊斯坦堡 義大利料理"],
@@ -247,5 +247,6 @@
 ["CANSULAR",41.12093,28.99656,"food","","Maslak","","糖果 伴手禮"],
 ["Yeşiltepe Şifa Baharatçısı",41.12093,28.99996,"gift","+90 535-877-22-55","Şht. İlhan Yurt Sk. No: 83 / A, Sarıyer","","香料 伴手禮"],
 ["Komşubahçe Cafe",41.12918,28.97678,"cafe","+90 533-916-29-94","209. Sokak 3, Sarıyer","","咖啡 咖啡廳 咖啡店"],
+["Kemer Karting",41.13647,28.95897,"gift","+90 212-360-26-65","İki Kemer Mevkii Pirinçli Yolu No:16 Eyüp, İstanbul","","卡丁車 賽車"],
 ["İstanbul Kuyumcular Odası İKO",41.14557,28.95996,"food","+90 212-516-27-57","Istanbul","","德國菜 伊斯坦堡"]
 ]

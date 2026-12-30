@@ -26,6 +26,8 @@
 ["Empik",50.0225,20.05017,"gift","","ul. Agatowa 31, Kraków","","書店"],
 ["Da Diego Pizzeria",50.02254,20.05061,"food","+48 504-82-3703","da Diego pizzeria, Agatowa 31, Kraków","pizza","披薩 比薩 Pizza"],
 ["Żabka",50.02269,20.05002,"gift","","ul. Agatowa 31, Kraków","","超市 伴手禮"],
+["GoKarting Kraków",50.02717,20.05036,"gift","+48 126-53-0256","Domagały 25, Kraków","","卡丁車 賽車 克拉科夫"],
+["Gokarting Center",50.02814,20.05114,"gift","+48 126-53-0256","ul. Mariana Domagaly 25 Krakow-Rybitwy, Kraków","","卡丁車 賽車"],
 ["Lunch Bar Lemon",50.02956,20.05263,"food","+48 698-19-9034","Nad Drwiną 10/F3, Kraków","","美式 美式餐廳"],
 ["Tomasz Sarysz Bufet u Tomiego",50.03206,20.05853,"food","","Nad Drwiną 10, 30741, Kraków","",""],
 ["Laziz Kebab",50.03347,20.08822,"food","+48 577-97-9191","Brzegi 601/2","","沙威瑪 土耳其烤肉 烤肉 速食"],
@@ -36,6 +38,7 @@
 ["McCafé",50.03766,20.05165,"cafe","","ul. Tadeusza Śliwiaka 36, Kraków","coffee_shop","咖啡 咖啡廳 麥當勞 咖啡店"],
 ["McDonald's",50.0377,20.05182,"food","+48 882-36-6751","ul. Tadeusza Śliwiaka 36, Kraków","","麥當勞 速食"],
 ["Burger King",50.03785,20.05105,"food","+48 789-40-7961","Tadeusza Śliwiaka 32, Kraków","","漢堡 漢堡王 速食"],
+["Motodrom Tor Gokartowy",50.03849,20.05718,"gift","+48 501-27-4608","Tadeusza Śliwiaka 49, Kraków","","卡丁車 賽車"],
 ["Pizza La'Mia Place",50.04264,20.0646,"food","+48 663-38-2621","Feliksa Wrobela 69, Kraków","pizza","披薩 比薩"],
 ["Lewiatan - Sklepy KORAL",50.04279,20.06425,"gift","","Wrobela 67, Kraków","","超市 伴手禮"]
 ]

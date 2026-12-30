@@ -2,9 +2,9 @@
 ["Az. Agr. Torre Bianca",43.70055,11.18497,"bar","+39 338-8507411","VIA FALTIGNANO 77, SAN CASCIANO IN VAL DI PESA","","葡萄酒 紅酒"],
 ["Torre in Chianti",43.70068,11.18491,"hotel","+39 333-6211714","Via Faltignano, 77, San Casciano in Val di Pesa","","飯店 旅館 住宿"],
 ["Agriturismo Massanera",43.70398,11.18638,"hotel","+39 055-8242360","VIA FALTIGNANO 66, SAN CASCIANO IN VAL DI PESA","","飯店 旅館 住宿"],
-["Forno Giotto Alimentari",43.70444,11.18414,"bakery","+39 055-8242220","Via Volterrana, 263, San Casciano in Val di Pesa","bakery","麵包 法國麵包"],
+["Forno Giotto Alimentari",43.70444,11.18414,"bakery","+39 055-8242220","Via Volterrana, 263, San Casciano in Val di Pesa","bakery","麵包"],
 ["Trattoria",43.70463,11.18425,"food","+39 334-6049609","VIA VOLTERRANA 279, SAN CASCIANO IN VAL DI PESA","italian","義大利菜 義大利麵 義大利料理 義式"],
-["Forno da Graziella",43.70465,11.18517,"bakery","+39 055-8242534","Via Volterrana, 132, San Casciano in Val di Pesa","bakery","麵包 法國麵包"],
+["Forno da Graziella",43.70465,11.18517,"bakery","+39 055-8242534","Via Volterrana, 132, San Casciano in Val di Pesa","bakery","麵包"],
 ["Gelateria Dolce di Latte",43.70505,11.18613,"food","+39 055-7093398","Via Volterrana, 142, San Casciano in Val di Pesa","dessert","冰淇淋 義式冰淇淋"],
 ["Pizzeria I' Pinolo",43.70594,11.18566,"food","+39 055-8273017","VIA FILIPPO BRUNELLESCHI 29, SAN CASCIANO IN VAL DI PESA","pizza","披薩 比薩 Pizza"],
 ["dolcedilatte",43.70599,11.18763,"food","+39 055-7093398","Via Volterrana, 156, San Casciano in Val di Pesa","ice_cream","冰淇淋"],
@@ -38,5 +38,5 @@
 ["Fuori Luogo",43.74891,11.18229,"food","","Via Delle Cascine, Scandicci","pizza","披薩 比薩 Pizza"],
 ["Bar Giotto",43.74918,11.18106,"bar","+39 339-4849815","Via Giotto, 51, Scandicci","","咖啡 義式咖啡 酒吧"],
 ["Pizzeria Paramatta Da Mor",43.74945,11.18181,"food","+39 055-7422063","VIA DELLE CASCINE 20, SCANDICCI","pizza","披薩 比薩 Pizza"],
-["Masala Cucina Indiana",43.74957,11.18153,"food","+39 324-7753333","VIA DELLE CASCINE 32, SCANDICCI","indian","義大利菜 印度 咖哩 印度料理 印度菜 義大利料理"]
+["Masala Cucina Indiana",43.74957,11.18153,"food","+39 324-7753333","VIA DELLE CASCINE 32, SCANDICCI","indian","義大利菜 印度菜 咖哩 印度 印度料理 義大利料理"]
 ]

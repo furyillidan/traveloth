@@ -62,7 +62,7 @@
 ["Cafetería Rosana",37.12144,-3.58301,"cafe","","Calle Cervantes 4, La Zubia","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Kebab Asador Don Omar",37.12165,-3.58233,"food","+34 667-801-189","Calle Pablo Iglesias, 9, La Zubia","","炭烤 烤肉 牛排 沙威瑪 土耳其烤肉 烤雞"],
 ["Cervecería Sidrería Nacho",37.12183,-3.58331,"bar","+34 858-134-533","Calle Cervantes 8, La Zubia","","啤酒 酒吧 英式酒吧"],
-["Morgana Gastrobar",37.12185,-3.58402,"food","","C. Rubén Darío 1, La Zubia","","西班牙小菜 Tapas"],
+["Morgana Gastrobar",37.12185,-3.58402,"food","","C. Rubén Darío 1, La Zubia","","餐酒館 Tapas 西班牙小菜"],
 ["Massada Granada",37.12229,-3.58421,"food","+34 666-890-155","C. Matadero, 2, La Zubia","","西班牙菜 西班牙料理"],
 ["Arcoiris Libreria Papeleria",37.12239,-3.55517,"gift","+34 958-500-418","Monachil","","書局 書店"],
 ["Kebab y Super Pizza 3R",37.12366,-3.56833,"food","+34 958-964-857","Calle Salvador Dalí 3, La Zubia","","沙威瑪 土耳其烤肉 披薩 比薩 烤肉"],
@@ -174,6 +174,7 @@
 ["Carrefour Express",37.14724,-3.57137,"gift","+34 914-908-900","Av. de los Almendros, 4, Huétor Vega","","超市 伴手禮"],
 ["Fernández Cantero a H",37.14724,-3.57091,"bar","+34 958-300-161","Calle Cañadilla, 7 Bajo, Huétor Vega","","酒吧"],
 ["Casa Liya",37.14727,-3.57717,"food","+34 626-829-288","Avenida De Andalucía 65, Huétor Vega","",""],
+["Bike Tour Granada",37.14727,-3.56798,"gift","+34 655-840-451","C/ Profesor Tierno Galván 10, Huétor Vega","","導覽 在地導覽 一日遊"],
 ["Cafeteria Helio",37.14738,-3.57105,"cafe","+34 958-302-923","Avenida de los Almendros, 8, Huétor Vega","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Restaurante-Pizzería | Doña Juana",37.14742,-3.57447,"food","+34 958-501-418","Avenida de Doña Juana, 9, Huétor Vega","","披薩 比薩 西班牙菜 Pizza 西班牙料理"],
 ["Ruda Restaurante",37.14756,-3.56802,"food","+34 644-268-534","Av. de los Escolapios, 44","vegetarian","素食 蔬食"],
@@ -188,6 +189,7 @@
 ["Panaderia Ferga",37.14843,-3.57772,"bakery","+34 958-057-937","Av. Andalucía, 92, centro, Huétor Vega","bakery","麵包"],
 ["Casa Trastos",37.14878,-3.59202,"food","+34 642-442-426","Carr. de la Zubia, 92, Granada","",""],
 ["Panadería Abelia",37.14906,-3.57437,"bakery","+34 958-501-252","C. Abelia, 8, Huétor Vega","bakery","麵包"],
+["Splash Park",37.1493,-3.57339,"gift","","Plaza Abdal El-Malik, Huétor Vega","","水上樂園 玩水 親子"],
 ["Churrería Conchi",37.14931,-3.57179,"bakery","+34 958-303-157","Calle Cazador, 6, Huétor Vega","bakery","吉拿棒 熱巧克力 油條 麵包"],
 ["Churros Y Chocolates Conchifrit",37.14959,-3.57127,"food","","Cazadores, Huétor Vega","breakfast","吉拿棒 熱巧克力 油條 巧克力 早午餐 早餐"]
 ]

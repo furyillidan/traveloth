@@ -1,7 +1,7 @@
 [
 ["Tali Coco Beach Liloan Cebu",10.4,123.98299,"sight","","Liloan","","海灘 沙灘 宿霧"],
 ["Liloan Foodstreet",10.40003,123.99995,"food","+63 92-7565-3391","Central Nautical Hwy, Liloan","",""],
-["Gangnam Samgyupsal Liloan",10.40028,123.99726,"food","+63 91-5392-5826","Poblacion,Liloan, Central Visayas, Philippines","",""],
+["Gangnam Samgyupsal Liloan",10.40028,123.99726,"food","+63 91-5392-5826","Poblacion,Liloan, Central Visayas, Philippines","","韓式烤肉 五花肉"],
 ["Gaisano Grand Mall Liloan",10.40071,123.99971,"food","+63 32-236-7466","Central Nautical Hwy, Liloan","","速食"],
 ["Forest Cafe",10.40077,123.99647,"cafe","+63 90-8618-5520","Capt. B. Noval Street, Poblacion, Liloan, Cebu","","咖啡 咖啡廳 咖啡店"],
 ["Feeka Grill and Resto Bar",10.40078,123.99981,"food","","Bahac Poblacion Liloan Cebu","","燒烤 烤肉"],
@@ -36,6 +36,7 @@
 ["Liyang's Food Hub",10.40556,123.99844,"food","+63 32-424-8800","Looc, Poblacion, Liloan","",""],
 ["Yuson's Beach Resort",10.40689,123.99866,"hotel","","Cebu North Road, Liloan","","度假村 住宿 飯店 旅館"],
 ["Tunay Beach",10.40717,123.99893,"sight","","Lilo-an, Cebu, Liloan","","海灘 沙灘"],
+["NS Shooting Range",10.40813,123.95224,"gift","+63 99-2651-9972","Purok Lubi, Garing, Consolacion","","射擊場 靶場"],
 ["Weber Hotel",10.40906,123.99734,"hotel","+63 91-7148-7567","Fatima Rd, Liloan","","飯店 旅館 住宿"],
 ["Milagrosa village",10.40944,123.98108,"hotel","","Liloan","","飯店 旅館 住宿"],
 ["Wow Lodge Pension House Cot Cot",10.41037,123.99713,"hotel","","Liloan","","飯店 旅館 住宿 民宿"],

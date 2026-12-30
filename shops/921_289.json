@@ -59,6 +59,7 @@
 ["Vodnikova domačija",46.06712,14.48618,"food","+386 1-519-3395","Vodnikova cesta 65, Ljubljana","",""],
 ["Lekarna Dr. Peter Držaj",46.06716,14.4876,"gift","","Vodnikova 62, Ljubljana","","藥局 藥房"],
 ["Gib Caffe",46.06746,14.49343,"cafe","+386 41-71-1233","Drenikova ulica 32, Ljubljana","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Skydive Ljubljana",46.0677,14.49561,"gift","+386 31-20-8542","Černetova ulica 23, Ljubljana","","跳傘 高空跳傘 盧比安納 盧布爾雅那"],
 ["Kačji Pastir",46.06845,14.46829,"cafe","","Marjekova pot 23, Ljubljana","","咖啡廳 咖啡 咖啡店"],
 ["Gostilnica Pri Cvetu",46.0685,14.46845,"food","","23 Marjekova pot, Ljubljana","","斯洛維尼亞菜 美式 美式餐廳"],
 ["M hotel Ljubljana",46.06855,14.4887,"hotel","+386 1-513-7000","Derčeva ulica 4, Ljubljana","","飯店 旅館 住宿 盧比安納 盧布爾雅那"],
@@ -190,7 +191,7 @@
 ["Libra bar",46.09393,14.46975,"bar","+386 31-65-2779","Selanov trg 7, Ljubljana","","酒吧"],
 ["Mercator",46.09509,14.46825,"gift","+386 51-28-5985","Prušnikova Ul. 63, Ljubljana","","超市 伴手禮 市集 市場"],
 ["Okrepčevalnica Stara Pumpa",46.0954,14.46828,"food","+386 40-62-0397","Prušnikova Ul. 56, Ljubljana","",""],
-["Bakery Prušnikova",46.09615,14.46719,"bakery","+386 70-45-4301","Prušnikova Ul. 83, Ljubljana","bakery","麵包 法國麵包"],
+["Bakery Prušnikova",46.09615,14.46719,"bakery","+386 70-45-4301","Prušnikova Ul. 83, Ljubljana","bakery","麵包"],
 ["ŠENDTVIČ \"ZvestobaZaDoga\"",46.09667,14.4662,"food","+386 64-26-5259","Prušnikova ulica 87, Ljubljana","","速食"],
 ["Klub 12",46.09688,14.46523,"bar","+386 41-67-8577","Prušnikova Ul. 95, Ljubljana","","酒吧"],
 ["Hotel Nox Ljubljana",46.09972,14.45969,"hotel","+386 1-200-9500","Celovška cesta 469, Ljubljana","","飯店 旅館 住宿 盧比安納 盧布爾雅那"]

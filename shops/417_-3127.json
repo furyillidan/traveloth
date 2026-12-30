@@ -11,7 +11,7 @@
 ["Lunchbox Maui",20.85359,-156.31046,"cafe","","1188 Makawao Ave","coffee_shop","咖啡 咖啡廳 茂宜島 茂伊島 咖啡店"],
 ["Casanova Italian Restaurant",20.85367,-156.31039,"food","+1 808-572-0220","1188 Makawao Ave","italian","義大利料理 義式 義大利麵 義大利菜"],
 ["Polli's Mexican Restaurant",20.85389,-156.31017,"food","+1 808-572-7808","1202 Makawao Ave","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
-["Komoda Store and Bakery",20.85411,-156.31058,"bakery","+1 808-572-7261","3674 Baldwin Ave, Makawao","bakery","麵包 法國麵包"],
+["Komoda Store and Bakery",20.85411,-156.31058,"bakery","+1 808-572-7261","3674 Baldwin Ave, Makawao","bakery","麵包"],
 ["VIDA by Sip Me Maui",20.85426,-156.31038,"cafe","+1 808-868-0868","3671 Baldwin Ave Unit H-101, Makawao","coffee_shop","咖啡 咖啡廳 茂宜島 茂伊島 咖啡店"],
 ["The Garden Market & Deli",20.8543,-156.31039,"cafe","+1 808-573-9065","35 Auhana road, Makawao","","三明治 熟食 咖啡廳 咖啡 咖啡店"],
 ["Soulberry Ice-Cream",20.85435,-156.31105,"food","","3654 Baldwin Ave, Makawao","ice_cream","冰淇淋"],
@@ -39,6 +39,7 @@
 ["God's Peace of Maui Bed & Breakfast, LLC",20.87033,-156.33119,"hotel","+1 808-280-5045","1290 Haliimaile Rd, Makawao","","民宿 住宿 飯店 旅館 茂宜島 茂伊島"],
 ["Hale Kokomo Bed & Breakfast",20.87071,-156.31012,"hotel","+1 808-344-1877","2719 Kokomo Rd, Ha‘ikū","","民宿 住宿 飯店 旅館"],
 ["The Coffee Store",20.87643,-156.31866,"cafe","+1 800-327-9661","2120 Lilikoi Rd, Haiku-Pauwela","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["NorthShore Zipline - Maui",20.88425,-156.30579,"gift","+1 808-269-0671","2065 Kauhikoa Rd, Haiku","","滑索 高空滑索 叢林飛索 茂宜島 茂伊島"],
 ["The Wooden Crate At Lumeria Maui",20.88676,-156.3454,"food","+1 808-579-8877","1813 Baldwin Ave, Makawao","vegetarian","素食 茂宜島 茂伊島 蔬食"],
 ["Bamboo Valley Inn",20.89662,-156.30379,"hotel","+1 808-280-0289","1444 W Kuiaha Rd, Haiku","","飯店 旅館 住宿"]
 ]
