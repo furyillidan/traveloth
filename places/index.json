@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0747",
+ "version": "2026-12-31T0750",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -712,10 +712,10 @@
     38.42,
     141.1
    ],
-   "version": "2026-12-23T0123",
-   "count": 3184,
+   "version": "2026-12-31T0750",
+   "count": 3181,
    "file": "sendai.json",
-   "bytes": 235482
+   "bytes": 235225
   },
   {
    "id": "hiroshima",
@@ -2280,7 +2280,7 @@
     40.95,
     140.9
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 805,
    "file": "aomori.json",
    "bytes": 46418
@@ -2294,10 +2294,10 @@
     40.7,
     140.55
    ],
-   "version": "2026-12-29T0910",
-   "count": 365,
+   "version": "2026-12-31T0750",
+   "count": 364,
    "file": "hirosaki.json",
-   "bytes": 22694
+   "bytes": 22649
   },
   {
    "id": "akita",
@@ -2308,7 +2308,7 @@
     39.8,
     140.2
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 982,
    "file": "akita.json",
    "bytes": 58651
@@ -2322,7 +2322,7 @@
     39.8,
     140.75
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 141,
    "file": "kakunodate.json",
    "bytes": 8480
@@ -4366,7 +4366,7 @@
     39.85,
     140.85
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 35,
    "file": "nyuto.json",
    "bytes": 2422
@@ -4464,10 +4464,10 @@
     39.05,
     141.3
    ],
-   "version": "2026-12-31T0621",
-   "count": 196,
+   "version": "2026-12-31T0750",
+   "count": 217,
    "file": "hiraizumi.json",
-   "bytes": 11186
+   "bytes": 12443
   },
   {
    "id": "yamagata-zao",
@@ -4478,7 +4478,7 @@
     38.35,
     140.5
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 809,
    "file": "yamagata-zao.json",
    "bytes": 49203
@@ -4492,7 +4492,7 @@
     38.6,
     140.55
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 25,
    "file": "ginzan.json",
    "bytes": 1658
