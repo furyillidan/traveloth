@@ -74,8 +74,10 @@
 ["Threesixty Restaurant & Bar",-45.03331,168.65681,"food","+64 3-442-5360","93 Beach St, Queenstown","",""],
 ["RealNZ",-45.03326,168.65697,"gift","","93 Beach St, Queenstown","","米佛峽灣 一日遊 遊船"],
 ["Erik's Fish and Chips",-45.03326,168.66225,"food","+64 27-204-6502","13 Earl St, Queenstown","seafood","炸魚薯條"],
+["The Well Spa Queenstown",-45.03325,168.66229,"gift","+64 3-409-0077","Level 1/11 Earl St, Queenstown","","按摩 SPA 皇后鎮"],
 ["Saigon Kingdom",-45.03323,168.65744,"food","+64 3-442-4648","88 Beach St, Queenstown","vietnamese","越式 越南料理 越南菜"],
 ["Borland Lodge",-45.03323,168.65802,"hotel","","Queenstown","","飯店 旅館 住宿"],
+["Harmony Spa",-45.03323,168.66223,"gift","+64 3-409-0077","11 Earl St, Queenstown","","按摩 SPA"],
 ["The Balcony",-45.03321,168.65712,"bar","+64 3-441-0095","Level 3/93 Beach St, Queenstown","","酒吧"],
 ["KJET",-45.03321,168.661,"gift","+64 3-409-0000","Main Town Pier, Marine Parade, Queenstown","","噴射快艇"],
 ["Kovin Resort Hotel Queenstown",-45.03321,168.661,"hotel","+64 21-0273-6446","28 Marine Pde, Queenstown","","渡假村 飯店 住宿 旅館 度假村 皇后鎮"],
@@ -227,6 +229,7 @@
 ["Mackenzie Coffee Co",-45.03208,168.65996,"cafe","+64 3-428-2606","Cow Ln, Queenstown","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Margo's",-45.03208,168.66093,"food","+64 21-48-5320","26 Ballarat St, Queenstown","mexican","墨西哥菜 墨西哥料理"],
 ["Queenstown Mall",-45.03207,168.66118,"mall","","Queenstown","","購物中心 商場 百貨 皇后鎮"],
+["Forme Spa",-45.03204,168.65913,"gift","+64 3-442-9656","32 Rees St, Queenstown","","按摩 SPA"],
 ["Yum",-45.03201,168.65956,"food","+64 800-98-6242","39 Beach St, Queenstown","",""],
 ["UGG Queenstown",-45.032,168.65941,"gift","+64 3-568-8229","27-31 Rees St, Queenstown","","羊毛 美麗諾羊毛 衣服 伴手禮 皇后鎮"],
 ["Zhangliang Malatang",-45.03199,168.66025,"food","","24 Beach St, Queenstown","","麻辣燙 亞洲料理"],
@@ -429,10 +432,12 @@
 ["Holiday Inn",-45.02271,168.69923,"hotel","+64 3-442-6500","594 Frankton Rd, Queenstown","","飯店 旅館 住宿 假日酒店 假日飯店"],
 ["Queenstown Cafe",-45.0225,168.66238,"cafe","+64 3-442-8078","87 Gorge Rd, Queenstown","","咖啡 咖啡廳 皇后鎮 咖啡店"],
 ["Sundeck Rooftop Bar",-45.02148,168.69688,"bar","","4 Top Ln, Queenstown","","高空酒吧 景觀 夜景 頂樓 調酒 酒吧 雞尾酒 屋頂酒吧"],
+["Fiordland Laundry Service",-45.02092,168.66248,"gift","+64 3-441-1217","131 Gorge Rd, Queenstown","","自助洗衣 洗衣店"],
 ["My Laundry Commercial",-45.02091,168.66248,"gift","+64 21-55-5737","131Gorge Road, Queenstown","","自助洗衣 洗衣店"],
 ["Queenstown Bike Hire",-45.02089,168.66209,"gift","+64 21-98-4477","134 Gorge Rd, Queenstown","","租腳踏車 腳踏車 單車出租 皇后鎮"],
 ["Queenstown Wine Trail",-45.0201,168.66235,"food","+64 3-441-3990","160 Gorge Road, Queenstown","","葡萄酒 皇后鎮 紅酒"],
 ["Searchlight Brewery",-45.01789,168.66229,"bar","+64 3-409-0377","12 Industrial Pl, Queenstown","","啤酒 酒吧"],
 ["Zamora - The meat preachers",-45.0178,168.66252,"food","+64 3-409-0265","3a Industrial Pl, Queenstown","","熟食 三明治"],
-["Zenkuro",-45.01675,168.66222,"bar","+64 27-467-7034","19 Repco Blvd, Queenstown","","啤酒"]
+["Zenkuro",-45.01675,168.66222,"bar","+64 27-467-7034","19 Repco Blvd, Queenstown","","啤酒"],
+["Queenstown Community Markets",-45.0111,168.67001,"gift","","229 Gorge Rd, Queenstown","","市集 市場 農夫市集 皇后鎮"]
 ]

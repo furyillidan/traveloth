@@ -1,4 +1,5 @@
 [
+["Izz Coin Laundry",6.30019,99.73766,"gift","+60 12-595-1095","79A, Langkawi","","自助洗衣 洗衣店"],
 ["Nasi Gulai Ayam Kunyit Temoyong",6.30023,99.73777,"food","+60 13-595-7527","No. 30, Jalan Temoyong, Langkawi","","飯 馬來菜 雞肉 馬來西亞料理"],
 ["La Pari-Pari",6.30048,99.73141,"hotel","+60 4955-3010","2273, Jalan Teluk Baru, Kampung Tasek Anak, 07000 Langkawi, Kedah, Mal","","飯店 旅館 住宿"],
 ["Ocean Cabana",6.30048,99.73141,"bar","+60 4966-2800","Persiaran Muda 2, Kuah, 07000 Langkawi, Kedah","","酒吧"],
@@ -126,10 +127,12 @@
 ["Gerabak sempoipadu",6.32869,99.7399,"food","+60 17-449-1495","5, Jalan Chandekura, Kedawang","",""],
 ["Myangkasa Resort Langkawi - MAAR",6.32945,99.74193,"hotel","+60 17-364-7870","Jalan Chandek Kura, Langkawi","","度假村 住宿 飯店 旅館"],
 ["Benta Inn Langkawi",6.32946,99.7422,"hotel","+60 13-510-9595","1 Jalan Chandekura, Kedawang","","飯店 旅館 住宿"],
+["Kedawang Night Market",6.3297,99.73684,"gift","","Kedawang","","市集 市場 農夫市集 夜市 宵夜 小吃"],
 ["Pantai Pasir Hitam Pulau Langkawi",6.32978,99.72412,"sight","","Langkawi","","海灘 沙灘 黑沙海灘 黑沙灘"],
 ["Warung Jati Aisya",6.32978,99.74722,"food","","5, Jalan Chandekura, Kedawang","","小吃 馬來菜 街頭小吃 馬來西亞料理"],
 ["Pasar Malam Kedawang",6.32989,99.73686,"food","","Kedawang","","小吃 路邊攤 街頭小吃"],
 ["AACKcafe",6.33009,99.74824,"cafe","+60 11-3368-0649","Kampung Chandek Kura, Kedawang, Kedah, Malaysia","","咖啡 咖啡廳 咖啡店"],
+["CK Laundry",6.33009,99.74824,"gift","","Kampung Chandek Kura, Mukim Kedawang","","自助洗衣 洗衣店"],
 ["Myangkasa Akademi & Resort Langkawi",6.33038,99.74899,"hotel","+60 4955-2253","Jalan Chandek Kura, Jalan Chandekura, Kedawang","","度假村 住宿 飯店 旅館"],
 ["Benta Inn Langkawi",6.33072,99.74898,"hotel","+60 13-510-9595","1 Jalan Chandekura, Kedawang","","飯店 旅館 住宿"],
 ["Rooma Kichi Private Pool",6.33353,99.74332,"hotel","+60 10-659-4797","Lot 1707, Pemandangan Indah, Jalan Padang Matsirat, Bohor","","飯店 旅館 住宿"],
@@ -211,5 +214,6 @@
 ["The Fairview",6.34923,99.74187,"hotel","+60 19-477-2177","1a Jalan Padang Matsirat, Bohor","","飯店 旅館 住宿"],
 ["Legend Soto",6.34976,99.73061,"food","+60 17-550-7884","Tapak pasar malam, Padang Matsirat","","印尼菜 印尼料理"],
 ["Pantai Pasir Berdengung",6.34979,99.7198,"sight","","Jalan Kuala Muda, Padang Matsirat","","海灘 沙灘 Tg Rhu Beach Langkawi"],
-["Cafe Oasis - Oasis Coffee & Bites",6.34979,99.72063,"cafe","","Lot 1471, Kg. Kuala Muda, Padang Matsirat, Langkawi","","咖啡 咖啡廳 咖啡店"]
+["Cafe Oasis - Oasis Coffee & Bites",6.34979,99.72063,"cafe","","Lot 1471, Kg. Kuala Muda, Padang Matsirat, Langkawi","","咖啡 咖啡廳 咖啡店"],
+["AY Laundry",6.34993,99.72047,"gift","+60 11-3637-1753","Jalan Kuala Muda, Padang Matsirat","","自助洗衣 洗衣店"]
 ]

@@ -5,6 +5,7 @@
 ["The Deck at Amberlee Four Star Family Holidays",-38.38099,144.9126,"food","","306 Jetty Rd, Rosebud","breakfast","早午餐 早餐"],
 ["Waterfall Gully Cafe and Nursery",-38.37679,144.91064,"cafe","+61 3-5986-8893","87 Old Cape Schanck Rd, Rosebud","","咖啡 咖啡廳 咖啡店"],
 ["Waterfall Gully Bakehouse",-38.3767,144.91086,"bakery","+61 3-5981-1834","83 Old Cape Schanck Rd, Rosebud","bakery","麵包 麵包店"],
+["Mangata Massage",-38.3767,144.9234,"gift","+61 418-575-840","Waterfall Gully Rd, Rosebud","","按摩 SPA"],
 ["Waterfall Gully Pharmacy",-38.37663,144.91068,"gift","+61 3-5986-7699","79 Old Cape Schanck Rd, Rosebud","","藥局 藥房"],
 ["Waterfall Gully Traders",-38.37663,144.91087,"sight","+61 3-5986-7699","79 Old Cape Schanck Rd, Rosebud","","瀑布"],
 ["Inglewood Bed and Breakfast",-38.37617,144.90799,"hotel","+61 3-5986-1552","268 Jetty Rd, Rosebud","","民宿 住宿 飯店 旅館"],
@@ -56,6 +57,7 @@
 ["McCrae Guesthouse",-38.35527,144.93141,"hotel","","Bay Vista Court, McCrae","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Rosebud Seafoods",-38.35519,144.90764,"food","+61 3-5982-2575","Unit 4/967 Point Nepean Rd, Rosebud","seafood","海鮮 生蠔 炸魚薯條"],
 ["McCrae Lodge",-38.35518,144.93869,"hotel","+61 409-499-730","37 Bowen St, McCrae","","飯店 旅館 住宿"],
+["Rosebud Market",-38.35513,144.90836,"gift","+61 3-5986-8274","Rosebud Primary School, 923 Point Nepean Rd","","市集 市場 農夫市集"],
 ["Daniel's Donuts Rosebud",-38.35511,144.90741,"food","+61 3-7066-6915","Shop 17, 967 Point Nepean Road, Rosebud","dessert","甜甜圈"],
 ["Healthy Grill (Order Online)",-38.3551,144.90747,"food","+61 3-5986-7779","Shop 15/ 967 Point Nepean Road, Rosebud","","燒烤 烤肉"],
 ["SeaCove on the Beach",-38.3547,144.90498,"hotel","+61 3-5986-4365","910 Point Nepean Rd, Rosebud","","飯店 旅館 住宿"],
@@ -93,6 +95,7 @@
 ["McCrae Pharmacy",-38.35155,144.92255,"gift","+61 3-5986-8682","739 POINT NEPEAN ROAD, McCrae","","藥局 藥房"],
 ["McCrae Provedore",-38.35146,144.92224,"cafe","+61 3-5982-2833","739 Point Nepean Rd, McCrae","","咖啡廳 咖啡 咖啡店"],
 ["Charli Bean",-38.35146,144.92241,"cafe","","739 Point Nepean Rd, McCrae","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Siam Queena Thai Massage",-38.35121,144.92255,"gift","+61 459-660-091","739 Point Nepean Rd, McCrae","","按摩 SPA"],
 ["Murrays Lookout",-38.3511,144.94861,"sight","+61 3-5987-2565","1065 Arthurs Seat Rd","","觀景台 展望台 Arthurs Seat Lookout Franklins"],
 ["Rosebud Beach Retreat",-38.35049,144.90738,"sight","","Nepean Hwy, Rosebud","","海灘 沙灘"]
 ]

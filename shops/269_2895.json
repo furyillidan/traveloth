@@ -73,6 +73,7 @@
 ["Chamorro island BBQ",13.47735,144.75258,"food","+1 671-477-4227","Chamorro Village, Marine Corps Dr 153, Hagatna","barbecue","查莫洛料理 關島料理 燒烤 烤肉 當地料理 夏莫洛料理 紅米飯 燒肉"],
 ["Light House Restaurant",13.47736,144.75151,"food","","Hagatna","","亞洲料理"],
 ["Crust Pizzeria & Osteria",13.47748,144.76169,"food","+1 671-647-8008","356 E S Marine Corps Dr East, Tamuning","pizza","披薩 比薩 義大利麵 義式 義大利料理 Pizza"],
+["Guam Serenity Massage",13.4775,144.75948,"gift","+1 671-482-6855","283 S Marine Corps Dr, Tamuning","","按摩 SPA 關島"],
 ["Asu Smokehouse",13.4776,144.75215,"food","+1 671-979-1278","Chamorro Village, Marine Corps Dr 153, Hagatna","barbecue","烤肉 BBQ 燒肉"],
 ["Cindy's Pub",13.47764,144.75983,"bar","+1 671-971-6258","#5 and #6 Marine Corps Dr, Tamuning","","啤酒 酒吧"],
 ["Linda's Diner",13.47767,144.76031,"food","+1 671-989-3663","331 E S Marine Corps Dr, Tamuning","","美式 美式餐館 美式餐廳"],
@@ -116,6 +117,7 @@
 ["Manang Pika",13.48638,144.78313,"food","+1 671-649-7452","Manang Pika, Marine Corps Dr 590, Tamuning","",""],
 ["Table 35",13.48667,144.78114,"food","+1 671-989-0350","665 Marine Corps Dr., Tamuning","american","美式 美式餐廳"],
 ["Lone Star Steakhouse Guam",13.48706,144.78246,"food","+1 671-646-6061","Marine Corps Dr 615, Tamuning","steak_house","牛排 關島"],
+["Jinky mini spa",13.48723,144.78592,"gift","+1 671-646-1788","458 S Marine Corps Dr, Tamuning","","按摩 SPA"],
 ["Fhp Pharmacy",13.48731,144.78476,"gift","+1 671-646-5825","Marine Corps Dr 548, Tamuning","","藥局 藥房"],
 ["Rambie's",13.48736,144.78613,"food","","Hafa adai exchange, Tamuning","","菲律賓菜"],
 ["Mariana's Stop",13.48762,144.78404,"food","+1 671-647-3461","Across Micronesia Mall 111AB 112A Manhattan Plaza Rt 16 \\nHarmon Comme","","速食"],
@@ -237,5 +239,6 @@
 ["Spring Chinese Kitchen",13.49831,144.79727,"food","+1 671-646-6365","S Marine Corp Drive, Tamuning","chinese","中餐 中國菜 中式 中華料理"],
 ["Patisserie PariSco",13.49862,144.77661,"bakery","+1 671-646-0099","285 Fahrenholt Avenue, Tamuning","bakery","蛋糕 甜點 麵包"],
 ["Nuts and Grains",13.49866,144.7767,"food","+1 671-646-9358","Fahrenholt Ave 285, Tamuning","vegetarian","素食 蔬食"],
+["Island Skin Spa",13.4987,144.77632,"gift","+1 671-989-7546","285 Fahrenholt Avenue, Tamuning","","按摩 SPA"],
 ["Asiga",13.49873,144.77626,"cafe","","Fahrenholt Ave 285, Tamuning","coffee_shop","咖啡 咖啡廳 咖啡店"]
 ]
