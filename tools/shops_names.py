@@ -793,3 +793,41 @@ _more(PLACES, {
     "VN": [(r"^sa pa stone church", "沙壩石教堂 石教堂")],
 })
 _more(SHOPS, {"US": [(r"^(pat.s king of steaks|geno.s steaks)", "起司牛排 費城起司牛排"), (r"^(mike.s pastry|modern pastry)", "奶油捲")], "PT": [(r"^caves ", "波多酒窖")]})
+
+# 2026-12-31 第五批：試搜新加的 58 個地區；來源沒有的座標用 Wikidata（CC0）。
+_more(SIGHTS, {
+    "JP": [("孫六温泉", "sight", "孫六溫泉 乳頭溫泉 溫泉", 39.80611, 140.79861), ("向井酒造", "sight", "向井酒造 伊根滿開 清酒 酒藏", 35.67475, 135.28639), ("硫黄山|アトサヌプリ", "sight", "弟子屈硫磺山 硫磺山", 43.61028, 144.43861)],
+    "KR": [("관방제림|담양 관방제림", "sight", "官防堤林 潭陽官防堤林 林蔭步道", 35.32217, 126.98781), ("고수동굴|단양 고수동굴", "sight", "古藪洞窟 丹陽古藪洞窟 鐘乳石洞", 36.98856, 128.38178),
+           ("화석정", "sight", "花石亭 坡州花石亭", 37.88944, 126.80611)],
+    "IT": [("Ponte Pietra", "sight", "維洛納石橋 石橋", 45.44777, 11.0000), ("Duomo di Verona|Cattedrale di (Verona|Santa Maria Matricolare)", "temple", "維洛納主教座堂 維洛納大教堂 主教座堂", 45.44722, 10.99694),
+           ("Basilica di San Zeno( Maggiore)?", "temple", "聖澤諾大教堂 聖澤諾聖殿 聖澤諾", 45.4425, 10.97917), ("Basilica (Cateriniana )?di San Domenico( Siena)?", "temple", "西恩納聖多明我教堂 聖多明我教堂 聖多明我", 43.31986, 11.32669),
+           ("Fontana del Nettuno", "sight", "波隆那海神噴泉 海神噴泉", 44.49422, 11.34265), ("Basilica di Santo Stefano|Complesso di Santo Stefano", "temple", "波隆那聖斯德望聖殿 聖斯德望聖殿 七教堂 聖斯德望", 44.4922, 11.34865)],
+    "ES": [("(Torre del |El )?(Miguelete|Micalet)", "sight", "米格雷特塔 米格雷特 瓦倫西亞鐘樓 觀景台", 39.47497, -0.3755), ("Museo Nacional de Cer[áa]mica.*", "sight", "國立陶瓷博物館 陶瓷博物館 侯爵宮", 39.47269, -0.37472),
+           ("Jard[íi]n del Turia|Jardines del Turia", "sight", "古里亞花園 圖里亞花園 公園", 39.4801, -0.38611), ("Monte Urgull|Urgull", "sight", "烏爾古爾山 烏爾古爾 觀景台", 43.32472, -1.98889)],
+    "GR": [("(Holy )?Monastery of Rousanou?|Ιερά Μονή Ρουσάνου", "temple", "魯薩努修道院 修道院 梅特歐拉", 39.72171, 21.63209), ("(Holy )?Monastery of St\\.? Nicholas Anapausas", "temple", "聖尼古拉修道院 修道院 梅特歐拉", 39.72389, 21.62476)],
+    "US": [("(The )?Bass( Museum.*)?", "sight", "巴斯美術館 巴斯 美術館 邁阿密", 25.79756, -80.13011), ("Yosemite Valley Chapel", "temple", "優勝美地教堂 小教堂", 37.74101, -119.59163)],
+    "TH": [("Srinagarind Dam|เขื่อนศรีนครินทร์", "sight", "詩納卡琳水壩 水壩", 14.40944, 99.12833)],
+    "PH": [("Session Road", "sight", "賽申路 碧瑤購物街", 16.41239, 120.59766)],
+    "DE": [("Watzmann", "sight", "瓦茨曼山 瓦茨曼", 47.55444, 12.92194)],
+})
+_more(SHOPS, {
+    "JP": [(r"出雲そば", "出雲蕎麥"), (r"ぜんざい", "紅豆湯 善哉"), (r"^島根ワイナリー", "島根酒莊"), (r"わさび園", "山葵"), (r"^パティスリー麓", "泡芙"), (r"あか牛|^いまきん食堂", "赤牛丼 赤牛"), (r"出石.*そば|出石皿そば", "出石蕎麥"),
+           (r"天橋立観光船", "天橋立遊覽船 遊覽船"), (r"^天橋立ワイナリー", "天橋立酒莊"), (r"わんこそば|^(駅前)?芭蕉館", "一碗蕎麥 碗子蕎麥"), (r"^栄屋(本店|分店)", "冷拉麵"), (r"温泉ま[んン]じゅう|温泉饅頭|^松むら饅頭", "溫泉饅頭"), (r"りんご.*園", "採蘋果 蘋果"),
+           (r"あんこう", "鮟鱇魚 安康魚 安可魚"), (r"めんたいパーク", "明太子樂園 明太子"), (r"佐野(らー?めん|ラーメン)", "佐野拉麵"), (r"那須ステンドグラス", "彩繪玻璃美術館 彩繪玻璃"), (r"(胡麻|ごま)(豆腐|とうふ)", "芝麻豆腐"), (r"碧き島の宿", "中之島飯店 中之島"), (r"^硫黄山レストハウス", "硫磺山")],
+    "KR": [(r"묵집", "橡子凍 涼粉"), (r"^지혜의 ?숲", "坡州出版都市 出版都市")],
+    "TH": [(r"ถนนคนเดิน", "步行街"), (r"รังนก|bird.?s ?nest", "燕窩")],
+    "ID": [(r"night market|pasar malam|^kampung ujung", "夜市"), ],
+    "IT": [(r"\bchianti\b", "奇揚地 基安蒂"), (r"\bcernobbio\b", "切爾諾比奧"), (r"^villa d.este$", "埃斯特別墅"), (r"archiginnasio", "古代大學"), (r"\brag[uù]\b|tagliatell", "肉醬麵 波隆那肉醬麵")],
+    "ES": [(r"h?orchat|orxat", "歐洽塔 油莎豆漿"), (r"salmore(jo|teca)", "番茄冷湯"), (r"\bcorredera\b", "科雷德拉廣場 科雷德拉"), (r"zurriola", "蘇里奧拉")],
+    "GR": [(r"psarr?ou\b", "普薩魯 普薩魯海灘")],
+    "US": [(r"\bgumbo\b", "秋葵湯 秋葵濃湯"), (r"^voodoo|voodoo museum", "巫毒"), (r"^commander.s palace", "指揮官宮殿"), (r"\bwynwood\b", "溫伍德"), (r"versace mansion|versace house|casa casuarina", "凡賽斯豪宅 凡賽斯"), (r"weeping rock", "哭牆 哭泣岩"), (r"swamp tour", "沼澤遊船 沼澤")],
+})
+_more(PLACES, {
+    "JP": [(r"^島根ワイナリー", "島根酒莊"), (r"天橋立観光船", "天橋立遊覽船 遊覽船"), (r"^天橋立ワイナリー", "天橋立酒莊"), (r"りんご.*園", "採蘋果 蘋果"), (r"めんたいパーク", "明太子樂園 明太子"), (r"那須ステンドグラス", "彩繪玻璃美術館 彩繪玻璃"), (r"碧き島の宿", "中之島飯店 中之島")],
+    "KR": [(r"^지혜의 ?숲", "坡州出版都市 出版都市")],
+    "IT": [(r"\bcernobbio\b", "切爾諾比奧"), (r"^villa d.este$", "埃斯特別墅"), (r"archiginnasio", "古代大學")],
+    "ES": [(r"\bcorredera\b", "科雷德拉廣場 科雷德拉")],
+    "GR": [(r"psarr?ou\b", "普薩魯 普薩魯海灘")],
+    "US": [(r"versace mansion|versace house|casa casuarina", "凡賽斯豪宅 凡賽斯"), (r"weeping rock", "哭牆 哭泣岩"), (r"swamp tour", "沼澤遊船 沼澤"), (r"\bwynwood\b", "溫伍德")],
+    "ID": [(r"liveaboard|p(h)?inisi (vessel|boat|cruise|trip|charter|tour)", "船宿 跳島")],
+})
