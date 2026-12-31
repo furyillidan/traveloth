@@ -687,3 +687,58 @@ _more(PLACES, {
     "PH": [(r"^temple of leah", "李奧神廟")], "NZ": [(r"^viaduct (harbour|basin)$", "維亞達克港")], "BE": [(r"^mini-?europe", "小歐洲")],
 })
 _more(SHOPS, {"JP": [(r"コメダ珈琲", "科美達 科美達咖啡")]})
+
+# 2026-12-31 第三批：再試搜 67 個城市。
+_more(SIGHTS, {
+    "CH": [("Sphinx|Sphinx Observatory|Sphinx-?Observatorium", "sight", "斯芬克斯觀景台 少女峰觀景台", 46.5475, 7.9853), ("Gorner Gorge|Gornerschlucht", "sight", "戈爾內峽谷 溪谷", 46.0089, 7.7395)],
+    "DE": [("Schloss Augustusburg|Schlösser Augustusburg und Falkenlust.*", "sight", "奧古斯都堡宮 奧古斯都堡 布呂爾 世界遺產", 50.8281, 6.9054)],
+    "ES": [("Hospital de la (Santa )?Caridad", "sight", "慈善醫院 塞維亞慈善醫院", 37.3839, -5.9956)],
+    "GB": [
+        ("The Round Church", "temple", "圓教堂 劍橋圓教堂", 52.2084, 0.1189), ("Royal Victoria Park", "sight", "皇家維多利亞公園 維多利亞公園", 51.3848, -2.3690),
+        ("St George's Hall( Liverpool)?", "sight", "聖喬治音樂廳 聖喬治廳", 53.4084, -2.9802), ("International Slavery Museum", "sight", "國際奴隸博物館", 53.4013, -2.9927),
+        ("Hill Dickinson Stadium|Everton Stadium", "sight", "艾佛頓球場 艾佛頓 球場", 53.4250, -3.0027), ("Manchester Town Hall", "sight", "曼徹斯特市政廳", 53.4793, -2.2446),
+        ("Canal Street", "sight", "運河街 同志村 酒吧街", 53.4774, -2.2363),
+    ],
+    "GU": [("UnderWater World.*", "sight", "關島海底世界 海底世界 水族館 海底隧道", 13.5143, 144.8058)],
+    "IT": [("Piazza dei Cavalieri", "sight", "騎士廣場 比薩騎士廣場", 43.7194, 10.4001), ("(Chiesa di )?Santa Maria della Spina", "temple", "刺之聖母教堂 刺之聖母", 43.7152, 10.3966)],
+    "JP": [
+        ("(書写山)?[圓円]教寺", "temple", "書寫山圓教寺 圓教寺 書寫山 末代武士", 34.8914, 134.6577), ("旧軽井沢銀座(通り)?|旧軽銀座通り", "sight", "舊輕井澤銀座 舊銀座 舊輕銀座 老街", 36.3572, 138.6342),
+        ("ハルニレテラス", "mall", "榛名小鎮 榆樹街小鎮 榆樹小鎮", 36.3596, 138.5904), ("風のガーデン", "sight", "風之花園 富良野王子飯店 花園", 43.3324, 142.3572),
+        ("うえのドイツ文化村", "sight", "宮古島德國文化村 德國文化村", 24.7193, 125.3226), ("日光江戸村.*|EDO WONDERLAND ?日光江戸村", "sight", "日光江戶村 江戶村 忍者 親子", 36.7909, 139.6974),
+        ("斎場御嶽", "sight", "齋場御嶽 世界遺產 聖地", 26.1731, 127.8267), ("知念岬公園", "sight", "知念岬公園 知念岬 觀景台", 26.1673, 127.8289), ("奥武島", "sight", "奧武島 天婦羅 貓島", 26.1316, 127.7746),
+        ("登別マリンパーク ?ニクス", "sight", "登別尼克斯海洋公園 尼克斯海洋公園 水族館 企鵝", 42.4549, 141.1822), ("ニンテンドーミュージアム|Nintendo Museum", "sight", "任天堂博物館 瑪利歐", 34.8928, 135.7842),
+    ],
+    "MY": [("Atkinson Clock Tower", "sight", "艾京生鐘樓 艾京生 鐘樓", 5.9822, 116.0773), ("Bukit Cina|Bukit China", "sight", "三寶山 中國山", 2.2000, 102.2580)],
+    "PH": [("Station 1,? .*Boracay.*|Station 1", "sight", "S1海灘 一號碼頭 白沙灘", 11.9643, 121.9231), ("Station 2,? .*Boracay.*|Station 2", "sight", "S2海灘 二號碼頭 白沙灘", 11.9604, 121.9259)],
+    "TH": [
+        ("Wat Mahathat|วัดมหาธาตุ", "temple", "瑪哈泰寺 樹中佛 樹中佛頭 大城", 14.3564, 100.5681), ("วัดพระศรีสรรเพชญ์|Wat Phra Si Sanphet", "temple", "帕席桑碧寺 帕席桑碧 三大塔 大城", 14.3559, 100.5587),
+        ("วัดโลกยสุธา|Wat Lokayasutharam", "temple", "大城臥佛寺 臥佛 大城", 14.3555, 100.5523), ("วัดพระสิงห์(วรมหาวิหาร)?|Wat Phra Singh", "temple", "帕辛寺 帕邢寺 清邁", 18.7885, 98.9817),
+        ("Wat Khunaram|วัดคุณาราม", "temple", "木乃伊和尚 木乃伊寺 坤娜蘭寺 蘇美島", 9.4500, 100.0005),
+    ],
+    "VN": [
+        ("The Crazy House|Crazy House.*|Biệt thự Hằng Nga", "sight", "瘋狂屋 大叻", 11.9348, 108.4305), ("Hồ Xuân Hương|Xuân Hương Lake", "sight", "春香湖 大叻", 11.9416, 108.4456),
+        ("Trúc Lâm Thiền Viện.*|Thiền viện Trúc Lâm( Đà Lạt)?", "temple", "竹林禪院 大叻", 11.9034, 108.4354), ("Ngọ Môn|Quảng Trường Ngọ Môn.*", "sight", "順化午門 午門 皇城", 16.4680, 107.5790),
+        ("Sông Hương", "sight", "順化香江 香江 遊船", 16.4685, 107.5912), ("Grand World Phú Quốc.*", "sight", "富國大世界 大世界 威尼斯 不夜城", 10.3274, 103.8625),
+    ],
+})
+_more(PLACES, {
+    "AT": [(r"^schloss ambras", "安柏拉斯宮 安柏拉斯"), (r"^schloss leopoldskron|^leopoldskron", "利奧波德宮 真善美"), (r"^stift nonnberg", "修女山修道院 修女山")],
+    "CH": [(r"^place du bourg-de-four", "福爾廣場 福爾堡廣場"), (r"^harder ?kulm", "哈德庫爾姆 哈德昆"), (r"^schloss spiez", "施皮茨城堡 施皮茨"), (r"^gornergrat$", "戈爾內格拉特 戈爾內"), (r"^sunnegga$", "蘇納格 五湖健行")],
+    "DE": [(r"^main tower$", "緬因塔"), (r"^st[äa]del museum", "史戴德美術館 史戴德"), (r"senckenberg.*(museum|naturmuseum)|naturmuseum senckenberg", "森肯貝格自然史博物館 森肯貝格"), (r"^hauptkirche st\.? michaelis", "聖米歇爾教堂 聖米歇爾"),
+           (r"^chilehaus", "智利屋"), (r"apotheken-?museum", "藥學博物館 德國藥學博物館")],
+    "ES": [(r"^(palacio del? )?generalife$", "赫內拉里菲宮 赫內拉里菲"), (r"^palacios? nazar[ií]", "納斯瑞德宮 納斯瑞德")],
+    "FR": [(r"^maison pfister", "普菲斯特之家 普菲斯特"), (r"^mus[ée]e bartholdi", "巴特勒迪博物館 巴特勒迪"), (r"^eguisheim$", "艾古斯漢"), (r"^les halles de lyon", "保羅博庫斯市場 保羅博庫斯 里昂市集"),
+           (r"^cath[ée]drale notre[ -]dame de stras", "史特拉斯堡聖母大教堂 聖母大教堂"), (r"^(cath[ée]drale|primatiale) saint[ -]jean", "聖讓大教堂 里昂大教堂")],
+    "GB": [(r"john rylands", "約翰里蘭斯圖書館 約翰里蘭斯"), (r"^science and industry museum", "科學與工業博物館"), (r"^etihad stadium", "阿提哈德球場 阿提哈德"), (r"^royal liver building", "皇家利物浦大廈"),
+           (r"^university church of st mary", "聖瑪麗教堂 牛津聖瑪麗")],
+    "IT": [(r"^villa rufolo", "魯佛洛別墅 魯佛洛"), (r"^villa cimbrone", "辛波隆別墅 辛波隆"), (r"^faraglioni", "法拉可列尼 海上巨石"), (r"cappella sansevero", "蒙面基督"), (r"^castel sant.elmo", "聖埃爾莫城堡 聖埃爾莫"),
+           (r"^(museo archeologico nazionale( di napoli)?|mann)$", "國家考古博物館 國立考古博物館")],
+    "JP": [(r"^血の池地獄", "血之池地獄 血之池"), (r"^(ケンとメリーの木)", "肯與瑪莉之樹 肯與瑪莉"), (r"^宮古島市熱帯植物園", "宮古島熱帶植物園 熱帶植物園"), (r"フルーツらんど", "沖繩水果樂園 水果樂園"),
+           (r"^(アドベンチャーワールド|adventure world)$", "冒險大世界 白濱冒險世界"), (r"^小豆島オリーブ公園", "小豆島橄欖公園 橄欖公園 魔女宅急便"), (r"^とっとり花回廊", "鳥取花迴廊 花迴廊"), (r"みっふぃー|ミッフィー", "米菲 米飛兔")],
+    "KH": [(r"^wat phnom$", "塔仔山")],
+    "MY": [(r"^masjid selat melaka", "馬六甲海上清真寺 海上清真寺"), (r"^masjid bandaraya kota kinabalu", "市立清真寺 亞庇市立清真寺")],
+    "PH": [(r"^loboc riverwatch", "羅伯克河 羅伯克河遊船"), (r"^baclayon church", "巴克雷揚教堂 巴克雷揚"), (r"^hinagdanan cave", "欣納丹南洞 欣納丹南")],
+    "TH": [(r"^tiger cave temple|^วัดถ้ำเสือ", "虎窟寺"), (r"^wat yai ?chai ?mongk|^วัดใหญ่ชัยมงคล", "蒙坤巫碧寺 蒙坤巫碧 崖差蒙空寺"), (r"^wat phanan ?choeng|^วัดพนัญเชิง", "帕楠稱寺 帕楠稱 帕南清寺"), (r"rail(a|e)y", "萊雷")],
+    "VN": [(r"^thác datanla", "達坦拉滑車 滑車"), (r"^chùa hộ quốc", "胡國寺"), (r"^đảo ti tốp", "英雄島")],
+})
+_more(SHOPS, {"GB": [(r"^the eagle and child", "老鷹與小孩 魔戒 托爾金"), (r"pump room", "泵房")], "JP": [(r"^花麹菊家", "花麴菊家 布丁銅鑼燒"), (r"みっふぃー|ミッフィー", "米菲 米飛兔")], "VN": [], "TH": [(r"สุคนธา", "千人火鍋"), (r"rail(a|e)y", "萊雷")]})
