@@ -742,3 +742,54 @@ _more(PLACES, {
     "VN": [(r"^thác datanla", "達坦拉滑車 滑車"), (r"^chùa hộ quốc", "胡國寺"), (r"^đảo ti tốp", "英雄島")],
 })
 _more(SHOPS, {"GB": [(r"^the eagle and child", "老鷹與小孩 魔戒 托爾金"), (r"pump room", "泵房")], "JP": [(r"^花麹菊家", "花麴菊家 布丁銅鑼燒"), (r"みっふぃー|ミッフィー", "米菲 米飛兔")], "VN": [], "TH": [(r"สุคนธา", "千人火鍋"), (r"rail(a|e)y", "萊雷")]})
+
+# 2026-12-31 第四批：再試搜 85 個城市；來源沒有的座標用 Wikidata（CC0）。
+_more(SIGHTS, {
+    "AU": [("Paddington Markets?", "market", "帕丁頓市集 帕丁頓市場 週末市集", -33.8872, 151.2296)],
+    "BE": [("Sint-Janshuismolen", "sight", "布魯日風車 風車", 51.2154, 3.2381)],
+    "CH": [("Carouge", "sight", "卡魯日 老街", 46.1817, 6.1404)],
+    "DE": [("Zeil", "sight", "采爾大街 采爾 購物街", 50.1144, 8.6836)],
+    "DK": [("Børsen", "sight", "哥本哈根舊證交所 舊證交所", 55.6756, 12.5841)],
+    "ES": [("Passeig de Gr[àa]cia", "sight", "恩寵大道 感恩大道 格拉西亞大道 購物街", 41.3930, 2.1638)],
+    "HR": [("Onofrio's Large Fountain|Velika Onofrijeva (Fontana|česma)", "sight", "歐諾弗里歐噴泉 大歐諾弗里歐噴泉", 42.6416, 18.1073)],
+    "JP": [
+        ("時の鐘", "sight", "川越時之鐘 時之鐘 小江戶", 35.9235, 139.4833), ("川越氷川神社", "temple", "川越冰川神社 冰川神社 風鈴 鯛魚籤", 35.9276, 139.4885),
+        ("与那覇前浜ビーチ|与那覇前浜", "sight", "與那霸前濱海灘 與那霸前濱 海灘 沙灘", 24.7361, 125.2611), ("伊良部大橋", "sight", "伊良部大橋 跨海大橋 宮古島", 24.7992, 125.2333),
+        ("富山市ガラス美術館|Toyama Glass Art Museum", "sight", "富山玻璃美術館 玻璃美術館 隈研吾 美術館", 36.6886, 137.2148), ("九州自然動物公園アフリカンサファリ|アフリカンサファリ", "sight", "九州自然動物公園 非洲野生動物園 野生動物 動物園", 33.3540, 131.4115),
+        ("ザ・?ウィンザーホテル洞爺.*", "hotel", "洞爺湖溫莎飯店 溫莎飯店", 42.5926, 140.7590), ("依水園", "sight", "依水園 日本庭園 花園", 34.6858, 135.8377),
+        ("航空科学博物館", "sight", "航空科學博物館 成田 飛機 親子", 35.7403, 140.3978), ("沖縄こどもの国", "sight", "沖繩兒童王國 沖繩動物園 動物園 親子", 26.3278, 127.8034),
+        ("ジャングリア沖縄|JUNGLIA OKINAWA", "sight", "JUNGLIA沖繩 叢林樂園 恐龍 樂園", 26.6422, 127.9736),
+    ],
+    "KR": [("선암사.*", "temple", "仙巖寺 世界遺產", 34.9929, 127.3379), ("송광사", "temple", "松廣寺 順天", 35.0025, 127.2757), ("낙산사", "temple", "洛山寺 襄陽 看海", 38.1264, 128.6287), ("양동마을|경주 ?양동마을", "sight", "良洞村 良洞民俗村 韓屋 世界遺產", 36.0011, 129.2533)],
+    "MY": [("Cruise Tasik Putrajaya", "sight", "太子湖遊船 太子湖 遊船 布城", 2.9339, 101.6904), ("Ipoh Mural Art.*", "sight", "怡保壁畫 壁畫", 4.5936, 101.0820)],
+    "NO": [("Museum of the Viking Age|Vikingtidsmuseet|Vikingskipshuset", "sight", "維京船博物館 維京博物館 維京", 59.9049, 10.6848)],
+    "PH": [("Rizal Park|Luneta Park", "sight", "黎剎公園 黎薩公園 扶西黎剎", 14.5817, 120.9767), ("Binondo", "sight", "馬尼拉中國城 中國城 王彬街 唐人街", 14.6000, 120.9740)],
+    "PT": [("Cruzeiros no Rio Douro|Douro Azul", "sight", "杜羅河遊船 杜羅河 遊船 六橋遊船", 41.1409, -8.6164)],
+    "SE": [("Riddarholmen|Riddarholmskyrkan", "sight", "騎士島 騎士島教堂", 59.3263, 18.0631)],
+    "TH": [("Palio Khao Yai|Palio In Love", "sight", "考艾托斯卡納小鎮 托斯卡納 義大利小鎮 考艾", 14.5378, 101.4002)],
+    "US": [("Universal Volcano Bay|Universal's Volcano Bay", "sight", "火山灣水上樂園 火山灣 環球影城 水上樂園", 28.4620, -81.4725)],
+    "VN": [("Nhà thờ Domaine de Marie|Domaine de Marie", "temple", "大叻粉紅教堂 粉紅教堂 多明我修道院", 11.9495, 108.4303), ("Dinh III Bảo Đại|Dinh III|Dinh 3", "sight", "保大行宮 保大皇宮 保大 大叻", 11.9302, 108.4297)],
+})
+_more(PLACES, {
+    "AE": [(r"^emirates palace", "酋長皇宮飯店 酋長皇宮"), (r"^yas marina circuit", "雅斯賽道 雅斯")],
+    "AU": [(r"^south australian museum", "北台地"), (r"^currumbin wildlife", "庫倫賓野生動物園 庫倫賓"), (r"^wet.?n.?wild", "水上世界"), (r"^london court$", "貓街"), (r"^sydney harbour bridge$", "雪梨海港大橋 海港大橋")],
+    "BE": [(r"^rozenhoedkaai", "玫瑰碼頭")],
+    "CA": [(r"minnewanka", "明尼汪卡湖 明尼汪卡"), (r"^skylon", "天際塔 史凱隆塔"), (r"montmorency falls|chute.montmorency", "蒙特倫西瀑布 蒙特倫西"), (r"^plains of abraham", "戰場公園"), (r"^citadelle de qu", "星形要塞 星形城堡"),
+           (r"^(the )?fairmont empress", "皇后飯店"), (r"^fan tan alley", "維多利亞唐人街 唐人街"), (r"^royal bc museum", "皇家BC博物館"), (r"^craigdarroch castle", "克雷格達洛克城堡 克雷格達洛克")],
+    "DK": [(r"^amalienborg", "阿美琳堡宮 阿美琳堡"), (r"^strøget", "斯特洛耶徒步街 斯特洛耶"), (r"^copenhill", "哥本丘 垃圾焚化爐滑雪")],
+    "FI": [(r"^uspenskin? kat", "烏斯彭斯基大教堂 烏斯彭斯基"), (r"^vanha kauppahalli", "老市場 老市集大廳")],
+    "HR": [(r"lovrijenac", "洛夫里耶納克堡 洛夫里耶納"), (r"^kne[žz]ev dvor", "教長宮"), (r"lokrum", "洛克魯姆島 洛克魯姆"), (r"^jesuit stairs", "恥辱階梯 恥辱之路"), (r"^marjan$", "瑪麗安山 瑪麗安"), (r"^ba[čc]vice$", "巴奇維斯海灘 巴奇維斯"), (r"^trg bana josipa", "耶拉齊洛特爾廣場 耶拉齊洛特爾")],
+    "IS": [(r"^sky lagoon", "天空溫泉")],
+    "LA": [(r"^pak ou cave", "巴烏洞")],
+    "MV": [(r"^artificial beach$", "人工沙灘"), (r"^hulhumal[eé].*beach", "胡魯馬累海灘 胡魯馬累")],
+    "NO": [(r"^fantoft stav", "木造教堂 凡托夫特木造教堂"), (r"fram museum", "弗拉姆號博物館 弗拉姆號"), (r"^aker brygge$", "阿克爾布里格 阿克布里格碼頭")],
+    "NZ": [(r"^christchurch gondola", "貢多拉"), (r"^bridge of remembrance", "懷舊橋"), (r"^skyline (gondola|queenstown)", "天空纜車 皇后鎮天空纜車")],
+    "PL": [(r"auschwitz", "集中營"), (r"^rynek g[łl][óo]wny", "中央市集廣場")],
+    "SI": [(r"^franciscan church of the annun", "聖方濟教堂")],
+    "TH": [(r"^บ้านดำ", "黑廟 清萊黑廟"), (r"สะพานประวัติศาสตร์ท่าปาย", "二戰橋"), (r"paicanyon|^pai canyon", "拜縣峽谷")],
+    "TR": [(r"^pa[şs]aba[ğg]", "僧侶谷"), (r"^kad[ıi]k[öo]y [çc]ar[şs][ıi]s[ıi]", "卡達廓伊")],
+    "US": [(r"^magic kingdom", "魔法王國"), (r"^st\.? patrick.s cathedral$", "聖派屈克大教堂 聖派屈克"), (r"^coney island", "科尼島"), (r"^boston tea party ships", "茶葉黨博物館 茶葉黨"), (r"^the seattle great wheel", "大摩天輪"),
+           (r"^reading terminal market", "瑞丁車站市場 瑞丁"), (r"^eastern state penitentiary", "東部州立監獄")],
+    "VN": [(r"^sa pa stone church", "沙壩石教堂 石教堂")],
+})
+_more(SHOPS, {"US": [(r"^(pat.s king of steaks|geno.s steaks)", "起司牛排 費城起司牛排"), (r"^(mike.s pastry|modern pastry)", "奶油捲")], "PT": [(r"^caves ", "波多酒窖")]})
