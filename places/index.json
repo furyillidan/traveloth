@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0744",
+ "version": "2026-12-31T0747",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -404,10 +404,10 @@
     43.13,
     141.47
    ],
-   "version": "2026-12-23T0120",
-   "count": 1821,
+   "version": "2026-12-31T0747",
+   "count": 1823,
    "file": "sapporo.json",
-   "bytes": 157917
+   "bytes": 158261
   },
   {
    "id": "otaru",
@@ -418,10 +418,10 @@
     43.24,
     141.05
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 234,
    "file": "otaru.json",
-   "bytes": 16047
+   "bytes": 15969
   },
   {
    "id": "hakodate",
@@ -432,10 +432,10 @@
     41.83,
     140.8
    ],
-   "version": "2026-12-23T0120",
-   "count": 380,
+   "version": "2026-12-31T0747",
+   "count": 385,
    "file": "hakodate.json",
-   "bytes": 29309
+   "bytes": 29653
   },
   {
    "id": "furano-biei",
@@ -446,10 +446,10 @@
     43.62,
     142.58
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 144,
    "file": "furano-biei.json",
-   "bytes": 9307
+   "bytes": 9273
   },
   {
    "id": "asahikawa",
@@ -460,10 +460,10 @@
     43.82,
     142.5
    ],
-   "version": "2026-12-23T0120",
-   "count": 249,
+   "version": "2026-12-31T0747",
+   "count": 253,
    "file": "asahikawa.json",
-   "bytes": 16497
+   "bytes": 16748
   },
   {
    "id": "noboribetsu-toya",
@@ -474,7 +474,7 @@
     42.63,
     141.2
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 248,
    "file": "noboribetsu-toya.json",
    "bytes": 16418
@@ -4646,7 +4646,7 @@
     43.65,
     144.55
    ],
-   "version": "2026-12-31T0619",
+   "version": "2026-12-31T0747",
    "count": 251,
    "file": "kushiro-akan.json",
    "bytes": 19432
@@ -4660,10 +4660,10 @@
     44.2,
     145.25
    ],
-   "version": "2026-12-31T0619",
-   "count": 117,
+   "version": "2026-12-31T0747",
+   "count": 130,
    "file": "abashiri-shiretoko.json",
-   "bytes": 7817
+   "bytes": 8540
   },
   {
    "id": "ganghwa",
