@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0753",
+ "version": "2026-12-31T0758",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -2084,10 +2084,10 @@
     37.85,
     -122.35
    ],
-   "version": "2026-12-28T0126",
-   "count": 4487,
+   "version": "2026-12-31T0758",
+   "count": 4485,
    "file": "san-francisco.json",
-   "bytes": 437377
+   "bytes": 437602
   },
   {
    "id": "marin",
@@ -2098,10 +2098,10 @@
     37.95,
     -122.4
    ],
-   "version": "2026-12-28T0126",
-   "count": 264,
+   "version": "2026-12-31T0758",
+   "count": 265,
    "file": "marin.json",
-   "bytes": 22027
+   "bytes": 22120
   },
   {
    "id": "silicon-valley",
@@ -2112,10 +2112,10 @@
     37.45,
     -121.85
    ],
-   "version": "2026-12-28T0126",
-   "count": 2932,
+   "version": "2026-12-31T0758",
+   "count": 2928,
    "file": "silicon-valley.json",
-   "bytes": 295152
+   "bytes": 294777
   },
   {
    "id": "las-vegas",
@@ -5080,10 +5080,10 @@
     37.8,
     -119.5
    ],
-   "version": "2026-12-31T0627",
-   "count": 55,
+   "version": "2026-12-31T0758",
+   "count": 87,
    "file": "yosemite.json",
-   "bytes": 3554
+   "bytes": 5552
   },
   {
    "id": "zion",
