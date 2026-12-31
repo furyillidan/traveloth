@@ -52,6 +52,7 @@
 ["Red Chillies",50.86879,4.4545,"food","+32 2-479-1067","LEUVENSESTEENWEG 265, ZAVENTEM","indian","印度 咖哩 印度料理 印度菜"],
 ["RestoFactory",50.86905,4.46353,"food","+32 2-702-1070","Lozenberg 11, Zaventem","",""],
 ["Starbucks",50.86931,4.48121,"cafe","","Concourse A, Zaventem","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
+["Athlon Car Lease Rental Services Belgium NV",50.8699,4.46526,"gift","+32 2-716-5611","Lozenberg 5, Zaventem","","租車"],
 ["Pizza Hut",50.8699,4.49097,"food","+32 2-725-4861","Weiveldlaan 10B, Zaventem","pizza","披薩 比薩"],
 ["Restaurant Zaventem",50.87022,4.49081,"food","","Weiveldlaan 10B, Zaventem","pizza","披薩 比薩 Pizza"],
 ["Global Village",50.87024,4.46357,"food","+32 2-721-8899","LOZENBERG 1, ZAVENTEM","","亞洲料理"],
@@ -266,6 +267,7 @@
 ["The View - Brussels Airport Lounge",50.89964,4.48607,"bar","+32 2-620-9140","Brussels Airport, Zaventem","","機場貴賓室 貴賓室 布魯塞爾"],
 ["British Airways Business Lounge",50.89966,4.48587,"bar","","Leopoldlaan, Zaventem","","機場貴賓室 貴賓室"],
 ["Brewgate",50.89967,4.4857,"bar","+32 2-719-7700","Leopoldlaan, Zaventem","","啤酒 酒吧"],
+["Currency Exchange",50.89972,4.48559,"gift","","Leopoldlaan, Zaventem","","換錢 換匯 匯兌"],
 ["Sunrise Lounge - T-gates",50.89976,4.48336,"bar","+32 2-753-7753","Zaventem","",""],
 ["The Gift Box",50.89979,4.48658,"gift","","Leopoldlaan, Zaventem","","伴手禮 紀念品"],
 ["The Suite by Brussels Airlines",50.89998,4.48706,"bar","","A201, Zaventem","","布魯塞爾"]

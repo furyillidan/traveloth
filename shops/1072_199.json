@@ -1,5 +1,6 @@
 [
 ["Eclair au Café",53.60001,9.99613,"cafe","","Lattenstieg 4, Hamburg","","閃電泡芙 甜點 咖啡 咖啡廳 咖啡店"],
+["FIRST-CLASS Autovermietung",53.60011,9.97698,"gift","+49 40-4116150","Nedderfeld 94, Hamburg","","租車"],
 ["Taparia Segovia Ug",53.60025,9.95687,"food","+49 40-85080047","Grelckstraße 11, Hamburg","","西班牙小菜 Tapas"],
 ["Peter Ilgener",53.60033,9.95319,"food","+49 40-582777","Oddernskamp 15, Hamburg","","速食"],
 ["Bobby&Fritz - Currywurst Nedderfeld100",53.60033,9.97766,"food","+49 176-70498357","Nedderfeld 100, Hamburg","","香腸 德國香腸 小吃 咖哩香腸 速食 街頭小吃"],
@@ -79,6 +80,7 @@
 ["Meatwagen",53.61187,9.97227,"food","+49 40-87082820","Drehbahn 47-48, Hamburg","","餐車 小吃 街頭小吃"],
 ["Konditorei und Bäckerei Horn Confiserie",53.61221,9.95933,"bakery","+49 40-38636570","Papenreye 6, Hamburg","bakery","甜點 蛋糕 麵包"],
 ["Bäckerei Hönig",53.61247,9.9621,"bakery","+49 40-526783625","Papenreye 18, Hamburg","bakery","麵包"],
+["RentNow GmbH Autovermietung",53.61256,9.95923,"gift","+49 40-21055152","Papenreye 11, Hamburg","","租車"],
 ["Smiley's",53.61259,9.96648,"food","+49 40-81972760","Willhoop 1, Hamburg","pizza","披薩 比薩 Pizza"],
 ["Best Western Premier Alsterkrug Hotel",53.61313,9.99918,"hotel","+49 40-513030","Alsterkrugchaussee 277, Hamburg","","飯店 旅館 住宿 貝斯特韋斯特 最佳西方"],
 ["Alsterkrug Restaurant Hamburg",53.61318,9.99907,"bar","+49 40-51303410","Alsterkrugchaussee 277, Hamburg","","酒吧 漢堡市"],

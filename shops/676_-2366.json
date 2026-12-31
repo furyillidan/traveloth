@@ -171,6 +171,7 @@
 ["Los Paisas Cantina & Grill",33.831,-118.28999,"food","+1 310-618-9197","21718 S Vermont Ave, Torrance","mexican","燒烤 烤肉 墨西哥菜 墨西哥料理"],
 ["Flying Chopstix",33.831,-118.27532,"food","+1 310-549-2634","174 Carson St","chinese","中式 中餐 中華料理"],
 ["Jamba",33.83101,-118.27548,"cafe","+1 310-233-2592","168 E Carson St","","果汁 冰沙"],
+["Vallarta Supermarkets",33.83102,-118.27643,"gift","+1 424-417-5170","110 E Carson St","","超市"],
 ["Hong Kong Garden",33.83104,-118.29,"food","+1 310-320-8802","21718 S Vermont Ave, Torrance","chinese","中式 中餐 中華料理"],
 ["Poke n' Co.",33.83108,-118.28993,"food","+1 424-999-5821","21718 S Vermont Ave Ste 205, Torrance","","夏威夷生魚飯 夏威夷蓋飯 生魚蓋飯 波奇飯 波奇碗"],
 ["CVS",33.83109,-118.27941,"gift","+1 310-549-6500","150 West Carson Street","","藥妝 藥局 藥房"],
@@ -286,6 +287,7 @@
 ["Grill City",33.83212,-118.27962,"food","+1 310-834-9700","131 W Carson St","barbecue","燒烤 烤肉 燒肉"],
 ["Cali Inn",33.83213,-118.28374,"hotel","+1 310-328-2622","415 W Carson St","","飯店 旅館 住宿"],
 ["Scoreboard Lounge",33.83215,-118.25881,"bar","+1 310-830-9200","2 Civic Plaza Dr, Carson","","英式酒吧 酒吧 啤酒"],
+["Seafood City Supermarket",33.83216,-118.27951,"gift","+1 310-834-9700","131 W Carson St","","超市"],
 ["The Refinery",33.83217,-118.25869,"food","+1 310-830-9200","2 Civic Plaza Dr, Carson","","美式 燒烤 美式餐廳"],
 ["La Casita Torrance",33.83219,-118.29779,"food","+1 424-558-3013","1225 W Carson St, Torrance","","中美洲菜"],
 ["Fiesta Grill Persian",33.83219,-118.29659,"food","+1 310-787-8313","1153 Torrance Blvd","","燒烤 烤肉 波斯料理 伊朗菜 地中海料理"],
@@ -439,6 +441,7 @@
 ["Subway",33.8479,-118.26374,"food","+1 310-516-1222","20236 Avalon Boulevard, Carson","","潛艇堡 三明治"],
 ["ABC Express",33.84816,-118.26356,"food","+1 310-532-6831","20220 Avalon Blvd, Carson","","剉冰 刨冰"],
 ["Hamilton Place Cafe",33.8484,-118.28788,"cafe","+1 310-532-2353","20101 Hamilton Ave, Torrance","","咖啡 咖啡廳 咖啡店"],
+["Best Way Super Markets - Avalon/Del Amo",33.84842,-118.26369,"gift","+1 310-323-5480","20226 Avalon Blvd, Carson","","超市"],
 ["Legend Hot Chicken",33.84845,-118.26415,"food","+1 424-344-2400","20220 Avalon Blvd, Carson","","雞肉 炸雞"],
 ["Seoul Bap",33.84845,-118.26415,"food","+1 424-344-2400","20220 Avalon Blvd, Carson","",""],
 ["Anna’s Fish Market",33.84859,-118.26399,"food","+1 310-719-8737","20220 Avalon Blvd, Carson","seafood","海鮮 魚 炸魚薯條"]

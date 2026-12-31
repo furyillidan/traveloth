@@ -354,6 +354,7 @@
 ["Séjours Du Sud",43.66069,7.19224,"hotel","+33 4-92-27-26-76","650 route du Bord de Mer, St-Laurent-Du-Var","","飯店 旅館 住宿"],
 ["Brioche Dorée",43.6608,7.19443,"bakery","+33 4-97-19-48-99","61 Av. Eugène Donadeï, Saint-Laurent-du-Var","bakery","可頌 三明治 麵包"],
 ["Rose Sushi",43.66087,7.17595,"food","+33 7-66-34-56-78","163 - 165 Av. de Nice, Cagnes-sur-Mer","sushi","壽司 生魚片 日式料理"],
+["Rent A Car",43.66096,7.1922,"gift","+33 4-93-19-07-07","650 Route du Bord de Mer, Saint-Laurent-du-Var","","租車"],
 ["Sun Sea Club",43.6613,7.18596,"food","+33 4-93-14-07-21","165 avenue Maurice Donat, St-Laurent-Du-Var","",""],
 ["Mavrommatis Cap 3000",43.66132,7.19674,"food","+33 4-92-12-29-90","Shop Cap 3000, Av. Georges Guynemer, Saint-Laurent-du-Var","","希臘菜 希臘料理"],
 ["ibis Styles Nice Cap 3000 Aéroport",43.66136,7.1961,"hotel","+33 4-92-12-88-88","190 Av. Georges Guynemer, Saint-Laurent-du-Var","","飯店 旅館 住宿 宜必思"],
@@ -472,6 +473,7 @@
 ["Pizzeria Hotspot St Laurent",43.67257,7.18183,"food","+33 4-83-38-64-70","366 Avenue des Plantiers, Saint-Laurent-du-Var","pizza","披薩 比薩 Pizza"],
 ["ThaïCook",43.67257,7.18183,"food","+33 4-89-24-86-37","366 Avenue des Plantiers, Saint-Laurent-du-Var","thai","泰式 泰式料理 泰國菜"],
 ["P.pizz&co",43.67259,7.18194,"food","+33 6-15-35-10-65","366 avenue des Plantiers, St-Laurent-Du-Var","burger","披薩 比薩 漢堡 Pizza"],
+["Ata Supermarché Asiatique",43.67262,7.19004,"gift","+33 4-92-12-23-30","105 avenue du Général Leclerc, Saint Laurent du Var","","超市"],
 ["ATA Sushi",43.67272,7.19002,"food","+33 4-92-12-23-31","105 Imp. Général Leclerc, Saint-Laurent-du-Var","sushi","壽司 生魚片 日式料理"],
 ["Filema",43.67275,7.19009,"food","+33 9-82-77-59-26","119 avenue du Général Leclerc, St-Laurent-Du-Var","","熟食 火腿起司"],
 ["San Lorenzo Ristorante Pizzeria",43.67284,7.19032,"food","+33 7-87-96-32-63","124 Av. du Général Leclerc, Saint-Laurent-du-Var","italian","披薩 比薩 義大利菜 義大利麵 義大利料理 義式 Pizza"],
@@ -588,5 +590,6 @@
 ["Le Passage",43.69838,7.18402,"food","+33 4-93-31-23-47","1747 avenue Pierre et Marie Curie, St-Laurent-Du-Var","",""],
 ["Restaurant Issa",43.69848,7.19921,"food","+33 4-93-71-76-64","357 avenue Sainte-Marguerite, Nice","",""],
 ["Nice Villa",43.69866,7.1993,"hotel","+33 6-61-33-43-21","360 avenue Sainte-Marguerite, Nice","","飯店 旅館 住宿 尼斯"],
+["Rent A Car",43.69919,7.19032,"gift","+33 4-93-29-86-32","16 Boulevard des Jardiniers, Nice","","租車"],
 ["B&B Hotel",43.69946,7.18943,"hotel","","311 Boulevard du Mercantour, Nice","","民宿 住宿 飯店 旅館"]
 ]

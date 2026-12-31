@@ -1,6 +1,7 @@
 [
 ["Bukit Batok East Laundromat (Avenue 4)",1.3514,103.75962,"gift","","259 Bukit Batok East Ave 4, #01-K1, Singapore","","自助洗衣 洗衣店"],
 ["Fatty Bom Bom Sizzle",1.35208,103.75458,"food","","506 Bukit Batok St 52, Singapore","seafood","海鮮 炸魚薯條"],
+["Fortune Supermarket",1.35211,103.75417,"gift","+65 6478-7898","507 Bukit Batok St 52, #01-43 Hillgrove Gardens, Singapore","","超市 大賣場 伴手禮"],
 ["Heng Heng Eating House",1.35221,103.75459,"cafe","+65 6564-4330","506 Bukit Batok St 52, Singapore","coffee_shop","咖啡店 小吃 美食街 咖啡 咖啡廳 街頭小吃 美食廣場"],
 ["Heritage Claypot (传家煲) - Pork Lard Rice",1.35242,103.75796,"food","+65 8687-0502","31 Hillview Terrace, Singapore","","瓦煲雞飯 砂鍋 煲仔飯 家常菜 Heritage Claypot (傳家煲) - Pork Lard Rice"],
 ["MAKAN GRILL",1.35266,103.75738,"food","","31 Hillview Terrace, Singapore","","燒烤 烤肉 小吃 路邊攤 街頭小吃"],
@@ -48,6 +49,7 @@
 ["Al Kasim (Indian Muslim Food)",1.35892,103.75046,"cafe","","373 Bukit Batok Street 31, Singapore","coffee_shop","印度 咖哩 咖啡 咖啡廳 咖啡店 印度料理 印度菜"],
 ["The Coffee Bean & Tea Leaf",1.35898,103.76762,"cafe","+65 6760-4574","422 Upper Bukit Timah Road, The Rail Mall Singapore 678051","coffee_shop","咖啡 咖啡廳 香啡繽 連鎖咖啡 咖啡店"],
 ["Watsons",1.35899,103.75076,"gift","+65 6994-2834","372 Bukit Batok Street 31, #01-356, Singapore","","藥妝 藥妝店 屈臣氏 藥局 藥房"],
+["Prime Supermarket",1.35903,103.75053,"gift","+65 6567-3521","373 Bukit Batok Street 31, #01-248, Singapore","","超市 大賣場 伴手禮"],
 ["Mari Mari",1.35903,103.75204,"food","","802 Bukit Batok West Avenue 5, Singapore","",""],
 ["Mos Burger Express",1.35905,103.75207,"food","","802 Bukit Batok West Avenue 5 #01-1, Singapore","burger","漢堡"],
 ["BLooiE's Roadhouse",1.35907,103.76765,"food","+65 6766-1588","428 Upper Bukit Timah Rd, Singapore","","燒烤"],
@@ -417,6 +419,7 @@
 ["Tai Wah Pork Noodle (Bukit Panjang)",1.38056,103.76427,"food","+65 8909-1954","1 Jelebu Rd, #03-08, Singapore","","麵"],
 ["Fong Sheng Hao",1.38065,103.76389,"cafe","","1 Jelebu Road, Singapore","","咖啡 咖啡廳 咖啡店"],
 ["Suki-ya",1.38066,103.76403,"food","","Bukit Panjang Plaza, Singapore","japanese","涮涮鍋 日式 日本料理 日式料理"],
+["Prime Supermarket",1.38069,103.75214,"gift","+65 6763-6319","142 01, 281 Teck Whye Ln, Singapore","","超市 大賣場 伴手禮"],
 ["Leng Hup San Chee Chea Temple",1.38071,103.75358,"temple","+65 6766-3624","4 Teck Whye Ln, Singapore","","寺廟"],
 ["Markozar",1.38075,103.7565,"food","+65 9680-0565","160 Teck Whye Lane Rasa Rasa, Teck Whye, Singapore","dessert","甜點"],
 ["Nice Cafe",1.38126,103.7645,"food","+65 6468-6802","Senja-Cashew Community Club, 101 Bukit Panjang Rd, Singapore","","咖啡 咖啡廳 亞洲料理 咖啡店"],

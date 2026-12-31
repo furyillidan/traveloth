@@ -22,6 +22,7 @@
 ["Mövenpick Living Saklıvadi",41.10238,28.99831,"hotel","+90 850-833-29-53","Ayazağa, 215. Sk. No: 10, Kağıthane","","飯店 旅館 住宿 瑞享"],
 ["Too Burger - Vadi İstanbul",41.10246,28.98357,"food","+90 212-611-01-01","Cendere Cad. A2 blok No:110/1b, Kağıthane","burger","漢堡 伊斯坦堡"],
 ["Beefer",41.10247,28.98603,"food","","Sarıyer","burger","漢堡"],
+["Kalyon Döviz Ve Altın A.Ş",41.10249,28.98378,"gift","","cendere caddesi, istanbul","","換錢 換匯 匯兌"],
 ["SushiCo",41.1025,28.98681,"food","","Skyland AVM - Huzur Mahallesi, Cendere Cad. No:114, Sarıyer","sushi","壽司 生魚片 日式料理"],
 ["GSStore",41.10252,28.99203,"gift","","Ali Sami Yen Spor Kompleksi, Küçükçekmece","","球衣 紀念品"],
 ["Tavuk Dünyası 34 Skyland Avm",41.1026,28.9868,"food","","Huzur Mahallesi Azerbaycan Caddesi No:114, İstanbul","","雞肉 烤雞 炸雞"],
@@ -182,6 +183,7 @@
 ["Sarıyer Börekçisi",41.10919,28.98735,"bakery","+90 212-289-63-63","Ayazağa Cendere Cd. 109/C, Sarıyer","bakery","土耳其千層酥 鹹派 早餐 麵包"],
 ["Decathlon",41.10921,28.98613,"gift","","Ayazağa Mahallesi, Cendere Cd. 109/C, Sarıyer, İstanbul","","迪卡儂 運動用品"],
 ["Osman 26 Restoran",41.10962,28.99312,"food","+90 212-803-77-50","Mimar Sinan Sokak 21, Sarıyer","","土耳其菜 家常菜 土耳其料理"],
+["Adonis Exchange – Sarıyer (Maslak)",41.10997,28.99319,"gift","+90 554-489-70-79","Seba Office Boulevard, Mimar Sinan Sk. No:21 C Blok, Bölüm No:14, Sarı","","換錢 換匯 匯兌"],
 ["Starbucks",41.11017,28.99311,"cafe","+90 850-969-82-62","Ayazağa Mahallesi Mimar Sinan Sokak No:21 Seba Office Apt. E Blok., Sa","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["Marriott Executive Apartments Istanbul Investvadi",41.11089,28.98937,"hotel","+90 212-331-29-29","Kemerburgaz Cd. 6B Blok No 214, Sarıyer","","公寓式酒店 住宿 飯店 旅館 伊斯坦堡 萬豪"],
 ["CHEF EYAD VADİ istanbul",41.11092,28.98721,"food","+90 507-760-60-60","Kemerburgaz Caddesi 7C, Sarıyer","","伊斯坦堡 Meatday vadistanbul"],
@@ -246,6 +248,7 @@
 ["Şok",41.1195,28.99642,"gift","","AYAZAĞA DEREBOYU-1 CD. NO:39/A, SARIYER","","超市 伴手禮"],
 ["CANSULAR",41.12093,28.99656,"food","","Maslak","","糖果 伴手禮"],
 ["Yeşiltepe Şifa Baharatçısı",41.12093,28.99996,"gift","+90 535-877-22-55","Şht. İlhan Yurt Sk. No: 83 / A, Sarıyer","","香料 伴手禮"],
+["Kar-Mar Süpermarket",41.12173,28.99963,"gift","+90 212-332-09-24","Şht. İlhan Yurt Sk. No:95, Sarıyer","","超市"],
 ["Komşubahçe Cafe",41.12918,28.97678,"cafe","+90 533-916-29-94","209. Sokak 3, Sarıyer","","咖啡 咖啡廳 咖啡店"],
 ["Kemer Karting",41.13647,28.95897,"gift","+90 212-360-26-65","İki Kemer Mevkii Pirinçli Yolu No:16 Eyüp, İstanbul","","卡丁車 賽車"],
 ["İstanbul Kuyumcular Odası İKO",41.14557,28.95996,"food","+90 212-516-27-57","Istanbul","","德國菜 伊斯坦堡"]

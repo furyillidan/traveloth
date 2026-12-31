@@ -16,6 +16,7 @@
 ["Starbucks",25.21099,55.41636,"cafe","+971 4-704-6959","ENOC 1066 Mirdif, Dubai","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["Protein House Dubai",25.2111,55.412,"food","+971 4-283-1006","دبي","","杜拜 迪拜"],
 ["Amazon Counter - Aster Pharmacy",25.21152,55.4165,"gift","","Ground Floor, Inside Ghoroob Retail Center, Near Carrefour Mirdif","","藥局 藥妝 藥房"],
+["Al Ansari Exchange",25.21273,55.41267,"gift","","Mirdif City Centre, Dubai","","換錢 換匯 匯兌"],
 ["مطعم جراند أرابيسك grandarabeskrest",25.21295,55.42853,"food","+971 56-505-8899","42678 87284, شارع 16ج 47, دبي","barbecue","燒肉 烤肉"],
 ["Circle Cafe (Mirdif)",25.21391,55.42906,"cafe","+971 54-400-7966","Gate 2, Shorooq Community Center, Dubai","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Decathlon",25.21401,55.40789,"gift","+971 4-555-2906","City Centre Mirdif, Located On Ground Floor - Dubai","","迪卡儂 運動用品"],
@@ -242,6 +243,7 @@
 ["Ningxia Chinese Restaurant",25.22885,55.43222,"food","+971 4-284-3323","\"Ground Floor, Aswaaq Centre, Street # 71, Mirdif, Near Mirdif Golden","","中式 中國菜 中餐 中華料理"],
 ["Baskin-Robbins",25.22946,55.42838,"bakery","+971 4-284-3513","Mirdiff Area, Ground Level, دبي","bakery","麵包"],
 ["Amazon Counter - Aster Pharmacy",25.23126,55.41827,"gift","","Ground Floor, Inside Mirdif Commercial Complex, Near West Zone, Street","","藥局 藥妝 藥房"],
+["New West Zone Supermarket",25.23129,55.41829,"gift","+971 4-238-2325","38 83rd St, دبي","","超市"],
 ["Paavo's Pizza",25.2315,55.43433,"food","+971 4-288-2901","\"Al Khawaneej Road, Mirdif, In EPPCO Petrol Station, Opposite Arabian\"","pizza","披薩 比薩"],
 ["Subway",25.23232,55.43523,"food","+971 4-259-8973","Eppco Station - D89 - opp. Arabian Center, دبي","","潛艇堡"],
 ["Cartel Coffee Roasters",25.23244,55.4324,"cafe","+971 56-677-8771","35 60C St, Mirdif","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -297,6 +299,7 @@
 ["Two Neighbors",25.2373,55.4127,"food","+971 4-548-3732","Souq Madinat Badr, دبي","",""],
 ["Heaf",25.2373,55.41373,"cafe","+971 4-718-7171","شارع 10 9, دبي","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Pickl",25.23742,55.41397,"food","+971 4-239-0054","Souq Badr Muhaisnah - 1, Building 2, Shop - 9 10 St, دبي","burger","漢堡"],
+["Chattogram supermarket",25.24339,55.4067,"gift","+971 52-743-3513","SONAPUR, MUHAISNAH 2, DUBAI, دبي","","超市"],
 ["ام مهرة للمحاشي The Best",25.24521,55.42849,"food","+971 50-355-2091","محيصنة ١, دبي","","速食"],
 ["Falcon Cafeteria",25.24911,55.44692,"food","+971 4-287-5396","48 32C St, دبي","","平價小吃 簡餐 自助餐"],
 ["Balekambang Majalaya",25.24914,55.4205,"food","","دبي","",""]

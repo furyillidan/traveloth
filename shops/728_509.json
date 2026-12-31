@@ -1,6 +1,7 @@
 [
 ["DL Santorini",36.40001,25.4837,"hotel","+30 698-507-9900","Agia Paraskeui Kamari, Santorini 84700, Greece, Θήρα","","飯店 旅館 住宿 聖托里尼"],
 ["Kalypso Houses",36.40002,25.48407,"hotel","+30 697-848-6933","Agia Paraskevi Vothonas, Θήρα","","飯店 旅館 住宿"],
+["Αφοί Δεναξά Supermarket",36.40005,25.45792,"gift","+30 228-603-0170","Μεσαριά, Σαντορίνη","","超市"],
 ["Monkey Coffee & Brunch",36.40006,25.45752,"cafe","+30 228-603-3633","Επαρχιακή Οδός Μεσσαριάς - Αεροδρομίου, �?thira","coffee_shop","咖啡 咖啡廳 早午餐 早餐 咖啡店"],
 ["Santorini Pharmacy Mentas",36.40016,25.45135,"gift","+30 228-603-2566","Santorini Pharmacy Mentas, Θήρα","","藥局 藥妝 聖托里尼 藥房"],
 ["Goldcar",36.40032,25.47764,"gift","+30 693-736-9387","Santorini Airport, Santorini Kyklades","","租車"],
@@ -23,6 +24,7 @@
 ["Il Maestro",36.40358,25.47324,"food","","Thira 847 00, Greece","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Duty Free",36.40359,25.47305,"gift","+30 228-602-8405","Santorini (Thira) Airport, Θήρα","","免稅店 伴手禮 退稅"],
 ["DL Santorini",36.40359,25.47962,"hotel","+30 698-507-9900","Agia Paraskeui Kamari, Santorini 84700, Greece, Θήρα","","飯店 旅館 住宿 聖托里尼"],
+["Avance rent a car Santorini airport",36.40362,25.4722,"gift","+30 228-603-3808","Santorini Airport, Θήρα","","租車 聖托里尼"],
 ["Apollo Restaurant",36.40385,25.47229,"food","+30 694-564-6566","Περιοχή Αεροδρομίου, Santorini","",""],
 ["Duty Free",36.40387,25.47472,"gift","+30 228-602-8405","Santorini (Thira) Airport, Θήρα","","免稅店 伴手禮 退稅"],
 ["Μαριώ",36.40403,25.48745,"food","+30 228-603-2000","Παραλία Αγίας Παρασκευής, Θήρα","","希臘菜 希臘料理"],

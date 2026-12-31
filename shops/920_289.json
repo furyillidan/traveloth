@@ -26,7 +26,7 @@
 ["Lekarna Murgle",46.03625,14.48959,"gift","+386 1-429-3560","Cesta v Mestni log 55, Ljubljana","","藥局 藥房"],
 ["Dinamite Caffee",46.03625,14.48971,"cafe","","Cesta v Mestni log 55, Ljubljana","","咖啡 咖啡廳 咖啡店"],
 ["Blue Bar",46.03725,14.4791,"bar","+386 51-64-2036","Tbilisijska ulica 59, Ljubljana","","酒吧"],
-["Mercator",46.03729,14.49497,"gift","","Javorjev drevored 22, Ljubljana","","超市 伴手禮 市集 市場"],
+["Supermarket Mercator",46.03738,14.49464,"gift","+386 1-420-5110","Javorjev drevored 22, Ljubljana","","超市 伴手禮 市集 市場"],
 ["Pivnica Kurji Tat",46.03745,14.47871,"bar","+386 1-423-3139","Tbilisijska ul. 59, Ljubljana","","啤酒 酒吧 啤酒花園"],
 ["Kurji Tat Gostinstvo",46.03756,14.47879,"food","+386 1-200-5080","Tbilisijska ulica 59, Ljubljana","",""],
 ["Via Bona",46.0377,14.47876,"food","+386 41-26-1222","Tbilisijska ulica 59, Ljubljana","",""],
@@ -130,6 +130,7 @@
 ["Shangri La",46.04824,14.47933,"bar","+386 1-256-3000","Rožna Dolina, c. VIII 31, Ljubljana","",""],
 ["Marjetice",46.04829,14.49341,"food","+386 41-44-8952","Tobačna ulica 5, Ljubljana","",""],
 ["LivingRoom Lounge",46.04836,14.4998,"cafe","+386 31-67-2077","Igriška ulica 10, Ljubljana","","咖啡廳 咖啡 咖啡店"],
+["Supermarket Mercator",46.04844,14.46148,"gift","+386 1-242-7796","Cesta na Brdo 46 C, Ljubljana","","超市"],
 ["Klub CD",46.04971,14.49887,"bar","","Prešernova cesta 10, Ljubljana","",""],
 ["Bazilika Družina",46.04979,14.49759,"food","+386 41-88-3488","Prešernova cesta 15, Ljubljana","",""]
 ]

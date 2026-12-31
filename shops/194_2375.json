@@ -81,6 +81,7 @@
 ["Kapí Coffee House",9.73947,118.75241,"cafe","+63 96-6445-5188","414 Rizal Avenue, Puerto Princesa City","","咖啡 咖啡廳 咖啡店"],
 ["Natua's Cabin",9.73949,118.75512,"hotel","+63 48-433-0598","Airport Park, Rizal Avenue, Puerto Princesa City","","飯店 旅館 住宿"],
 ["Turissimo Hotel",9.7395,118.75526,"hotel","+63 48-434-1257","Rizal Ave Extension, Puerto Princesa","","飯店 旅館 住宿"],
+["Palawan Peter Motorcycle and Rental",9.73953,118.75431,"gift","+63 92-1788-5506","Extension, San Juan Compound, Rizal Avenue, Puerto Princesa City","","租機車 租摩托車"],
 ["GOVS",9.73958,118.75317,"food","+63 96-5905-3300","Brgy, Dagomboy, Puerto Princesa City","","速食"],
 ["Crazy Bowl Bistro",9.73959,118.75249,"food","+63 95-0325-4113","Unit 7-10, Pops District, Abanico Rd., Bgy. San Pedro, Puerto Princesa","japanese","小酒館 餐酒館 日式 日本料理 日式料理"],
 ["Sa Kuweba RestoBar",9.73961,118.75385,"bar","","Rizal Ave, Puerto Princesa City","","酒吧"],
@@ -90,8 +91,11 @@
 ["Lou Chaolong Hauz",9.73981,118.75378,"food","","420 J Rizal Ave, Puerto Princesa City","vietnamese","越式 越南料理 越南菜"],
 ["Chikaan Bar and Restaurant",9.73982,118.75029,"food","+63 91-7627-4033","Rizal Avenue Extension, Dagumboy Village, Puerto Princesa City","","菲律賓菜"],
 ["Famous Belgian Waffles",9.74568,118.75063,"food","","Palawan International Airport, Puerto Princesa","","鬆餅 美食街 美食廣場"],
+["Hertz Car Rental",9.74569,118.75043,"gift","+63 93-5200-6216","Puerto Princesa International Airport, Arrivals Area, Puerto Princesa","","租車"],
+["Thrifty Car Rental",9.74581,118.75044,"gift","+63 93-5200-6216","Bgy San Miguel North Ntl Hwy Puerto Princesa City Palawan","","租車"],
 ["Mabuhay Lounge",9.746,118.75051,"bar","","International Airport, Rizal Avenue, Puerto Princesa City","",""],
 ["BOC Travellers Lounge",9.74611,118.75031,"cafe","","Airport Main Building, Puerto Princesa City","","咖啡 咖啡廳 咖啡店"],
 ["RedDoorz Hotel Palawan",9.74851,118.75667,"hotel","+63 92-7902-1471","Palawan, Puerto Princesa City","","飯店 旅館 住宿"],
+["RA Pharmacy",9.74865,118.7701,"gift","+63 91-6277-1188","Wescom Rd, 5300 Puerto Princesa City, Philippines","","藥局 藥房"],
 ["Sitio Reden Pension House",9.74928,118.75961,"hotel","","Naval Road, Puerto Princesa City","","飯店 旅館 住宿 民宿"]
 ]

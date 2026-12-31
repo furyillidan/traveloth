@@ -56,6 +56,7 @@
 ["Neuhaus Chocolates",41.31633,-74.12531,"food","+1 845-903-4862","498 Red Apple Ct, Kiosk 115, Central Valley","","巧克力 伴手禮"],
 ["Sunglass Hut",41.31637,-74.12428,"gift","+1 845-928-0632","801 Grapevine Ct, Central Valley","","太陽眼鏡 眼鏡"],
 ["COS",41.31638,-74.12556,"gift","+1 845-827-3117","Red Apple Court 276, Central Valley","","衣服 服飾"],
+["Travelex",41.31652,-74.12453,"gift","+1 845-928-2435","498 Red Apple Ct, Central Valley","","換錢 換匯 匯兌"],
 ["Dior",41.31661,-74.12421,"gift","+1 845-928-4602","808 Adirondack Way, Woodbury","","迪奧 精品 名牌"],
 ["Magnolia Bakery",41.31673,-74.1259,"bakery","+1 845-589-4150","327 Red Apple Ct, Woodbury","bakery","香蕉布丁 杯子蛋糕 慾望城市 麵包 木蘭花烘焙 木蘭花蛋糕店"],
 ["Walmart Supercenter",41.31675,-74.14841,"gift","+1 845-783-3505","288 Larkin Dr, Monroe","","超市 平價百貨 生活用品"],
@@ -140,6 +141,7 @@
 ["Bright Star Diner",41.32842,-74.12189,"food","+1 845-928-2877","220 Route 32, Central Valley","","美式 早餐 美式餐館 美式餐廳"],
 ["The Woodbury Diner",41.32842,-74.12181,"food","+1 845-273-1300","220 NY-32, Woodbury","","美式 早餐 美式餐館 美式餐廳"],
 ["Jorge's Kitchen",41.32889,-74.12128,"food","+1 845-827-6658","228 NY-32, Woodbury","",""],
+["Central Valley Pharmacy",41.32903,-74.1218,"gift","+1 845-928-1117","228 NY-32 Ste 103, Woodbury","","藥局 藥房"],
 ["Hudson's Ice Cream Café & Kosher Pizza",41.33076,-74.121,"food","+1 845-273-1111","250 NY-32, Central Valley","ice_cream","披薩 比薩 冰淇淋 咖啡 咖啡廳 咖啡店"],
 ["Parm Woodbury Commons",41.33146,-74.12075,"food","","262 New York 32, Woodbury","",""],
 ["Mechi's Deli & Juice Bar",41.33155,-74.12083,"food","+1 845-827-5288","264 NY-32, Central Valley","","三明治 熟食 果汁 冰沙"],
@@ -169,6 +171,7 @@
 ["Taco Express",41.34707,-74.12611,"food","+1 845-371-8730","514 State Route 32, Highland Mills","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Tacos Express",41.34709,-74.12613,"food","+1 845-928-5305","514 State Route 32, Highland Mills","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Jay's Deli",41.34834,-74.12523,"food","+1 845-928-2803","534 NY-32, Highland Mills","","三明治 熟食"],
+["Woodbury Pharmacy",41.34867,-74.12566,"gift","+1 845-928-3003","535 State Route 32, Highland Mills","","藥局 藥房"],
 ["Cafe Fiesta",41.34935,-74.12508,"food","+1 845-928-2151","547 State Route 32, Highland Mills","","咖啡 咖啡廳 咖啡店"],
 ["Lucero's",41.3494,-74.12515,"food","+1 845-928-2151","547 State Route 32, Highland Mills","mexican","墨西哥菜 墨西哥料理"],
 ["Grill & Fire",41.34943,-74.12524,"food","","547 NY-32, Woodbury","american","燒烤 烤肉 美式 美式餐廳"]

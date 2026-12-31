@@ -1,5 +1,6 @@
 [
 ["REWE To Go bei Aral",52.35091,13.1035,"gift","+49 3320-0526745","73 Arthur-Scheunert-Allee, Nuthetal","","超市 伴手禮"],
+["AAutovermietung CITY Ride",52.35099,13.10436,"gift","+49 4933-15854114","Arthur Scheunert Allee 2, Potsdam","","租車"],
 ["Pension Waldblick",52.35104,13.1119,"hotel","+49 3320-086069","Schinkelstraße 7B, Nuthetal","","民宿 住宿 飯店 旅館"],
 ["Brotmeisterei Steinecke",52.35147,13.10233,"bakery","+49 3320-0556269","71 Arthur-Scheunert-Allee, Nuthetal","bakery","麵包"],
 ["REWE",52.35152,13.1026,"gift","+49 3320-051710","Arthur-Scheunert-Allee 71, Nuthetal","","超市 伴手禮"],
@@ -100,6 +101,7 @@
 ["Brotmeisterei Steinecke",52.38125,13.13694,"bakery","+49 331-6004074","4 Flotowstraße, Potsdam","bakery","麵包"],
 ["Netto Marken-Discount",52.38127,13.13671,"gift","+49 8002-000015","Flotowstr. 4, Potsdam","","超市 伴手禮"],
 ["Villa Dina Potsdam",52.38136,13.12977,"food","+49 5121-8724016","Großbeerenstraße 254, Potsdam","","波茲坦"],
+["LowTours Autovermietung",52.38151,13.12717,"gift","+49 4933-16007142","Großbeerenstr. 235, Potsdam","","租車"],
 ["Pension am Filmpark",52.38154,13.12711,"hotel","+49 331-7481656","Großbeerenstraße 235, Potsdam","","民宿 住宿 飯店 旅館"],
 ["Verwaltung Bäckerei und Konditorei Fahland",52.38156,13.11836,"bakery","+49 331-6264650","Wetzlarer Str. 50, Potsdam","bakery","甜點 蛋糕 麵包"],
 ["CumatraTa",52.38169,13.14101,"food","+49 163-8707329","Patrizierweg 92, Potsdam","",""],
@@ -151,6 +153,7 @@
 ["dm-drogerie markt",52.39051,13.11733,"gift","+49 331-58565590","Marlene-Dietrich-Allee 15B, Potsdam","","藥妝 德國藥妝 伴手禮 藥局 藥房"],
 ["Drei-eichen-apotheke",52.39151,13.10417,"gift","+49 4933-17400823","Paul-Neumann-Straße 5, Potsdam","","藥局 藥妝 藥房"],
 ["Bäckerei Schmidtke GbR",52.39158,13.10045,"bakery","+49 331-7480082","Benzstraße 21, Potsdam","bakery","麵包"],
+["Conny's Autovermietung",52.39169,13.10641,"gift","+49 4933-17472312","Stahnsdorfer Straße 8, Potsdam","","租車"],
 ["Anno 1900 Hotel Babelsberg",52.3919,13.1155,"hotel","+49 331-749010","Stahnsdorfer Straße 68, Potsdam","","飯店 旅館 住宿"],
 ["Plantagenklause",52.39256,13.10341,"food","+49 331-5812809","Rudolf-Breitscheid-Straße 85, Potsdam","","德國菜"],
 ["Gaststätte la copa",52.39259,13.10313,"food","+49 331-73042722","Rudolf-Breitscheid-Str. 85, Potsdam","","德國菜 巴伐利亞菜 德國豬腳 西班牙菜 西班牙料理"],

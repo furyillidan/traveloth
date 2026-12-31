@@ -7,6 +7,7 @@
 ["Scope Cafe",-31.93926,115.79283,"cafe","+61 8-9287-1022","Floreat Forum Shopping Centre, 5 Howtree Pl, Perth","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Hamptons City Beach",-31.9388,115.75576,"food","+61 8-9385-9588","179 Challenger Parade, Perth","","美式 燒烤 美式餐廳"],
 ["Priceline Floreat",-31.93875,115.7926,"gift","+61 8-9284-9465","Floreat Forum Shopping Centre, 53-58A/1 Howtree Place","","藥妝 保健食品 便宜藥妝 藥局 藥房"],
+["Woolworths Floreat",-31.93864,115.79241,"gift","+61 8-9203-3500","1 Howtree Pl, Perth","","超市 大賣場"],
 ["Voyage Kitchen",-31.93837,115.75571,"cafe","+61 8-9385-7330","185 Challenger Parade, Perth","","咖啡廳 咖啡 咖啡店"],
 ["Rise Pizza",-31.93835,115.75574,"food","+61 8-9385-7330","185 Challenger Parade, Perth","pizza","披薩 比薩"],
 ["Sushi Izu",-31.93835,115.79244,"food","+61 8-9287-2020","Floreat Forum, 1 Howtree Pl, Perth","sushi","壽司 生魚片 日式料理"],
@@ -22,6 +23,7 @@
 ["TerryWhite Chemmart Floreat Forum",-31.93777,115.79224,"gift","+61 8-9284-1777","Floreat Forum Shopping Centre, Shop 31-33/1 Howtree Place","","藥妝 保健食品 便宜藥妝"],
 ["Michel at GoodLife",-31.93777,115.79304,"food","+61 400-900-252","Floreat Forum Shopping Centre, 5 Howtree Pl, Perth","",""],
 ["The Coffee Club",-31.93771,115.79295,"cafe","+61 8-9253-9501","8/1 Howtree Pl, Perth","","咖啡 咖啡廳 連鎖咖啡 咖啡店 The Coffee Club Café - Floreat Forum"],
+["Coles Local Floreat",-31.9376,115.79257,"gift","+61 8-9285-7600","1 Howtree Place Floreat Forum Shopping Centre Floreat Park, Perth","","超市 大賣場"],
 ["City Beach",-31.93754,115.75562,"gift","+61 8-9385-7979","187 Challenger Parade, Perth","","澳洲品牌 衣服 服飾"],
 ["Zushi Bento",-31.93754,115.79205,"food","+61 8-9285-8592","Howlett Place, Wembley","sushi","壽司 生魚片 日式料理"],
 ["Artisan Crust Bakery",-31.93751,115.79259,"bakery","+61 8-9387-6319","Floreat Forum Shopping Centre, 5 Howtree Pl, Perth","bakery","麵包"],
@@ -67,6 +69,8 @@
 ["Pearl River Chinese Restaurant and Takeaway",-31.91238,115.76479,"food","+61 8-9341-1988","14 Kilpa Ct, Perth","chinese","中式 中國菜 中餐 中華料理"],
 ["Lawleys Bakery Cafe",-31.91075,115.77404,"bakery","+61 8-9245-6264","11 Bournemouth Cres, Perth","bakery","麵包 咖啡 咖啡廳 咖啡店"],
 ["TerryWhite Chemmart",-31.91067,115.77412,"gift","+61 8-9341-3404","Shop 2 and 3, The Downs Shopping Centre, 11 Bournemouth Cres, Perth","","藥妝 保健食品 便宜藥妝 藥局 藥房"],
+["Woodlands Village Supermarket",-31.91038,115.79173,"gift","+61 8-9446-8733","Woodlands Village Shopping Centre S Cnr Rosewood & Birchwood Aves, Per","","超市"],
+["Woodlands Village Supermarket",-31.91016,115.7964,"gift","+61 8-9446-8733","Woodlands Village Shopping Centre S Cnr Rosewood & Birchwood Aves, Per","","超市"],
 ["Bakers Delight",-31.90868,115.79138,"bakery","+61 8-9204-5699","Shop 11/84 Rosewood Ave, Perth","bakery","麵包 連鎖麵包店"],
 ["3Sheets on the Lake",-31.90865,115.79218,"food","+61 8-9242-8222","88 Rosewood Ave, Perth","","美式 燒烤 美式餐廳"],
 ["Woodlands Fish and Chips",-31.90863,115.79179,"food","+61 8-9446-4774","Shop 9 Rosewood Ave, Perth","seafood","炸魚薯條"],
@@ -155,5 +159,6 @@
 ["Boost Juice",-31.90103,115.7995,"cafe","+61 8-9244-4813","Ellen Stirling Blvd, Innaloo","","果汁 冰沙"],
 ["Agni Fine Cuisine",-31.90076,115.79415,"food","+61 8-9244-2000","17 Wotan St., Innaloo","indian","印度 咖哩 印度料理 印度菜"],
 ["Jamaica Blue Innaloo",-31.90054,115.79989,"cafe","+61 8-9445-1174","Oswald St, Innaloo","","咖啡廳 咖啡 咖啡店"],
-["Dickinson Estate Wines",-31.90045,115.78475,"bar","+61 421-879-541","38A Princess Rd, Perth","","葡萄酒 紅酒"]
+["Dickinson Estate Wines",-31.90045,115.78475,"bar","+61 421-879-541","38A Princess Rd, Perth","","葡萄酒 紅酒"],
+["Woolworths Innaloo",-31.90035,115.79987,"gift","+61 8-6318-9969","384 Scarborough Beach Rd, Perth","","超市 大賣場"]
 ]

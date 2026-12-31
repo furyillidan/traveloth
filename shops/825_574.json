@@ -17,8 +17,10 @@
 ["Turkish Airlines Domestic Lounge",41.25901,28.74843,"bar","","Tayakadın, Terminal Caddesi No:1 İstanbul Havalimanı Gelen Yolcu Termi","","機場貴賓室 貴賓室"],
 ["Max Brenner Turkiye",41.25925,28.74212,"food","+90 850-888-41-80","Istanbul Hava Limanı, Arnavutköy","","巧克力 甜點"],
 ["BVLGARI ISTANBUL AIRPORT",41.25928,28.74263,"gift","","Istanbul Havalimanı Dış Hatlar Terminali Arnavutköy","","寶格麗 精品 珠寶 伊斯坦堡 名牌 首飾"],
+["Central Rent A Car",41.25931,28.74416,"gift","","istanbul . havalimani","","租車"],
 ["Avis&Budget Rent A Car",41.25941,28.7442,"gift","","Tayakadın Mah. Terminal Cad. No:1, Arnavutköy","","租車"],
 ["Cups & Clouds",41.2596,28.74257,"cafe","+90 212-706-14-54","İstanbul Caddesi 1, Arnavutköy","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["DAB Rent A Car - Istanbul Airport / Havalimanı",41.25972,28.74259,"gift","+90 546-203-50-43","terminal Cad 1 34283, Arnavutköy","","租車 伊斯坦堡"],
 ["McDonald's",41.25979,28.74319,"food","","Tayakadin Mah. Terminal Cad. Havalimani Terminal Binası No 1 Mahal No","","麥當勞 速食"],
 ["Avis - İstanbul Havalimanı",41.25981,28.74389,"gift","+90 212-705-58-56","Tayakadın Mah. Terminal Cad. No:1, Terminal Caddesi No:1, Arnavutköy","","租車 伊斯坦堡"],
 ["Lego Store",41.25987,28.74184,"gift","","Tayakadın, Terminal Caddesi No:1, Arnavutköy","","樂高 玩具"],
@@ -37,6 +39,7 @@
 ["Dollar Rent A Car",41.26073,28.74242,"gift","+90 212-465-59-99","Terminal Caddesi No:1, Arnavutköy","","租車"],
 ["Thrifty Car Rental",41.26073,28.74242,"gift","+90 212-465-59-99","TAYAKADIN MAHALLESI, ISTANBUL","","租車"],
 ["Saint Laurent",41.26073,28.74244,"gift","+90 212-211-60-45","Istanbul Arpt, Terminal Caddesi no:1, Arnavutköy","","聖羅蘭 YSL 精品 名牌"],
+["ÜLGER Rent A Car",41.26077,28.74435,"gift","+90 212-465-35-16","İstanbul Havalimanı, İç ve Dış Katlar Geliş Katı, Araç Kiralama Bölümü","","租車"],
 ["Komyuniti Yotelair Lounge",41.26079,28.73907,"bar","+90 549-827-71-21","Istanbul Airport (Airside, Terminal Caddesi No:1, Arnavutköy","",""],
 ["İstanbul Havalimanı H-42 HPS AVM",41.2608,28.7398,"food","","Tayakadın Mahallesi Terminal Caddesi No: 1, İstanbul Avrupa","","速食 伊斯坦堡"],
 ["Burger King",41.2608,28.7402,"food","","Tayakadın Mahallesi Terminal Caddesi Pasaport Sonrası No: 42 H Katı, İ","","漢堡 漢堡王 速食"],
@@ -107,6 +110,7 @@
 ["Cups and Clouds Coffee",41.2654,28.74847,"cafe","","İstanbul Havalimanı, Dış Hatlar Gidiş Gate F7, Arnavutköy","coffee_shop","土耳其咖啡 咖啡 咖啡廳 咖啡店"],
 ["Costa Coffee",41.26647,28.74866,"cafe","","Istanbul Havalimani, Arnavutkoy","coffee_shop","土耳其咖啡 咖啡 咖啡廳 咖世家 連鎖咖啡 咖啡店"],
 ["Pidem",41.26748,28.73337,"food","","İstanbul Caddesi 1, Arnavutköy","","土耳其披薩 披薩 土耳其菜 Pizza 土耳其料理"],
+["Lux Car Rental",41.26882,28.7497,"gift","+90 850-223-00-08","Istanbul Airport, Arnavutköy","","租車"],
 ["Unifree Duty Free",41.27135,28.71002,"gift","+90 850-255-08-64","Tayakadın mahallesi Tayakadın İhsaniye yolu No:1 İstanbul Havalimanı","","免稅店 伴手禮 退稅"],
 ["Rıza Usta'nın Yeri",41.27372,28.72024,"food","+90 530-383-92-35","Zülfü Demirbağ Caddesi 21/d, Arnavutköy","","土耳其菜 家常菜 土耳其料理"],
 ["Avis",41.27611,28.74555,"gift","","Istanbul Airport","","租車"],
@@ -114,5 +118,6 @@
 ["Goldcar Istanbul Grand Airport",41.27666,28.73,"food","+90 212-942-31-68","Istanbul New Airport, Arnavutköy","burger","漢堡 伊斯坦堡"],
 ["Cartier",41.27678,28.73003,"gift","+90 850-222-52-88","Istanbul Airport International Departures","","卡地亞 精品 珠寶 名牌 首飾"],
 ["BOSS Store",41.27682,28.73014,"food","+90 212-813-12-82","Istanbul Airport TERMINAL 1 ZONE 6- F6-17D Mahal Kodlu Ç?k??","",""],
-["Gucci",41.2769,28.72932,"gift","","İstanbul Havalimanı Tayakadın Mahallesi, Terminal Caddesi, Arnavutköy","","古馳 精品 包包 名牌"]
+["Gucci",41.2769,28.72932,"gift","","İstanbul Havalimanı Tayakadın Mahallesi, Terminal Caddesi, Arnavutköy","","古馳 精品 包包 名牌"],
+["5S CarRental - İstanbul Yeni Havalimanı",41.28037,28.73531,"gift","+90 850-360-06-55","Terminal Caddesi Arnavutköy İstanbul Yeni Havalimanı İç Hatlar Termina","","租車 伊斯坦堡"]
 ]
