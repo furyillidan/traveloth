@@ -1,6 +1,7 @@
 [
 ["Bar du Village",45.70002,4.94247,"bar","+33 4-78-20-12-08","31 Grande rue, Saint Priest","","酒吧"],
 ["Boulangerie Léonard",45.70009,4.94276,"bakery","+33 4-74-72-23-70","34 Grande Rue, Saint-Priest","bakery","麵包 法國麵包"],
+["Supermarché Nosso",45.70021,4.9202,"gift","+33 4-37-25-19-50","24 route de Lyon, St-Priest","","超市"],
 ["Zara Marc",45.70121,4.92664,"gift","+33 4-78-21-75-86","11 rue du Onze Novembre 1918, Saint Priest","","衣服 服飾"],
 ["Pharmacie Beauvallon",45.70144,4.94184,"gift","+33 4-78-20-51-47","46BIS grande Rue, St-Priest","","藥局 藥妝 藥房"],
 ["Gîte Le Planier",45.70255,4.94799,"hotel","+33 6-76-47-02-69","33 Rue Robespierre, Saint-Priest","","飯店 旅館 住宿"],
@@ -214,6 +215,7 @@
 ["Pizz'amore",45.74854,4.916,"food","+33 4-37-72-85-36","338 route de Genas, Bron","pizza","披薩 比薩 Pizza"],
 ["Pharmacie Des Brosses",45.74915,4.9149,"gift","+33 4-72-37-54-14","291TER route de Genas, Villeurbanne","","藥局 藥妝 藥房"],
 ["Mayar",45.74936,4.91437,"food","+33 7-51-56-71-91","19 rue du Luxembourg, Villeurbanne","","清真"],
+["RENT a CAR",45.74954,4.9316,"gift","+33 4-72-74-08-08","1 Rue Jean Gabin, Vaulx-en-Velin","","租車"],
 ["Enterprise",45.74979,4.9343,"gift","","187 Av. Franklin Roosevelt, Decines Charpieu","","租車"],
 ["Pâtisserie La Romainville",45.74989,4.93037,"bakery","+33 4-78-26-52-38","12 Rue des Frères Lumière, Vaulx-en-Velin","bakery","甜點 蛋糕 麵包"]
 ]

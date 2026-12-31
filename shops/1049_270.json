@@ -42,6 +42,7 @@
 ["Zum Eisenbahner",52.45497,13.51228,"bar","+49 176-75327238","Michael-Brückner-Straße 6, Berlin","","英式酒吧 酒吧 啤酒"],
 ["Eiskultur - Berlin",52.455,13.51476,"cafe","+49 4917-11421420","Schnellerstraße 118, Berlin","","咖啡廳 咖啡 柏林 咖啡店"],
 ["Obststand",52.45503,13.50972,"cafe","","Michael-Brückner-Straße 42, Berlin","","果汁 冰沙"],
+["Firangi Supermarket Pak & Ind Berlin",52.45517,13.51372,"gift","+49 4917-39506770","Schnellerstr. 30, Berlin","","超市 柏林"],
 ["Bäckerei & Konditorei R. Wahl Bakery Ltd.",52.45518,13.5145,"bakery","+49 30-63905174","Spreestraße 27, Berlin","bakery","甜點 蛋糕 麵包"],
 ["Bäckerei Konditorei Wahl",52.45518,13.5145,"bakery","+49 30-63104286","Hasselwerderstraße 3, Berlin","bakery","甜點 蛋糕 麵包"],
 ["Das Berliner Frühstück",52.45547,13.50327,"cafe","+49 30-6181720","Südostallee 169, Berlin","","早餐 早午餐 科隆啤酒 啤酒 豬腳 咖啡廳 咖啡 柏林 咖啡店"],
@@ -336,6 +337,7 @@
 ["Brotmeisterei Steinecke",52.49757,13.503,"bakery","+49 30-51065979","44 Sewanstraße, Berlin","bakery","麵包"],
 ["TALAS Imbiss",52.49757,13.52307,"food","+49 4917-92348412","Otto Schmirgal Str. 1-7, Berlin","","小吃 熱狗 速食 街頭小吃"],
 ["Netto Marken-Discount",52.49787,13.50327,"gift","+49 8002-000015","Sewanstr. 44, Berlin-Friedrichsfelde","","超市 伴手禮"],
+["Hello Asia Supermarket",52.49794,13.52097,"gift","","Erich-Kurz-Straße 9, Berlin","","超市"],
 ["BaoBao Asia Kitchen",52.49799,13.52147,"food","+49 30-58684624","Heinrich-Dathe-Platz 1, Berlin","","亞洲料理"],
 ["Volkskammer",52.49802,13.50559,"food","+49 30-20687549","Volkradstraße 64, Berlin","","德國菜"],
 ["REWE",52.49823,13.52201,"gift","+49 30-51061509","Am Tierpark, Heinrich-Dathe-Platz 68, Berlin","","超市 伴手禮"],
@@ -353,5 +355,6 @@
 ["Strandkieker",52.49963,13.52906,"food","","Am Tierpark 125, Berlin","","速食"],
 ["PENNY",52.49967,13.50786,"gift","+49 221-20199959","Volkradstraße 32, Berlin","","超市 伴手禮"],
 ["Bistro Tuana",52.49971,13.50762,"food","","Volkradstr. 32, Berlin","","小酒館 餐酒館 沙威瑪 土耳其烤肉"],
-["REWE",52.49981,13.50765,"gift","+49 30-50018685","Volkradstraße 32, Berlin","","超市 伴手禮"]
+["REWE",52.49981,13.50765,"gift","+49 30-50018685","Volkradstraße 32, Berlin","","超市 伴手禮"],
+["Kaiser's Supermarkt",52.49982,13.50772,"gift","+49 30-51097090","Volkradstr. 30, Berlin","","超市"]
 ]

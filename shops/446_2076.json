@@ -321,6 +321,7 @@
 ["Khách Sạn và Nhà Hàng Phước Lan",22.33592,103.8452,"hotel","+84 96-500-5229","64 Đ. Thạch Sơn, Thị Xã Sa Pa","","飯店 旅館 住宿"],
 ["Quán Gia Đình",22.33593,103.84577,"food","+84 97-778-4453","90 Đường Thạch Sơn, Thị Xã Sa Pa","","越式 餐廳 越南料理 越南菜"],
 ["MAGIC pub & bites",22.33593,103.84581,"bar","+84 58-275-2888","076 Đ. Thạch Sơn, Thị Xã Sa Pa","","啤酒 酒吧"],
+["Siêu thị Hai Yen mart",22.33596,103.84348,"gift","+84 91-636-1166","10 Đ. Thạch Sơn, Thị Xã Sa Pa","","超市 大賣場"],
 ["Sapa Paradise Hotel",22.33596,103.84373,"hotel","+84 21-4388-8758","14 Đ. Thạch Sơn, Thị Xã Sa Pa","","飯店 旅館 住宿"],
 ["Cloudy Mountain hostel",22.33597,103.83706,"hotel","+84 90-208-2478","029 Thác Bạc, Thị Xã Sa Pa","","青旅 民宿 住宿 青年旅館 背包客棧 飯店 旅館"],
 ["Pho Nui Sapa Guesthouse",22.33597,103.84381,"hotel","","7 Đường Thạch Sơn, Thị Xã Sa Pa","","青旅 民宿 住宿 飯店 旅館 青年旅館 背包客棧"],
@@ -404,6 +405,7 @@
 ["Phở sạch bắc hà Quân Luyến",22.33647,103.84541,"food","+84 98-838-8988","53 Lê Văn Tám, Thị Xã Sa Pa","","河粉 越南河粉"],
 ["Phở sạch Bắc Hà Kiu Keo",22.33648,103.84528,"food","+84 86-212-0381","09 Hoàng Văn Thụ, Thị Xã Sa Pa","vietnamese","河粉 越南河粉 越式 越南料理 越南菜"],
 ["Sapa Container Hotel",22.3365,103.83968,"hotel","+84 21-4381-8999","5 Sở Than , Sa Pa, Lao Cai, Vietnam, Thị Xã Sa Pa","","飯店 旅館 住宿"],
+["Thuê xe máy sapa",22.3365,103.84715,"gift","+84 33-298-1420","96 Đường Thạch Sơn, Thị Xã Sa Pa","","租機車 租摩托車"],
 ["KIEN HUYEN STORE Handicrafts & Souvenir",22.33652,103.84396,"gift","+84 96-868-5286","010 Xuân Viên, Thị Xã Sa Pa","","伴手禮 紀念品 手信"],
 ["Anise Sapa Hotel",22.33654,103.84275,"food","+84 91-328-7981","21 Phố Xuân Viên, Thị Xã Sa Pa","",""],
 ["Nhà Hàng Cơm Hoa Đào Sa Pa",22.33654,103.84567,"food","+84 98-683-9257","49 Lê Văn Tám, Thị Xã Sa Pa","vietnamese","飯 便當 越式 餐廳 越南料理 越南菜"],
@@ -602,6 +604,7 @@
 ["Apricot Garden Hotel",22.34015,103.84059,"hotel","+84 96-877-3508","740 Dien Bien Phu, Sa Pa","","飯店 旅館 住宿"],
 ["Minh Anh House",22.34016,103.84762,"hotel","+84 98-530-7897","19 Ng. 520, Thị Xã Sa Pa","","飯店 旅館 住宿"],
 ["Bún Chả Nga Cảnh",22.34021,103.84493,"food","+84 94-243-5525","Điện Biên Phủ, Thị Xã Sa Pa","vietnamese","烤肉米線 米線 越式 越南料理 越南菜"],
+["Siêu thị X6 Mart",22.34022,103.8442,"gift","+84 97-319-6686","SN 022 Ngũ Chỉ Sơn - TT Sapa - H Sapa - T Lào Cai, Thị Xã Sa Pa","","超市 大賣場"],
 ["Freesia Hotel",22.34022,103.8483,"hotel","+84 96-165-2662","431 Đường Điện Biên Phủ, Thị Xã Sa Pa","","飯店 旅館 住宿"],
 ["Tiệm 266 - Cafe, nước ép trái cây",22.34024,103.84841,"food","+84 91-481-7808","Vườn Treo, Phường Sa Pa, Tỉnh Lào Cai, Thị Xã Sa Pa","","咖啡 咖啡廳 果汁 冰沙 咖啡店"],
 ["Khách Sạn Sapa Village",22.34026,103.84711,"hotel","","Thị Xã Sa Pa","","飯店 旅館 住宿"],
@@ -623,6 +626,7 @@
 ["Sapa Jungle Homestay",22.34157,103.84715,"hotel","+84 38-781-1699","536 Đường Điện Biên Phủ, Thị Xã Sa Pa","","民宿 住宿 青旅 飯店 旅館 青年旅館 背包客棧"],
 ["Lưng Chừng Đồi Sapa",22.342,103.84685,"cafe","+84 36-346-4357","Ngõ 6 Phạm Ngọc Thạch, Thị Xã Sa Pa","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Cafe Mộc Miên Sapa",22.34389,103.82124,"cafe","","Nguyễn chí thanh, Lào Cai","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["Nhà Thuốc Nhật Bản JAPAN",22.34505,103.84653,"gift","+84 34-655-5919","112 thị trấn sapa, sapa, lào cai, Thị Xã Sa Pa","","藥局 藥房"],
 ["CƯỜNg Mai Sapa Hotel",22.34557,103.82065,"hotel","+84 97-376-5566","Đường N1 đối diện bến xe trung tâm hà sơn thị xã sa pa","","飯店 旅館 住宿"],
 ["Nha Hang Bo Ban",22.34558,103.82062,"food","+84 97-637-3366","Tổ 4 Phường, Fansipan, Phường Sa Pa","",""]
 ]

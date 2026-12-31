@@ -341,6 +341,7 @@
 ["Macau Dim Sum",38.69389,-9.30444,"food","+351 214-41-5481","Praceta Maputo 6, Oeiras","chinese","港式飲茶 點心 飲茶 港點 腸粉 蝦餃 中式 中餐 中華料理"],
 ["Yum Cha Garden",38.6939,-9.30416,"food","+351 214-41-5481","Praceta de Maputo 6A, Oeiras","chinese","中式 中餐 中華料理"],
 ["Café e Coco",38.69407,-9.32598,"cafe","+351 214-57-8441","R. da Quinta das Palmeiras 74B, Oeiras","coffee_shop","咖啡 咖啡廳 咖啡店 Café & Coco"],
+["Alisuper Supermercados",38.69407,-9.30688,"gift","+351 210-99-6669","Praceta Cabinda, 1, Oeiras","","超市"],
 ["Supremo Sushi",38.69408,-9.33462,"food","+351 211-37-8419","Quinta do Barão, R. Dr. Baltazar Cabral 1, Cascais","sushi","壽司 生魚片 日式料理"],
 ["Boca Cheia",38.69412,-9.335,"cafe","+351 929-44-2959","Cascais","","咖啡廳 咖啡 咖啡店"],
 ["Times Sushi",38.69416,-9.33462,"food","+351 218-23-2516","Rua Doutor Baltazar Cabral, Carcavelos","sushi","壽司 生魚片 日式料理"],
@@ -459,5 +460,6 @@
 ["Wanderlust Hostel",38.69978,-9.33198,"hotel","+351 967-39-5031","Rua Aldeamento das Encostas nº188 Sassoeiros, Cascais","","青旅 青年旅館 住宿 民宿 飯店 旅館 背包客棧"],
 ["Bijou",38.6998,-9.32317,"food","+351 912-15-7169","R. da Ilha das Flores, Cascais","breakfast","早午餐 早餐"],
 ["Taverna do Zé",38.69991,-9.34448,"food","+351 968-10-4540","Rua Girassóis 62 Letra, Cascais","","葡萄牙菜"],
+["Supermercado Checlos",38.69992,-9.33979,"gift","+351 211-32-9292","Rua José Carlos Ary dos Santos 90B, Cascais","","超市"],
 ["Café Pastelaria Sol da Manhã",38.69997,-9.32705,"bakery","+351 214-56-4903","R. Gil Vicente 368, Cascais","bakery","甜點 蛋糕 蛋塔 咖啡 咖啡廳 麵包 咖啡店"]
 ]

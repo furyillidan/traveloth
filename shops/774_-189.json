@@ -1,5 +1,6 @@
 [
 ["Café Búzios",38.7,-9.43884,"cafe","+351 214-83-3326","Av. Dr. Manuel Ricardo Espírito Santo Silva 3 4, Cascais","","咖啡 咖啡廳 咖啡店"],
+["Supermercado O Bacano",38.7,-9.41667,"gift","+351 214-56-2551","Cascais","","超市"],
 ["Zé Marabuto Leitão Assado",38.7,-9.41667,"food","+351 214-44-4779","Beco Anexo à Estrada da Mata da Torre 2, Cascais","","烤乳豬"],
 ["McDonald's",38.70002,-9.41867,"food","+351 214-82-0980","R. Sebastião José de Carvalho e Melo 15-17, Cascais","","麥當勞 速食"],
 ["McCafé",38.70003,-9.41867,"cafe","","Rua Sebastião José de Carvalho e Mello, 15-17, Cascais","coffee_shop","咖啡 咖啡廳 麥當勞 咖啡店"],
@@ -19,6 +20,7 @@
 ["Bar 10",38.70039,-9.44166,"food","+351 912-96-1192","Cascais","",""],
 ["Atelier Albatross",38.70039,-9.41713,"cafe","","R. Frederico Arouca 107, 2750-327 Cascais, Portugal","","咖啡廳 咖啡 咖啡店"],
 ["Emma Beach Club & Restaurant",38.70041,-9.41697,"food","+351 214-86-5138","R. Frederico Arouca, Cascais","","西班牙小菜 Tapas"],
+["Supermercado O Saco Avenida",38.70046,-9.43312,"gift","+351 911-82-1788","Av. Infante Dom Henrique 540A, Cascais","","超市"],
 ["Cidadela Cascais",38.7005,-9.42577,"hotel","+351 214-82-7600","Avenida 25 de Abril, 528, Cascais","","飯店 旅館 住宿 卡斯凱什"],
 ["Playa Da Reina En Cascais",38.7005,-9.41662,"sight","","Cascais","","海灘 沙灘 卡斯凱什"],
 ["Restaurante Pereira",38.70053,-9.4224,"food","+351 216-01-4481","Tv. da Bela Vista 42, Cascais","","葡萄牙菜"],
@@ -204,6 +206,7 @@
 ["Paula A Azevedo Silva",38.70737,-9.44238,"food","+351 214-83-4054","Rua Palma 36, 2ºE, Cascais","",""],
 ["Bodeguita Tapas Bar",38.70744,-9.44205,"bar","+351 214-86-1711","Rua Palma 36, Cascais","","葡式小菜 西班牙小菜 酒吧"],
 ["Empadas do Mellert",38.70756,-9.40448,"food","+351 214-66-2249","Rua do Viveiro 3, Cascais","",""],
+["Mini super market",38.70758,-9.40443,"gift","+351 933-87-4777","Rua do Viveiro 53, Cascais","","超市"],
 ["Indian Palace",38.70759,-9.40445,"food","+351 216-03-0257","Rua do Viveiro 5A, Cascais","indian","印度 咖哩 印度料理 印度菜"],
 ["Farmácia Silveira Estoril",38.70771,-9.40409,"gift","+351 214-67-8870","Av. Dom Nuno Álvares Pereira, Cascais","","藥局 藥妝 藥房"],
 ["Amazonia Estoril Hotel",38.70778,-9.40023,"hotel","+351 214-68-0424","R. Eng. Álvaro Pedro de Sousa 175, Cascais","","飯店 旅館 住宿"],

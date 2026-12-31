@@ -1,6 +1,7 @@
 [
 ["Café Bellavida",14.7,120.96699,"cafe","","123 Pio Val. St Marulas, Valenzuela","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Coffea Arabica Nlex Drive and Dine",14.7,120.96699,"cafe","","NLEX Drive and Dine brgy canumay valenzuela city","coffee_shop","咖啡 咖啡廳 咖啡店"],
+["NOVO Supermart",14.7,120.96699,"gift","+63 2366-0110","MacArthur Hwy 198, Valenzuela","","超市"],
 ["Zacarias Residence",14.7002,120.95687,"hotel","","86, Brgy Rincon Rd, Valenzuela","","飯店 旅館 住宿"],
 ["Burger King",14.7004,120.96259,"food","","MACARTHUR HIGHWAY, BRGY. KARUHATAN VALENZUELA CITY (BESIDE SM VALENZUE","","漢堡 速食"],
 ["Kartuns at Komiks Cafe",14.70076,120.98269,"cafe","+63 92-7849-1800","Unit 9 2/F, ARCA Corporate Center, Maysan Rd, Valenzuela","coffee_shop","咖啡 咖啡廳 咖啡店"],
@@ -177,6 +178,7 @@
 ["Rackie's Pansit Batil Patong",14.72211,120.97462,"food","+63 92-6306-2268","19 New York, Valenzuela","","菲式炒麵 亞洲料理"],
 ["Vinoz Wash N Dry",14.72214,120.9594,"gift","+63 93-3333-7132","537 Bancal Extension, Meycauayan","","自助洗衣 洗衣店"],
 ["One Wash Laundry Co.",14.72214,120.96606,"gift","+63 90-5204-4749","42 Venus St. Skyline Subdivision Brgy. Viente Reales, Valenzuela","","自助洗衣 洗衣店"],
+["Ever Supermarket Veinterialles",14.72248,120.96545,"gift","","Veinterialles, Valenzuela","","超市 大賣場 伴手禮"],
 ["Casa Alfonso Private Resort",14.72251,120.96612,"hotel","+63 96-1527-8534","A1 Serrano St. Corner Ilang-Ilang Maysan Valenzuela City","","度假村 住宿 飯店 旅館"],
 ["CnDF laundry",14.72265,120.96671,"gift","+63 92-6623-6216","91 Champaca, Valenzuela","","自助洗衣 洗衣店"],
 ["KuyaCris Tapsilugan",14.72309,120.965,"food","","B. Rosales, Meycauayan","","菲式早餐 牛肉飯 菲律賓菜"],

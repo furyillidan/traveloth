@@ -16,6 +16,7 @@
 ["Hotel La Zubia",37.1161,-3.5905,"hotel","+34 629-933-062","Calle Murcia 23, La Zubia","","飯店 旅館 住宿"],
 ["Farmacia y Nutrición Camino de Gójar",37.11615,-3.59103,"gift","+34 958-592-518","Cam. Gójar, 1, LOC, La Zubia","","藥局 藥妝 藥房"],
 ["La Casona de Santiago",37.11619,-3.59022,"food","+34 858-715-355","C. Murcia, 23, La Zubia","","西班牙菜 西班牙料理"],
+["Supermercado Dani",37.1162,-3.58225,"gift","+34 958-592-557","Paraiso, s/n","","超市 市場"],
 ["El Fogón De Vapi",37.11642,-3.58304,"food","","30 Calle Primero de Mayo, La Zubia","","西班牙小菜 Tapas"],
 ["Cafeteria Pocket Coffee",37.11644,-3.59012,"cafe","+34 687-024-674","Calle Murcia 10, La Zubia","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Café Bar El Rincón",37.11659,-3.58264,"food","+34 692-214-194","Calle Primero De Mayo 5, La Zubia","","咖啡 咖啡廳 西班牙小菜 Tapas 咖啡店"],
@@ -109,6 +110,7 @@
 ["Taberna Los hermanos",37.13379,-3.57412,"bar","+34 638-157-166","C. Rosal, 15, Cájar","","小酒館 酒吧"],
 ["El Puerto Freiduría",37.13388,-3.55788,"bar","+34 660-775-215","Canarias, 20, Monachil","","酒吧"],
 ["Farmacia De Cajar",37.13428,-3.57145,"gift","+34 958-501-829","Plaza De La Iglesia 1, Cájar","","藥局 藥妝 藥房"],
+["Suma Supermercados",37.13439,-3.5597,"gift","+34 958-301-518","Calle Madrid, 33, Monachil","","超市 市場"],
 ["Cafe bar el sótano",37.13451,-3.57159,"bar","+34 650-000-229","Plaza de la Iglesia, 1, Cájar","","咖啡 咖啡廳 酒吧 咖啡店"],
 ["Granada de Dulce",37.13493,-3.55892,"cafe","+34 958-501-118","Calle Madrid, 36, Monachil","","咖啡廳 咖啡 咖啡店"],
 ["Camping Ruta del Purche",37.1352,-3.56064,"sight","+34 958-340-408","Calle Carretera Nueva, 12, Monachil","","露營 露營區 營地"],
@@ -136,6 +138,7 @@
 ["Cafetería Los Migueles",37.14111,-3.56922,"food","","1 Cuesta del Gallo, Huétor Vega","","咖啡 咖啡廳 速食 咖啡店"],
 ["Restaurante Molina",37.14132,-3.56887,"food","+34 958-501-272","Cta. del Gallo, 18, Huétor Vega","","西班牙菜 西班牙料理"],
 ["La Fabriquilla Huétor Vega",37.1414,-3.57268,"bar","+34 958-484-507","Calle de la Fabriquilla, 5, Huétor Vega","","調酒 酒吧 雞尾酒"],
+["Supermercado Consum",37.14153,-3.56937,"gift","+34 958-526-070","Avd. Andalucía, 24, Huétor Vega","","超市 市場"],
 ["Los Pinos Casa de Comidas",37.14259,-3.56606,"food","+34 617-080-048","Paseo de los Pinos, 6, Huétor Vega","","西班牙菜 西班牙料理"],
 ["Bodega Pilongo",37.14292,-3.57052,"bar","+34 958-500-067","Avenida De Andalucía 21, Huétor Vega","","葡萄酒 香艾酒 紅酒"],
 ["Panhuetor",37.14342,-3.56626,"bakery","+34 958-500-002","Pl. Mundo Nuevo, s/n, Huétor Vega","bakery","麵包"],
@@ -191,5 +194,8 @@
 ["Panadería Abelia",37.14906,-3.57437,"bakery","+34 958-501-252","C. Abelia, 8, Huétor Vega","bakery","麵包"],
 ["Splash Park",37.1493,-3.57339,"gift","","Plaza Abdal El-Malik, Huétor Vega","","水上樂園 玩水 親子"],
 ["Churrería Conchi",37.14931,-3.57179,"bakery","+34 958-303-157","Calle Cazador, 6, Huétor Vega","bakery","吉拿棒 熱巧克力 油條 麵包"],
-["Churros Y Chocolates Conchifrit",37.14959,-3.57127,"food","","Cazadores, Huétor Vega","breakfast","吉拿棒 熱巧克力 油條 巧克力 早午餐 早餐"]
+["Churros Y Chocolates Conchifrit",37.14959,-3.57127,"food","","Cazadores, Huétor Vega","breakfast","吉拿棒 熱巧克力 油條 巧克力 早午餐 早餐"],
+["Supermercado juromi",37.14978,-3.57273,"gift","+34 958-302-774","Avenida Colorados, 23, Huétor Vega","","超市 市場"],
+["Supermercado Covirán La Despensa de Maria",37.14983,-3.57246,"gift","+34 958-483-359","Av. Colorados, 23, Huétor Vega","","超市 市場"],
+["Supermercado Poyatos",37.14987,-3.56468,"gift","+34 958-300-608","Los Montes, 12, Huétor Vega","","超市 市場"]
 ]
