@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0750",
+ "version": "2026-12-31T0753",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -152,10 +152,10 @@
     37.63,
     127.1
    ],
-   "version": "2026-12-23T0127",
-   "count": 3833,
+   "version": "2026-12-31T0753",
+   "count": 3843,
    "file": "seoul.json",
-   "bytes": 273228
+   "bytes": 274043
   },
   {
    "id": "hong-kong",
@@ -180,7 +180,7 @@
     35.29,
     129.25
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 1916,
    "file": "busan.json",
    "bytes": 112817
@@ -810,7 +810,7 @@
     33.58,
     126.98
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 1713,
    "file": "jeju.json",
    "bytes": 109352
@@ -824,7 +824,7 @@
     35.88,
     129.4
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 236,
    "file": "gyeongju.json",
    "bytes": 14941
@@ -838,7 +838,7 @@
     35.95,
     128.72
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 554,
    "file": "daegu.json",
    "bytes": 32880
@@ -852,7 +852,7 @@
     37.52,
     126.76
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 347,
    "file": "incheon.json",
    "bytes": 23728
@@ -950,7 +950,7 @@
     34.83,
     127.83
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 639,
    "file": "yeosu.json",
    "bytes": 35512
@@ -964,7 +964,7 @@
     34.98,
     127.55
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 163,
    "file": "suncheon.json",
    "bytes": 9804
@@ -978,7 +978,7 @@
     36.28,
     129.6
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 283,
    "file": "pohang.json",
    "bytes": 16551
@@ -992,7 +992,7 @@
     36.75,
     128.88
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 123,
    "file": "andong.json",
    "bytes": 7226
@@ -1006,7 +1006,7 @@
     38.0,
     127.9
    ],
-   "version": "2026-12-27T0337",
+   "version": "2026-12-31T0753",
    "count": 226,
    "file": "chuncheon-gapyeong.json",
    "bytes": 13827
@@ -1020,7 +1020,7 @@
     35.0,
     128.75
    ],
-   "version": "2026-12-27T0337",
+   "version": "2026-12-31T0753",
    "count": 602,
    "file": "tongyeong-geoje.json",
    "bytes": 43832
@@ -4674,7 +4674,7 @@
     37.8,
     126.55
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 185,
    "file": "ganghwa.json",
    "bytes": 10773
@@ -4688,7 +4688,7 @@
     35.4,
     127.05
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 896,
    "file": "damyang-gwangju.json",
    "bytes": 61125
@@ -4702,7 +4702,7 @@
     37.95,
     126.85
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 98,
    "file": "paju.json",
    "bytes": 6278
@@ -4716,7 +4716,7 @@
     36.45,
     127.5
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 523,
    "file": "daejeon.json",
    "bytes": 33137
@@ -4730,10 +4730,10 @@
     37.05,
     128.5
    ],
-   "version": "2026-12-31T0623",
-   "count": 50,
+   "version": "2026-12-31T0753",
+   "count": 59,
    "file": "danyang.json",
-   "bytes": 3202
+   "bytes": 3667
   },
   {
    "id": "koh-lipe",
