@@ -46,7 +46,8 @@ PATHS = {
     "water_park": (r"aqua(?!tic)|water ?(park|world|slide)|splash|slide|ウォーター|워터|아쿠아|สวนน้ำ|\bwet\b|lagoon|wave|công viên nước", 0.75, "水上樂園 玩水 親子"),
     "ski_and_snowboard_store": (r"\bskis?\b|snow|board|sport|スキー|스키|\bevo\b", 0.85, "滑雪用品 租雪具 滑雪"),
 }
-LOCAL = {   # 小鎮裡旅客唯一找得到的超市
+LOCAL = {   # 小鎮裡旅客唯一找得到的超市；名店
+    "TH": [(r"^asia herb association", "按摩 泰式按摩 草藥球 SPA AsiaHerb")],
     "CA": [(r"^(nesters market|your independent grocer|fresh st\.? market|creekside market|the whistler grocery store)$", "超市 大賣場")],
 }
 FUN = [(re.compile(a, re.I), b.split(), c) for a, b, c in FUN]
