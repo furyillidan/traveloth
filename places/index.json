@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0330",
+ "version": "2026-12-31T0428",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -4272,6 +4272,20 @@
    "count": 134,
    "file": "my-tho.json",
    "bytes": 9754
+  },
+  {
+   "id": "doi-inthanon",
+   "name": "茵他儂山",
+   "bbox": [
+    18.45,
+    98.4,
+    18.65,
+    98.7
+   ],
+   "version": "2026-12-31T0428",
+   "count": 72,
+   "file": "doi-inthanon.json",
+   "bytes": 4412
   },
   {
    "id": "santa-clarita",
