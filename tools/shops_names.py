@@ -554,7 +554,7 @@ _more(PLACES, {
            (r"アウトレットモール ?あしびなー|あしびなー$|ashibinaa", "Ashibinaa 沖繩Outlet"), (r"自由が丘|jiyugaoka", "自由之丘")],
     "KR": [(r"^서울스카이|^롯데월드타워", "樂天塔"), (r"고투몰|goto ?mall", "高速巴士地下街 高速巴士客運站地下街 地下街 GOTOMALL"), (r"^신세계백화점 센텀|^shinsegae centum", "新世界Centum 新世界百貨Centum Centum City"), (r"^sea life busan", "釜山水族館 海雲台水族館"),
            (r"송도 ?해상 ?케이블카", "松島纜車 釜山纜車"), (r"흰여울|영도", "影島"), (r"청사포", "青沙浦")],
-    "TH": [(r"^asiatique the river", "河濱碼頭 河濱碼頭夜市"), (r"ดำเนินสะดวก|damnoen saduak", "丹嫩莎朵 丹嫩莎朵水上市場"), (r"silom|สีลม", "席隆"), (r"chiang ?mai night safari", "夜間動物園 清邁夜間動物園"), (r"^mandarin oriental,? bangkok", "東方飯店 曼谷東方飯店 東方文華")],
+    "TH": [(r"^asiatique the river", "河濱碼頭 河濱碼頭夜市"), (r"ดำเนินสะดวก|damnoen saduak", "丹嫩莎朵 丹嫩莎朵水上市場"), (r"chiang ?mai night safari", "夜間動物園 清邁夜間動物園"), (r"^mandarin oriental,? bangkok", "東方飯店 曼谷東方飯店 東方文華")],
     "VN": [(r"chứng tích chiến tranh|war remnants", "戰爭遺跡博物館 戰爭遺跡 戰爭證跡博物館")],
     "SG": [(r"^chinatown complex", "牛車水熟食中心")], "HK": [(r"^star ferry|天星碼頭", "天星小輪 渡輪")],
     "IT": [(r"^campo de.? ?fiori$", "鮮花廣場")], "AU": [(r"^taronga zoo", "塔龍加動物園")], "AE": [(r"burj al arab", "阿拉伯塔 帆船飯店 帆船酒店")], "TR": [(r"^pierre loti", "皮埃爾洛蒂")],
@@ -562,5 +562,128 @@ _more(PLACES, {
 _more(SHOPS, {
     "JP": [(r"^gram( |　|$)", "Gram鬆餅 鬆餅 舒芙蕾鬆餅"), (r"ニューヨーク ?パーフェクト ?チーズ|new ?york perfect cheese", "NewYorkPerfectCheese 紐約起司 起司脆餅 伴手禮"), (r"^北極星( |　|$)|^北極星.{1,10}店$", "北極星蛋包飯 蛋包飯"), (r"小倉山荘", "小倉山莊 仙貝 米菓 伴手禮"),
            (r"吉塚うなぎ", "吉塚鰻魚屋 吉塚鰻魚飯"), (r"自由が丘|jiyugaoka", "自由之丘")],
-    "TH": [(r"silom|สีลม", "席隆")],
 })
+
+# 2026-12-31 第二批：52 個城市試搜。
+_more(SIGHTS, {
+    'DE': [
+        ('English Garden|Englischer Garten|English Garden', 'sight', '英國公園 英國花園', 48.1642, 11.6056),
+    ],
+    'ES': [
+        ('Passeig de Gràcia|Passeig de Gr[aà]cia', 'sight', '恩寵大道 感恩大道', 41.3925, 2.1649),
+    ],
+    'JP': [
+        ('縮景園|縮景園', 'sight', '縮景園', 34.3994, 132.4673),
+        ('広島本通商店街|(広島)?本通(商店街|り商店街)', 'sight', '廣島本通商店街 本通商店街', 34.3929, 132.4603),
+        ('神戸布引ハーブ園|(神戸)?布引ハーブ園.*', 'sight', '布引香草園 神戶布引香草園', 34.7037, 135.1944),
+        ('長崎平和公園|(長崎)?平和公園', 'sight', '長崎和平公園 和平公園', 32.7752, 129.863),
+        ('オアシス21|オアシス ?21|oasis ?21', 'sight', '綠洲21 Oasis21', 35.171, 136.9095),
+        ('飛騨の里|飛騨の里|飛騨民俗村.*', 'sight', '飛驒民俗村 飛驒之里', 36.1318, 137.2356),
+        ('報国寺|報国寺', 'temple', '報國寺 竹寺', 35.32, 139.5692),
+        ('銭洗弁財天宇賀福神社|銭洗弁財?天.*', 'temple', '錢洗弁財天 錢洗辯財天 洗錢神社', 35.3257, 139.5422),
+        ('Yokohama Air Cabin|YOKOHAMA AIR CABIN.*', 'sight', '橫濱空中纜車', 35.4514, 139.6314),
+    ],
+    'KR': [
+    ],
+    'MY': [
+        ('Fort Cornwallis|Fort Cornwallis', 'sight', '康華麗堡 康華麗', 5.4205, 100.3443),
+        ('Snake Temple 蛇廟|(Penang )?Snake Temple', 'temple', '檳城蛇廟 蛇廟', 5.314, 100.2856),
+        ('Wat Chayamangkalaram|Wat Chayamangkalaram Thai Buddhist Temple|Reclining Buddha Wat Chaiyamangalaram.*', 'temple', '檳城臥佛寺 臥佛寺', 5.4317, 100.3138),
+    ],
+    'PH': [
+        ('Fort San Pedro|Fort San Pedro', 'sight', '聖佩特羅堡 聖佩德羅堡', 10.2925, 123.9056),
+    ],
+    'TH': [
+        ('Nong Nooch Tropical Garden|Nong ?Nooch (Tropical |Botanical |Tropical Botanical )?Gardens?( Pattaya)?|สวนนงนุช( พัทยา)?', 'sight', '東芭樂園 東芭熱帶植物園', 12.7646, 100.9345),
+        ('วัดไชยธาราราม|Wat Chalong( Temple)?|Wat Chaiyathararam|วัดฉลอง', 'temple', '查龍寺', 7.8465, 98.3366),
+        ('Phuket FantaSea|Phuket ?FantaSea( Show)?', 'sight', '幻多奇樂園 幻多奇', 7.9563, 98.2867),
+        ('Rawai Beach|Rawai Beach|หาดราไวย์', 'sight', '拉威海灘 拉威', 7.7747, 98.326),
+    ],
+    'US': [
+        ('Melrose Avenue Shopping|Melrose Ave(nue)?( Shopping District)?', 'sight', '梅爾羅斯大道 梅爾羅斯', 34.0837, -118.365),
+    ],
+    'VN': [
+        ("Ho Chi Minh's Mausoleum|Lăng (Bác|Chủ tịch Hồ Chí Minh)|Ho Chi Minh.?s? Mausoleum", 'sight', '胡志明陵寢 胡志明陵', 21.0369, 105.8347),
+        ('Văn Miếu Quốc Tử Giám|Văn Miếu( (-|–) )?( ?Quốc Tử Giám)?(, Hà Nội)?|Temple of Literature', 'sight', '河內文廟 文廟', 21.0277, 105.8352),
+        ('Chùa Một Cột|Chùa Một Cột|One Pillar Pagoda', 'temple', '一柱寺', 21.0357, 105.8334),
+        ('Hanoi Opera House|Nhà hát Lớn( Hà Nội)?|Hanoi Opera House', 'sight', '河內歌劇院', 21.0242, 105.8577),
+        ('Tháp Bà Ponagar|Tháp Bà|Po ?nagar (Cham )?Towers?', 'sight', '芽莊占婆塔 婆那加塔 占婆塔', 12.2657, 109.1961),
+    ],
+})
+_more(PLACES, {
+    'AU': [
+        ('^(Hosier Lane.*)', '塗鴉街 塗鴉巷'),
+    ],
+    'BE': [
+        ('^((Royal Gallery|Galeries? Royales?|Galeries).*Hubert.*)', '聖胡博長廊 于貝爾長廊'),
+        ('^((Parc du |Parc de )?Cinquantenaire.*)', '五十周年紀念公園 五十周年'),
+        ('^(Mini-?Europe.*)', '小歐洲 迷你歐洲'),
+        ('^(.*(Saints?|St\\.?s?).{0,3}Mich(el|ael).*(Gudul|Cath).*|Cath.*Mich.*)', '聖米歇爾大教堂 布魯塞爾大教堂'),
+    ],
+    'CA': [
+        ('^(.*Distillery (Historic )?District.*)', '古酒廠區 釀酒廠區 古酒廠'),
+        ('^(Granville Island.*)', '格蘭佛島 固蘭湖島'),
+        ('^(.*Steam Clock.*)', '蒸氣鐘 蓋士鎮蒸氣鐘'),
+        ('^(Lynn Canyon.*)', '林恩谷 林恩谷吊橋'),
+    ],
+    'DE': [
+        ('^(Marienplatz.*)', '瑪利亞廣場 瑪麗恩廣場'),
+    ],
+    'ES': [
+        ('^(Castell de Montju.*|Montju[iï]c Castle)', '蒙特惠奇山 蒙特惠奇城堡'),
+        ('^(Templ[eo] (de|of) Debod)', '德波神廟'),
+    ],
+    'FR': [
+        ('^(Promenade des Anglais)', '英國人漫步大道 英國人散步大道'),
+        ('^([ÈEé]ze( Village)?|Jardin Exotique d.[ÈEé]ze.*)', '艾茲村 艾日 艾茲'),
+    ],
+    'GR': [
+        ('^(Monastiraki.*|Μοναστηράκι.*)', '蒙納斯提拉基廣場 蒙納斯提拉基 跳蚤市場'),
+    ],
+    'IT': [
+        ('^(Fondazione Prada)', 'Prada基金會'),
+    ],
+    'JP': [
+        ('^(神戸アンパンマン.*)', '神戶麵包超人博物館 麵包超人'),
+        ('^(横浜アンパンマン.*)', '橫濱麵包超人博物館 麵包超人'),
+        ('^(カップヌードルミュージアム.*)', '橫濱泡麵博物館 杯麵博物館 泡麵博物館'),
+        ('^((横浜)?ランドマーク(タワー|プラザ).*)', '橫濱地標塔 地標塔'),
+    ],
+    'KH': [
+        ('^((Prasat )?Thommanon.*)', '塔瑪儂神廟 塔瑪儂'),
+    ],
+    'KR': [
+        ('^(제주신화월드.*|신화(테마파크|월드))', '濟州神話世界 神話世界'),
+        ('^(일출랜드)', '日出樂園 日出LAND'),
+    ],
+    'MY': [
+        ('^(Sungei Wang.*)', '吉隆坡金河廣場 金河廣場'),
+        ('^(Cheong Fatt Tze.*)', '藍屋 張弼士故居 藍屋博物館'),
+    ],
+    'NZ': [
+        ('^(Mission Bay( Beach)?)', '任務灣 使命灣'),
+        ('^(.*Maritime Museum.*)', '紐西蘭海事博物館 海事博物館'),
+    ],
+    'PH': [
+        ('^(Temple of Leah)', '李奧神廟'),
+    ],
+    'PT': [
+        ('^(Time ?Out Market.*)', '時代市場 TimeOut市場'),
+    ],
+    'US': [
+        ('^(Fremont Street.*)', '弗里蒙特街 弗里蒙特街大體驗'),
+        ('^(New York.?New York.*)', '紐約紐約賭場飯店 紐約紐約'),
+        ('^(Griffith Observatory)', '格里菲斯天文台 葛瑞菲斯天文台'),
+        ('^(Walt Disney Concert Hall)', '華特迪士尼音樂廳 迪士尼音樂廳'),
+        ('^(Ghirardelli Square)', '吉爾德利廣場 吉德利廣場'),
+    ],
+    'VN': [
+        ('^(Bảo tàng Dân tộc học.*|Vietnam Museum of Ethnology)', '越南民族學博物館 民族學博物館'),
+        ('^(Viện Hải dương học.*|.*Oceanograph.*)', '芽莊海洋研究所 海洋博物館'),
+    ],
+})
+_more(PLACES, {
+    "FR": [(r"^promenade des anglais$", "天使灣")], "MY": [(r"putrajaya", "太子城 布城"), (r"^the top$|^the top penang|^the top boutique", "極限主題樂園 極限樂園")], "AU": [(r"^st\\.? kilda (pier|beach)", "聖基爾達海灘 聖基爾達")], "IT": [(r"^(basilica di )?santa maria novella$", "新聖母瑪利亞教堂")],
+    "PH": [(r"^temple of leah", "李奧神廟")], "NZ": [(r"^viaduct (harbour|basin)$", "維亞達克港")], "BE": [(r"^mini-?europe", "小歐洲")],
+})
+_more(SHOPS, {"JP": [(r"コメダ珈琲", "科美達 科美達咖啡")]})

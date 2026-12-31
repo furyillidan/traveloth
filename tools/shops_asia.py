@@ -241,7 +241,7 @@ LOCAL_AREAS = {
     "KH": [(r"siem ?reap|សៀមរាប", "暹粒"), (r"\bangkor\b|អង្គរ", "吳哥"), (r"wat bo\b", "瓦波路"), (r"pub street", "酒吧街"), (r"cambodia", "柬埔寨")],
 }
 LOCAL_AREAS = {k: [(re.compile(a, re.I), b) for a, b in v] for k, v in LOCAL_AREAS.items()}
-AREAS = [("สยาม|Siam", "暹羅"), ("สุขุมวิท|Sukhumvit", "蘇坤蔚"), ("สีลม|Silom", "是隆"), ("อโศก|Asoke", "阿索克"), ("ทองหล่อ|Thong ?lo", "通羅"), ("เอกมัย|Ekkamai", "伊卡邁"), ("เยาวราช|Yaowarat", "唐人街 耀華力"), ("ประตูน้ำ|Pratunam", "水門"), ("นิมมาน|Nimman", "尼曼"), ("เชียงใหม่|Chiang ?Mai", "清邁"),
+AREAS = [("สยาม|Siam", "暹羅"), ("สุขุมวิท|Sukhumvit", "蘇坤蔚"), ("สีลม|Silom", "是隆 席隆"), ("อโศก|Asoke", "阿索克"), ("ทองหล่อ|Thong ?lo", "通羅"), ("เอกมัย|Ekkamai", "伊卡邁"), ("เยาวราช|Yaowarat", "唐人街 耀華力"), ("ประตูน้ำ|Pratunam", "水門"), ("นิมมาน|Nimman", "尼曼"), ("เชียงใหม่|Chiang ?Mai", "清邁"),
          ("ภูเก็ต|Phuket", "普吉"), ("พัทยา|Pattaya", "芭達雅"), ("กรุงเทพ|Bangkok", "曼谷"), ("Sài Gòn|Saigon", "西貢 胡志明"), ("Hà Nội|Hanoi", "河內"), ("Hội An|Hoi An", "會安"), ("Đà Nẵng|Da ?nang", "峴港"), ("Nha Trang", "芽莊"), ("Phú Quốc|Phu Quoc", "富國島"), ("Đà Lạt|Dalat|Da Lat", "大叻"),
          ("Tsim Sha Tsui|TST", "尖沙咀"), ("Mong ?Kok", "旺角"), ("Causeway Bay", "銅鑼灣"), ("Wan ?chai", "灣仔"), ("Sham Shui Po", "深水埗"), ("Orchard", "烏節路"), ("Chinatown", "牛車水 唐人街"), ("Bugis", "武吉士"), ("Sentosa", "聖淘沙"), ("Clarke Quay", "克拉碼頭"), ("Little India", "小印度"),
          ("Bukit Bintang", "武吉免登 星光大道"), ("KLCC", "雙子星"), ("Penang|Georgetown", "檳城"), ("Makati", "馬卡蒂"), ("BGC|Bonifacio", "BGC"), ("Boracay", "長灘島"), ("Cebu", "宿霧")]
