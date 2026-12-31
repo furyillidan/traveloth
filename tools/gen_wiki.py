@@ -203,12 +203,12 @@ def inside(point, box):
 
 
 def choose(scope, points):
-    """這次要抓哪幾塊：all 全部、new 還沒有介紹的（points 是現有的位置）、1/3 分三次的第一次、或用逗號隔開的地區 id。"""
+    """這次要抓哪幾塊：all 全部、new 還沒有介紹、或不到 3 篇的（points 是現有的位置）、1/3 分三次的第一次、或用逗號隔開的地區 id。"""
     every = list(boxes())
     if scope == "all":
         return every
     if scope == "new":
-        return [box for box in every[-len(TRIPS) - len(cities()):] if not any(inside(p, box) for p in points)]
+        return [box for box in every[-len(TRIPS) - len(cities()):] if sum(inside(p, box) for p in points) < 3]   # 只有一兩篇的多半是別處剛好收到的，也要抓
     if re.fullmatch(r"[1-9]/[1-9]", scope):
         turn, total = map(int, scope.split("/"))
         return every[turn - 1::total]
