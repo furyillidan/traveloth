@@ -842,3 +842,10 @@ _more(SIGHTS, {
     "US": [("Mariposa Grove.*", "sight", "馬里波薩巨杉林 紅杉 巨杉 優勝美地", 37.50972, -119.60169)],
     "DE": [("Ramsau( bei Berchtesgaden)?", "sight", "拉姆紹 小教堂 小鎮", 47.60722, 12.895)],
 })
+
+# 2026-12-31 第七批：座標用 Wikidata（CC0）。
+_more(SIGHTS, {
+    "ES": [("Kursaal|Kursaal Jauregia", "sight", "庫薩爾會議中心 庫薩爾 影展", 43.32444, -1.97908), ("Templo Romano( de Córdoba)?", "sight", "哥多華羅馬神廟 羅馬神廟", 37.88476, -4.77639)],
+    "IT": [("Villa Olmo", "sight", "奧爾莫別墅 科莫湖 花園", 45.81896, 9.06537)],
+    "US": [("St\\.? Charles (Avenue )?Streetcar( Line)?", "sight", "紐奧良電車 聖查爾斯電車 電車 路面電車", 29.94083, -90.10222), ("New Orleans Historic Voodoo Museum", "sight", "巫毒博物館 巫毒 紐奧良", 29.96, -90.06361)],
+})
