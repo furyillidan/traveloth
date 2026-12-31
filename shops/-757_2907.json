@@ -10,6 +10,7 @@
 ["Wild Oak Restaurant & Wine Bar",-37.8476,145.36015,"food","+61 3-9751-2033","232 Ridge Rd, Olinda","","葡萄酒 紅酒 酒吧 澳洲菜"],
 ["Mount Dandenong Bakery",-37.84758,145.36052,"bakery","+61 3-9751-2303","236 Ridge Rd, Melbourne","bakery","麵包 丹德農"],
 ["Locale Commons",-37.84744,145.36024,"food","+61 430-532-638","232 Ridge Rd, Melbourne","",""],
+["Balance Mountain Day Spa",-37.84728,145.35916,"gift","+61 3-9751-0326","226 Ridge Rd, Melbourne","","按摩 SPA"],
 ["Kelly's Bar & Kitchen",-37.84718,145.36029,"bar","+61 3-9751-1056","1510 Mount Dandenong Tourist Rd, Melbourne","","英式酒吧 餐酒館"],
 ["Mary Cards Coach House",-37.84571,145.36037,"hotel","+61 3-9751-1301","1498 Mount Dandenong Tourist Rd, Melbourne","","飯店 旅館 住宿"],
 ["Pig & Whistle Tavern",-37.84458,145.36052,"bar","+61 3-9751-2366","1429 Mount Dandenong Tourist Rd, Melbourne","","澳洲酒館 酒吧 啤酒 英式酒吧"],
@@ -30,8 +31,11 @@
 ["Mount Dandenong Observatory",-37.82711,145.35289,"sight","+61 3-9751-0443","26 Observatory Rd, Melbourne","","丹德農"],
 ["Mountain Lodge Dandenong Ranges Accommodation",-37.82527,145.36038,"hotel","+61 422-494-871","1354 Mount Dandenong Tourist Rd, Melbourne","","飯店 旅館 住宿 丹德農"],
 ["Bonza View",-37.81887,145.36334,"hotel","+61 3-9728-8887","26 Bonza View, Melbourne","","飯店 旅館 住宿"],
+["Mandalay Mountain Spa Retreat",-37.81815,145.36684,"gift","+61 3-9728-1122","13 Barbers Rd, Melbourne","","按摩 SPA"],
 ["Silvan Dam Lookout",-37.81804,145.36694,"sight","","13 Barbers Rd, Melbourne","","觀景台 展望台"],
 ["Destiny Point Cafe",-37.81796,145.36641,"cafe","+61 3-9728-6555","1284 Mount Dandenong Tourist Rd, Melbourne","","咖啡 咖啡廳 咖啡店"],
 ["Merlin's Garden",-37.81551,145.35323,"hotel","+61 409-009-910","7 Old Coach Rd, Melbourne","","飯店 旅館 住宿"],
-["Holly Lodge",-37.815,145.3732,"hotel","+61 3-9728-6064","7 Erith Ln, Melbourne","","飯店 旅館 住宿"]
+["Holly Lodge",-37.815,145.3732,"hotel","+61 3-9728-6064","7 Erith Ln, Melbourne","","飯店 旅館 住宿"],
+["Japanese Mountain Retreat Mineral Springs Spa",-37.80594,145.37047,"gift","+61 3-9737-0086","14 Mountain Cres, Melbourne","","按摩 SPA"],
+["Spa de Marrakech",-37.80593,145.37061,"gift","+61 3-9737-0086","14 Mountain Cres, Melbourne","","按摩 SPA"]
 ]
