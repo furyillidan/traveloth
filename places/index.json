@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0428",
+ "version": "2026-12-31T0639",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -4314,6 +4314,818 @@
    "count": 172,
    "file": "white-rock.json",
    "bytes": 16715
+  },
+  {
+   "id": "matsue",
+   "name": "松江、足立美術館",
+   "bbox": [
+    35.35,
+    132.9,
+    35.55,
+    133.2
+   ],
+   "version": "2026-12-31T0622",
+   "count": 531,
+   "file": "matsue.json",
+   "bytes": 31786
+  },
+  {
+   "id": "izumo",
+   "name": "出雲",
+   "bbox": [
+    35.3,
+    132.6,
+    35.45,
+    132.8
+   ],
+   "version": "2026-12-31T0622",
+   "count": 81,
+   "file": "izumo.json",
+   "bytes": 4989
+  },
+  {
+   "id": "kotohira",
+   "name": "琴平（金刀比羅宮）",
+   "bbox": [
+    34.15,
+    133.75,
+    34.25,
+    133.9
+   ],
+   "version": "2026-12-31T0622",
+   "count": 193,
+   "file": "kotohira.json",
+   "bytes": 13079
+  },
+  {
+   "id": "nyuto",
+   "name": "乳頭溫泉",
+   "bbox": [
+    39.75,
+    140.75,
+    39.85,
+    140.85
+   ],
+   "version": "2026-12-31T0621",
+   "count": 35,
+   "file": "nyuto.json",
+   "bytes": 2422
+  },
+  {
+   "id": "higashi-izu",
+   "name": "東伊豆、河津",
+   "bbox": [
+    34.7,
+    138.9,
+    34.85,
+    139.15
+   ],
+   "version": "2026-12-31T0621",
+   "count": 188,
+   "file": "higashi-izu.json",
+   "bytes": 13228
+  },
+  {
+   "id": "kokonoe-kurokawa",
+   "name": "九重、黑川溫泉",
+   "bbox": [
+    33.0,
+    131.0,
+    33.25,
+    131.3
+   ],
+   "version": "2026-12-31T0619",
+   "count": 164,
+   "file": "kokonoe-kurokawa.json",
+   "bytes": 10658
+  },
+  {
+   "id": "aso",
+   "name": "阿蘇",
+   "bbox": [
+    32.85,
+    130.95,
+    33.0,
+    131.2
+   ],
+   "version": "2026-12-31T0619",
+   "count": 88,
+   "file": "aso.json",
+   "bytes": 5821
+  },
+  {
+   "id": "gokayama",
+   "name": "五箇山",
+   "bbox": [
+    36.35,
+    136.85,
+    36.5,
+    137.0
+   ],
+   "version": "2026-12-31T0621",
+   "count": 28,
+   "file": "gokayama.json",
+   "bytes": 1918
+  },
+  {
+   "id": "kinosaki",
+   "name": "城崎溫泉",
+   "bbox": [
+    35.55,
+    134.75,
+    35.7,
+    134.9
+   ],
+   "version": "2026-12-31T0617",
+   "count": 227,
+   "file": "kinosaki.json",
+   "bytes": 13370
+  },
+  {
+   "id": "amanohashidate-ine",
+   "name": "天橋立、伊根",
+   "bbox": [
+    35.5,
+    135.15,
+    35.7,
+    135.35
+   ],
+   "version": "2026-12-31T0617",
+   "count": 151,
+   "file": "amanohashidate-ine.json",
+   "bytes": 9132
+  },
+  {
+   "id": "hiraizumi",
+   "name": "平泉、一關",
+   "bbox": [
+    38.9,
+    141.0,
+    39.05,
+    141.15
+   ],
+   "version": "2026-12-31T0621",
+   "count": 196,
+   "file": "hiraizumi.json",
+   "bytes": 11186
+  },
+  {
+   "id": "yamagata-zao",
+   "name": "山形、藏王",
+   "bbox": [
+    38.1,
+    140.25,
+    38.35,
+    140.5
+   ],
+   "version": "2026-12-31T0621",
+   "count": 809,
+   "file": "yamagata-zao.json",
+   "bytes": 49203
+  },
+  {
+   "id": "ginzan",
+   "name": "銀山溫泉",
+   "bbox": [
+    38.55,
+    140.5,
+    38.6,
+    140.55
+   ],
+   "version": "2026-12-31T0621",
+   "count": 25,
+   "file": "ginzan.json",
+   "bytes": 1658
+  },
+  {
+   "id": "kusatsu",
+   "name": "草津溫泉",
+   "bbox": [
+    36.6,
+    138.55,
+    36.65,
+    138.65
+   ],
+   "version": "2026-12-31T0618",
+   "count": 157,
+   "file": "kusatsu.json",
+   "bytes": 9219
+  },
+  {
+   "id": "nagano-jigokudani",
+   "name": "長野、地獄谷",
+   "bbox": [
+    36.55,
+    138.15,
+    36.8,
+    138.5
+   ],
+   "version": "2026-12-31T0621",
+   "count": 1057,
+   "file": "nagano-jigokudani.json",
+   "bytes": 70828
+  },
+  {
+   "id": "hakuba",
+   "name": "白馬",
+   "bbox": [
+    36.6,
+    137.75,
+    36.8,
+    137.95
+   ],
+   "version": "2026-12-31T0621",
+   "count": 176,
+   "file": "hakuba.json",
+   "bytes": 11601
+  },
+  {
+   "id": "hitachinaka",
+   "name": "水戶、常陸海濱公園",
+   "bbox": [
+    36.3,
+    140.4,
+    36.45,
+    140.65
+   ],
+   "version": "2026-12-31T0618",
+   "count": 725,
+   "file": "hitachinaka.json",
+   "bytes": 44893
+  },
+  {
+   "id": "ashikaga",
+   "name": "足利、佐野",
+   "bbox": [
+    36.25,
+    139.4,
+    36.4,
+    139.65
+   ],
+   "version": "2026-12-31T0618",
+   "count": 273,
+   "file": "ashikaga.json",
+   "bytes": 18037
+  },
+  {
+   "id": "nasu",
+   "name": "那須",
+   "bbox": [
+    36.95,
+    139.95,
+    37.15,
+    140.1
+   ],
+   "version": "2026-12-31T0618",
+   "count": 761,
+   "file": "nasu.json",
+   "bytes": 45989
+  },
+  {
+   "id": "koyasan",
+   "name": "高野山",
+   "bbox": [
+    34.2,
+    135.55,
+    34.25,
+    135.65
+   ],
+   "version": "2026-12-31T0617",
+   "count": 72,
+   "file": "koyasan.json",
+   "bytes": 4414
+  },
+  {
+   "id": "nachi-katsuura",
+   "name": "那智勝浦、新宮",
+   "bbox": [
+    33.55,
+    135.85,
+    33.75,
+    136.05
+   ],
+   "version": "2026-12-31T0617",
+   "count": 401,
+   "file": "nachi-katsuura.json",
+   "bytes": 22055
+  },
+  {
+   "id": "iriomote",
+   "name": "西表島",
+   "bbox": [
+    24.25,
+    123.65,
+    24.45,
+    124.05
+   ],
+   "version": "2026-12-31T0619",
+   "count": 71,
+   "file": "iriomote.json",
+   "bytes": 4928
+  },
+  {
+   "id": "yakushima",
+   "name": "屋久島",
+   "bbox": [
+    30.2,
+    130.35,
+    30.5,
+    130.7
+   ],
+   "version": "2026-12-31T0619",
+   "count": 164,
+   "file": "yakushima.json",
+   "bytes": 11024
+  },
+  {
+   "id": "kushiro-akan",
+   "name": "釧路、阿寒湖",
+   "bbox": [
+    42.95,
+    144.05,
+    43.65,
+    144.55
+   ],
+   "version": "2026-12-31T0619",
+   "count": 251,
+   "file": "kushiro-akan.json",
+   "bytes": 19432
+  },
+  {
+   "id": "abashiri-shiretoko",
+   "name": "網走、知床",
+   "bbox": [
+    43.95,
+    144.1,
+    44.15,
+    145.1
+   ],
+   "version": "2026-12-31T0619",
+   "count": 117,
+   "file": "abashiri-shiretoko.json",
+   "bytes": 7817
+  },
+  {
+   "id": "ganghwa",
+   "name": "江華島",
+   "bbox": [
+    37.55,
+    126.25,
+    37.8,
+    126.55
+   ],
+   "version": "2026-12-31T0623",
+   "count": 185,
+   "file": "ganghwa.json",
+   "bytes": 10773
+  },
+  {
+   "id": "damyang-gwangju",
+   "name": "潭陽、光州",
+   "bbox": [
+    35.1,
+    126.75,
+    35.4,
+    127.05
+   ],
+   "version": "2026-12-31T0623",
+   "count": 896,
+   "file": "damyang-gwangju.json",
+   "bytes": 61125
+  },
+  {
+   "id": "paju",
+   "name": "坡州",
+   "bbox": [
+    37.7,
+    126.65,
+    37.95,
+    126.85
+   ],
+   "version": "2026-12-31T0623",
+   "count": 98,
+   "file": "paju.json",
+   "bytes": 6278
+  },
+  {
+   "id": "daejeon",
+   "name": "大田",
+   "bbox": [
+    36.25,
+    127.3,
+    36.45,
+    127.5
+   ],
+   "version": "2026-12-31T0623",
+   "count": 523,
+   "file": "daejeon.json",
+   "bytes": 33137
+  },
+  {
+   "id": "danyang",
+   "name": "丹陽",
+   "bbox": [
+    36.95,
+    128.3,
+    37.05,
+    128.45
+   ],
+   "version": "2026-12-31T0623",
+   "count": 50,
+   "file": "danyang.json",
+   "bytes": 3202
+  },
+  {
+   "id": "koh-lipe",
+   "name": "麗貝島",
+   "bbox": [
+    6.45,
+    99.25,
+    6.55,
+    99.35
+   ],
+   "version": "2026-12-31T0623",
+   "count": 135,
+   "file": "koh-lipe.json",
+   "bytes": 7698
+  },
+  {
+   "id": "sukhothai",
+   "name": "素可泰",
+   "bbox": [
+    16.95,
+    99.65,
+    17.05,
+    99.85
+   ],
+   "version": "2026-12-31T0623",
+   "count": 350,
+   "file": "sukhothai.json",
+   "bytes": 21076
+  },
+  {
+   "id": "erawan",
+   "name": "愛侶灣瀑布",
+   "bbox": [
+    14.3,
+    99.05,
+    14.45,
+    99.2
+   ],
+   "version": "2026-12-31T0623",
+   "count": 30,
+   "file": "erawan.json",
+   "bytes": 2115
+  },
+  {
+   "id": "hat-yai",
+   "name": "合艾",
+   "bbox": [
+    6.95,
+    100.4,
+    7.05,
+    100.55
+   ],
+   "version": "2026-12-31T0623",
+   "count": 179,
+   "file": "hat-yai.json",
+   "bytes": 12760
+  },
+  {
+   "id": "gili-lombok",
+   "name": "吉利群島、龍目島",
+   "bbox": [
+    -8.55,
+    116.0,
+    -8.3,
+    116.15
+   ],
+   "version": "2026-12-31T0638",
+   "count": 1475,
+   "file": "gili-lombok.json",
+   "bytes": 84284
+  },
+  {
+   "id": "labuan-bajo",
+   "name": "科莫多、拉布安巴焦",
+   "bbox": [
+    -8.8,
+    119.35,
+    -8.4,
+    119.95
+   ],
+   "version": "2026-12-31T0638",
+   "count": 254,
+   "file": "labuan-bajo.json",
+   "bytes": 15210
+  },
+  {
+   "id": "siargao",
+   "name": "錫亞高",
+   "bbox": [
+    9.7,
+    126.0,
+    9.95,
+    126.2
+   ],
+   "version": "2026-12-31T0629",
+   "count": 234,
+   "file": "siargao.json",
+   "bytes": 14069
+  },
+  {
+   "id": "coron",
+   "name": "科隆島",
+   "bbox": [
+    11.95,
+    120.15,
+    12.05,
+    120.25
+   ],
+   "version": "2026-12-31T0629",
+   "count": 242,
+   "file": "coron.json",
+   "bytes": 14456
+  },
+  {
+   "id": "baguio",
+   "name": "碧瑤",
+   "bbox": [
+    16.35,
+    120.55,
+    16.5,
+    120.65
+   ],
+   "version": "2026-12-31T0629",
+   "count": 1483,
+   "file": "baguio.json",
+   "bytes": 103145
+  },
+  {
+   "id": "semporna",
+   "name": "仙本那",
+   "bbox": [
+    4.2,
+    118.55,
+    4.55,
+    118.75
+   ],
+   "version": "2026-12-31T0624",
+   "count": 51,
+   "file": "semporna.json",
+   "bytes": 3371
+  },
+  {
+   "id": "berchtesgaden",
+   "name": "國王湖、貝希特斯加登",
+   "bbox": [
+    47.5,
+    12.9,
+    47.7,
+    13.05
+   ],
+   "version": "2026-12-31T0630",
+   "count": 326,
+   "file": "berchtesgaden.json",
+   "bytes": 28212
+  },
+  {
+   "id": "chamonix",
+   "name": "霞慕尼",
+   "bbox": [
+    45.8,
+    6.8,
+    46.0,
+    7.0
+   ],
+   "version": "2026-12-31T0634",
+   "count": 259,
+   "file": "chamonix.json",
+   "bytes": 18588
+  },
+  {
+   "id": "avignon",
+   "name": "亞維儂",
+   "bbox": [
+    43.9,
+    4.75,
+    44.0,
+    4.9
+   ],
+   "version": "2026-12-31T0632",
+   "count": 772,
+   "file": "avignon.json",
+   "bytes": 58192
+  },
+  {
+   "id": "annecy",
+   "name": "安錫",
+   "bbox": [
+    45.85,
+    6.05,
+    45.95,
+    6.2
+   ],
+   "version": "2026-12-31T0634",
+   "count": 716,
+   "file": "annecy.json",
+   "bytes": 59126
+  },
+  {
+   "id": "verona",
+   "name": "維洛納",
+   "bbox": [
+    45.4,
+    10.9,
+    45.5,
+    11.05
+   ],
+   "version": "2026-12-31T0628",
+   "count": 1164,
+   "file": "verona.json",
+   "bytes": 97670
+  },
+  {
+   "id": "como",
+   "name": "科莫湖",
+   "bbox": [
+    45.75,
+    9.05,
+    46.05,
+    9.3
+   ],
+   "version": "2026-12-31T0630",
+   "count": 1807,
+   "file": "como.json",
+   "bytes": 133741
+  },
+  {
+   "id": "siena",
+   "name": "西恩納",
+   "bbox": [
+    43.25,
+    11.25,
+    43.35,
+    11.4
+   ],
+   "version": "2026-12-31T0629",
+   "count": 817,
+   "file": "siena.json",
+   "bytes": 68202
+  },
+  {
+   "id": "bologna",
+   "name": "波隆那",
+   "bbox": [
+    44.45,
+    11.25,
+    44.55,
+    11.4
+   ],
+   "version": "2026-12-31T0636",
+   "count": 1794,
+   "file": "bologna.json",
+   "bytes": 153952
+  },
+  {
+   "id": "valencia",
+   "name": "瓦倫西亞",
+   "bbox": [
+    39.4,
+    -0.45,
+    39.5,
+    -0.3
+   ],
+   "version": "2026-12-31T0637",
+   "count": 2415,
+   "file": "valencia.json",
+   "bytes": 207026
+  },
+  {
+   "id": "cordoba",
+   "name": "哥多華",
+   "bbox": [
+    37.85,
+    -4.85,
+    37.95,
+    -4.7
+   ],
+   "version": "2026-12-31T0631",
+   "count": 773,
+   "file": "cordoba.json",
+   "bytes": 57095
+  },
+  {
+   "id": "ronda",
+   "name": "隆達",
+   "bbox": [
+    36.7,
+    -5.2,
+    36.8,
+    -5.1
+   ],
+   "version": "2026-12-31T0631",
+   "count": 247,
+   "file": "ronda.json",
+   "bytes": 16015
+  },
+  {
+   "id": "san-sebastian",
+   "name": "聖塞巴斯提安",
+   "bbox": [
+    43.25,
+    -2.05,
+    43.35,
+    -1.9
+   ],
+   "version": "2026-12-31T0638",
+   "count": 894,
+   "file": "san-sebastian.json",
+   "bytes": 67694
+  },
+  {
+   "id": "mykonos",
+   "name": "米克諾斯",
+   "bbox": [
+    37.35,
+    25.25,
+    37.5,
+    25.45
+   ],
+   "version": "2026-12-31T0636",
+   "count": 387,
+   "file": "mykonos.json",
+   "bytes": 21786
+  },
+  {
+   "id": "meteora",
+   "name": "梅特歐拉（天空之城）",
+   "bbox": [
+    39.65,
+    21.6,
+    39.75,
+    21.7
+   ],
+   "version": "2026-12-31T0636",
+   "count": 141,
+   "file": "meteora.json",
+   "bytes": 9604
+  },
+  {
+   "id": "yosemite",
+   "name": "優勝美地",
+   "bbox": [
+    37.6,
+    -119.75,
+    37.8,
+    -119.5
+   ],
+   "version": "2026-12-31T0627",
+   "count": 55,
+   "file": "yosemite.json",
+   "bytes": 3554
+  },
+  {
+   "id": "zion",
+   "name": "錫安國家公園",
+   "bbox": [
+    37.15,
+    -113.05,
+    37.3,
+    -112.9
+   ],
+   "version": "2026-12-31T0639",
+   "count": 88,
+   "file": "zion.json",
+   "bytes": 7125
+  },
+  {
+   "id": "miami",
+   "name": "邁阿密",
+   "bbox": [
+    25.7,
+    -80.3,
+    25.9,
+    -80.1
+   ],
+   "version": "2026-12-31T0637",
+   "count": 1712,
+   "file": "miami.json",
+   "bytes": 155627
+  },
+  {
+   "id": "new-orleans",
+   "name": "紐奧良",
+   "bbox": [
+    29.9,
+    -90.15,
+    30.0,
+    -90.0
+   ],
+   "version": "2026-12-31T0639",
+   "count": 944,
+   "file": "new-orleans.json",
+   "bytes": 87515
   }
  ]
 }
