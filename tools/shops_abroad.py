@@ -13,6 +13,7 @@ import shops_brands as brands
 import shops_europe as europe
 import shops_cities as cities
 import shops_dishes as dishes
+import shops_needs as needs
 import shops_prayer as prayer
 import shops_fun as fun
 import shops_trips as trips
@@ -623,6 +624,7 @@ def shops(rows, country, cuisines, box):
     # 柬埔寨很多店查不到地址，來源就全部放在市中心或巴戎寺同一點：位置是錯的，不收。
     spot = lambda row: (round(row["bbox"]["ymin"], 4), round(row["bbox"]["xmin"], 4))
     piled = {p for p, n in collections.Counter(map(spot, rows)).items() if n >= 20} if country == "KH" else ()
+    is_small = needs.small(rows)
     for row in sorted(rows, key=lambda r: -(r["confidence"] or 0)):
         confidence = row["confidence"] or 0
         address = (row["addresses"] or [{}])[0] or {}
@@ -641,6 +643,10 @@ def shops(rows, country, cuisines, box):
             nature = asia_sight_words(path, name, confidence, row, country)
         if name and not known and not store and not nature and not kind:
             store = fun.words(path, name, confidence, country)
+        needed = False
+        if name and not known and not store and not nature and not kind:
+            store = needs.words(path, name, confidence, country, is_small)
+            needed = bool(store)
         store = store or nature
         if country in CANNABIS and CANNABIS[country].search(name) and not re.search(r"hotel|hostel", name, re.I):
             continue
@@ -648,7 +654,7 @@ def shops(rows, country, cuisines, box):
             continue
         only_store = bool(store) and (bool(nature) or not kind)
         kind = "sight" if nature else kind or (store and "gift")
-        if not kind or (confidence < MIN_CONFIDENCE and not known):
+        if not kind or (confidence < MIN_CONFIDENCE and not known and not needed):
             continue
         if not known and spot(row) in piled:
             continue
@@ -692,6 +698,10 @@ def shops(rows, country, cuisines, box):
         if kind == "hotel":
             words += [w for pattern, chinese in HOTEL_BRANDS if pattern.search(name) for w in chinese if w not in words and w not in name]
             words += [w for w in ("飯店", "旅館", "住宿") if w not in words and w not in name and not re.search(r"camp|キャンプ|캠핑|露營", name, re.I)]   # 日本、韓國只寫英文名的以前沒有
+        if store and kind == "gift":   # 「Prasat Keo Pharmacy」「仁川富平驛舍電影院」只是名字像廟
+            words = [w for w in words if w not in ("寺廟", "佛寺")]
+        if needed:   # 法國的 Casino 是連鎖超市，不是賭場
+            words = [w for w in words if w not in ("賭場", "飯店", "旅館", "住宿", "神社")]
         words = same_things(words, name, country)
         if country in europe.TIDY:
             words = europe.TIDY[country](words, kind, name)
