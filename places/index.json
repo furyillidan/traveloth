@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0639",
+ "version": "2026-12-31T0800",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -96,10 +96,10 @@
     34.75,
     135.58
    ],
-   "version": "2026-12-23T0116",
-   "count": 10075,
+   "version": "2026-12-31T0744",
+   "count": 10101,
    "file": "osaka.json",
-   "bytes": 638240
+   "bytes": 640013
   },
   {
    "id": "kyoto",
@@ -110,10 +110,10 @@
     35.07,
     135.81
    ],
-   "version": "2026-12-23T0116",
-   "count": 4843,
+   "version": "2026-12-31T0744",
+   "count": 4852,
    "file": "kyoto.json",
-   "bytes": 320243
+   "bytes": 320894
   },
   {
    "id": "nara",
@@ -124,10 +124,10 @@
     34.72,
     135.87
    ],
-   "version": "2026-12-23T0116",
-   "count": 1003,
+   "version": "2026-12-31T0744",
+   "count": 1002,
    "file": "nara.json",
-   "bytes": 61039
+   "bytes": 61229
   },
   {
    "id": "kobe",
@@ -138,10 +138,10 @@
     34.82,
     135.29
    ],
-   "version": "2026-12-23T0116",
-   "count": 2823,
+   "version": "2026-12-31T0744",
+   "count": 2827,
    "file": "kobe.json",
-   "bytes": 176857
+   "bytes": 176316
   },
   {
    "id": "seoul",
@@ -152,10 +152,10 @@
     37.63,
     127.1
    ],
-   "version": "2026-12-23T0127",
-   "count": 3833,
+   "version": "2026-12-31T0753",
+   "count": 3843,
    "file": "seoul.json",
-   "bytes": 273228
+   "bytes": 274043
   },
   {
    "id": "hong-kong",
@@ -180,7 +180,7 @@
     35.29,
     129.25
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 1916,
    "file": "busan.json",
    "bytes": 112817
@@ -404,10 +404,10 @@
     43.13,
     141.47
    ],
-   "version": "2026-12-23T0120",
-   "count": 1821,
+   "version": "2026-12-31T0747",
+   "count": 1823,
    "file": "sapporo.json",
-   "bytes": 157917
+   "bytes": 158261
   },
   {
    "id": "otaru",
@@ -418,10 +418,10 @@
     43.24,
     141.05
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 234,
    "file": "otaru.json",
-   "bytes": 16047
+   "bytes": 15969
   },
   {
    "id": "hakodate",
@@ -432,10 +432,10 @@
     41.83,
     140.8
    ],
-   "version": "2026-12-23T0120",
-   "count": 380,
+   "version": "2026-12-31T0747",
+   "count": 385,
    "file": "hakodate.json",
-   "bytes": 29309
+   "bytes": 29653
   },
   {
    "id": "furano-biei",
@@ -446,10 +446,10 @@
     43.62,
     142.58
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 144,
    "file": "furano-biei.json",
-   "bytes": 9307
+   "bytes": 9273
   },
   {
    "id": "asahikawa",
@@ -460,10 +460,10 @@
     43.82,
     142.5
    ],
-   "version": "2026-12-23T0120",
-   "count": 249,
+   "version": "2026-12-31T0747",
+   "count": 253,
    "file": "asahikawa.json",
-   "bytes": 16497
+   "bytes": 16748
   },
   {
    "id": "noboribetsu-toya",
@@ -474,7 +474,7 @@
     42.63,
     141.2
    ],
-   "version": "2026-12-23T0120",
+   "version": "2026-12-31T0747",
    "count": 248,
    "file": "noboribetsu-toya.json",
    "bytes": 16418
@@ -670,10 +670,10 @@
     34.93,
     135.84
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 443,
    "file": "uji.json",
-   "bytes": 26552
+   "bytes": 26534
   },
   {
    "id": "himeji",
@@ -684,7 +684,7 @@
     34.88,
     134.73
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 469,
    "file": "himeji.json",
    "bytes": 28756
@@ -698,7 +698,7 @@
     33.72,
     135.42
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 99,
    "file": "shirahama.json",
    "bytes": 7962
@@ -712,10 +712,10 @@
     38.42,
     141.1
    ],
-   "version": "2026-12-23T0123",
-   "count": 3184,
+   "version": "2026-12-31T0750",
+   "count": 3181,
    "file": "sendai.json",
-   "bytes": 235482
+   "bytes": 235225
   },
   {
    "id": "hiroshima",
@@ -810,7 +810,7 @@
     33.58,
     126.98
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 1713,
    "file": "jeju.json",
    "bytes": 109352
@@ -824,7 +824,7 @@
     35.88,
     129.4
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 236,
    "file": "gyeongju.json",
    "bytes": 14941
@@ -838,7 +838,7 @@
     35.95,
     128.72
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 554,
    "file": "daegu.json",
    "bytes": 32880
@@ -852,7 +852,7 @@
     37.52,
     126.76
    ],
-   "version": "2026-12-23T0127",
+   "version": "2026-12-31T0753",
    "count": 347,
    "file": "incheon.json",
    "bytes": 23728
@@ -866,10 +866,10 @@
     34.55,
     136.95
    ],
-   "version": "2026-12-24T0041",
+   "version": "2026-12-31T0744",
    "count": 552,
    "file": "ise-shima.json",
-   "bytes": 36451
+   "bytes": 36410
   },
   {
    "id": "shizuoka",
@@ -950,7 +950,7 @@
     34.83,
     127.83
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 639,
    "file": "yeosu.json",
    "bytes": 35512
@@ -964,7 +964,7 @@
     34.98,
     127.55
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 163,
    "file": "suncheon.json",
    "bytes": 9804
@@ -978,7 +978,7 @@
     36.28,
     129.6
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 283,
    "file": "pohang.json",
    "bytes": 16551
@@ -992,7 +992,7 @@
     36.75,
     128.88
    ],
-   "version": "2026-12-24T0042",
+   "version": "2026-12-31T0753",
    "count": 123,
    "file": "andong.json",
    "bytes": 7226
@@ -1006,7 +1006,7 @@
     38.0,
     127.9
    ],
-   "version": "2026-12-27T0337",
+   "version": "2026-12-31T0753",
    "count": 226,
    "file": "chuncheon-gapyeong.json",
    "bytes": 13827
@@ -1020,7 +1020,7 @@
     35.0,
     128.75
    ],
-   "version": "2026-12-27T0337",
+   "version": "2026-12-31T0753",
    "count": 602,
    "file": "tongyeong-geoje.json",
    "bytes": 43832
@@ -1720,10 +1720,10 @@
     48.3,
     11.75
    ],
-   "version": "2026-12-27T0345",
+   "version": "2026-12-31T0800",
    "count": 6672,
    "file": "munich.json",
-   "bytes": 715159
+   "bytes": 715220
   },
   {
    "id": "neuschwanstein",
@@ -2084,10 +2084,10 @@
     37.85,
     -122.35
    ],
-   "version": "2026-12-28T0126",
-   "count": 4487,
+   "version": "2026-12-31T0758",
+   "count": 4485,
    "file": "san-francisco.json",
-   "bytes": 437377
+   "bytes": 437602
   },
   {
    "id": "marin",
@@ -2098,10 +2098,10 @@
     37.95,
     -122.4
    ],
-   "version": "2026-12-28T0126",
-   "count": 264,
+   "version": "2026-12-31T0758",
+   "count": 265,
    "file": "marin.json",
-   "bytes": 22027
+   "bytes": 22120
   },
   {
    "id": "silicon-valley",
@@ -2112,10 +2112,10 @@
     37.45,
     -121.85
    ],
-   "version": "2026-12-28T0126",
-   "count": 2932,
+   "version": "2026-12-31T0758",
+   "count": 2928,
    "file": "silicon-valley.json",
-   "bytes": 295152
+   "bytes": 294777
   },
   {
    "id": "las-vegas",
@@ -2280,7 +2280,7 @@
     40.95,
     140.9
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 805,
    "file": "aomori.json",
    "bytes": 46418
@@ -2294,10 +2294,10 @@
     40.7,
     140.55
    ],
-   "version": "2026-12-29T0910",
-   "count": 365,
+   "version": "2026-12-31T0750",
+   "count": 364,
    "file": "hirosaki.json",
-   "bytes": 22694
+   "bytes": 22649
   },
   {
    "id": "akita",
@@ -2308,7 +2308,7 @@
     39.8,
     140.2
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 982,
    "file": "akita.json",
    "bytes": 58651
@@ -2322,7 +2322,7 @@
     39.8,
     140.75
    ],
-   "version": "2026-12-29T0910",
+   "version": "2026-12-31T0750",
    "count": 141,
    "file": "kakunodate.json",
    "bytes": 8480
@@ -4002,10 +4002,10 @@
     35.15,
     136.8
    ],
-   "version": "2026-12-31T0308",
-   "count": 286,
+   "version": "2026-12-31T0744",
+   "count": 254,
    "file": "nagashima.json",
-   "bytes": 17662
+   "bytes": 15771
   },
   {
    "id": "nagoya-port",
@@ -4058,7 +4058,7 @@
     34.65,
     135.8
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 269,
    "file": "horyuji.json",
    "bytes": 15525
@@ -4086,7 +4086,7 @@
     34.95,
     135.3
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 174,
    "file": "arima-sanda.json",
    "bytes": 11238
@@ -4170,7 +4170,7 @@
     34.7,
     135.05
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 749,
    "file": "akashi-awaji.json",
    "bytes": 42716
@@ -4366,7 +4366,7 @@
     39.85,
     140.85
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 35,
    "file": "nyuto.json",
    "bytes": 2422
@@ -4429,17 +4429,17 @@
   },
   {
    "id": "kinosaki",
-   "name": "城崎溫泉",
+   "name": "城崎溫泉、出石",
    "bbox": [
-    35.55,
+    35.4,
     134.75,
     35.7,
-    134.9
+    134.95
    ],
-   "version": "2026-12-31T0617",
-   "count": 227,
+   "version": "2026-12-31T0744",
+   "count": 598,
    "file": "kinosaki.json",
-   "bytes": 13370
+   "bytes": 36350
   },
   {
    "id": "amanohashidate-ine",
@@ -4447,13 +4447,13 @@
    "bbox": [
     35.5,
     135.15,
-    35.7,
+    35.8,
     135.35
    ],
-   "version": "2026-12-31T0617",
-   "count": 151,
+   "version": "2026-12-31T0744",
+   "count": 162,
    "file": "amanohashidate-ine.json",
-   "bytes": 9132
+   "bytes": 9837
   },
   {
    "id": "hiraizumi",
@@ -4462,12 +4462,12 @@
     38.9,
     141.0,
     39.05,
-    141.15
+    141.3
    ],
-   "version": "2026-12-31T0621",
-   "count": 196,
+   "version": "2026-12-31T0750",
+   "count": 217,
    "file": "hiraizumi.json",
-   "bytes": 11186
+   "bytes": 12443
   },
   {
    "id": "yamagata-zao",
@@ -4478,7 +4478,7 @@
     38.35,
     140.5
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 809,
    "file": "yamagata-zao.json",
    "bytes": 49203
@@ -4492,7 +4492,7 @@
     38.6,
     140.55
    ],
-   "version": "2026-12-31T0621",
+   "version": "2026-12-31T0750",
    "count": 25,
    "file": "ginzan.json",
    "bytes": 1658
@@ -4590,7 +4590,7 @@
     34.25,
     135.65
    ],
-   "version": "2026-12-31T0617",
+   "version": "2026-12-31T0744",
    "count": 72,
    "file": "koyasan.json",
    "bytes": 4414
@@ -4604,7 +4604,7 @@
     33.75,
     136.05
    ],
-   "version": "2026-12-31T0617",
+   "version": "2026-12-31T0744",
    "count": 401,
    "file": "nachi-katsuura.json",
    "bytes": 22055
@@ -4646,7 +4646,7 @@
     43.65,
     144.55
    ],
-   "version": "2026-12-31T0619",
+   "version": "2026-12-31T0747",
    "count": 251,
    "file": "kushiro-akan.json",
    "bytes": 19432
@@ -4657,13 +4657,13 @@
    "bbox": [
     43.95,
     144.1,
-    44.15,
-    145.1
+    44.2,
+    145.25
    ],
-   "version": "2026-12-31T0619",
-   "count": 117,
+   "version": "2026-12-31T0747",
+   "count": 130,
    "file": "abashiri-shiretoko.json",
-   "bytes": 7817
+   "bytes": 8540
   },
   {
    "id": "ganghwa",
@@ -4674,7 +4674,7 @@
     37.8,
     126.55
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 185,
    "file": "ganghwa.json",
    "bytes": 10773
@@ -4688,7 +4688,7 @@
     35.4,
     127.05
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 896,
    "file": "damyang-gwangju.json",
    "bytes": 61125
@@ -4702,7 +4702,7 @@
     37.95,
     126.85
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 98,
    "file": "paju.json",
    "bytes": 6278
@@ -4716,7 +4716,7 @@
     36.45,
     127.5
    ],
-   "version": "2026-12-31T0623",
+   "version": "2026-12-31T0753",
    "count": 523,
    "file": "daejeon.json",
    "bytes": 33137
@@ -4728,12 +4728,12 @@
     36.95,
     128.3,
     37.05,
-    128.45
+    128.5
    ],
-   "version": "2026-12-31T0623",
-   "count": 50,
+   "version": "2026-12-31T0753",
+   "count": 59,
    "file": "danyang.json",
-   "bytes": 3202
+   "bytes": 3667
   },
   {
    "id": "koh-lipe",
@@ -4880,14 +4880,14 @@
    "name": "國王湖、貝希特斯加登",
    "bbox": [
     47.5,
-    12.9,
+    12.8,
     47.7,
     13.05
    ],
-   "version": "2026-12-31T0630",
-   "count": 326,
+   "version": "2026-12-31T0800",
+   "count": 383,
    "file": "berchtesgaden.json",
-   "bytes": 28212
+   "bytes": 32697
   },
   {
    "id": "chamonix",
@@ -5075,15 +5075,15 @@
    "id": "yosemite",
    "name": "優勝美地",
    "bbox": [
-    37.6,
+    37.45,
     -119.75,
     37.8,
     -119.5
    ],
-   "version": "2026-12-31T0627",
-   "count": 55,
+   "version": "2026-12-31T0758",
+   "count": 87,
    "file": "yosemite.json",
-   "bytes": 3554
+   "bytes": 5552
   },
   {
    "id": "zion",
