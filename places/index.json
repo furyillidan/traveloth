@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0758",
+ "version": "2026-12-31T0800",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -1720,10 +1720,10 @@
     48.3,
     11.75
    ],
-   "version": "2026-12-27T0345",
+   "version": "2026-12-31T0800",
    "count": 6672,
    "file": "munich.json",
-   "bytes": 715159
+   "bytes": 715220
   },
   {
    "id": "neuschwanstein",
@@ -4884,10 +4884,10 @@
     47.7,
     13.05
    ],
-   "version": "2026-12-31T0630",
-   "count": 326,
+   "version": "2026-12-31T0800",
+   "count": 383,
    "file": "berchtesgaden.json",
-   "bytes": 28212
+   "bytes": 32697
   },
   {
    "id": "chamonix",
