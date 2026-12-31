@@ -1,4 +1,4 @@
-"""旅客一定會找的店：藥局、超市、換錢、租車、租機車（2026-12-31）
+"""旅客一定會找的店：藥局、超市、換錢、租車、租機車；小地方再加自助洗衣、市集、博物館、SPA（2026-12-31）
 
 共用規則沒收到的才輪到這裡。店名一定要寫明是賣什麼的。
 小島、小鎮的店，來源給的可信度普遍偏低（0.5～0.7），那裡店又少，所以門檻放低；大城市維持 0.7。"""
@@ -21,6 +21,19 @@ RULES = [   # (分類, 店名要有, 店名不能有, 中文詞)
     ({"car_rental_service"}, r"\b(car|cars|auto|vehicle|4wd|camper(van)?|van)\b.{0,12}\b(rentals?|hire|rent)\b|rent ?-?a ?-?car|\brent.{0,6}\bcars?\b|car ?rental|(cho )?thuê xe(?! (đạp|cưới|tải|khách|nâng))|รถเช่า|เช่ารถ|autoverhuur|autop[ůu]j[čc]ovn|autovermiet|autonoleggio|noleggio auto|alquiler de (coches|autos)|location de (voiture|v[ée]hicule)|レンタカー|렌터카|렌트카|^(hertz|avis|sixt|europcar|enterprise|budget|thrifty|alamo|national car)\b",
      r"wedding|limo|truck|oldtimer|\bbus\b|classic|supercar|exotic|luxury|\bvtc\b|prestige|transfert|sales|trailer|xe tải|máy|cưới|driving", "租車"),
 ]
+# 只補小地方：大城市的這幾類共用規則已經收很多了。
+SMALL_RULES = [
+    ({"laundromat", "laundry_service", "dry_cleaning"}, r"laundromat|laund(e)?rette|self.{0,14}(wash|laundry|lav)|laundry (house|service|express|shop)|coin ?-?(op )?laundry|wash ?(&|and|n) ?dry|\blaundry$|コインランドリー|ふわふわランド|빨래방|ซักผ้าหยอด|laverie|waschsalon|samoobslu|giặt (ủi|là|sấy)|çamaşırhane",
+     r"carpet|commercial|linen|industrial|car ?wash|รถ", "自助洗衣 洗衣店"),
+    ({"night_market", "flea_market", "farmers_market", "market"}, r"\bmarkets?\b|\bmarkt$|night market|walking street|ตลาดนัด|ตลาด|ถนนคนเดิน|farmers|bazaar|직거래|오일장|朝市|直売所|marché|mercato|mercat|mercado",
+     r"super|photo|stock|health|meat|fish market inc|growers assoc|garden cent|produce co|event", "市集 市場 農夫市集"),
+    ({"museum", "history_museum", "art_museum", "science_museum", "community_museum", "civilization_museum", "aviation_museum", "maritime_museum", "military_museum", "modern_art_museum", "contemporary_art_museum", "childrens_museum", "cultural_museum", "design_museum", "costume_museum"},
+     r"museum|musée|museo|museu\b|muzej|muzeum|muzium|müze|μουσε|พิพิธภัณฑ์|박물관|뮤지엄|미술관|전시관|기념관|과학관|ミュージアム|博物館|美術館|記念館|資料館|郷土館|科学館|bảo tàng|visitor cent", r"store|shop\b|café|cafe\b|parking|駐車場|주차장|ショップ|society|office|มัสยิด", "博物館 展覽館"),
+    ({"spa", "massage_therapy", "day_spa"}, r"\bspas?\b|massage|hammam|\bnuad\b|นวด|마사지|스파|マッサージ|リラクゼーション|masaż|masaž|masaj",
+     r"出張|派遣|訪問|mobile|out-?call|home service|to your|delivery|tantra|\bvip\b|erotic|sensual|nuru|body to body|gentlem|escort|private|เดลิเวอรี่|นอกสถานที่|출장|방문|med(ical)?\.? ?(spa|massage)|remedial|sports|myo|bowen|\bcmt\b|\blmt\b|therapie|hire|b&b|(hotel|resort|suites?|villas?) ?(&|and|spa)|spa (hotel|resort)|crypto|fitness|yoga|havuz|"
+     r"hair|nail|lash|brow|beauty|barber|tattoo|salon|dental|physio|praxis|\bpet|dog|\bcar\b|pool|hot tub|cosmet|kosmet|coiff|estet|esthet|clinic|整体|整美|治療院|接骨|kuaf", "按摩 SPA"),
+]
+SMALL_RULES = [(kinds, re.compile(yes, re.I), re.compile(no + "|" + _NO, re.I), words.split()) for kinds, yes, no, words in SMALL_RULES]
 RULES = [(kinds, re.compile(yes, re.I), re.compile(no + "|" + _NO, re.I), words.split()) for kinds, yes, no, words in RULES]
 # 連鎖超市的店名後面會加地名（「Woolworths Katoomba」），原本只認光寫品牌的。
 CHAINS = {
@@ -43,7 +56,9 @@ def words(path, name, confidence, country, is_small):
     kind = path[-1]
     if kind in ("grocery_store", "supermarket") and country in CHAINS and CHAINS[country].search(name):
         return ["超市", "大賣場"]
-    found = next((list(words) for kinds, yes, no, words in RULES if kind in kinds and yes.search(name) and not no.search(name)), [])
+    found = next((list(words) for kinds, yes, no, words in (RULES + SMALL_RULES if is_small else RULES) if kind in kinds and yes.search(name) and not no.search(name)), [])
+    if found[:1] in (["博物館"], ["按摩"], ["市集"]) and confidence < 0.6:
+        return []
     if found[:1] == ["藥局"] and not is_small:   # 大城市的藥局已經夠多
         return []
     if found[:1] == ["換錢"] and country == "US" and not re.search("foreign|travelex|money exchange", name, re.I):   # 芝加哥的 Currency Exchange 是兌現支票的

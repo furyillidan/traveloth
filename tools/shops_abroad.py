@@ -647,6 +647,8 @@ def shops(rows, country, cuisines, box):
         if name and not known and not store and not nature and not kind:
             store = needs.words(path, name, confidence, country, is_small)
             needed = bool(store)
+            if store[:1] == ["博物館"]:   # 是景點，不是店
+                nature = store
         store = store or nature
         if country in CANNABIS and CANNABIS[country].search(name) and not re.search(r"hotel|hostel", name, re.I):
             continue
@@ -702,6 +704,8 @@ def shops(rows, country, cuisines, box):
             words = [w for w in words if w not in ("寺廟", "佛寺")]
         if needed:   # 法國的 Casino 是連鎖超市，不是賭場
             words = [w for w in words if w not in ("賭場", "飯店", "旅館", "住宿", "神社")]
+        if kind == "sight" and country in ("JP", "KR") and "博物館" not in name + "".join(words) and re.search("ミュージアム|記念館|資料館|郷土館|科学館|뮤지엄|전시관|기념관|과학관", name):
+            words.append("博物館")
         words = same_things(words, name, country)
         if country in europe.TIDY:
             words = europe.TIDY[country](words, kind, name)
