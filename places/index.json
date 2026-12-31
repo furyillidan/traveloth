@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-30T0621",
+ "version": "2026-12-31T0330",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -3964,6 +3964,342 @@
    "count": 152,
    "file": "whistler.json",
    "bytes": 12184
+  },
+  {
+   "id": "nagakute",
+   "name": "長久手（吉卜力公園）",
+   "bbox": [
+    35.1,
+    137.02,
+    35.25,
+    137.2
+   ],
+   "version": "2026-12-31T0313",
+   "count": 337,
+   "file": "nagakute.json",
+   "bytes": 26864
+  },
+  {
+   "id": "inuyama",
+   "name": "犬山",
+   "bbox": [
+    35.3,
+    136.85,
+    35.45,
+    137.05
+   ],
+   "version": "2026-12-31T0313",
+   "count": 308,
+   "file": "inuyama.json",
+   "bytes": 20632
+  },
+  {
+   "id": "nagashima",
+   "name": "長島、桑名",
+   "bbox": [
+    34.95,
+    136.6,
+    35.15,
+    136.8
+   ],
+   "version": "2026-12-31T0308",
+   "count": 286,
+   "file": "nagashima.json",
+   "bytes": 17662
+  },
+  {
+   "id": "nagoya-port",
+   "name": "名古屋港金城埠頭",
+   "bbox": [
+    34.98,
+    136.8,
+    35.05,
+    136.92
+   ],
+   "version": "2026-12-31T0313",
+   "count": 17,
+   "file": "nagoya-port.json",
+   "bytes": 1296
+  },
+  {
+   "id": "tokoname",
+   "name": "常滑、中部機場",
+   "bbox": [
+    34.8,
+    136.75,
+    34.95,
+    136.9
+   ],
+   "version": "2026-12-31T0313",
+   "count": 80,
+   "file": "tokoname.json",
+   "bytes": 6175
+  },
+  {
+   "id": "gotemba",
+   "name": "御殿場",
+   "bbox": [
+    35.25,
+    138.85,
+    35.4,
+    139.0
+   ],
+   "version": "2026-12-31T0313",
+   "count": 138,
+   "file": "gotemba.json",
+   "bytes": 7803
+  },
+  {
+   "id": "horyuji",
+   "name": "法隆寺",
+   "bbox": [
+    34.55,
+    135.65,
+    34.65,
+    135.8
+   ],
+   "version": "2026-12-31T0308",
+   "count": 269,
+   "file": "horyuji.json",
+   "bytes": 15525
+  },
+  {
+   "id": "sasebo",
+   "name": "佐世保、豪斯登堡",
+   "bbox": [
+    33.05,
+    129.65,
+    33.25,
+    129.85
+   ],
+   "version": "2026-12-31T0310",
+   "count": 117,
+   "file": "sasebo.json",
+   "bytes": 7616
+  },
+  {
+   "id": "arima-sanda",
+   "name": "三田、有馬北",
+   "bbox": [
+    34.85,
+    135.15,
+    34.95,
+    135.3
+   ],
+   "version": "2026-12-31T0308",
+   "count": 174,
+   "file": "arima-sanda.json",
+   "bytes": 11238
+  },
+  {
+   "id": "kitakyushu",
+   "name": "北九州、門司港",
+   "bbox": [
+    33.85,
+    130.8,
+    33.95,
+    131.05
+   ],
+   "version": "2026-12-31T0310",
+   "count": 338,
+   "file": "kitakyushu.json",
+   "bytes": 22082
+  },
+  {
+   "id": "shimonoseki",
+   "name": "下關",
+   "bbox": [
+    33.95,
+    130.85,
+    34.0,
+    131.05
+   ],
+   "version": "2026-12-31T0313",
+   "count": 127,
+   "file": "shimonoseki.json",
+   "bytes": 7809
+  },
+  {
+   "id": "tama",
+   "name": "多摩、立川",
+   "bbox": [
+    35.6,
+    139.35,
+    35.75,
+    139.5
+   ],
+   "version": "2026-12-31T0308",
+   "count": 1586,
+   "file": "tama.json",
+   "bytes": 99451
+  },
+  {
+   "id": "takao",
+   "name": "高尾山、八王子",
+   "bbox": [
+    35.6,
+    139.2,
+    35.7,
+    139.35
+   ],
+   "version": "2026-12-31T0308",
+   "count": 669,
+   "file": "takao.json",
+   "bytes": 41408
+  },
+  {
+   "id": "okunoshima",
+   "name": "大久野島、竹原",
+   "bbox": [
+    34.25,
+    132.85,
+    34.35,
+    133.05
+   ],
+   "version": "2026-12-31T0313",
+   "count": 20,
+   "file": "okunoshima.json",
+   "bytes": 1410
+  },
+  {
+   "id": "akashi-awaji",
+   "name": "明石、淡路島北",
+   "bbox": [
+    34.5,
+    134.9,
+    34.7,
+    135.05
+   ],
+   "version": "2026-12-31T0308",
+   "count": 749,
+   "file": "akashi-awaji.json",
+   "bytes": 42716
+  },
+  {
+   "id": "kisarazu",
+   "name": "木更津",
+   "bbox": [
+    35.3,
+    139.85,
+    35.5,
+    140.05
+   ],
+   "version": "2026-12-31T0308",
+   "count": 557,
+   "file": "kisarazu.json",
+   "bytes": 38406
+  },
+  {
+   "id": "moalboal",
+   "name": "墨寶",
+   "bbox": [
+    9.75,
+    123.3,
+    10.0,
+    123.45
+   ],
+   "version": "2026-12-31T0327",
+   "count": 218,
+   "file": "moalboal.json",
+   "bytes": 13261
+  },
+  {
+   "id": "oslob",
+   "name": "歐斯陸",
+   "bbox": [
+    9.4,
+    123.3,
+    9.6,
+    123.5
+   ],
+   "version": "2026-12-31T0327",
+   "count": 83,
+   "file": "oslob.json",
+   "bytes": 5193
+  },
+  {
+   "id": "cannes",
+   "name": "坎城",
+   "bbox": [
+    43.5,
+    6.9,
+    43.65,
+    7.15
+   ],
+   "version": "2026-12-31T0328",
+   "count": 1691,
+   "file": "cannes.json",
+   "bytes": 122417
+  },
+  {
+   "id": "menton",
+   "name": "芒通",
+   "bbox": [
+    43.7,
+    7.5,
+    43.85,
+    7.55
+   ],
+   "version": "2026-12-31T0328",
+   "count": 88,
+   "file": "menton.json",
+   "bytes": 6474
+  },
+  {
+   "id": "cu-chi",
+   "name": "古芝",
+   "bbox": [
+    11.0,
+    106.4,
+    11.15,
+    106.55
+   ],
+   "version": "2026-12-31T0315",
+   "count": 28,
+   "file": "cu-chi.json",
+   "bytes": 1874
+  },
+  {
+   "id": "my-tho",
+   "name": "美萩、湄公河",
+   "bbox": [
+    10.25,
+    106.25,
+    10.45,
+    106.45
+   ],
+   "version": "2026-12-31T0315",
+   "count": 134,
+   "file": "my-tho.json",
+   "bytes": 9754
+  },
+  {
+   "id": "santa-clarita",
+   "name": "聖塔克拉利塔（六旗）",
+   "bbox": [
+    34.35,
+    -118.65,
+    34.45,
+    -118.5
+   ],
+   "version": "2026-12-31T0321",
+   "count": 208,
+   "file": "santa-clarita.json",
+   "bytes": 15720
+  },
+  {
+   "id": "white-rock",
+   "name": "白石",
+   "bbox": [
+    49.0,
+    -122.9,
+    49.1,
+    -122.7
+   ],
+   "version": "2026-12-31T0330",
+   "count": 172,
+   "file": "white-rock.json",
+   "bytes": 16715
   }
  ]
 }
