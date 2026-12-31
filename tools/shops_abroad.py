@@ -17,6 +17,7 @@ import shops_needs as needs
 import shops_prayer as prayer
 import shops_fun as fun
 import shops_near as near
+import shops_far as far
 import shops_trips as trips
 import shops_names as called
 import shops_seasons as seasons
@@ -287,7 +288,7 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
-FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *near.CITIES.get(k, []), *prayer.CITIES.get(k, []), *prayer.PARKS.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *near.CITIES.get(k, []), *far.CITIES.get(k, []), *prayer.CITIES.get(k, []), *prayer.PARKS.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
@@ -450,7 +451,8 @@ NATURE_CORE = re.compile(r"[（(].*?[)）]|[,，–-].*$|\b(the|beach|park|trail
 ELSEWHERE = {k: re.compile(v, re.I) for k, v in more.NATURE_ELSEWHERE.items()}
 
 
-INLAND = [(34.35, -118.65, 34.45, -118.50), (51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00), (37.75, 29.00, 38.00, 29.20),   # 巨石陣、科茲窩、約克、棉堡
+INLAND = [(6.95, 100.40, 7.05, 100.55), (16.95, 99.65, 17.05, 99.85), (47.50, 12.90, 47.70, 13.05), (45.80, 6.80, 46.00, 7.00), (43.90, 4.75, 44.00, 4.90), (45.40, 10.90, 45.50, 11.05), (43.25, 11.25, 43.35, 11.40), (44.45, 11.25, 44.55, 11.40), (37.85, -4.85, 37.95, -4.70), (36.70, -5.20, 36.80, -5.10), (39.65, 21.60, 39.75, 21.70), (37.60, -119.75, 37.80, -119.50), (37.15, -113.05, 37.30, -112.90), (29.90, -90.15, 30.00, -90.00),   # 國王湖、霞慕尼、亞維儂、維洛納、西恩納、波隆那、哥多華、隆達、梅特歐拉、優勝美地、錫安、紐奧良（最前面是合艾、素可泰）
+          (34.35, -118.65, 34.45, -118.50), (51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00), (37.75, 29.00, 38.00, 29.20),   # 巨石陣、科茲窩、約克、棉堡
           (40.35, -3.80, 40.55, -3.55), (39.80, -4.05, 39.90, -3.95), (37.30, -6.05, 37.45, -5.90), (37.10, -3.65, 37.25, -3.55),   # 馬德里、托雷多、塞維亞、格拉納達
           (53.40, -2.35, 53.55, -2.15), (28.30, -81.65, 28.65, -81.30), (50.75, 4.25, 50.95, 4.50)]   # 曼徹斯特、奧蘭多、布魯塞爾
 
