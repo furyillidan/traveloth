@@ -16,6 +16,7 @@ import shops_dishes as dishes
 import shops_needs as needs
 import shops_prayer as prayer
 import shops_fun as fun
+import shops_near as near
 import shops_trips as trips
 import shops_names as called
 import shops_seasons as seasons
@@ -286,7 +287,7 @@ FAMOUS = {
 }
 FAMOUS.update(asia.FAMOUS)
 FAMOUS.update(europe.FAMOUS)
-FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *prayer.CITIES.get(k, []), *prayer.PARKS.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
+FAMOUS = {k: [*v, *called.SIGHTS.get(k, []), *cities.CITIES.get(k, []), *trips.CITIES.get(k, []), *near.CITIES.get(k, []), *prayer.CITIES.get(k, []), *prayer.PARKS.get(k, []), *brands.LANDMARKS.get(k, [])] for k, v in FAMOUS.items()}
 # 來源的座標差了一公里左右（拿 OpenStreetMap 核對過），用上面表的。
 FAMOUS_ROWS = FAMOUS
 PINNED = {"夫婦岩 二見興玉神社", "白絲瀑布", "竹島市場 浦項", "南園島觀景台 南園島 觀景台", "七岩海灘 七岩 海灘",
@@ -449,7 +450,7 @@ NATURE_CORE = re.compile(r"[（(].*?[)）]|[,，–-].*$|\b(the|beach|park|trail
 ELSEWHERE = {k: re.compile(v, re.I) for k, v in more.NATURE_ELSEWHERE.items()}
 
 
-INLAND = [(51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00), (37.75, 29.00, 38.00, 29.20),   # 巨石陣、科茲窩、約克、棉堡
+INLAND = [(34.35, -118.65, 34.45, -118.50), (51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00), (37.75, 29.00, 38.00, 29.20),   # 巨石陣、科茲窩、約克、棉堡
           (40.35, -3.80, 40.55, -3.55), (39.80, -4.05, 39.90, -3.95), (37.30, -6.05, 37.45, -5.90), (37.10, -3.65, 37.25, -3.55),   # 馬德里、托雷多、塞維亞、格拉納達
           (53.40, -2.35, 53.55, -2.15), (28.30, -81.65, 28.65, -81.30), (50.75, 4.25, 50.95, 4.50)]   # 曼徹斯特、奧蘭多、布魯塞爾
 

@@ -135,6 +135,7 @@ europe.NEW_CITIES += [
     (51.05, -1.90, 51.20, -1.75), (51.70, -2.00, 52.10, -1.60), (53.90, -1.20, 54.00, -1.00),   # GB：巨石陣、科茲窩、約克
     (52.65, 6.00, 52.80, 6.20), (46.35, 6.80, 46.50, 7.00), (37.75, 29.00, 38.00, 29.20), (37.80, 27.20, 38.00, 27.45),   # NL 羊角村、CH 蒙特勒、TR 棉堡和以弗所
     (36.80, -111.60, 37.00, -111.30), (50.05, -123.05, 50.20, -122.85),   # US 羚羊峽谷、CA 惠斯勒
+    (43.50, 6.90, 43.65, 7.15), (43.70, 7.50, 43.85, 7.55), (34.35, -118.65, 34.45, -118.50), (49.00, -122.90, 49.10, -122.70),   # FR 坎城、芒通、US 聖塔克拉利塔、CA 白石
     (43.65, 7.15, 43.80, 7.50), (45.70, 4.75, 45.80, 4.95), (48.50, 7.65, 48.65, 7.85), (48.00, 7.25, 48.25, 7.40), (48.55, -1.55, 48.70, -1.40),   # FR
     (55.85, -3.40, 56.00, -3.05), (53.40, -2.35, 53.55, -2.15), (53.35, -3.05, 53.45, -2.85), (51.70, -1.40, 51.90, -1.10), (52.15, 0.05, 52.25, 0.20), (51.35, -2.45, 51.45, -2.30),   # GB
     (40.70, 14.10, 40.95, 14.55), (40.50, 14.15, 40.70, 14.70),   # IT
@@ -151,7 +152,7 @@ europe.NEW_CITIES += [
 
 _LETTERS_BY_COUNTRY = {
     "ES": [(r"\bmadrid\b", "馬德里")],
-    "FR": [(r"\bnice\b(?=.*(hotel|airport|gare|vieux|old))|^nice\b", "尼斯"), (r"monaco|monte[- ]?carlo", "摩納哥 蒙地卡羅"), (r"\blyon", "里昂"), (r"strasbourg", "史特拉斯堡"), (r"\bcolmar\b", "科爾馬"), (r"mont[- ]saint[- ]michel", "聖米歇爾山")],
+    "FR": [(r"\bnice\b(?=.*(hotel|airport|gare|vieux|old))|^nice\b", "尼斯"), (r"monaco|monte[- ]?carlo", "摩納哥 蒙地卡羅"), (r"\bcannes\b", "坎城"), (r"\bantibes\b", "安提布"), (r"\bmenton\b", "芒通 蒙頓"), (r"juan[- ]les[- ]pins", "瑞昂萊潘"), (r"\blyon", "里昂"), (r"strasbourg", "史特拉斯堡"), (r"\bcolmar\b", "科爾馬"), (r"mont[- ]saint[- ]michel", "聖米歇爾山")],
     "IT": [(r"napoli|naples", "拿坡里 那不勒斯"), (r"amalfi", "阿瑪菲"), (r"positano", "波西塔諾"), (r"sorrento", "蘇連多"), (r"pompe[ii]i?", "龐貝"), (r"\bcapri\b", "卡布里島")],
     "GB": [(r"edinburgh", "愛丁堡"), (r"manchester", "曼徹斯特"), (r"liverpool", "利物浦"), (r"cambridge", "劍橋"), (r"\boxford\b", "牛津"), (r"^bath\b|\bin bath$", "巴斯"),
            (r"(?<!new )(?<!of )\byork\b(?!shire)", "約克"), (r"salisbury", "索爾茲伯里 索茲斯柏立"), (r"stonehenge", "巨石陣"), (r"cotswold", "科茲窩 科茲沃爾德"), (r"bourton", "水上伯頓"), (r"\bbibury", "拜伯里")],
@@ -163,7 +164,7 @@ _LETTERS_BY_COUNTRY = {
     "NZ": [(r"wellington(?! boot)", "威靈頓"), (r"w[aā]naka", "瓦納卡"), (r"tekapo", "蒂卡波"), (r"mt\.? cook|mount cook|aoraki", "庫克山")],
     "NL": [(r"giethoorn", "羊角村")],
     "TR": [(r"pamukkale", "棉堡 帕木克卡萊"), (r"ku[sş]adas[ıi]", "庫薩達瑟 庫薩達斯"), (r"\bsel[cç]uk\b", "塞爾丘克"), (r"\bephesus\b", "以弗所"), (r"[sş]irince", "席林傑"), (r"denizli", "代尼茲利")],
-    "CA": [(r"montr[ée]al", "蒙特婁"), (r"qu[ée]bec", "魁北克"), (r"\bvictoria\b(?!'s)", "維多利亞"), (r"whistler", "惠斯勒")],
+    "CA": [(r"montr[ée]al", "蒙特婁"), (r"qu[ée]bec", "魁北克"), (r"\bvictoria\b(?!'s)", "維多利亞"), (r"whistler", "惠斯勒"), (r"white rock", "白石"), (r"\bsurrey\b", "素里")],
     "US": [(r"\bboston\b", "波士頓"), (r"washington,? d\.?c", "華盛頓"), (r"\bchicago\b", "芝加哥"), (r"philadelphia|\bphilly\b", "費城"), (r"san diego", "聖地牙哥"), (r"orlando", "奧蘭多"), (r"\bmaui\b", "茂宜島 茂伊島"), (r"antelope canyon", "羚羊峽谷"), (r"horseshoe bend", "馬蹄灣"), (r"lake powell", "鮑威爾湖 包偉湖")],
 }
 
