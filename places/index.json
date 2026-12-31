@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0639",
+ "version": "2026-12-31T0744",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -96,10 +96,10 @@
     34.75,
     135.58
    ],
-   "version": "2026-12-23T0116",
-   "count": 10075,
+   "version": "2026-12-31T0744",
+   "count": 10101,
    "file": "osaka.json",
-   "bytes": 638240
+   "bytes": 640013
   },
   {
    "id": "kyoto",
@@ -110,10 +110,10 @@
     35.07,
     135.81
    ],
-   "version": "2026-12-23T0116",
-   "count": 4843,
+   "version": "2026-12-31T0744",
+   "count": 4852,
    "file": "kyoto.json",
-   "bytes": 320243
+   "bytes": 320894
   },
   {
    "id": "nara",
@@ -124,10 +124,10 @@
     34.72,
     135.87
    ],
-   "version": "2026-12-23T0116",
-   "count": 1003,
+   "version": "2026-12-31T0744",
+   "count": 1002,
    "file": "nara.json",
-   "bytes": 61039
+   "bytes": 61229
   },
   {
    "id": "kobe",
@@ -138,10 +138,10 @@
     34.82,
     135.29
    ],
-   "version": "2026-12-23T0116",
-   "count": 2823,
+   "version": "2026-12-31T0744",
+   "count": 2827,
    "file": "kobe.json",
-   "bytes": 176857
+   "bytes": 176316
   },
   {
    "id": "seoul",
@@ -670,10 +670,10 @@
     34.93,
     135.84
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 443,
    "file": "uji.json",
-   "bytes": 26552
+   "bytes": 26534
   },
   {
    "id": "himeji",
@@ -684,7 +684,7 @@
     34.88,
     134.73
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 469,
    "file": "himeji.json",
    "bytes": 28756
@@ -698,7 +698,7 @@
     33.72,
     135.42
    ],
-   "version": "2026-12-23T0116",
+   "version": "2026-12-31T0744",
    "count": 99,
    "file": "shirahama.json",
    "bytes": 7962
@@ -866,10 +866,10 @@
     34.55,
     136.95
    ],
-   "version": "2026-12-24T0041",
+   "version": "2026-12-31T0744",
    "count": 552,
    "file": "ise-shima.json",
-   "bytes": 36451
+   "bytes": 36410
   },
   {
    "id": "shizuoka",
@@ -4002,10 +4002,10 @@
     35.15,
     136.8
    ],
-   "version": "2026-12-31T0308",
-   "count": 286,
+   "version": "2026-12-31T0744",
+   "count": 254,
    "file": "nagashima.json",
-   "bytes": 17662
+   "bytes": 15771
   },
   {
    "id": "nagoya-port",
@@ -4058,7 +4058,7 @@
     34.65,
     135.8
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 269,
    "file": "horyuji.json",
    "bytes": 15525
@@ -4086,7 +4086,7 @@
     34.95,
     135.3
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 174,
    "file": "arima-sanda.json",
    "bytes": 11238
@@ -4170,7 +4170,7 @@
     34.7,
     135.05
    ],
-   "version": "2026-12-31T0308",
+   "version": "2026-12-31T0744",
    "count": 749,
    "file": "akashi-awaji.json",
    "bytes": 42716
@@ -4429,17 +4429,17 @@
   },
   {
    "id": "kinosaki",
-   "name": "城崎溫泉",
+   "name": "城崎溫泉、出石",
    "bbox": [
-    35.55,
+    35.4,
     134.75,
     35.7,
-    134.9
+    134.95
    ],
-   "version": "2026-12-31T0617",
-   "count": 227,
+   "version": "2026-12-31T0744",
+   "count": 598,
    "file": "kinosaki.json",
-   "bytes": 13370
+   "bytes": 36350
   },
   {
    "id": "amanohashidate-ine",
@@ -4447,13 +4447,13 @@
    "bbox": [
     35.5,
     135.15,
-    35.7,
+    35.8,
     135.35
    ],
-   "version": "2026-12-31T0617",
-   "count": 151,
+   "version": "2026-12-31T0744",
+   "count": 162,
    "file": "amanohashidate-ine.json",
-   "bytes": 9132
+   "bytes": 9837
   },
   {
    "id": "hiraizumi",
@@ -4462,7 +4462,7 @@
     38.9,
     141.0,
     39.05,
-    141.15
+    141.3
    ],
    "version": "2026-12-31T0621",
    "count": 196,
@@ -4590,7 +4590,7 @@
     34.25,
     135.65
    ],
-   "version": "2026-12-31T0617",
+   "version": "2026-12-31T0744",
    "count": 72,
    "file": "koyasan.json",
    "bytes": 4414
@@ -4604,7 +4604,7 @@
     33.75,
     136.05
    ],
-   "version": "2026-12-31T0617",
+   "version": "2026-12-31T0744",
    "count": 401,
    "file": "nachi-katsuura.json",
    "bytes": 22055
@@ -4657,8 +4657,8 @@
    "bbox": [
     43.95,
     144.1,
-    44.15,
-    145.1
+    44.2,
+    145.25
    ],
    "version": "2026-12-31T0619",
    "count": 117,
@@ -4728,7 +4728,7 @@
     36.95,
     128.3,
     37.05,
-    128.45
+    128.5
    ],
    "version": "2026-12-31T0623",
    "count": 50,
@@ -4880,7 +4880,7 @@
    "name": "國王湖、貝希特斯加登",
    "bbox": [
     47.5,
-    12.9,
+    12.8,
     47.7,
     13.05
    ],
@@ -5075,7 +5075,7 @@
    "id": "yosemite",
    "name": "優勝美地",
    "bbox": [
-    37.6,
+    37.45,
     -119.75,
     37.8,
     -119.5
