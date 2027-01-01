@@ -288,7 +288,7 @@
 ["Restaurace Sklípek",50.22904,12.86921,"food","+420 602-882-887","Moskevská 901/2, Karlovy Vary","",""],
 ["Pekárna Trend",50.22905,12.86475,"bakery","","nám. Dr.M.Horákové 2040, Karlovy Vary","bakery","麵包"],
 ["Berlin Kebab",50.22906,12.86672,"food","+420 775-265-470","Bělehradská 965/1, Karlovy Vary","","沙威瑪 土耳其烤肉 烤肉 速食"],
-["Karaoke Club",50.22906,12.87623,"bar","+420 725-810-393","11, Ivana Petroviče Pavlova 2001, Karlovy Vary","","酒吧"],
+["Karaoke Club",50.22906,12.87623,"bar","+420 725-810-393","11, Ivana Petroviče Pavlova 2001, Karlovy Vary","","KTV 卡拉OK 唱歌 酒吧"],
 ["Welsova Kavárna",50.22907,12.86422,"cafe","+420 353-112-299","náměstí Dr. M. Horákové 1313/8, Karlovy Vary","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Dr. Max Lékárna",50.22909,12.86482,"gift","+420 353-230-688","náměstí Dr. M. Horákové 1359/7, Karlovy Vary","","藥局 藥妝 藥房"],
 ["BISTROTÉKA LZ - T. G. Masaryka",50.22909,12.87336,"food","+420 774-703-707","T. G. Masaryka 541/3 360 01, Karlovy Vary","",""],
@@ -395,7 +395,7 @@
 ["Café Piccolo",50.23024,12.86804,"cafe","+420 353-221-107","T. G. Masaryka 816/36, Karlovy Vary","","咖啡 咖啡廳 咖啡店"],
 ["Jan Becher Museum",50.23025,12.86695,"sight","+420 359-578-142","T. G. Masaryka 282/57, Karlovy Vary","","貝赫洛夫卡酒博物館 藥草酒 溫泉酒 博物館 美術館"],
 ["Hotel Derby",50.23028,12.87134,"hotel","+420 353-585-677","Bulharská 745/15, Karlovy Vary","","飯店 旅館 住宿"],
-["WOK To Go",50.23037,12.8715,"food","+420 353-585-212","Bulharská, CZ Karlovy Vary 17","","亞洲料理"],
+["WOK To Go",50.23037,12.8715,"food","+420 353-585-212","Bulharská, CZ Karlovy Vary 17","","快炒 亞洲料理"],
 ["Dawok Sushi Bar",50.23038,12.87036,"food","+420 352-686-888","Jugoslávská 1706, Karlovy Vary","chinese","壽司 中式 生魚片 日式料理 中餐 中華料理"],
 ["Papírnictví KOH-I-NOOR",50.23047,12.86759,"gift","+420 353-230-261","Tomáše Garrigue Masaryka 820/42, Karlovy Vary","","文具 鉛筆 伴手禮"],
 ["Ahura Kebab",50.23049,12.86926,"food","+420 778-048-995","Zeyerova 276/11, Karlovy Vary","","沙威瑪 土耳其烤肉 烤肉 速食"],
@@ -506,5 +506,5 @@
 ["Cukrárna Otovice",50.24862,12.87705,"cafe","+420 606-117-333","Hroznětínská 402/4, Karlovy Vary","","甜點 蛋糕 咖啡廳 咖啡 咖啡店"],
 ["Hospůdka Wilka",50.24906,12.89469,"bar","+420 777-239-752","Příční 175/13, Dalovice","","啤酒 捷克菜 酒吧 英式酒吧"],
 ["Botanická zahrada Dalovice",50.24972,12.89204,"sight","","Hlavní 174/22, Dalovice","","植物園 花園"],
-["Krčma",50.24979,12.89525,"food","+420 777-245-845","Hlavní 32/14, Dalovice","","捷克菜"]
+["Krčma",50.24979,12.89525,"food","+420 777-245-845","Hlavní 32/14, Dalovice","","小酒館 捷克菜"]
 ]

@@ -163,7 +163,7 @@
 ["Het Surinaams Huisje",52.33149,4.9651,"food","+31 20-896-7896","VERRIJN STUARTWEG 26L, DIEMEN","",""],
 ["De Hapjeshoek",52.33154,4.96484,"food","+31 20-341-3409","Verrijn Stuartweg 26P, Diemen","indian","印度 咖哩 印度料理 印度菜"],
 ["Thrift Rataplan Diemen",52.33193,4.97458,"gift","+31 88-828-2782","Weesperstraat 140, Diemen","","古著 二手衣 二手店"],
-["Wok Wok Enjoy",52.33228,4.96678,"food","+31 6-4070-9032","Piersonstraat 23, Diemen","chinese","中式 中餐 中華料理"],
+["Wok Wok Enjoy",52.33228,4.96678,"food","+31 6-4070-9032","Piersonstraat 23, Diemen","chinese","快炒 中式 中餐 中華料理"],
 ["McDonald's",52.33258,4.97901,"food","+31 20-600-4077","Sniep 22, Diemen","burger","麥當勞 漢堡"],
 ["McCafé",52.33261,4.97899,"cafe","","Sniep 22, Diemen","coffee_shop","咖啡 咖啡廳 麥當勞 咖啡店"],
 ["House of Bird Diemerbos",52.33262,4.99068,"food","+31 20-214-6555","Diemerbospad 1a, Diemen","",""],
@@ -197,8 +197,8 @@
 ["Ristorante \"Ciao\"",52.3394,4.95671,"food","+31 20-600-0593","Hartveldseweg 43, Diemen","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Bed & Breakfast Diemerbrug",52.33978,4.96244,"hotel","+31 20-400-0318","Ouddiemerlaan 31, Diemen","","民宿 住宿 飯店 旅館"],
 ["Santa Maria",52.34018,4.95569,"food","+31 20-495-4800","ARENT KRIJTSSTRAAT 10, DIEMEN","","速食"],
-["American Spareribs Lijn",52.34048,4.95559,"food","+31 6-5062-6896","Arent Krijtsstraat 9, Diemen","",""],
-["Amerikaans Spareribs Line",52.34049,4.95556,"food","+31 20-337-3421","ARENT KRIJTSSTRAAT 9, DIEMEN","",""],
+["American Spareribs Lijn",52.34048,4.95559,"food","+31 6-5062-6896","Arent Krijtsstraat 9, Diemen","","肋排"],
+["Amerikaans Spareribs Line",52.34049,4.95556,"food","+31 20-337-3421","ARENT KRIJTSSTRAAT 9, DIEMEN","","肋排"],
 ["Vero Italiaanse Keuken",52.34049,4.95585,"food","+31 20-416-5559","ARENT KRIJTSSTRAAT 30, DIEMEN","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Bogor Permai",52.34055,4.95559,"food","+31 20-695-9347","ARENT KRIJTSSTRAAT 11, DIEMEN","","印尼菜 印尼料理"],
 ["Arent Krijtsstraat",52.34082,4.95593,"food","+31 6-4126-8004","Arent Krijtsstraat 24, Diemen","",""],
@@ -237,7 +237,7 @@
 ["Grutto Diemen",52.34938,4.97692,"food","+31 20-754-9215","GRUTTOPLEIN 2A, DIEMEN","","速食"],
 ["Winkelcentrum Diemen-Noord",52.3494,4.97711,"mall","","Gruttoplein, Diemen","","購物中心 商場 百貨"],
 ["RM Music Studio",52.34953,4.97511,"bar","+31 6-5061-5760","Tureluurweg 37, Diemen","","酒吧"],
-["Cornel Express Spareribs & Burgers",52.34965,4.97826,"food","+31 6-5719-7018","Gruttoplein 24, Diemen","burger","漢堡"],
+["Cornel Express Spareribs & Burgers",52.34965,4.97826,"food","+31 6-5719-7018","Gruttoplein 24, Diemen","burger","漢堡 肋排"],
 ["De lekkere dingen bakker",52.34974,4.97745,"bakery","+31 20-303-3077","Gruttoplein 5, Diemen","bakery","麵包"],
 ["Jumbo",52.34987,4.9779,"gift","+31 20-695-2804","Gruttoplein 9, Diemen","","超市 伴手禮"]
 ]

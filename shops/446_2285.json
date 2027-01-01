@@ -414,7 +414,7 @@
 ["謝謝儂",22.31613,114.26446,"food","","East Point City, 8 Chong HuaLu, New Territories","chinese","中式 中餐 中華料理"],
 ["Hanjuku Kobo",22.31615,114.26514,"food","+852 9660-0623","Shop 259B, 2/F, East Point City, 8 Chung Wa Rd, Hang Hau","dessert","甜點 糖水 甜品"],
 ["Häagen-Dazs",22.31615,114.26522,"food","+852 2628-7132","8 Chung Wa Rd, New Territories","ice_cream","哈根達斯 喜見達 冰淇淋"],
-["Italian Tomato",22.31615,114.26535,"food","+852 2865-3283","坑口東港城","italian","義式 義大利麵 義大利料理"],
+["Italian Tomato",22.31615,114.26535,"food","+852 2865-3283","坑口東港城","italian","義大利菜 義大利料理 義式 義大利麵"],
 ["火焰山重慶火鍋",22.31615,114.26815,"food","+852 2602-5577","Ming Tak Shopping Centre, 10 培成里","","涮涮鍋 打邊爐 美國南方菜 炸雞"],
 ["UURO",22.31616,114.26604,"food","+852 2497-8188","East Point City Shopping Arcade, New Territories","",""],
 ["Baan Thai Tseung Kwan O",22.31616,114.26616,"food","","G13 & BO5, Capri Place, 33 Tong Yin Street, Tseung Kwan O, New Territo","","泰式 泰式料理 泰國菜"],
@@ -691,7 +691,7 @@
 ["Mini Po Cart Noodle 小寶車仔麵",22.32408,114.25488,"food","+852 2388-2789","Shop 6, G/F, Finery Park, 7 Yuk Nga Ln, Tseung Kwan O","ramen","拉麵"],
 ["有料案內所（將軍澳）Sufurewa pancakes",22.32409,114.25423,"food","+852 6656-7168","7 Garden Rd, Hong Kong","japanese","蛋糕 甜點 鬆餅 日式 日本料理 日式料理 糖水 甜品"],
 ["餃掂手工餃子雲吞專門店",22.32413,114.25718,"food","+852 2890-2130","將軍澳寶琳欣景路8號新都城中心二期2樓2037號舖","","餛飩 雲吞麵 餛飩麵 水餃"],
-["Jollibee",22.32414,114.25719,"food","+852 2433-3428","Metro City Plaza II, Yan King Rd, New Territories","","速食"],
+["Jollibee",22.32414,114.25719,"food","+852 2433-3428","Metro City Plaza II, Yan King Rd, New Territories","","快樂蜂 炸雞 速食"],
 ["King Harbour Restaurant",22.32417,114.25733,"food","+852 2319-1182","8 Yan King Rd, New Territories","chinese","中式 中餐 中華料理"],
 ["添好運點心專門店",22.32417,114.2579,"food","+852 2789-2803","8 Mau Yip Rd, New Territories","dim_sum","港式飲茶 飲茶 港點 腸粉 蝦餃"],
 ["Lung Cha",22.32418,114.25417,"cafe","+852 9665-7791","Yuk Nga Ln, 9號慧安商場地下A48號舖","tea","珍珠奶茶 手搖 手搖飲 飲料店"],
@@ -752,7 +752,7 @@
 ["科技大學南北小㕑",22.33729,114.26408,"food","","New Territories","chinese","中式 中餐 中華料理"],
 ["麥當勞",22.3376,114.26404,"food","+852 2358-0271","科技大學lg5","","速食"],
 ["Starbucks",22.33779,114.26343,"cafe","+852 2358-1080","Hong Kong University of Science and Technology (HKUST) Academic Buildi","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["LG7 Canteen, HKUST",22.338,114.26421,"food","+852 2243-1087","Hong Kong University of Science and Technology, New Territories","","速食"],
+["LG7 Canteen, HKUST",22.338,114.26421,"food","+852 2243-1087","Hong Kong University of Science and Technology, New Territories","","食堂 速食"],
 ["白水碗沙灘",22.34155,114.26596,"sight","","New Territories","","海灘"],
 ["清水灣松濤苑",22.34394,114.25462,"hotel","","New Territories","","飯店 旅館 住宿"]
 ]

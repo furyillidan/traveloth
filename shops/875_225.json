@@ -100,7 +100,7 @@
 ["MIC Ramen Firenze Sud",43.76122,11.28368,"food","+39 055-0128735","Viale Donato Giannotti, 16/r, Firenze","japanese","拉麵 日式 日本料理 佛羅倫斯 日式料理"],
 ["Maninpasta 2",43.76122,11.29982,"bakery","+39 055-6530698","Via Kassel, 21, Firenze","bakery","義大利麵 麵包 義大利料理"],
 ["Ristorante Yin Xiang",43.76123,11.28361,"food","+39 327-5856106","Viale Donato Giannotti, 16r, Firenze","chinese","義大利菜 義大利麵 義大利料理 義式 中式 中餐 中華料理"],
-["Ichiban Sushi Wok",43.76123,11.28369,"food","+39 055-0502473","Viale Donato Giannotti, 16, Firenze","sushi","壽司 生魚片 日式料理"],
+["Ichiban Sushi Wok",43.76123,11.28369,"food","+39 055-0502473","Viale Donato Giannotti, 16, Firenze","sushi","壽司 快炒 生魚片 日式料理"],
 ["Gelateria Caminia Kassel",43.76123,11.29983,"food","+39 055-3890711","VIA KASSEL 21, FIRENZE","ice_cream","冰淇淋"],
 ["Città del pane",43.76124,11.29997,"bakery","+39 055-6530698","Via Kassel, 21, Firenze","bakery","麵包"],
 ["Delizie di Pane",43.76125,11.28579,"bakery","+39 331-4073065","Via Francesco Bocchi, 5, Firenze","bakery","麵包 檸檬蛋糕 甜點"],
@@ -423,7 +423,7 @@
 ["Golden View Firenze",43.76727,11.25328,"food","+39 055-214502","Via de' Bardi, 58/r, Firenze","italian","義式 義大利麵 義大利菜 佛羅倫斯 義大利料理"],
 ["Osteria Golden View",43.76727,11.25328,"food","","Via dei Bardi, 58/r, Firenze","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Ristorante Dè Bardi SRL",43.76727,11.25347,"food","+39 055-214502","Via dei Bardi 58 R, Firenze","","義大利菜 義大利麵 義大利料理 義式"],
-["Italian Bar",43.76727,11.26138,"cafe","","Corso Tintori 2/r, Firenze","","義大利料理 義式 咖啡廳 咖啡 咖啡店"],
+["Italian Bar",43.76727,11.26138,"cafe","","Corso Tintori 2/r, Firenze","","義大利菜 義大利料理 義式 咖啡廳 咖啡 咖啡店"],
 ["Fichera Flavia",43.76728,11.25052,"hotel","+39 055-292112","VIA DELLO SPRONE 10, FLORENCE","","飯店 旅館 住宿"],
 ["Il Panino del Chianti",43.76728,11.25292,"food","+39 055-2398831","Via de' Bardi, 63/red, Firenze","","三明治 奇揚地 基安蒂"],
 ["Ice cream",43.7673,11.25272,"food","","Via dè Bardi 71, Firenze","ice_cream","冰淇淋"],
@@ -1304,7 +1304,7 @@
 ["Birreria Centrale",43.7709,11.25636,"food","+39 055-211915","Piazza de Cimatori, 1/red, Firenze","italian","啤酒 酒吧 義式 義大利麵 義大利菜 義大利料理"],
 ["Penny Lane SNC Koehler Luisa & c.",43.7709,11.26207,"gift","+39 055-2480498","Via Giuseppe Verdi 53 R, Firenze","","超市 伴手禮"],
 ["Alfieri Cinema Bistro Theater Space",43.7709,11.2635,"gift","+39 055-5320841","VIA DELL'ULIVO 8, FLORENCE","","電影院"],
-["Drogheria Italian Grill",43.7709,11.26849,"food","+39 055-2478869","Largo Pietro Annigoni, 22, Firenze","","燒烤 烤肉 義大利料理 義式 美式 美式餐廳"],
+["Drogheria Italian Grill",43.7709,11.26849,"food","+39 055-2478869","Largo Pietro Annigoni, 22, Firenze","","燒烤 烤肉 義大利菜 義大利料理 義式 美式 美式餐廳"],
 ["Milu Hotel",43.77091,11.25144,"hotel","+39 055-217103","Via de' Tornabuoni, 8, Firenze","","飯店 旅館 住宿"],
 ["Saint Laurent",43.77091,11.25146,"gift","+39 055-9040100","Via dei Tornabuoni, 48, Firenze","","聖羅蘭 YSL 精品 名牌"],
 ["Babylon Club",43.77091,11.25892,"gift","+39 347-3818294","VIA DEI PANDOLFINI 26, FIRENZE","","夜店 夜總會"],
@@ -3595,5 +3595,5 @@
 ["Circolo La Pietra bar pizzeria in LIS",43.79794,11.26192,"bar","+39 055-472140","Via di Montughi, 69, Firenze","","披薩 比薩 酒吧 Pizza"],
 ["Mirabilia",43.79816,11.26224,"cafe","+39 055-0503653","Via Bolognese 35 R, Firenze","","咖啡廳 咖啡 咖啡店"],
 ["L'Antica Badia",43.79919,11.27559,"food","+39 055-5002153","Via Faentina, 342, Firenze","italian","義大利菜 義式 義大利麵 義大利料理"],
-["University Canteen Villa La Fonte",43.7994,11.29085,"food","","Via delle Fontanelle 18, Fiesole","",""]
+["University Canteen Villa La Fonte",43.7994,11.29085,"food","","Via delle Fontanelle 18, Fiesole","","食堂"]
 ]

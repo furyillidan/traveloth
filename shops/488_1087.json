@@ -11,7 +11,7 @@
 ["MUSHRIF ADNOC",24.42718,54.39765,"food","","MUSHRIF ADNOC","","速食"],
 ["Baskin Robbins",24.42971,54.39378,"food","+971 54-584-8691","- Arabian Gulf St, أبوظبي","ice_cream","冰淇淋"],
 ["Andreas Di Venezia",24.43114,54.3746,"food","+971 50-130-4511","Andalus Al Seef Resort and Spa, أبوظبي","",""],
-["Camacho Japanese and Italian Restaurant",24.43254,54.37779,"food","+971 2-444-9660","Al Seef Village Mall Off Salam St, Al Bateen airport area, أبو ظبي","sushi","日式 日本料理 義大利料理 義式 壽司 生魚片 日式料理"],
+["Camacho Japanese and Italian Restaurant",24.43254,54.37779,"food","+971 2-444-9660","Al Seef Village Mall Off Salam St, Al Bateen airport area, أبو ظبي","sushi","日式 日本料理 義大利菜 義大利料理 義式 壽司 生魚片 日式料理"],
 ["Al Bateen Beach",24.43379,54.37494,"sight","","شارع الأصالة 34, أبوظبي","","海灘 沙灘"],
 ["Chai Lobby Lounge",24.43952,54.37169,"bar","+971 2-307-5550","Al Khaleej Al Arabi St, Abu Dhabi","","印度奶茶 奶茶"],
 ["Abu Dhabi Country Club",24.44004,54.37958,"sight","+971 2-657-7777","Al Mushrif, Abu Dhabi","","高爾夫球場 高爾夫 打球 阿布達比 阿布扎比"],
@@ -31,6 +31,6 @@
 ["Coldstone Mushrif Mall",24.44535,54.39819,"food","","أبوظبي","ice_cream","冰淇淋"],
 ["ماكدونالدز",24.44816,54.3987,"food","","ADNOC Police College, opposite to police academy, Abu Dhabi","","速食 McDonald's"],
 ["Starbucks",24.44843,54.39539,"cafe","+971 2-492-6599","Shakhbout Bin Sultan Street, أبوظبي","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["مطعم اليمن السعيد",24.44982,54.39046,"food","+971 2-445-2412","Airport Rd, أبوظبي","",""],
+["مطعم اليمن السعيد（阿拉伯餐廳）",24.44982,54.39046,"food","+971 2-445-2412","Airport Rd, أبوظبي","","阿拉伯餐廳 中東菜 中東料理"],
 ["Caffeino Cafe",24.44994,54.35436,"cafe","+971 2-666-8887","أبوظبي","","咖啡 咖啡廳 咖啡店"]
 ]

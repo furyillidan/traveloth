@@ -231,7 +231,7 @@
 ["New Karens Paradise Restaurant & Bar",43.68902,-79.29738,"bar","+1 416-669-8858","2743 Danforth Ave, Toronto","","酒吧"],
 ["Original George's Deli & Bbq",43.68904,-79.29711,"food","+1 416-694-7589","2763 Danforth Ave, Toronto","barbecue","燒烤 烤肉 熟食 三明治 BBQ 燒肉"],
 ["Stergy's Restaurant",43.68905,-79.29851,"food","+1 416-698-7777","2708 Danforth Ave, Toronto","",""],
-["KC Authentic Caribbean Cuisine",43.68907,-79.29839,"food","+1 416-699-0505","2708 Danforth Ave, Toronto","","加勒比菜 牙買加烤雞"],
+["KC Authentic Caribbean Cuisine",43.68907,-79.29839,"food","+1 416-699-0505","2708 Danforth Ave, Toronto","","加勒比海菜 加勒比菜 牙買加烤雞"],
 ["Main Drug Mart",43.68909,-79.27827,"gift","+1 416-693-7747","2560 Gerrard Street East, Scarborough","","藥局 藥房"],
 ["The Quarry Cafe",43.68911,-79.27802,"food","+1 416-690-2098","2560 Gerrard St E, Toronto","","咖啡 咖啡廳 希臘菜 咖啡店 希臘料理"],
 ["Vintage Depot",43.68912,-79.29666,"gift","+1 416-792-6513","2777 Danforth Ave, Toronto","","古著 二手衣 二手店"],
@@ -303,7 +303,7 @@
 ["Tim Hortons",43.69083,-79.28788,"cafe","+1 416-693-7272","3075 Danforth Ave, Toronto","coffee_shop","提姆霍頓 國民咖啡 甜甜圈 咖啡 TimHortons 咖啡廳 咖啡店"],
 ["Padma Restaurant",43.69087,-79.29055,"food","+1 416-690-6992","3020 Danforth Ave Unit D,F,H, Toronto","indian","印度 咖哩 印度料理 印度菜"],
 ["Burger King",43.69087,-79.28852,"food","+1 416-686-7191","3003 Danforth Avenue, Toronto","burger","漢堡 漢堡王"],
-["Ritz Caribbean Foods",43.69088,-79.28867,"food","+1 416-691-0902","3003 Danforth Ave, Toronto","","加勒比菜 牙買加烤雞"],
+["Ritz Caribbean Foods",43.69088,-79.28867,"food","+1 416-691-0902","3003 Danforth Ave, Toronto","","加勒比海菜 加勒比菜 牙買加烤雞"],
 ["Red Hot Bangladeshi Restaurant",43.69094,-79.29007,"food","+1 416-792-8093","3030 Danforth Ave, Toronto","","亞洲料理"],
 ["Kababia",43.69099,-79.28993,"food","+1 416-691-0006","3032 Danforth Ave, Toronto","","中東菜 中東料理"],
 ["Mr. Sub",43.69102,-79.28924,"food","+1 416-691-4440","3040 Danforth Ave, Toronto","","三明治"],
@@ -384,6 +384,6 @@
 ["Rosetta McClain Gardens",43.69672,-79.25577,"sight","+1 416-396-7378","5 Glen Everest Rd, Toronto","","花園 植物園"],
 ["The Cheesecake Shops",43.69913,-79.29775,"food","+1 416-902-7117","75 Halsey Ave, Toronto","","蛋糕 起司蛋糕 起司 乳酪"],
 ["Halsey Compounding Pharmacy",43.69965,-79.29792,"gift","+1 416-901-0171","100 Halsey Ave #2, Toronto","","藥局 藥房"],
-["Golden Wok",43.6997,-79.29784,"food","+1 416-751-2288","94 Halsey Ave, Toronto","chinese","中餐 快炒 中式 中華料理"],
+["Golden Wok",43.6997,-79.29784,"food","+1 416-751-2288","94 Halsey Ave, Toronto","chinese","快炒 中餐 中式 中華料理"],
 ["Rainbow Coin Laundry",43.69971,-79.29755,"gift","+1 647-367-7772","100 Halsey Ave, Toronto","","自助洗衣 洗衣店"]
 ]

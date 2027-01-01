@@ -41,7 +41,7 @@
 ["Rooted Grounds Coffee Shop",28.45641,-81.30589,"cafe","","7499 Augusta National Dr, Orlando","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Hyatt House Orlando Airport",28.45642,-81.31191,"hotel","+1 407-858-0801","5472 Gateway Village Cir, Orlando","","飯店 旅館 住宿 奧蘭多 凱悅嘉寓 凱悅 凱悅"],
 ["Crimson Tavern",28.45642,-81.30589,"bar","+1 407-851-9000","7499 Augusta National Dr, Orlando","","酒吧 啤酒 英式酒吧 餐酒館"],
-["Carrabba's Italian Grill",28.45646,-81.31089,"food","+1 407-251-8479","5475 Gateway Village Circle, Orlando","italian","燒烤 烤肉 義大利料理 義式 義大利麵 義大利菜"],
+["Carrabba's Italian Grill",28.45646,-81.31089,"food","+1 407-251-8479","5475 Gateway Village Circle, Orlando","italian","燒烤 烤肉 義大利菜 義大利料理 義式 義大利麵"],
 ["Bonefish Grill",28.45683,-81.31087,"food","+1 407-816-6355","5463 Gateway Village Cir, Orlando","seafood","燒烤 烤肉 海鮮"],
 ["Pardon My Cheesesteak",28.45712,-81.31074,"food","+1 888-444-0934","5463 Gateway Village Cir #105, Orlando","","費城牛肉三明治 牛排 起司 乳酪 費城起司牛肉堡 起司牛肉三明治"],
 ["Hampton Inn and Suites Orlando Airport",28.45723,-81.31188,"hotel","+1 407-857-2830","5460 Gateway Village Cir, Orlando","","飯店 旅館 住宿 奧蘭多 希爾頓歡朋 歡朋"],
@@ -87,7 +87,7 @@
 ["Sonny's BBQ",28.46141,-81.30901,"food","+1 407-992-8818","7055 S Semoran Blvd, Orlando","barbecue","燒烤 烤肉 燒肉"],
 ["Residence Inn Marriott",28.46145,-81.3115,"hotel","+1 404-240-1005","5445 Forbes Pl, Orlando","","公寓式酒店 住宿 飯店 旅館 萬豪 萬豪居家 萬豪"],
 ["Café Sienna",28.46153,-81.31149,"cafe","","5445 Forbes Pl, Orlando","","咖啡 咖啡廳 咖啡店"],
-["Malabar",28.46163,-81.31169,"food","+1 407-240-1000","5445 Forbes Pl, Orlando","",""],
+["Malabar",28.46163,-81.31169,"food","+1 407-240-1000","5445 Forbes Pl, Orlando","","南印度菜"],
 ["Renaissance Orlando Airport Hotel",28.46164,-81.31158,"hotel","+1 407-240-1000","5445 Forbes Pl, Orlando","","飯店 旅館 住宿 奧蘭多 萬麗"],
 ["Residence Inn",28.46177,-81.30632,"hotel","+1 407-856-2444","7024 Augusta National Drive, Orlando","","公寓式酒店 住宿 飯店 旅館 萬豪居家 萬豪"],
 ["Fresco Moderne Brasserie",28.46188,-81.31143,"food","+1 407-240-1000","5445 Forbes Pl, Orlando","french","餐酒館 法式 法國料理"],
@@ -223,7 +223,7 @@
 ["McDonald's",28.48166,-81.30938,"food","+1 407-275-3827","5685 South Semoran Blvd, Orlando","","麥當勞 速食"],
 ["Tacos El Rancho",28.48173,-81.33039,"food","+1 407-438-8777","4433 Hoffner Ave, Orlando","mexican","墨西哥菜 塔可 墨西哥料理 塔可餅 捲餅"],
 ["Hop Bo Chinese Restaurant",28.48181,-81.32999,"food","+1 407-447-6888","4461 Hoffner Ave, Belle Isle","chinese","中式 中國菜 中餐 中華料理"],
-["Giovanni's Italian Restaurant and Pizzeria",28.48183,-81.33012,"food","+1 407-852-9818","4441 Hoffner Ave, Belle Isle","pizza","披薩 比薩 義大利料理 義式 Pizza"],
+["Giovanni's Italian Restaurant and Pizzeria",28.48183,-81.33012,"food","+1 407-852-9818","4441 Hoffner Ave, Belle Isle","pizza","披薩 比薩 義大利菜 義大利料理 義式 Pizza"],
 ["Shogun Japanese Steakhouse",28.48183,-81.33012,"food","+1 407-251-1155","4441 Hoffner Ave, Belle Isle","japanese","牛排館 牛排 日式 日本料理 日式料理"],
 ["Starbucks",28.48191,-81.33112,"cafe","+1 407-858-5328","5072 Conway Rd, Orlando","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
 ["ZENSHI Handcrafted Sushi",28.48196,-81.32938,"food","+1 407-850-1018","4501 Hoffner Ave, Orlando","sushi","壽司 生魚片 日式料理"],
@@ -255,7 +255,7 @@
 ["Vicky Bakery",28.49702,-81.31213,"bakery","+1 407-286-3272","4556 S Semoran Blvd, Orlando","bakery","麵包"],
 ["Joe's Crab Shack",28.49703,-81.30962,"food","+1 407-658-9299","4601 S Semoran Blvd, Orlando","seafood","海鮮 蝦蟹 螃蟹"],
 ["Baskin-Robbins",28.49711,-81.31026,"food","+1 407-384-9411","4580 S Semoran Blvd, Orlando","ice_cream","冰淇淋"],
-["Mike's Italian Ice",28.49732,-81.31198,"food","+1 407-419-1018","4546 S Semoran Blvd, Orlando","dessert","刨冰 彩虹冰"],
+["Mike's Italian Ice",28.49732,-81.31198,"food","+1 407-419-1018","4546 S Semoran Blvd, Orlando","dessert","義大利菜 義大利料理 刨冰 彩虹冰"],
 ["Pershing Chinese Restaurant",28.49739,-81.31203,"food","+1 407-282-1882","4542 S Semoran Blvd, Orlando","chinese","中式 中國菜 中餐 中華料理"],
 ["Sazoncito Latin Food",28.49748,-81.31203,"food","+1 407-802-2982","4542 S Semoran Blvd, Orlando","","拉丁美洲菜"],
 ["Maysum Chinese Restaurant",28.49756,-81.31206,"food","+1 407-273-8739","4542 S Semoran Blvd, Orlando","chinese","中式 中國菜 中餐 中華料理"],
@@ -271,5 +271,5 @@
 ["Wendy's",28.49855,-81.31075,"food","+1 321-666-8656","4510 S Semoran Blvd, Orlando","","漢堡 速食"],
 ["Pershing Laundromat",28.49858,-81.31178,"gift","+1 407-440-8256","5612 Pershing Ave, Orlando","","自助洗衣 洗衣店"],
 ["Brooklyn Pizza",28.49922,-81.31113,"food","+1 407-282-0110","5681 Pershing Ave, Orlando","pizza","披薩 比薩 布魯克林"],
-["Marco Anthony Italian Rstrnt",28.49924,-81.3111,"food","","5681 Pershing Ave, Orlando","",""]
+["Marco Anthony Italian Rstrnt",28.49924,-81.3111,"food","","5681 Pershing Ave, Orlando","","義大利菜 義大利料理"]
 ]

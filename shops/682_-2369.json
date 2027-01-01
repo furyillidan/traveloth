@@ -20,7 +20,7 @@
 ["Fabrocini's Beverly Glen",34.12785,-118.44442,"food","+1 310-475-7404","2960 Beverly Glen Cir, Los Angeles","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Tom's Toys",34.12786,-118.44398,"gift","+1 310-474-7409","2954 N Beverly Glen Cir, Los Angeles","","玩具 玩具店"],
 ["Wokshop. by Xi'an",34.12794,-118.44433,"food","+1 310-475-1146","2958 N Beverly Glen Cir, Los Angeles","",""],
-["Le Chine Wok",34.12798,-118.44426,"food","+1 310-475-1146","2958 N Beverly Glen Cir, Los Angeles","chinese","中式 中國菜 中餐 快炒 中華料理"],
+["Le Chine Wok",34.12798,-118.44426,"food","+1 310-475-1146","2958 N Beverly Glen Cir, Los Angeles","chinese","中式 中國菜 快炒 中餐 中華料理"],
 ["Kazi Foods",34.13828,-118.40472,"food","+1 818-980-1185","3671 Sunswept Dr, Studio City","",""],
 ["Seventy7 North",34.14252,-118.40575,"bar","+1 818-985-9021","12514 Ventura Blvd, Studio City","","酒吧"],
 ["Jax’s Studio City",34.14254,-118.4061,"bar","","12514 Ventura Blvd, Studio City","","運動酒吧 酒吧"],
@@ -145,7 +145,7 @@
 ["Nesmon Cafe and Boutique",34.14688,-118.4237,"cafe","+1 818-855-8818","13333 Ventura Blvd, Sherman Oaks","","咖啡 咖啡廳 咖啡店"],
 ["Malama Pono Restaurant",34.14699,-118.42435,"food","+1 747-264-1995","13355 Ventura Blvd, Sherman Oaks","seafood","海鮮"],
 ["Wood & Water",34.14701,-118.42446,"food","+1 818-425-8147","13359 Ventura Blvd, Sherman Oaks","american","美式 美式餐廳"],
-["Maria's Italian Kitchen",34.14702,-118.42426,"food","+1 818-906-0783","13353 Ventura Blvd, Sherman Oaks","italian","義大利料理 義式 義大利麵 義大利菜"],
+["Maria's Italian Kitchen",34.14702,-118.42426,"food","+1 818-906-0783","13353 Ventura Blvd, Sherman Oaks","italian","義大利菜 義大利料理 義式 義大利麵"],
 ["Blank Street Coffee",34.14702,-118.42207,"cafe","","13273 Ventura Boulevard, Studio City, CA, 91604","coffee_shop","咖啡 咖啡廳 連鎖咖啡 咖啡店"],
 ["L.A. Connection Comedy Theater",34.14703,-118.42646,"gift","+1 818-710-1320","13442 Ventura Blvd, Sherman Oaks","","脫口秀 喜劇 表演"],
 ["Mistral",34.14703,-118.42575,"food","+1 818-981-6650","13422 Ventura Blvd, Sherman Oaks","french","法式 法國菜 法國料理"],
@@ -273,5 +273,5 @@
 ["Starbucks Coffee Company",34.14994,-118.43924,"cafe","+1 747-233-6100","14049 Ventura Blvd, Sherman Oaks","coffee_shop","咖啡 咖啡廳 星巴克 咖啡店"],
 ["Nori Roll & Grill",34.14995,-118.43085,"food","+1 818-784-8234","4364 Woodman Ave, Sherman Oaks","burger","燒烤 烤肉 漢堡"],
 ["SanSai Japanese Grill",34.14997,-118.44541,"food","+1 818-906-2950","14350 Ventura Blvd, Sherman Oaks","japanese","日式 日本料理 燒烤 烤肉 日式料理 Sansai Grill Sherman Oaks"],
-["Barone's Famous Italian Restaurant",34.14998,-118.4417,"food","+1 818-784-6226","14151 Ventura Blvd, Sherman Oaks","italian","義大利料理 義式 義大利麵 義大利菜"]
+["Barone's Famous Italian Restaurant",34.14998,-118.4417,"food","+1 818-784-6226","14151 Ventura Blvd, Sherman Oaks","italian","義大利菜 義大利料理 義式 義大利麵"]
 ]

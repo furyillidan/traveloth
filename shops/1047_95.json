@@ -27,7 +27,7 @@
 ["Mcdonald's",52.35571,4.77287,"food","+31 20-367-0924","FOGOSTRAAT 8, AMSTERDAM","","麥當勞 速食"],
 ["Tropics Lounge Osdorp",52.35592,4.78671,"bar","+31 20-619-3224","Dijkgraafplein 24, Amsterdam","",""],
 ["Taco’s & Burgers Amsterdam",52.35596,4.78669,"food","+31 20-358-3523","Dijkgraafplein 26, Amsterdam","burger","墨西哥菜 塔可 漢堡 阿姆斯特丹 墨西哥料理 塔可餅 捲餅"],
-["Yasami Wok West",52.35598,4.7865,"food","+31 20-337-5376","Dijkgraafplein 28, Amsterdam","",""],
+["Yasami Wok West",52.35598,4.7865,"food","+31 20-337-5376","Dijkgraafplein 28, Amsterdam","","快炒"],
 ["Lunchroom Plaza Primo",52.35603,4.78647,"food","+31 20-751-1237","DIJKGRAAFPLEIN 30, AMSTERDAM","","三明治 輕食 早午餐"],
 ["Parkrand Apotheek",52.35604,4.79732,"gift","+31 20-619-0083","EKINGENSTRAAT 21, AMSTERDAM","","藥局 藥房"],
 ["Zanzi Grillroom",52.35624,4.78635,"food","+31 20-667-4675","DIJKGRAAFPLEIN 40, AMSTERDAM","","燒烤 烤肉 摩洛哥菜 北非小米"],
@@ -142,7 +142,7 @@
 ["ScaraNight",52.39269,4.78818,"food","+31 20-786-8111","Poortland 84, Amsterdam","",""],
 ["De Valentino’s Sloterdijk",52.39278,4.78966,"food","+31 6-2736-5608","Poortland 16, Amsterdam","",""],
 ["Brasserie Halverwege",52.39539,4.75393,"food","+31 20-262-1652","ZUIDERWEG 2, HALFWEG","","餐酒館 法式 小酒館 法國料理"],
-["Sophia's Italian",52.39551,4.75373,"food","+31 20-262-1652","Zuiderweg 2, Halfweg","italian","義式 義大利麵 義大利菜 義大利料理"],
+["Sophia's Italian",52.39551,4.75373,"food","+31 20-262-1652","Zuiderweg 2, Halfweg","italian","義大利菜 義大利料理 義式 義大利麵"],
 ["EuroParcs Spaarnwoude",52.39552,4.75377,"hotel","+31 88-055-1594","Zuiderweg 2, Halfweg","","飯店 旅館 住宿"],
 ["Heining Fire Fun an' Foodclub",52.39633,4.76554,"food","+31 6-2624-8462","Heining 159E, Amsterdam","",""]
 ]

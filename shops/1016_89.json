@@ -58,7 +58,7 @@
 ["Marché de Stockel",50.83958,4.46519,"market","+32 2-772-7245","Pl. Dumon, Woluwé-Saint-Pierre","","市集 市場"],
 ["Cali",50.83959,4.4642,"cafe","+32 2-647-7653","4 Place Dumon, Woluwe-Saint-Pierre","coffee_shop","咖啡 咖啡廳 咖啡店"],
 ["Le Baron",50.8396,4.46523,"bar","+32 2-772-4941","Baron Albert d'Huartlaan 4, Sint-Pieters-Woluwe","","酒吧"],
-["PREGO! Italian Takeaway Kitchen",50.8396,4.4654,"food","","Avenue Baron Albert d’Huart 4, Woluwe-Saint-Pierre","italian","義式 義大利麵 義大利菜 義大利料理"],
+["PREGO! Italian Takeaway Kitchen",50.8396,4.4654,"food","","Avenue Baron Albert d’Huart 4, Woluwe-Saint-Pierre","italian","義大利菜 義大利料理 義式 義大利麵"],
 ["Al Pronto",50.83974,4.46875,"food","+32 2-731-3507","KONINGIN ASTRIDLAAN 430, KRAAINEM","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["Tiffanys Stokkel",50.83985,4.46437,"gift","+32 2-772-7779","Dumonplein 8, Sint-Pieters-Woluwe","","蒂芙尼 珠寶 首飾"],
 ["Le Petit Monico",50.83991,4.46882,"bar","+32 2-782-0175","Rue d'Argile 41, Kraainem","","酒吧"],
@@ -156,6 +156,6 @@
 ["Quick Kraainem",50.84908,4.46128,"food","+32 2-772-7459","Av. de Kraainem 50, Woluwé-Saint-Lambert","","速食"],
 ["Leonidas",50.84933,4.47291,"food","+32 2-725-1686","Wezembeeklaan 114, Kraainem","","巧克力 伴手禮 比利時巧克力"],
 ["Carrefour Kraainem",50.84935,4.47252,"gift","+32 2-785-0611","Wezembeeklaan 114, Kraainem","","超市 伴手禮"],
-["Ad Hoc Resto Bar",50.84973,4.45332,"bar","+32 2-762-6459","Prom. de l'Alma, Woluwé-Saint-Lambert","","英式酒吧 酒吧 啤酒"],
+["Ad Hoc Resto Bar",50.84973,4.45332,"bar","+32 2-762-6459","Prom. de l'Alma, Woluwé-Saint-Lambert","","餐酒館 英式酒吧 酒吧 啤酒"],
 ["Le Cercle",50.84974,4.45197,"food","+32 2-309-9202","Place de la Vècquée 9, Woluwé-Saint-Lambert","",""]
 ]
