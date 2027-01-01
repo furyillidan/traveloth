@@ -849,3 +849,36 @@ _more(SIGHTS, {
     "IT": [("Villa Olmo", "sight", "奧爾莫別墅 科莫湖 花園", 45.81896, 9.06537)],
     "US": [("St\\.? Charles (Avenue )?Streetcar( Line)?", "sight", "紐奧良電車 聖查爾斯電車 電車 路面電車", 29.94083, -90.10222), ("New Orleans Historic Voodoo Museum", "sight", "巫毒博物館 巫毒 紐奧良", 29.96, -90.06361)],
 })
+
+# 2027-01-01 第八批：掃全部 268 萬筆，找完全沒有中文關鍵字的店，補常見菜名和連鎖店（不分大小寫）。
+_AU = [(r"\btakeaways?\b", "外帶"), (r"\broasts\b|\broast (shop|kitchen|carvery)|carvery", "烤肉")]
+_DE = [(r"feinkost", "熟食"), (r"backwerk|backshop", "麵包")]
+_ARABIC = [(r"مطعم|مطاعم", "阿拉伯餐廳 中東菜")]
+_VINBAR = [(r"vinbar|vinhus", "葡萄酒 酒吧")]
+_more(SHOPS, {
+    "ALL": [(r"\bcaribbean\b", "加勒比海菜"), (r"\b(canteen|cantine|kantine)\b", "食堂"), (r"\bresto ?bar\b", "餐酒館"), (r"\bmezz?es?\b|\bmezz[eé]\b", "小菜"), (r"\basian\b", "亞洲料理"),
+            (r"\bitalian\b", "義大利菜 義大利料理"), (r"\bmediterranean\b", "地中海料理"), (r"\b(spare ?)?ribs\b(?! (prawn|noodle))", "肋排"), (r"\b(karachi|lahore)\b", "巴基斯坦菜"), (r"\b(calicut|malabar)\b", "南印度菜"),
+            (r"\b(bosnian?|balkan)\b", "巴爾幹菜"), (r"\bkaraoke\b|カラオケ", "KTV 卡拉OK 唱歌"), (r"^jollibee", "快樂蜂 炸雞"), (r"^(hn )?lotteria|ロッテリア", "儂特利 漢堡"), (r"\bnikkei\b", "日秘料理"), (r"\blasagn[ae]", "千層麵"),
+            (r"لل?مندي|\bmandi\b", "曼迪飯 葉門菜"), (r"\bwok\b", "快炒")],
+    "JP": [(r"^ジョイフル", "家庭餐廳"), (r"四六時中", "家庭餐廳"), (r"かまどや", "便當"), (r"おばんざい", "京都家常菜"), (r"小料理", "居酒屋"), (r"洋食", "日式西餐"), (r"^安安(?!餃子)", "燒肉"), (r"ヌードル", "麵"), (r"スープ(?!カ)", "湯")],
+    "TH": [(r"แจ่วฮ้อน|แจ่วฮอน", "東北火鍋 火鍋"), (r"ไส้อั่ว", "泰北香腸"), (r"กระทะร้อน", "鐵板"), (r"สเวนเซ่นส์", "冰淇淋"), (r"โภชนา", "家常菜"), (r"สลัด", "沙拉"), (r"มังสวิรัติ", "素食")],
+    "VN": [(r"\bm[ìỳi] cay\b", "韓式辣麵 辣麵"), (r"\bcom tam\b", "碎米飯"), (r"ăn vặt", "小吃"), (r"yến sào|tổ yến", "燕窩"), (r"tiệc cưới", "婚宴會館"), (r"\bếch\b", "田雞"), (r"điểm tâm", "點心 早餐"), (r"\bmi quang\b", "廣南麵")],
+    "KR": [(r"애슐리", "吃到飽 自助餐"), (r"투다리", "串燒 居酒屋"), (r"맛닭꼬", "烤雞"), (r"쿠우쿠우", "壽司吃到飽 壽司"), (r"라무진", "羊肉 烤羊肉"), (r"빕스|^vips\b", "牛排 吃到飽"), (r"에머이", "越南河粉 越南菜"), (r"탄탄면", "擔擔麵"),
+           (r"니뽕내뽕", "炒碼麵"), (r"푸드코트", "美食街 美食廣場"), (r"보리밥", "大麥飯"), (r"회집|횟집", "生魚片"), (r"야끼니꾸|야키니쿠", "日式燒肉"), (r"맘스터치|^mom.?s touch", "漢堡 炸雞"), (r"핫도그", "熱狗")],
+    "ES": [(r"\bmes[oó]n\b", "西班牙菜"), (r"parrilla", "炭烤 烤肉"), (r"sidrer[ií]a", "蘋果酒"), (r"levaduramadre", "麵包"), (r"taper[ií]a", "西班牙小菜 Tapas"), (r"hamburgues", "漢堡"), (r"para llevar", "外帶")],
+    "FR": [(r"\bp[ée]niche\b", "船屋餐廳"), (r"^franprix\b", "超市")],
+    "TR": [(r"sosyal tesis", "市政餐廳 平價餐廳"), (r"\bpilav", "抓飯 鷹嘴豆飯"), (r"[şs]kembe", "牛肚湯"), (r"\bkelle\b|\bpaça", "羊雜湯"), (r"[ıi]zgara|mangal", "烤肉"), (r"\btost\b|\btostçu", "烤三明治"), (r"\bkanat", "烤雞翅"), (r"\bci[ğg]er", "烤肝"),
+           (r"\blokma\b|\blokmac[ıi]", "炸甜球"), (r"\bbira ?evi", "啤酒 酒吧"), *_ARABIC],
+    "AE": _ARABIC,
+    "PH": [(r"\bkainan\b|carinderia|karinderya", "小吃店 菲律賓菜"), (r"\b(original|classic) savory\b|^savory\b", "炸雞"), (r"\bktv\b", "KTV 唱歌")],
+    "ID": [(r"sop.*buntut", "牛尾湯"), (r"pempek", "巨港魚餅 魚餅"), (r"\bpecel\b(?! lele)", "花生醬拌菜"), (r"\blele\b", "鯰魚"), (r"siomay", "燒賣"), (r"seblak", "辣湯"), (r"warmindo", "泡麵"), (r"\bwedang\b", "薑茶"), (r"\bjamu\b", "草藥飲"),
+           (r"bakpao", "包子"), (r"\blotek\b|gado.?gado", "花生醬沙拉"), (r"ingkung", "全雞"), (r"\bsego\b", "飯")],
+    "MY": [(r"medan selera|^astaka", "美食廣場"), (r"\bwar[ou]+ng\b", "小吃"), (r"\bb(ri|ir)[iy]*yani", "印度香飯"), (r"khao man gai", "海南雞飯"), (r"shell ?out", "手抓海鮮 海鮮")],
+    "PT": [(r"petisc|petisq", "葡式小菜"), (r"\bsopas?\b", "湯")],
+    "GR": [(r"ψητοπωλε[ίι]ο", "希臘烤肉 烤肉"), (r"(?<!ψαρο)μεζ[έε]", "希臘小菜"), (r"μαγειρε[ίι]ο", "家常菜"), (r"^γρηγόρης", "三明治 咖啡"), (r"κουτούκι|καπηλειό", "小酒館")],
+    "CZ": [(r"pol[eé]v|polífk", "湯"), (r"krčma", "小酒館")],
+    "HU": [(r"étkezde|kifőzde|ételbár|konyhája|főzelék", "家常菜 食堂"), (r"falatozó|\bbüfé\b", "小吃"), (r"\bleves", "湯"), (r"rétes", "酥皮捲")],
+    "HR": [(r"zalogajnica", "小吃店"), (r"^batak\b", "燒烤")], "PL": [(r"jadłodajnia|obiad", "家常菜 食堂")], "SI": [(r"okrepčevalnica", "小吃店")],
+    "SE": [(r"\bmatsal", "食堂")], "NO": _VINBAR, "DK": _VINBAR, "DE": _DE, "AT": _DE, "AU": _AU, "NZ": _AU, "GB": _AU,
+    "LA": [(r"ບຸບເຟ", "吃到飽 自助餐"), (r"ສວນອາຫານ", "花園餐廳 寮國菜")],
+})
