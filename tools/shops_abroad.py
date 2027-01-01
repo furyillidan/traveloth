@@ -32,7 +32,8 @@ LENIENT = {"PW": 0.2, "KH": 0.1, "LA": 0.1, "MV": 0.1}
 # 一格（約 5 公里見方）最多幾家：新宿、澀谷那格有兩萬多家，全放手機要下載很久。先留可靠的、看得出賣什麼的，酒吧排後面。
 # 飯店、景點原本留 1,500，伊斯坦堡、羅馬市中心有七百多家（多半是飯店）被砍掉，改 3,000。
 # 吃的原本 9,000，曼谷、倫敦、紐約市中心會砍到真的店，2026-12-29 改 12,000（最大一格壓縮後約 0.55 MB）。
-MAX_FOOD, MAX_OTHER = 12000, 3000
+# 2027-01-01 再改 18,000（約 0.75 MB）：東京、大阪市中心三格還有 2.9 萬家沒放進去。
+MAX_FOOD, MAX_OTHER = 18000, 3000
 MAX_STORES = 80   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家
 
 # 店名的一部分（正規表示式） → 中文關鍵字。第一個關鍵字也拿來當韓文店名的括號說明。None 前面是吃的用，後面是其他地方用。
@@ -621,6 +622,16 @@ def without_branches(found, country):
     return result
 
 
+def evenly(group):
+    """分數高的在前；同分的每個小街區（約 200 公尺）輪流拿，不然超過上限時會把整片街區切掉（霞關、大阪生野）。"""
+    turn, result = collections.Counter(), []
+    for score, shop in sorted(group, key=lambda g: -g[0]):
+        block = round(score, 2), math.floor(shop[1] * 500), math.floor(shop[2] * 500)
+        turn[block] += 1
+        result.append((-round(score, 2), turn[block], score, shop))
+    return [(score, shop) for _, _, score, shop in sorted(result, key=lambda r: r[:2])]
+
+
 def shops(rows, country, cuisines, box):
     """整理好的店 [店名, 緯度, 經度, 種類, 電話, 地址, 料理類型, 關鍵字]；一格太多家時挑可靠的。"""
     found, stores, seen, nearest = [], [], collections.defaultdict(list), {}
@@ -752,7 +763,8 @@ def shops(rows, country, cuisines, box):
         each[cell] += 1
         if each[cell] <= MAX_STORES:
             kept.append(shop)
-    kept += [shop for (_, _, food), group in cells.items()
-            for _, shop in sorted(group, key=lambda g: -g[0])[:MAX_FOOD if food else MAX_OTHER]]
+    for (_, _, food), group in cells.items():
+        most = MAX_FOOD if food else MAX_OTHER
+        kept += [shop for _, shop in (sorted(group, key=lambda g: -g[0]) if len(group) <= most else evenly(group)[:most])]
 
     return kept + seasons.add(kept, country, box, meters)
