@@ -34,7 +34,7 @@ LENIENT = {"PW": 0.2, "KH": 0.1, "LA": 0.1, "MV": 0.1}
 # 吃的原本 9,000，曼谷、倫敦、紐約市中心會砍到真的店，2026-12-29 改 12,000（最大一格壓縮後約 0.55 MB）。
 # 2027-01-01 再改 18,000（約 0.75 MB）：東京、大阪市中心三格還有 2.9 萬家沒放進去。
 MAX_FOOD, MAX_OTHER = 18000, 3000
-MAX_STORES = 80   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家
+MAX_STORES = 300   # 優衣庫、按摩這種（shops_words.py 的 STORES），一格每種最多幾家；原本 80，曼谷的按摩、巴黎和紐約的藥局超市會切掉（2027-01-02 改）
 
 # 店名的一部分（正規表示式） → 中文關鍵字。第一個關鍵字也拿來當韓文店名的括號說明。None 前面是吃的用，後面是其他地方用。
 WORDS = {
@@ -622,6 +622,10 @@ def without_branches(found, country):
     return result
 
 
+BAR_NAME = re.compile(r"\bbars?\b|\bpubs?\b|kneipe|(?<!メン)バー(?![ガグベズ])|スナック|펍|[a-z]bar$", re.I)
+KIOSK = re.compile(r"\bb[üu]f[eé]", re.I)
+
+
 def evenly(group):
     """分數高的在前；同分的每個小街區（約 200 公尺）輪流拿，不然超過上限時會把整片街區切掉（霞關、大阪生野）。"""
     turn, result = collections.Counter(), []
@@ -720,6 +724,12 @@ def shops(rows, country, cuisines, box):
             words = [w for w in words if w not in ("賭場", "飯店", "旅館", "住宿", "神社")]
         if kind == "sight" and country in ("JP", "KR") and "博物館" not in name + "".join(words) and re.search("ミュージアム|記念館|資料館|郷土館|科学館|뮤지엄|전시관|기념관|과학관", name):
             words.append("博物館")
+        # 酒吧類裡混了貴賓室、會所，店名真的寫酒吧的才補。
+        if kind == "bar" and BAR_NAME.search(name) and "酒" not in name + "".join(words):
+            words.append("酒吧")
+        if country in ("TR", "HU") and KIOSK.search(name) and not re.search(r"a[çc][ıi]k|svéd|kínai|all you", name, re.I):   # büfe 是小吃攤，不是 buffet
+            words = [w for w in words if w not in ("吃到飽", "自助餐")]
+            words += [w for w in ("小吃",) if w not in words]
         words = same_things(words, name, country)
         if country in europe.TIDY:
             words = europe.TIDY[country](words, kind, name)

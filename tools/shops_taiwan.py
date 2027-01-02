@@ -7,7 +7,7 @@
 import collections
 import re
 
-MAX_STORES = 80   # 一格（0.05 度）每種最多幾家，可信度高的先留
+MAX_STORES = 300   # 一格（0.05 度）每種最多幾家，可信度高的先留
 
 # 來源的分類 → 關鍵字。來源常把麵店標成韓式、日式，店名明明是台灣小吃的不補（LOCAL_DISH）。
 BY_PATH = {
