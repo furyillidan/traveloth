@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "2026-12-31T0800",
+ "version": "2027-01-01T2256",
  "attribution": "© OpenStreetMap contributors (ODbL)",
  "regions": [
   {
@@ -12,10 +12,10 @@
     25.21,
     121.67
    ],
-   "version": "2026-12-23T0138",
-   "count": 17458,
+   "version": "2027-01-01T2254",
+   "count": 17461,
    "file": "taipei.json",
-   "bytes": 1325174
+   "bytes": 1328094
   },
   {
    "id": "tokyo",
@@ -54,10 +54,10 @@
     24.24,
     120.76
    ],
-   "version": "2026-12-23T0138",
-   "count": 5182,
+   "version": "2027-01-01T2254",
+   "count": 5191,
    "file": "taichung.json",
-   "bytes": 388783
+   "bytes": 390107
   },
   {
    "id": "tainan",
@@ -68,10 +68,10 @@
     23.06,
     120.28
    ],
-   "version": "2026-12-23T0112",
-   "count": 2411,
+   "version": "2027-01-01T2255",
+   "count": 2414,
    "file": "tainan.json",
-   "bytes": 197876
+   "bytes": 197988
   },
   {
    "id": "kaohsiung",
@@ -82,10 +82,10 @@
     22.74,
     120.38
    ],
-   "version": "2026-12-23T0112",
-   "count": 2639,
+   "version": "2027-01-01T2255",
+   "count": 2647,
    "file": "kaohsiung.json",
-   "bytes": 199643
+   "bytes": 200553
   },
   {
    "id": "osaka",
@@ -3715,10 +3715,10 @@
     "bakery",
     "market"
    ],
-   "version": "2026-12-23T0113",
-   "count": 16142,
+   "version": "2027-01-01T2256",
+   "count": 16181,
    "file": "taiwan-food.json",
-   "bytes": 1262106
+   "bytes": 1267199
   },
   {
    "id": "taiwan-sight",
@@ -3742,10 +3742,10 @@
     "hotel",
     "motel"
    ],
-   "version": "2026-12-23T0113",
-   "count": 7015,
+   "version": "2027-01-01T2256",
+   "count": 7045,
    "file": "taiwan-sight.json",
-   "bytes": 449030
+   "bytes": 450731
   },
   {
    "id": "taiwan-camp",
@@ -3764,10 +3764,10 @@
     "shower",
     "onsen"
    ],
-   "version": "2026-12-23T0113",
-   "count": 5924,
+   "version": "2027-01-01T2256",
+   "count": 5922,
    "file": "taiwan-camp.json",
-   "bytes": 439333
+   "bytes": 439403
   },
   {
    "id": "koh-phi-phi",
