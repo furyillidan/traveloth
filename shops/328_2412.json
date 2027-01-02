@@ -1,7 +1,7 @@
 [
 ["Rebel Bakehouse",16.40023,120.60191,"bakery","","Baguio Cathedral Loop","bakery","麵包"],
 ["Cafe Keith",16.40024,120.60185,"cafe","","Hotel 45, Baguio","","咖啡 咖啡廳 咖啡店"],
-["The Piano Bar at The Manor",16.40031,120.61784,"bar","","Ordonio Drive, Baguio City","",""],
+["The Piano Bar at The Manor",16.40031,120.61784,"bar","","Ordonio Drive, Baguio City","","酒吧"],
 ["Camp John Hay Manor",16.40032,120.61761,"hotel","+63 74-446-0231","Loakan Road, Baguio City","","飯店 旅館 住宿"],
 ["The Manor Health Spa",16.40035,120.61782,"gift","+63 74-446-0250","Loakan Road, Baguio City","","按摩 腳底按摩 SPA"],
 ["Camp John Hay Golf Course",16.40037,120.61764,"sight","+63 74-634-7094","Camp John Hay Manor, Loakan Road, Baguio City","","高爾夫球場 高爾夫 打球"],
@@ -266,7 +266,7 @@
 ["The Camp",16.41298,120.60627,"bar","+63 90-6370-4335","110 Brgy Teachers Camp Rd, Baguio City","","酒吧"],
 ["Lime And Basil",16.41298,120.62491,"food","","6 V. De Los Reyes, Baguio City","thai","泰式 泰式料理 泰國菜"],
 ["Hardin Resto Cafe",16.41301,120.60633,"food","+63 90-6262-2267","The Camp, 30 Leonard Wood Rd, Baguio City","","咖啡 咖啡廳 咖啡店"],
-["The Bar by Citylight Hotel",16.41302,120.60005,"bar","","Gen Luna Rd, Baguio","",""],
+["The Bar by Citylight Hotel",16.41302,120.60005,"bar","","Gen Luna Rd, Baguio","","酒吧"],
 ["Graysville Airbnb",16.41311,120.60094,"hotel","","Graysville Compound, 19 Upper, Baguio City","","飯店 旅館 住宿"],
 ["Washology Laundromat",16.41313,120.60241,"gift","+63 91-5676-9418","G/F Terrace Condominium, # 7 Laubach Rd, Baguio City","","自助洗衣 洗衣店"],
 ["Romel Mansion",16.4132,120.61814,"hotel","","Villamor St 1, Baguio City","","飯店 旅館 住宿"],

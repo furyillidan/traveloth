@@ -925,7 +925,7 @@
 ["Cafe LaBamba at Universal",28.47714,-81.46753,"cafe","+1 407-224-3613","Orlando","","咖啡 咖啡廳 咖啡店"],
 ["Hard Rock Hotel",28.47715,-81.46458,"hotel","+1 407-503-2000","5800 Universal Blvd, Orlando","","飯店 旅館 住宿 硬石飯店 硬石酒店"],
 ["Starbucks",28.47718,-81.46904,"cafe","+1 407-224-4408","Port Of Entry Next To Cinnabon, Orlando","coffee_shop","星巴克 咖啡 咖啡廳 咖啡店"],
-["Velvet Bar",28.47718,-81.46461,"bar","+1 407-503-2000","5800 Universal Blvd, Orlando","",""],
+["Velvet Bar",28.47718,-81.46461,"bar","+1 407-503-2000","5800 Universal Blvd, Orlando","","酒吧"],
 ["Moe's Southwest Grill",28.4772,-81.47391,"food","+1 407-224-6637","100 Universal Studios Plz, Orlando","","燒烤 烤肉 速食"],
 ["Empire Hotel",28.4772,-81.46918,"hotel","","Universal Studios, Orlando","","飯店 旅館 住宿"],
 ["The Palm",28.4772,-81.46461,"food","+1 407-503-7256","5800 Universal Blvd, Orlando","steak_house","牛排"],
@@ -1170,6 +1170,6 @@
 ["Cafe Fras'",28.49582,-81.49054,"cafe","","Orlando","","咖啡 咖啡廳 咖啡店"],
 ["Mrs. Potato Restaurant",28.49641,-81.4605,"food","+1 407-290-0991","4550 S Kirkman Rd, Orlando","","巴西菜"],
 ["Amazing Day Spa & Massage",28.4965,-81.45627,"gift","+1 407-293-1732","4554 S Kirkman Rd, Orlando","","按摩 SPA"],
-["Seafood Grill & Bar Club Level Amway Center",28.4969,-81.45441,"bar","","Club Level, Orlando","","燒烤 烤肉 海鮮"],
+["Seafood Grill & Bar Club Level Amway Center",28.4969,-81.45441,"bar","","Club Level, Orlando","","燒烤 烤肉 海鮮 酒吧"],
 ["La Dolce Vita",28.49726,-81.46138,"food","","Orlando","italian","義式 義大利麵 義大利菜 義大利料理"]
 ]

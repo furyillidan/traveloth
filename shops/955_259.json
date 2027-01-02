@@ -72,7 +72,7 @@
 ["Ristorante Girasole",47.79265,12.9913,"food","+43 662-85680050","Himmelreich 6, Salzburg","italian","義大利菜 義大利麵 義大利料理 義式"],
 ["Sin Fin running tapas",47.79272,12.9864,"food","+43 699-17190357","Fachmarktstr. 1, Salzburg","","西班牙小菜 Tapas 西班牙菜 西班牙料理"],
 ["Apotheke Himmelreich",47.79277,12.98633,"gift","+43 662-854988","FACHMARKTSTRAßE 1, WALS-SIEZENHEIM","","藥局 藥妝 藥房"],
-["Rush Bar & Lounge",47.79277,12.98633,"bar","+43 650-4210595","FACHMARKTSTRAßE 1, WALS-SIEZENHEIM","",""],
+["Rush Bar & Lounge",47.79277,12.98633,"bar","+43 650-4210595","FACHMARKTSTRAßE 1, WALS-SIEZENHEIM","","酒吧"],
 ["Area 51",47.79279,12.98635,"bar","","Fachmarktstraße 1, Wals-Siezenheim","","酒吧"],
 ["Segafredo Café",47.79282,12.98933,"cafe","+43 664-1556747","Wals-Siezenheim","","咖啡 咖啡廳 世家蘭鐸 義大利咖啡 咖啡店"],
 ["Bierklinik",47.79284,12.98611,"bar","+43 680-5061103","Fachmarktstraße 1, Wals-Siezenheim","","啤酒 酒吧"],
@@ -106,7 +106,7 @@
 ["Space Club",47.79398,12.98558,"gift","+43 664-2105518","Josef-Lindner-Straße 2c, Wals-Siezenheim","","夜店 夜總會"],
 ["La Perla",47.79398,12.98601,"food","+43 662-857062","JOSEF-LINDNER-STRAßE 2B, WALS-SIEZENHEIM","italian","義式 義大利麵 義大利菜 義大利料理"],
 ["ibis budget Salzburg Airport",47.79404,12.98518,"hotel","+43 662-857036","Josef-Lindner-Straße 8, Wals-Siezenheim","","飯店 旅館 住宿 薩爾斯堡 薩爾茲堡 宜必思"],
-["MANO Lounge-Bar",47.79407,12.98552,"bar","+43 664-75548208","Josef-Lindner-Straße 2c, Wals-Siezenheim","",""],
+["MANO Lounge-Bar",47.79407,12.98552,"bar","+43 664-75548208","Josef-Lindner-Straße 2c, Wals-Siezenheim","","酒吧"],
 ["Spar Express",47.79446,12.98683,"gift","","Franz Brötznerstr. 2, Wals","","超市 伴手禮"],
 ["Burger King",47.79451,12.98648,"food","+43 662-8521250","Franz-Brötzner-Str. 4 Gewerbepark-Wals-am Airportcenter, Wals-Siezenhe","burger","漢堡 漢堡王"]
 ]
